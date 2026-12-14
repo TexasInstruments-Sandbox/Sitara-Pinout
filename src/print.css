@@ -82,9 +82,6 @@
   .diagram.single {
     --rail: 12mm;
   }
-  .diagram .contact.muted {
-    opacity: 1;
-  }
   .diagram .contact .net {
     font-size: min(10pt, calc(50mm / var(--length)));
     padding-inline: 2mm;
@@ -110,5 +107,54 @@
     line-height: 1;
     padding: 0;
     word-break: break-all;
+  }
+  .mux-button,
+  .diagram .level,
+  .samtec .connector,
+  .mode-matches {
+    display: none !important;
+  }
+  .samtec .diagram.matrix {
+    padding-left: 0;
+  }
+  .detail-head {
+    position: static;
+  }
+  .paper {
+    font-size: 9pt;
+  }
+  .diagram.odd-even .contact .net {
+    width: min(32cqw, calc(100% - var(--pitch) - var(--reach)));
+  }
+  .mikro .diagram.sequential,
+  .shuttle .diagram.odd-even {
+    margin-top: 5mm;
+  }
+  .shuttle .diagram.odd-even {
+    --pitch: 8mm;
+  }
+  .shuttle .diagram.odd-even .contact .net {
+    width: 30cqw;
+  }
+  .mikro .diagram.sequential .contact .net {
+    font-size: min(9pt, calc(41mm / var(--length)));
+    padding-inline: 1mm;
+  }
+  .diagram .contact.muted {
+    opacity: 0.36;
+  }
+  .board-side > .inspector .pin-note:first-of-type {
+    display: block !important;
+    font-size: 8pt;
+  }
+  .stage .tag {
+    font-size: 9pt;
+  }
+  .bank .diagram.horizontal {
+    --pitch: 4.5mm;
+    margin-top: 5mm;
+  }
+  .bank .horizontal .contact .terminal {
+    font-size: 7pt;
   }
 }

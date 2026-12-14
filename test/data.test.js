@@ -3,7 +3,7 @@ import { readdirSync, readFileSync } from 'node:fs'
 import test from 'node:test'
 
 const expected = {
-  beaglebadge: { J28: 15, J27: 15, 'J20-J21': 16, J6: 4, J7: 4, J25: 4 },
+  beaglebadge: { 'J28-J27': 30, 'J20-J21': 16, J6: 4, J7: 4, J25: 4 },
   'beaglebone-ai64': { P8: 46, P9: 50, J10: 16, J2: 3, J3: 3 },
   beagleplay: { J21: 16, J7: 4, J18: 4, J6: 3 },
   'beagley-ai': { J14: 40, J13: 3, J18: 4 },

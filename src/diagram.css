@@ -157,7 +157,7 @@
   margin: clamp(10px, 1.05vw, 22px) 0 0;
   padding: 0 0 clamp(8px, 0.76vw, 16px);
   gap: 3px 5px;
-  justify-content: space-between;
+  justify-content: flex-start;
   font-size: clamp(13px, 1.05vw, 19px);
 }
 .filters button {
@@ -524,5 +524,64 @@
   }
   .contact[aria-pressed='true'] .net {
     box-shadow: 0 0 0 2px var(--tone);
+  }
+}
+.match-summary {
+  font-size: clamp(13px, 1vw, 17px);
+  padding-top: 0.7em;
+  color: var(--gray);
+}
+.match-summary strong {
+  color: var(--ink);
+}
+.net small {
+  margin-left: 0.34em;
+  font-size: 0.85em;
+}
+.level {
+  display: none;
+}
+@container (min-width: 570px) {
+  .diagram:not(.single, .matrix, .sequential) {
+    width: 99%;
+    --reach: min(5cqw, 55px);
+  }
+  .diagram.odd-even .net {
+    flex: none;
+    width: min(27cqw, calc(100% - var(--reach) - var(--pitch) - 8.2cqw));
+    font-size: min(1em, calc(35cqw / var(--length)));
+  }
+  .diagram.odd-even .level {
+    display: block;
+    white-space: nowrap;
+    font-size: clamp(11px, 1.8cqw, 15px);
+    margin-inline: 1.05cqw 0;
+    color: #525964;
+    letter-spacing: -0.03em;
+    font-weight: 500;
+  }
+  .diagram.odd-even .left .level {
+    margin-inline: 0 1.05cqw;
+  }
+}
+.filters:not(.few) {
+  justify-content: flex-start;
+  gap: 2px 4px;
+}
+@media screen and (min-width: 1101px) {
+  .filters:not(.few) {
+    font-size: clamp(13px, 0.99vw, 18px);
+    gap: 2px 0.22vw;
+  }
+  .filters:not(.few) button {
+    gap: 0.36em;
+    padding-inline: 0.3em;
+  }
+  .filters:not(.few) button:first-child {
+    padding-inline: 0.72em;
+  }
+  .filters:not(.few) .dot {
+    width: 0.88em;
+    height: 0.88em;
   }
 }

@@ -10,8 +10,12 @@
       "url": "https://www.ti.com/lit/ug/spruja2b/spruja2b.pdf#page=48"
     },
     {
-      "title": "PROC164E2 schematic and PCB nets · Sheets 20, 29–30, 36, 41–44, 57 (ZIP)",
+      "title": "PROC164E2 schematic and PCB nets · Sheets 14, 17, 20–21, 29–30, 36, 41–44, 46, 57 (ZIP)",
       "url": "https://www.ti.com/lit/zip/SPRR487"
+    },
+    {
+      "title": "SoC power rails · Table 2-16",
+      "url": "https://www.ti.com/lit/ug/spruja2b/spruja2b.pdf#page=44"
     },
     {
       "title": "AM62P data sheet · Table 5-1",
@@ -34,14 +38,18 @@
           "label": "3.3 V",
           "type": "Power",
           "signal": "VCC3V3_EXP",
-          "note": "Switched 3.3 V output. The expansion rail supplies up to 500 mA in total."
+          "note": "Switched 3.3 V output. The expansion rail supplies up to 500 mA in total.",
+          "voltage": "3.3 V",
+          "supply": "VCC3V3_EXP"
         },
         {
           "n": 2,
           "label": "5 V",
           "type": "Power",
           "signal": "VCC5V0_EXP",
-          "note": "Switched 5 V output. The expansion rail supplies up to 155 mA in total."
+          "note": "Switched 5 V output. The expansion rail supplies up to 155 mA in total.",
+          "voltage": "5 V",
+          "supply": "VCC5V0_EXP"
         },
         {
           "n": 3,
@@ -70,14 +78,19 @@
             "GPIO0_44": 7,
             "MCASP1_ACLKR": 8
           },
-          "note": "I2C2 reaches this header through an I²C switch shared with CSI. Other pad functions may not pass through the switch. The SoC pads are also shared with J1."
+          "note": "I2C2 reaches this header through an I²C switch shared with CSI. Other pad functions may not pass through the switch. The SoC pads are also shared with J1.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 4,
           "label": "5 V",
           "type": "Power",
           "signal": "VCC5V0_EXP",
-          "note": "Switched 5 V output. The expansion rail supplies up to 155 mA in total."
+          "note": "Switched 5 V output. The expansion rail supplies up to 155 mA in total.",
+          "voltage": "5 V",
+          "supply": "VCC5V0_EXP"
         },
         {
           "n": 5,
@@ -104,13 +117,18 @@
             "GPIO0_43": 7,
             "MCASP1_AFSR": 8
           },
-          "note": "I2C2 reaches this header through an I²C switch shared with CSI. Other pad functions may not pass through the switch. The SoC pads are also shared with J1."
+          "note": "I2C2 reaches this header through an I²C switch shared with CSI. Other pad functions may not pass through the switch. The SoC pads are also shared with J1.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 6,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 7,
@@ -138,7 +156,10 @@
             "CP_GEMAC_CPTS0_RFT_CLK": 6,
             "GPIO1_30": 7,
             "ECAP0_IN_APWM_OUT": 8
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 8,
@@ -166,13 +187,18 @@
             "GPIO1_25": 7,
             "MCASP2_AXR1": 8,
             "EHRPWM_TZn_IN4": 9
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 9,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 10,
@@ -200,7 +226,10 @@
             "GPIO1_24": 7,
             "MCASP2_AXR0": 8,
             "EHRPWM_TZn_IN3": 9
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 11,
@@ -220,7 +249,10 @@
             "ECAP2_IN_APWM_OUT": 2,
             "GPIO1_11": 7,
             "EQEP1_A": 8
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 12,
@@ -243,7 +275,10 @@
             "GPIO1_14": 7,
             "EQEP1_I": 8
           },
-          "note": "Routed through the UART1 switch. Select the expansion path before using this contact."
+          "note": "Routed through the UART1 switch. Select the expansion path before using this contact.",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 13,
@@ -262,13 +297,18 @@
             "MCASP2_AXR15": 3,
             "TRC_DATA16": 6,
             "GPIO0_42": 7
-          }
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 14,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 15,
@@ -297,7 +337,10 @@
             "GPIO1_22": 7,
             "MCASP2_AFSX": 8,
             "MMC2_SDCD": 9
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 16,
@@ -320,14 +363,19 @@
             "UART6_RXD": 3,
             "GPIO0_38": 7,
             "EQEP2_I": 8
-          }
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 17,
           "label": "3.3 V",
           "type": "Power",
           "signal": "VCC3V3_EXP",
-          "note": "Switched 3.3 V output. The expansion rail supplies up to 500 mA in total."
+          "note": "Switched 3.3 V output. The expansion rail supplies up to 500 mA in total.",
+          "voltage": "3.3 V",
+          "supply": "VCC3V3_EXP"
         },
         {
           "n": 18,
@@ -350,7 +398,10 @@
             "UART6_TXD": 3,
             "TRC_DATA13": 6,
             "GPIO0_39": 7
-          }
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 19,
@@ -368,13 +419,18 @@
             "CP_GEMAC_CPTS0_HW1TSPUSH": 1,
             "EHRPWM1_B": 2,
             "GPIO1_18": 7
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 20,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 21,
@@ -392,7 +448,10 @@
             "CP_GEMAC_CPTS0_HW2TSPUSH": 1,
             "EHRPWM_TZn_IN0": 2,
             "GPIO1_19": 7
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 22,
@@ -418,7 +477,11 @@
             "UART5_TXD": 5,
             "GPIO0_14": 7
           },
-          "note": "A level translator sits between the header and the processor."
+          "note": "A level translator sits between the header and the processor.",
+          "supply": "VDDSHV1",
+          "padVoltage": "1.8 V",
+          "voltage": "3.3 V",
+          "voltageNote": "U31 (TXS0102) translates the 1.8 V processor pad to 3.3 V at the header."
         },
         {
           "n": 23,
@@ -436,7 +499,10 @@
             "CP_GEMAC_CPTS0_TS_SYNC": 1,
             "EHRPWM1_A": 2,
             "GPIO1_17": 7
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 24,
@@ -452,13 +518,18 @@
             "SPI0_CS0": 0,
             "EHRPWM0_A": 2,
             "GPIO1_15": 7
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 25,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 26,
@@ -482,7 +553,10 @@
             "MAIN_ERRORn": 5,
             "GPIO1_16": 7,
             "EHRPWM_TZn_IN5": 9
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 27,
@@ -509,7 +583,10 @@
             "GPIO1_27": 7,
             "ECAP2_IN_APWM_OUT": 8
           },
-          "note": "Shared I²C bus. Check the board address map for devices already connected."
+          "note": "Shared I²C bus. Check the board address map for devices already connected.",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 28,
@@ -538,7 +615,10 @@
             "ECAP1_IN_APWM_OUT": 8,
             "SPI2_CS0": 9
           },
-          "note": "Shared I²C bus. Check the board address map for devices already connected."
+          "note": "Shared I²C bus. Check the board address map for devices already connected.",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 29,
@@ -557,7 +637,10 @@
             "MCASP2_AXR12": 3,
             "TRC_DATA11": 6,
             "GPIO0_36": 7
-          }
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 30,
@@ -577,7 +660,11 @@
             "TRC_DATA7": 6,
             "GPIO0_32": 7
           },
-          "note": "Optional GPIO route through RA5, unpopulated by default. This contact is not ground."
+          "note": "Optional GPIO route through RA5, unpopulated by default. This contact is not ground.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "NC",
+          "voltageNote": "RA5 is absent on the standard assembly. The 3.3 V processor pad is isolated from the header."
         },
         {
           "n": 31,
@@ -596,7 +683,10 @@
             "MCASP1_AXR1": 2,
             "TRC_DATA8": 6,
             "GPIO0_33": 7
-          }
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 32,
@@ -620,7 +710,10 @@
             "GPIO0_40": 7,
             "EQEP2_S": 8
           },
-          "note": "The schematic net includes a PRU function that this processor does not support."
+          "note": "The schematic net includes a PRU function that this processor does not support.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 33,
@@ -640,13 +733,18 @@
             "EHRPWM1_B": 6,
             "GPIO1_10": 7,
             "EQEP0_I": 8
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 34,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 35,
@@ -669,7 +767,10 @@
             "GPIO1_13": 7,
             "EQEP1_S": 8
           },
-          "note": "Routed through the UART1 switch. Select the expansion path before using this contact."
+          "note": "Routed through the UART1 switch. Select the expansion path before using this contact.",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 36,
@@ -693,7 +794,10 @@
             "EHRPWM1_A": 6,
             "GPIO1_9": 7,
             "EQEP0_S": 8
-          }
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 37,
@@ -712,7 +816,10 @@
             "MCASP2_AXR14": 3,
             "TRC_DATA15": 6,
             "GPIO0_41": 7
-          }
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 38,
@@ -737,14 +844,20 @@
             "GPIO1_8": 7,
             "EQEP0_B": 8
           },
-          "note": "Routed through the UART1 switch. Select the expansion path before using this contact."
+          "note": "Routed through the UART1 switch. Select the expansion path before using this contact.",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 39,
           "label": "HAT_DETECT",
           "type": "Other",
           "signal": "EXP_HAT_DETECT",
-          "note": "Active-low add-on board detect input to the I/O expander. This pin is not ground."
+          "note": "Active-low add-on board detect input to the I/O expander. This pin is not ground.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS",
+          "voltageNote": "U105 senses this line through a 3.3 V I/O expander input."
         },
         {
           "n": 40,
@@ -769,7 +882,10 @@
             "GPIO1_7": 7,
             "EQEP0_A": 8
           },
-          "note": "Routed through the UART1 switch. Select the expansion path before using this contact."
+          "note": "Routed through the UART1 switch. Select the expansion path before using this contact.",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         }
       ]
     },
@@ -784,19 +900,25 @@
           "label": "3.3 V",
           "type": "Power",
           "signal": "VCC_3V3_SYS",
-          "note": "The 3.3 V supply for the MCU header is limited to 100 mA."
+          "note": "The 3.3 V supply for the MCU header is limited to 100 mA.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 3,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 4,
@@ -808,14 +930,20 @@
           "mux": {
             "MCU_SPI0_D1": 0,
             "MCU_GPIO0_4": 7
-          }
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 5,
           "label": "CAN_WKUP_INH",
           "type": "CAN",
           "signal": "CAN_FD_WKUP_HDR_INH",
-          "note": "Wake-up inhibit route. The F8 connection shown in Table 2-26 requires an alternate resistor configuration. PROC164E2 routes F8 to pin 10 by default."
+          "note": "Wake-up inhibit route. The F8 connection shown in Table 2-26 requires an alternate resistor configuration. PROC164E2 routes F8 to pin 10 by default.",
+          "voltage": "3.3 V",
+          "supply": "CAN_IO_3V3",
+          "voltageNote": "The onboard wake-up buffer U32 drives this line. Avoid driving it externally."
         },
         {
           "n": 6,
@@ -827,13 +955,18 @@
           "mux": {
             "MCU_SPI0_D0": 0,
             "MCU_GPIO0_3": 7
-          }
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 7,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 8,
@@ -855,13 +988,18 @@
             "MCU_EXT_REFCLK0": 3,
             "MCU_TIMER_IO1": 4,
             "MCU_GPIO0_1": 7
-          }
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 9,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 10,
@@ -882,7 +1020,10 @@
             "MCU_SPI1_CS1": 3,
             "MCU_EXT_REFCLK0": 4,
             "MCU_GPIO0_15": 7
-          }
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 11,
@@ -905,7 +1046,10 @@
             "MCU_SPI1_CS2": 3,
             "MCU_SPI1_CLK": 4,
             "MCU_GPIO0_16": 7
-          }
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 12,
@@ -924,7 +1068,10 @@
             "MCU_SPI1_D0": 3,
             "MCU_GPIO0_7": 7
           },
-          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge."
+          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge.",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 13,
@@ -937,19 +1084,26 @@
             "MCU_UART0_RXD": 0,
             "MCU_GPIO0_5": 7
           },
-          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge."
+          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge.",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 14,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 15,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 16,
@@ -968,7 +1122,10 @@
             "MCU_SPI0_CS3": 2,
             "MCU_GPIO0_13": 7
           },
-          "note": "Logic-level CAN signal. Use an external CAN transceiver for a CAN bus."
+          "note": "Logic-level CAN signal. Use an external CAN transceiver for a CAN bus.",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 17,
@@ -987,7 +1144,10 @@
             "MCU_SPI1_D1": 3,
             "MCU_GPIO0_8": 7
           },
-          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge."
+          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge.",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 18,
@@ -999,7 +1159,10 @@
           "mux": {
             "MCU_SPI0_CLK": 0,
             "MCU_GPIO0_2": 7
-          }
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 19,
@@ -1012,13 +1175,18 @@
             "MCU_UART0_TXD": 0,
             "MCU_GPIO0_6": 7
           },
-          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge."
+          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge.",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 20,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 21,
@@ -1030,7 +1198,10 @@
           "mux": {
             "MCU_I2C0_SDA": 0,
             "MCU_GPIO0_18": 7
-          }
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 22,
@@ -1049,7 +1220,10 @@
             "MCU_SPI1_CS3": 2,
             "MCU_GPIO0_14": 7
           },
-          "note": "Logic-level CAN signal. Use an external CAN transceiver for a CAN bus."
+          "note": "Logic-level CAN signal. Use an external CAN transceiver for a CAN bus.",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 23,
@@ -1062,7 +1236,10 @@
             "MCU_RESETSTATz": 0,
             "MCU_GPIO0_21": 7
           },
-          "note": "MCU reset status output."
+          "note": "MCU reset status output.",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 24,
@@ -1074,7 +1251,10 @@
           "mux": {
             "MCU_I2C0_SCL": 0,
             "MCU_GPIO0_17": 7
-          }
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 25,
@@ -1085,7 +1265,10 @@
           "mux": {
             "MCU_RESETz": 0
           },
-          "note": "Active-low MCU warm reset input."
+          "note": "Active-low MCU warm reset input.",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 26,
@@ -1096,13 +1279,19 @@
           "mux": {
             "MCU_ERRORn": 0
           },
-          "note": "MCU error signal translated to 3.3 V at the header."
+          "note": "MCU error signal translated to 3.3 V at the header.",
+          "supply": "VDDS_OSC0",
+          "padVoltage": "1.8 V",
+          "voltage": "3.3 V",
+          "voltageNote": "U31 (TXS0102) translates the 1.8 V processor pad to 3.3 V at the header."
         },
         {
           "n": 27,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 28,
@@ -1113,7 +1302,11 @@
           "mux": {
             "MCU_PORz": 0
           },
-          "note": "Active-low power-on reset input."
+          "note": "Active-low power-on reset input.",
+          "supply": "VDDS_OSC0",
+          "padVoltage": "1.8 V",
+          "voltage": "3.3 V",
+          "voltageNote": "R533 pulls the header input up to 3.3 V. Reset logic at U108 drives the 1.8 V processor pad."
         }
       ]
     },
@@ -1127,38 +1320,48 @@
           "n": 1,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VCC_3V3_SYS"
+          "signal": "VCC_3V3_SYS",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         },
         {
           "n": 3,
           "label": "NAND_DETECT",
           "type": "Other",
           "signal": "x8_NAND_DETECT",
-          "note": "Active-low NAND card detection at the I/O expander."
+          "note": "Active-low NAND card detection at the I/O expander.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS",
+          "voltageNote": "U105 senses this line through a 3.3 V I/O expander input."
         },
         {
           "n": 4,
           "label": "NC",
           "type": "NC",
-          "signal": "NC"
+          "signal": "NC",
+          "voltage": "NC"
         },
         {
           "n": 5,
           "label": "NC",
           "type": "NC",
-          "signal": "NC"
+          "signal": "NC",
+          "voltage": "NC"
         },
         {
           "n": 6,
           "label": "NC",
           "type": "NC",
-          "signal": "NC"
+          "signal": "NC",
+          "voltage": "NC"
         },
         {
           "n": 7,
@@ -1177,13 +1380,18 @@
             "TRC_DATA9": 6,
             "GPIO0_34": 7
           },
-          "note": "Requires the optional RA5 routing. The default design populates RA1 for audio instead."
+          "note": "Requires the optional RA5 routing. The default design populates RA1 for audio instead.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "NC",
+          "voltageNote": "RA5 is absent on the standard assembly. The 3.3 V processor pad is isolated from the header."
         },
         {
           "n": 8,
           "label": "NC",
           "type": "NC",
-          "signal": "NC"
+          "signal": "NC",
+          "voltage": "NC"
         },
         {
           "n": 9,
@@ -1202,13 +1410,18 @@
             "TRC_DATA12": 6,
             "GPIO0_37": 7
           },
-          "note": "Requires the optional RA5 routing. The default design populates RA1 for audio instead."
+          "note": "Requires the optional RA5 routing. The default design populates RA1 for audio instead.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "NC",
+          "voltageNote": "RA5 is absent on the standard assembly. The 3.3 V processor pad is isolated from the header."
         },
         {
           "n": 10,
           "label": "NC",
           "type": "NC",
-          "signal": "NC"
+          "signal": "NC",
+          "voltage": "NC"
         },
         {
           "n": 11,
@@ -1227,13 +1440,18 @@
             "TRC_DATA10": 6,
             "GPIO0_35": 7
           },
-          "note": "Requires the optional RA5 routing. The default design populates RA1 for audio instead."
+          "note": "Requires the optional RA5 routing. The default design populates RA1 for audio instead.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "NC",
+          "voltageNote": "RA5 is absent on the standard assembly. The 3.3 V processor pad is isolated from the header."
         },
         {
           "n": 12,
           "label": "NC",
           "type": "NC",
-          "signal": "NC"
+          "signal": "NC",
+          "voltage": "NC"
         },
         {
           "n": 13,
@@ -1252,7 +1470,10 @@
             "TRC_CLK": 6,
             "GPIO0_15": 7
           },
-          "note": "Also sampled for boot configuration at reset."
+          "note": "Also sampled for boot configuration at reset.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 14,
@@ -1271,7 +1492,10 @@
             "TRC_CTL": 6,
             "GPIO0_16": 7
           },
-          "note": "Also sampled for boot configuration at reset."
+          "note": "Also sampled for boot configuration at reset.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 15,
@@ -1290,7 +1514,10 @@
             "TRC_DATA0": 6,
             "GPIO0_17": 7
           },
-          "note": "Also sampled for boot configuration at reset."
+          "note": "Also sampled for boot configuration at reset.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 16,
@@ -1309,7 +1536,10 @@
             "TRC_DATA1": 6,
             "GPIO0_18": 7
           },
-          "note": "Also sampled for boot configuration at reset."
+          "note": "Also sampled for boot configuration at reset.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 17,
@@ -1328,7 +1558,10 @@
             "TRC_DATA2": 6,
             "GPIO0_19": 7
           },
-          "note": "Also sampled for boot configuration at reset."
+          "note": "Also sampled for boot configuration at reset.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 18,
@@ -1347,7 +1580,10 @@
             "TRC_DATA3": 6,
             "GPIO0_20": 7
           },
-          "note": "Also sampled for boot configuration at reset."
+          "note": "Also sampled for boot configuration at reset.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 19,
@@ -1366,7 +1602,10 @@
             "TRC_DATA4": 6,
             "GPIO0_21": 7
           },
-          "note": "Also sampled for boot configuration at reset."
+          "note": "Also sampled for boot configuration at reset.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 20,
@@ -1385,7 +1624,10 @@
             "TRC_DATA5": 6,
             "GPIO0_22": 7
           },
-          "note": "Also sampled for boot configuration at reset."
+          "note": "Also sampled for boot configuration at reset.",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         }
       ]
     },
@@ -1419,7 +1661,10 @@
             "TRC_DATA17": 6,
             "GPIO0_43": 7,
             "MCASP1_AFSR": 8
-          }
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 2,
@@ -1447,13 +1692,18 @@
             "TRC_DATA18": 6,
             "GPIO0_44": 7,
             "MCASP1_ACLKR": 8
-          }
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
         },
         {
           "n": 3,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         }
       ]
     }

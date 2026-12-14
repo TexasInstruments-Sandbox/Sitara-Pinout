@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import { Maximize, Minus, Plus, RotateCcw } from 'lucide-react'
+import { photoStyle, rotateRect } from './layout'
 import photos from './photos.json'
 import { Modal } from './ui'
 
@@ -14,7 +15,9 @@ function Stage({ board, header, onHeader, expand }) {
   const area = useRef(null)
   const drag = useRef(null)
   const [view, setView] = useState(initial)
-  const [l, t, r, b] = markers[header.id]
+  const angle = header.view?.turn || 0
+  const transpose = Math.abs(angle) === 90
+  const [l, t, r, b] = rotateRect(markers[header.id], angle)
   const group = board.id === 'sk-am68' && header.id !== 'J3'
   function clamp(z, x, y) {
     const bounds = area.current.getBoundingClientRect()
@@ -23,7 +26,7 @@ function Stage({ board, header, onHeader, expand }) {
     setView({ z, x: Math.max(-maxX, Math.min(x, maxX)), y: Math.max(-maxY, Math.min(y, maxY)) })
   }
   function zoom(z) {
-    const img = area.current.querySelector('img')
+    const img = area.current.querySelector('.photo')
     clamp(z, (((1 - l - r) * img.clientWidth) / 2) * z, (((1 - t - b) * img.clientHeight) / 2) * z)
   }
   function start(e) {
@@ -36,18 +39,18 @@ function Stage({ board, header, onHeader, expand }) {
   }
   const marked = new Set()
   const spots = Object.entries(markers).map(([id, rect]) => {
-    const [x, y, end, base] = rect
+    const [x, y, end, base] = rotateRect(rect, angle)
     const selected = header.id === id || (group && id !== 'J3')
     if (marked.has(rect.join())) return null
     marked.add(rect.join())
-    const angle =
+    const skew =
       board.id === 'sk-am68' && id === 'J3' ? -14 : board.id === 'sk-am69' && id === 'J27' ? -15 : 0
     const style = {
       left: x * 100 + '%',
       top: y * 100 + '%',
       width: (end - x) * 100 + '%',
       height: (base - y) * 100 + '%',
-      ...(angle && { transform: 'rotate(' + angle + 'deg) scaleY(.54)' }),
+      ...(skew && { transform: 'rotate(' + skew + 'deg) scaleY(.54)' }),
     }
     const name = board.id === 'sk-am68' && id !== 'J3' ? 'CAN group' : id
     return (
@@ -79,13 +82,14 @@ function Stage({ board, header, onHeader, expand }) {
         <div
           className="photo"
           style={{
-            '--ratio': width / height,
+            '--ratio': transpose ? height / width : width / height,
             transform: 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.z + ')',
           }}
         >
           <img
             src={'./boards/' + asset + '.webp'}
             alt={board.name + ' with ' + header.id + ' highlighted'}
+            style={photoStyle(width / height, angle)}
             draggable={false}
           />
           {spots}
@@ -96,7 +100,9 @@ function Stage({ board, header, onHeader, expand }) {
           )}
         </div>
       </div>
+      {['sk-am68', 'sk-am69'].includes(asset) && <small className="side-label">Angled view</small>}
       {asset.endsWith('-rear') && <small className="side-label">Rear · PCB layout</small>}
+      {asset === 'pocketbeagle2' && <small className="side-label">Back of board</small>}
       <div className="zoom-tools">
         <button aria-label="Zoom out" disabled={view.z === 1} onClick={() => zoom(view.z - 1)}>
           <Minus />

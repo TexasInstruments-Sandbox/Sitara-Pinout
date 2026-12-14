@@ -6,7 +6,7 @@
   "description": "Wearable board with a 1.8 V GPIO expansion area, mikroBUS, two Qwiic ports and Grove UART.",
   "sources": [
     {
-      "title": "v1.0 schematic · sheets 24, 22, 15 and 11",
+      "title": "v1.0 schematic · sheets 8, 10–11, 15, 22 and 24",
       "url": "https://github.com/beagleboard/BeagleBadge/blob/913d7402e97a5b6f7b6fb2332bcc9b7b52c6a5e1/design/BeagleBadge_V1.0_SCH_260728.pdf#page=24"
     },
     {
@@ -16,24 +16,36 @@
     {
       "title": "TI AM62L32 · pin attributes, table 5-1",
       "url": "https://www.ti.com/lit/ds/symlink/am62l.pdf"
+    },
+    {
+      "title": "PCB layout · connector positions and pin numbers",
+      "url": "https://github.com/beagleboard/BeagleBadge/blob/913d7402e97a5b6f7b6fb2332bcc9b7b52c6a5e1/design/BeagleBadge_V1.0_260826.brd"
     }
   ],
   "headers": [
     {
-      "id": "J28",
-      "name": "GPIO · left",
+      "id": "J28-J27",
+      "name": "GPIO bank",
       "layout": "single",
-      "note": "Left row along the top edge, numbered left to right from the front. Use 1.8 V logic only. Board positions 1–15.",
+      "note": "Front view. Count left to right along the top edge, starting at J28. GPIO uses 1.8 V logic. Position 16 (J27.1) supplies switched 3.3 V.",
+      "view": {
+        "style": "bank",
+        "horizontal": true
+      },
       "pins": [
         {
           "n": 1,
+          "contact": "J28.1",
           "label": "1.8 V",
           "type": "Power",
           "signal": "VDD_1V8",
-          "note": "Default assembly uses R627."
+          "note": "Default assembly uses R627.",
+          "voltage": "1.8 V",
+          "supply": "VDD_1V8"
         },
         {
           "n": 2,
+          "contact": "J28.2",
           "label": "GPIO0_61",
           "type": "GPIO",
           "signal": "RGMII1_RD0",
@@ -46,10 +58,15 @@
             "RGMII1_RD0": 0,
             "RMII1_RXD0": 1,
             "GPIO0_61": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 3,
+          "contact": "J28.3",
           "label": "GPIO0_62",
           "type": "GPIO",
           "signal": "RGMII1_RD1",
@@ -62,10 +79,15 @@
             "RGMII1_RD1": 0,
             "RMII1_RXD1": 1,
             "GPIO0_62": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 4,
+          "contact": "J28.4",
           "label": "GPIO0_63",
           "type": "GPIO",
           "signal": "RGMII1_RD2",
@@ -80,10 +102,15 @@
             "I2C2_SCL": 1,
             "GPMC0_A5": 2,
             "GPIO0_63": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 5,
+          "contact": "J28.5",
           "label": "GPIO0_64",
           "type": "GPIO",
           "signal": "RGMII1_RD3",
@@ -98,10 +125,15 @@
             "I2C2_SDA": 1,
             "GPMC0_A6": 2,
             "GPIO0_64": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 6,
+          "contact": "J28.6",
           "label": "GPIO0_60",
           "type": "GPIO",
           "signal": "RGMII1_RXC",
@@ -114,10 +146,15 @@
             "RGMII1_RXC": 0,
             "RMII1_REF_CLK": 1,
             "GPIO0_60": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 7,
+          "contact": "J28.7",
           "label": "GPIO0_59",
           "type": "GPIO",
           "signal": "RGMII1_RX_CTL",
@@ -130,10 +167,15 @@
             "RGMII1_RX_CTL": 0,
             "RMII1_RX_ER": 1,
             "GPIO0_59": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 8,
+          "contact": "J28.8",
           "label": "GPIO0_55",
           "type": "GPIO",
           "signal": "RGMII1_TD0",
@@ -146,10 +188,15 @@
             "RGMII1_TD0": 0,
             "RMII1_TXD0": 1,
             "GPIO0_55": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 9,
+          "contact": "J28.9",
           "label": "GPIO0_56",
           "type": "GPIO",
           "signal": "RGMII1_TD1",
@@ -162,10 +209,15 @@
             "RGMII1_TD1": 0,
             "RMII1_TXD1": 1,
             "GPIO0_56": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 10,
+          "contact": "J28.10",
           "label": "GPIO0_57",
           "type": "GPIO",
           "signal": "RGMII1_TD2",
@@ -178,10 +230,15 @@
             "RGMII1_TD2": 0,
             "GPMC0_A0": 1,
             "GPIO0_57": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 11,
+          "contact": "J28.11",
           "label": "GPIO0_58",
           "type": "GPIO",
           "signal": "RGMII1_TD3",
@@ -194,10 +251,15 @@
             "RGMII1_TD3": 0,
             "CLKOUT0": 1,
             "GPIO0_58": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 12,
+          "contact": "J28.12",
           "label": "GPIO0_54",
           "type": "GPIO",
           "signal": "RGMII1_TXC",
@@ -210,10 +272,15 @@
             "RGMII1_TXC": 0,
             "RMII1_CRS_DV": 1,
             "GPIO0_54": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 13,
+          "contact": "J28.13",
           "label": "GPIO0_53",
           "type": "GPIO",
           "signal": "RGMII1_TX_CTL",
@@ -226,39 +293,48 @@
             "RGMII1_TX_CTL": 0,
             "RMII1_TX_EN": 1,
             "GPIO0_53": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
           "n": 14,
+          "contact": "J28.14",
           "label": "AIN3",
           "type": "Analog",
           "signal": "ADC0_AIN3",
           "ball": "V21",
-          "note": "Analog input for the 1.8 V ADC."
+          "note": "Analog input for the 1.8 V ADC.",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V",
+          "voltageNote": "V21 connects directly to the 1.8 V ADC input on sheet 24."
         },
         {
           "n": 15,
+          "contact": "J28.15",
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
-        }
-      ]
-    },
-    {
-      "id": "J27",
-      "name": "GPIO · right",
-      "layout": "single",
-      "note": "Right row along the top edge, numbered left to right from the front. Use 1.8 V logic only. J27 pins 1–15 correspond to board positions 16–30.",
-      "pins": [
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
         {
-          "n": 1,
+          "n": 16,
+          "contact": "J27.1",
           "label": "3.3 V",
           "type": "Power",
           "signal": "Sensor_3V3",
-          "note": "Switched sensor supply controlled by WKUP_GPIO0_1. The signal pins use 1.8 V logic."
+          "note": "Switched sensor supply controlled by WKUP_GPIO0_1. The signal pins use 1.8 V logic.",
+          "voltage": "3.3 V",
+          "supply": "Sensor_3V3",
+          "voltageNote": "The switched 3.3 V supply is separate from the 1.8 V digital I/O bank."
         },
         {
-          "n": 2,
+          "n": 17,
+          "contact": "J27.2",
           "label": "GPIO0_76",
           "type": "GPIO",
           "signal": "RGMII2_RD1",
@@ -275,10 +351,15 @@
             "MCASP2_AFSR": 2,
             "MCASP2_AXR7": 5,
             "GPIO0_76": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 3,
+          "n": 18,
+          "contact": "J27.3",
           "label": "GPIO0_77",
           "type": "GPIO",
           "signal": "RGMII2_RD2",
@@ -297,10 +378,15 @@
             "SPI3_CLK": 3,
             "GPIO0_77": 7,
             "EQEP2_A": 8
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 4,
+          "n": 19,
+          "contact": "J27.4",
           "label": "GPIO0_78",
           "type": "GPIO",
           "signal": "RGMII2_RD3",
@@ -319,10 +405,15 @@
             "SPI3_CS0": 3,
             "GPIO0_78": 7,
             "EQEP2_B": 8
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 5,
+          "n": 20,
+          "contact": "J27.5",
           "label": "GPIO0_74",
           "type": "GPIO",
           "signal": "RGMII2_RXC",
@@ -337,10 +428,15 @@
             "RMII2_REF_CLK": 1,
             "MCASP2_AXR1": 2,
             "GPIO0_74": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 6,
+          "n": 21,
+          "contact": "J27.6",
           "label": "GPIO0_73",
           "type": "GPIO",
           "signal": "RGMII2_RX_CTL",
@@ -356,10 +452,15 @@
             "MCASP2_AXR3": 2,
             "GPIO0_73": 7
           },
-          "note": "Sheet 24 uses RGMII1_RX_CTL as the net name. The processor ball maps to RGMII2_RX_CTL."
+          "note": "Sheet 24 uses RGMII1_RX_CTL as the net name. The processor ball maps to RGMII2_RX_CTL.",
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 7,
+          "n": 22,
+          "contact": "J27.7",
           "label": "GPIO0_69",
           "type": "GPIO",
           "signal": "RGMII2_TD0",
@@ -374,10 +475,15 @@
             "RMII2_TXD0": 1,
             "MCASP2_AXR6": 2,
             "GPIO0_69": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 8,
+          "n": 23,
+          "contact": "J27.8",
           "label": "GPIO0_70",
           "type": "GPIO",
           "signal": "RGMII2_TD1",
@@ -394,10 +500,15 @@
             "MCASP2_ACLKR": 2,
             "MCASP2_AXR8": 5,
             "GPIO0_70": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 9,
+          "n": 24,
+          "contact": "J27.9",
           "label": "GPIO0_71",
           "type": "GPIO",
           "signal": "RGMII2_TD2",
@@ -416,10 +527,15 @@
             "SPI3_D0": 3,
             "GPIO0_71": 7,
             "EQEP2_I": 8
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 10,
+          "n": 25,
+          "contact": "J27.10",
           "label": "GPIO0_72",
           "type": "GPIO",
           "signal": "RGMII2_TD3",
@@ -438,10 +554,15 @@
             "SPI3_D1": 3,
             "GPIO0_72": 7,
             "EQEP2_S": 8
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 11,
+          "n": 26,
+          "contact": "J27.11",
           "label": "GPIO0_68",
           "type": "GPIO",
           "signal": "RGMII2_TXC",
@@ -456,10 +577,15 @@
             "RMII2_CRS_DV": 1,
             "MCASP2_AXR5": 2,
             "GPIO0_68": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 12,
+          "n": 27,
+          "contact": "J27.12",
           "label": "GPIO0_67",
           "type": "GPIO",
           "signal": "RGMII2_TX_CTL",
@@ -474,10 +600,15 @@
             "RMII2_TX_EN": 1,
             "MCASP2_AXR4": 2,
             "GPIO0_67": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 13,
+          "n": 28,
+          "contact": "J27.13",
           "label": "GPIO0_65",
           "type": "GPIO",
           "signal": "MDIO0_MDIO",
@@ -486,10 +617,15 @@
           "mux": {
             "MDIO0_MDIO": 0,
             "GPIO0_65": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 14,
+          "n": 29,
+          "contact": "J27.14",
           "label": "GPIO0_66",
           "type": "GPIO",
           "signal": "MDIO0_MDC",
@@ -498,13 +634,20 @@
           "mux": {
             "MDIO0_MDC": 0,
             "GPIO0_66": 7
-          }
+          },
+          "voltage": "1.8 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "VDDS0 is fixed at 1.8 V on sheet 8. Use a level translator for 3.3 V peripherals."
         },
         {
-          "n": 15,
+          "n": 30,
+          "contact": "J27.15",
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         }
       ]
     },
@@ -512,7 +655,11 @@
       "id": "J20-J21",
       "name": "mikroBUS",
       "layout": "sequential",
-      "note": "On the rear layout, J20 starts at AN on the upper right. J21 starts at PWM on the lower right. The diagram uses standard mikroBUS numbering.",
+      "note": "Rear view. J20 starts at AN on the upper left. J21 starts at PWM on the upper right. Numbers follow the mikroBUS convention.",
+      "view": {
+        "turn": -90,
+        "style": "mikro"
+      },
       "pins": [
         {
           "n": 1,
@@ -520,7 +667,11 @@
           "type": "Analog",
           "signal": "ADC0_AIN1",
           "ball": "V22",
-          "note": "J20 pin 1. U38 buffers the AN input. R312 and R313 divide the signal before the ADC."
+          "note": "J20 pin 1. U38 buffers the AN input. R312 and R313 divide the signal before the ADC.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V",
+          "voltageNote": "U38 and the R312/R313 divider scale 0–3.3 V at AN to approximately 0–1.72 V at the ADC pad. See sheet 22."
         },
         {
           "n": 2,
@@ -542,7 +693,10 @@
             "GPIO0_84": 7,
             "EQEP1_B": 8
           },
-          "note": "J20 pin 2."
+          "note": "J20 pin 2.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 3,
@@ -569,7 +723,10 @@
             "TRC_DATA5": 6,
             "GPIO0_22": 7
           },
-          "note": "J20 pin 3. The seven-segment display expander shares SPI1 and uses a separate chip select."
+          "note": "J20 pin 3. The seven-segment display expander shares SPI1 and uses a separate chip select.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
@@ -594,7 +751,10 @@
             "TRC_DATA3": 6,
             "GPIO0_20": 7
           },
-          "note": "J20 pin 4."
+          "note": "J20 pin 4.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 5,
@@ -619,7 +779,10 @@
             "TRC_DATA0": 6,
             "GPIO0_17": 7
           },
-          "note": "J20 pin 5."
+          "note": "J20 pin 5.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 6,
@@ -644,35 +807,48 @@
             "TRC_DATA1": 6,
             "GPIO0_18": 7
           },
-          "note": "J20 pin 6."
+          "note": "J20 pin 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 7,
           "label": "3.3 V",
           "type": "Power",
           "signal": "VDD_3V3",
-          "note": "J20 pin 7. Fed through D31."
+          "note": "J20 pin 7. Fed through D31.",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3",
+          "voltageNote": "The series diode reduces the actual socket voltage under load."
         },
         {
           "n": 8,
           "label": "GND",
           "type": "Ground",
           "signal": "GND",
-          "note": "J20 pin 8."
+          "note": "J20 pin 8.",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 9,
           "label": "GND",
           "type": "Ground",
           "signal": "GND",
-          "note": "J21 pin 8."
+          "note": "J21 pin 8.",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 10,
           "label": "5 V",
           "type": "Power",
           "signal": "BOOST_5V0",
-          "note": "J21 pin 7. D48 supplies this contact. The schematic specifies a 0.1 A maximum."
+          "note": "J21 pin 7. D48 supplies this contact. The schematic specifies a 0.1 A maximum.",
+          "voltage": "5 V",
+          "supply": "BOOST_5V0",
+          "voltageNote": "The series diode reduces the actual socket voltage under load."
         },
         {
           "n": 11,
@@ -699,7 +875,10 @@
             "EHRPWM2_B": 8,
             "MMC2_SDWP": 9
           },
-          "note": "J21 pin 6."
+          "note": "J21 pin 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 12,
@@ -726,7 +905,10 @@
             "EHRPWM2_A": 8,
             "MMC2_SDCD": 9
           },
-          "note": "J21 pin 5."
+          "note": "J21 pin 5.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 13,
@@ -755,7 +937,10 @@
             "MCASP2_AXR1": 8,
             "EHRPWM_TZn_IN4": 9
           },
-          "note": "J21 pin 4."
+          "note": "J21 pin 4.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 14,
@@ -784,7 +969,10 @@
             "MCASP2_AXR0": 8,
             "EHRPWM_TZn_IN3": 9
           },
-          "note": "J21 pin 3."
+          "note": "J21 pin 3.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 15,
@@ -814,7 +1002,10 @@
             "GPIO0_44": 7,
             "MCASP1_ACLKR": 8
           },
-          "note": "J21 pin 2. This line also connects to the wake circuit."
+          "note": "J21 pin 2. This line also connects to the wake circuit.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 16,
@@ -840,7 +1031,10 @@
             "TRC_DATA8": 6,
             "GPIO0_33": 7
           },
-          "note": "J21 pin 1. Select EHRPWM2_A for the PWM output."
+          "note": "J21 pin 1. Select EHRPWM2_A for the PWM output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         }
       ]
     },
@@ -848,19 +1042,27 @@
       "id": "J6",
       "name": "Qwiic 1",
       "layout": "single",
-      "note": "The mikroBUS socket and Qwiic 1 share I2C1.",
+      "note": "1 mm Qwiic · Pin 1 is at the top. The mikroBUS socket and Qwiic 1 share I2C1.",
+      "view": {
+        "turn": 90,
+        "style": "qwiic"
+      },
       "pins": [
         {
           "n": 1,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 2,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VDD_3V3"
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3"
         },
         {
           "n": 3,
@@ -886,7 +1088,10 @@
             "GPIO0_101": 7,
             "EHRPWM2_B": 8,
             "MMC2_SDWP": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
@@ -912,7 +1117,10 @@
             "GPIO0_100": 7,
             "EHRPWM2_A": 8,
             "MMC2_SDCD": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         }
       ]
     },
@@ -920,19 +1128,27 @@
       "id": "J7",
       "name": "Qwiic 2",
       "layout": "single",
-      "note": "Qwiic 2 uses a separate I2C2 bus.",
+      "note": "1 mm Qwiic · Pin 1 is at the top. Qwiic 2 uses a separate I2C2 bus.",
+      "view": {
+        "turn": 90,
+        "style": "qwiic"
+      },
       "pins": [
         {
           "n": 1,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 2,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VDD_3V3"
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3"
         },
         {
           "n": 3,
@@ -944,7 +1160,10 @@
           "mux": {
             "I2C2_SDA": 0,
             "GPIO0_103": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
@@ -956,7 +1175,10 @@
           "mux": {
             "I2C2_SCL": 0,
             "GPIO0_102": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         }
       ]
     },
@@ -964,7 +1186,11 @@
       "id": "J25",
       "name": "Grove",
       "layout": "single",
-      "note": "BeagleBadge v1.0 routes UART4 to Grove on schematic sheet 24. Use a 3.3 V UART module.",
+      "note": "2 mm Grove · Pin 1 is at the bottom. BeagleBadge v1.0 routes UART4 to Grove on schematic sheet 24. Use a 3.3 V UART module.",
+      "view": {
+        "reverse": true,
+        "style": "grove"
+      },
       "pins": [
         {
           "n": 1,
@@ -988,7 +1214,10 @@
             "EHRPWM_TZn_IN2": 4,
             "TRC_DATA22": 6,
             "GPIO0_27": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 2,
@@ -1012,19 +1241,26 @@
             "EHRPWM0_A": 4,
             "TRC_DATA21": 6,
             "GPIO0_28": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 3,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VDD_3V3"
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3"
         },
         {
           "n": 4,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         }
       ]
     }

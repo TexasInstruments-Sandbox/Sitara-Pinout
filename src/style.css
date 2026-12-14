@@ -1,5 +1,6 @@
 @import './explorer.css';
 @import './diagram.css';
+@import './connector.css';
 :root {
   font-family: 'Inter Variable', Arial, sans-serif;
   --red: #c00;

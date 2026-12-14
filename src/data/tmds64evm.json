@@ -10,12 +10,16 @@
       "url": "https://www.ti.com/lit/ug/spruj63d/spruj63d.pdf#page=48"
     },
     {
-      "title": "PROC101C/D schematics · Sheets 21, 27–29 and 32–34 (ZIP)",
+      "title": "PROC101C/D schematics · Sheets 9, 15, 21, 27–29 and 31–35 (ZIP)",
       "url": "https://www.ti.com/lit/zip/SPRR462"
     },
     {
-      "title": "AM64x datasheet SPRSP56J · Table 5-1",
+      "title": "AM64x datasheet SPRSP56J · Table 5-1 and section 6.7.7",
       "url": "https://www.ti.com/lit/ds/symlink/am6442.pdf"
+    },
+    {
+      "title": "CDCLVC1310 clock buffer · LVCMOS outputs, p. 7",
+      "url": "https://www.ti.com/lit/ds/symlink/cdclvc1310.pdf#page=7"
     }
   ],
   "headers": [
@@ -23,13 +27,18 @@
       "id": "J1",
       "name": "MCU safety header",
       "layout": "odd-even",
-      "note": "With Ethernet on the left, pin 1 is at the lower left of J1. This header carries MCU domain signals and reset lines.",
+      "note": "Pin 1 is at the upper left. Odd pins run down the left column. This header carries MCU domain signals and reset lines.",
+      "view": {
+        "turn": 90
+      },
       "pins": [
         {
           "n": 1,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VCC_3V3_SYS"
+          "signal": "VCC_3V3_SYS",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
         },
         {
           "n": 2,
@@ -41,7 +50,10 @@
           "mux": {
             "MCU_SPI0_D1": 0,
             "MCU_GPIO0_4": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 3,
@@ -59,7 +71,10 @@
             "MCU_OBSCLK0": 1,
             "MCU_SYSCLKOUT0": 2,
             "MCU_GPIO0_12": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
@@ -71,7 +86,10 @@
           "mux": {
             "MCU_SPI0_D0": 0,
             "MCU_GPIO0_10": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 5,
@@ -86,7 +104,10 @@
           "mux": {
             "MCU_SPI1_D0": 0,
             "MCU_GPIO0_8": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 6,
@@ -98,7 +119,10 @@
           "mux": {
             "MCU_SPI0_CS0": 0,
             "MCU_GPIO0_13": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 7,
@@ -114,7 +138,10 @@
             "MCU_SPI1_CS0": 0,
             "MCU_GPIO0_5": 7
           },
-          "note": "Shared with the onboard test LED."
+          "note": "Shared with the onboard test LED.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 8,
@@ -131,7 +158,10 @@
             "MCU_SPI1_CS1": 0,
             "MCU_EXT_REFCLK0": 1,
             "MCU_GPIO0_6": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 9,
@@ -146,7 +176,10 @@
           "mux": {
             "MCU_SPI1_CLK": 0,
             "MCU_GPIO0_7": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 10,
@@ -164,7 +197,10 @@
             "MCU_TIMER_IO2": 1,
             "MCU_SPI0_CS3": 2,
             "MCU_GPIO0_16": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 11,
@@ -176,7 +212,10 @@
           "mux": {
             "MCU_UART1_RXD": 0,
             "MCU_GPIO0_14": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 12,
@@ -191,7 +230,10 @@
           "mux": {
             "MCU_SPI1_D1": 0,
             "MCU_GPIO0_9": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 13,
@@ -209,7 +251,10 @@
             "MCU_TIMER_IO3": 1,
             "MCU_SPI1_CS3": 2,
             "MCU_GPIO0_17": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 14,
@@ -221,7 +266,10 @@
           "mux": {
             "MCU_I2C1_SDA": 0,
             "MCU_GPIO0_21": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 15,
@@ -233,7 +281,10 @@
           "mux": {
             "MCU_UART1_TXD": 0,
             "MCU_GPIO0_15": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 16,
@@ -245,7 +296,10 @@
           "mux": {
             "MCU_SPI0_CLK": 0,
             "MCU_GPIO0_11": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 17,
@@ -257,7 +311,10 @@
           "mux": {
             "MCU_I2C0_SDA": 0,
             "MCU_GPIO0_19": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 18,
@@ -269,7 +326,10 @@
           "mux": {
             "MCU_I2C1_SCL": 0,
             "MCU_GPIO0_20": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 19,
@@ -282,7 +342,10 @@
             "MCU_RESETSTATz": 0,
             "MCU_GPIO0_22": 7
           },
-          "note": "MCU reset status output. Active low."
+          "note": "MCU reset status output. Active low.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 20,
@@ -294,7 +357,10 @@
           "mux": {
             "MCU_I2C0_SCL": 0,
             "MCU_GPIO0_18": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 21,
@@ -305,7 +371,11 @@
           "mux": {
             "MCU_RESETz": 0
           },
-          "note": "Warm reset input through board reset logic. Active low."
+          "note": "Warm reset input through board reset logic. Active low.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltageNote": "R6 pulls the external warm reset input up to 3.3 V."
         },
         {
           "n": 22,
@@ -316,13 +386,18 @@
           "mux": {
             "MCU_SAFETY_ERRORn": 0
           },
-          "note": "MCU safety error output through a level translator."
+          "note": "MCU safety error output through a level translator.",
+          "voltage": "3.3 V",
+          "supply": "VDDS_OSC",
+          "padVoltage": "1.8 V",
+          "voltageNote": "TXS0102 U10 on sheet 33 translates between the 1.8 V processor pad and the 3.3 V header."
         },
         {
           "n": 23,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 24,
@@ -333,7 +408,11 @@
           "mux": {
             "MCU_PORz": 0
           },
-          "note": "Power-on reset input through board reset logic. Active low."
+          "note": "Power-on reset input through board reset logic. Active low.",
+          "voltage": "3.3 V",
+          "supply": "VDDS_OSC",
+          "padVoltage": "1.8 V",
+          "voltageNote": "R7 pulls this input up to 3.3 V. Gate U35 on sheet 34 drives the 1.8 V processor reset net."
         }
       ]
     },
@@ -341,25 +420,39 @@
       "id": "J2",
       "name": "High-speed expansion",
       "layout": "matrix",
-      "note": "With Ethernet on the left, A1 is at the lower right of J2. Some signals share routing with Ethernet, CAN, trace or FSI.",
+      "note": "1.27 mm Samtec · A1 is at the upper right. Rows count down to 30. Some signals share routing with Ethernet, CAN, trace or FSI.",
+      "view": {
+        "turn": -90,
+        "swap": true,
+        "style": "samtec"
+      },
       "pins": [
         {
           "n": "A1",
           "label": "5 V",
           "type": "Power",
-          "signal": "VCC_5V0_HSE"
+          "signal": "VCC_5V0_HSE",
+          "voltage": "5 V",
+          "supply": "VCC_5V0_HSE",
+          "voltageNote": "The HSE load switch supplies this rail. Its current limit is shared by the contacts on the same rail."
         },
         {
           "n": "A2",
           "label": "5 V",
           "type": "Power",
-          "signal": "VCC_5V0_HSE"
+          "signal": "VCC_5V0_HSE",
+          "voltage": "5 V",
+          "supply": "VCC_5V0_HSE",
+          "voltageNote": "The HSE load switch supplies this rail. Its current limit is shared by the contacts on the same rail."
         },
         {
           "n": "A3",
           "label": "5 V",
           "type": "Power",
-          "signal": "VCC_5V0_HSE"
+          "signal": "VCC_5V0_HSE",
+          "voltage": "5 V",
+          "supply": "VCC_5V0_HSE",
+          "voltageNote": "The HSE load switch supplies this rail. Its current limit is shared by the contacts on the same rail."
         },
         {
           "n": "A4",
@@ -375,7 +468,10 @@
             "PRG0_MDIO0_MDIO": 0,
             "GPIO1_40": 7,
             "GPMC0_A12": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A5",
@@ -391,13 +487,17 @@
             "PRG0_MDIO0_MDC": 0,
             "GPIO1_41": 7,
             "GPMC0_A13": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A6",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "A7",
@@ -419,7 +519,10 @@
             "GPIO1_8": 7,
             "GPMC0_A2": 9,
             "UART4_RTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A8",
@@ -443,7 +546,10 @@
             "GPIO1_2": 7,
             "GPMC0_A0": 9,
             "UART2_RTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A9",
@@ -465,13 +571,17 @@
             "PRG0_PWM3_A2": 3,
             "GPIO1_3": 7,
             "UART3_CTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A10",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "A11",
@@ -493,7 +603,10 @@
             "GPIO1_21": 7,
             "EQEP0_B": 8,
             "UART5_TXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A12",
@@ -515,7 +628,10 @@
             "GPIO1_20": 7,
             "EQEP0_A": 8,
             "UART5_CTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A13",
@@ -539,7 +655,10 @@
             "GPIO1_4": 7,
             "GPMC0_A1": 9,
             "UART3_TXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A14",
@@ -561,7 +680,10 @@
             "PRG0_PWM0_A0": 3,
             "GPIO1_12": 7,
             "GPMC0_A14": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A15",
@@ -585,26 +707,34 @@
             "GPIO1_36": 7,
             "GPMC0_A11": 9,
             "PRG0_ECAP0_SYNC_OUT": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A16",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "A17",
           "label": "PRG0_HSE_ETH1_CLK",
           "type": "Other",
           "signal": "PRG0_HSE_ETH1_CLK",
-          "note": "Ethernet clock from the on-board clock buffer."
+          "note": "Ethernet clock from the on-board clock buffer.",
+          "voltage": "1.8 V",
+          "supply": "VDD1V8_CLKBUF",
+          "voltageNote": "Clock buffer U70 uses a 1.8 V output supply (VDDO) on sheet 31. Treat this as an output."
         },
         {
           "n": "A18",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "A19",
@@ -627,7 +757,10 @@
             "TRC_DATA13": 6,
             "GPIO0_30": 7
           },
-          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A20",
@@ -651,7 +784,10 @@
             "GPIO0_36": 7,
             "PRG0_PWM3_A2": 9
           },
-          "note": "The on-board FSI switch selects J2 or the J7 FSI header."
+          "note": "The on-board FSI switch selects J2 or the J7 FSI header.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A21",
@@ -676,7 +812,10 @@
             "GPIO0_24": 7,
             "PRG0_PWM2_B2": 9
           },
-          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A22",
@@ -701,53 +840,70 @@
             "GPIO0_23": 7,
             "PRG0_PWM2_A2": 9
           },
-          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "A23",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "A24",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "A25",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "A26",
           "label": "NC",
-          "type": "NC"
+          "type": "NC",
+          "voltage": "NC"
         },
         {
           "n": "A27",
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VCC3V3_IO_HSE"
+          "signal": "VCC3V3_IO_HSE",
+          "voltage": "3.3 V",
+          "supply": "VCC3V3_IO_HSE",
+          "voltageNote": "The HSE load switch supplies this rail. Its current limit is shared by the contacts on the same rail."
         },
         {
           "n": "A28",
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VCC3V3_IO_HSE"
+          "signal": "VCC3V3_IO_HSE",
+          "voltage": "3.3 V",
+          "supply": "VCC3V3_IO_HSE",
+          "voltageNote": "The HSE load switch supplies this rail. Its current limit is shared by the contacts on the same rail."
         },
         {
           "n": "A29",
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VCC3V3_IO_HSE"
+          "signal": "VCC3V3_IO_HSE",
+          "voltage": "3.3 V",
+          "supply": "VCC3V3_IO_HSE",
+          "voltageNote": "The HSE load switch supplies this rail. Its current limit is shared by the contacts on the same rail."
         },
         {
           "n": "A30",
           "label": "NC",
-          "type": "NC"
+          "type": "NC",
+          "voltage": "NC"
         },
         {
           "n": "B1",
@@ -763,7 +919,10 @@
             "SPI1_D1": 0,
             "EHRPWM6_B": 3,
             "GPIO1_51": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B2",
@@ -779,13 +938,17 @@
             "SPI1_D0": 0,
             "EHRPWM6_SYNCO": 3,
             "GPIO1_50": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B3",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B4",
@@ -807,19 +970,24 @@
             "GPIO1_28": 7,
             "EQEP2_S": 8,
             "UART4_RTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B5",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B6",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B7",
@@ -847,7 +1015,10 @@
             "TIMER_IO6": 6,
             "GPIO1_7": 7,
             "UART4_TXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B8",
@@ -877,7 +1048,10 @@
             "GPIO1_17": 7,
             "TIMER_IO11": 8,
             "GPMC0_A17": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B9",
@@ -909,13 +1083,17 @@
             "UART4_CTSn": 8,
             "GPMC0_A5": 9,
             "UART2_RXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B10",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B11",
@@ -947,7 +1125,10 @@
             "UART4_RTSn": 8,
             "GPMC0_A6": 9,
             "UART3_RXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B12",
@@ -969,7 +1150,10 @@
             "PRG0_PWM3_A0": 3,
             "GPIO1_0": 7,
             "UART2_CTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B13",
@@ -993,7 +1177,10 @@
             "GPIO1_24": 7,
             "EQEP1_B": 8,
             "UART6_TXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B14",
@@ -1015,7 +1202,10 @@
             "PRG0_PWM3_TZ_OUT": 3,
             "GPIO1_11": 7,
             "UART4_RXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B15",
@@ -1041,32 +1231,41 @@
             "EQEP2_B": 8,
             "GPMC0_A7": 9,
             "UART4_TXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B16",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B17",
           "label": "PRG0_HSE_ETH2_CLK",
           "type": "Other",
           "signal": "PRG0_HSE_ETH2_CLK",
-          "note": "Ethernet clock from the on-board clock buffer."
+          "note": "Ethernet clock from the on-board clock buffer.",
+          "voltage": "1.8 V",
+          "supply": "VDD1V8_CLKBUF",
+          "voltageNote": "Clock buffer U70 uses a 1.8 V output supply (VDDO) on sheet 31. Treat this as an output."
         },
         {
           "n": "B18",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B19",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B20",
@@ -1091,7 +1290,10 @@
             "GPIO0_29": 7,
             "PRG0_PWM3_B0": 9
           },
-          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B21",
@@ -1118,7 +1320,10 @@
             "GPIO0_25": 7,
             "PRG1_PWM2_B2": 9
           },
-          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B22",
@@ -1145,13 +1350,17 @@
             "TRC_DATA14": 6,
             "GPIO0_31": 7,
             "PRG0_PWM3_TZ_OUT": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B23",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B24",
@@ -1178,31 +1387,38 @@
             "TRC_DATA18": 6,
             "GPIO0_35": 7,
             "PRG1_PWM2_A1": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B25",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B26",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B27",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B28",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "B29",
@@ -1231,13 +1447,17 @@
             "GPIO1_10": 7,
             "UART3_RXD": 10
           },
-          "note": "Shared with Ethernet routing through an onboard switch."
+          "note": "Shared with Ethernet routing through an onboard switch.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "B30",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C1",
@@ -1253,25 +1473,35 @@
             "SPI1_CLK": 0,
             "EHRPWM6_SYNCI": 3,
             "GPIO1_49": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C2",
           "label": "1.8 V",
           "type": "Power",
-          "signal": "VCC1V8_HSE"
+          "signal": "VCC1V8_HSE",
+          "voltage": "1.8 V",
+          "supply": "VCC1V8_HSE",
+          "voltageNote": "The HSE load switch supplies this rail. Its current limit is shared by the contacts on the same rail."
         },
         {
           "n": "C3",
           "label": "1.8 V",
           "type": "Power",
-          "signal": "VCC1V8_HSE"
+          "signal": "VCC1V8_HSE",
+          "voltage": "1.8 V",
+          "supply": "VCC1V8_HSE",
+          "voltageNote": "The HSE load switch supplies this rail. Its current limit is shared by the contacts on the same rail."
         },
         {
           "n": "C4",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C5",
@@ -1295,7 +1525,10 @@
             "SPI3_D0": 6,
             "GPIO1_13": 7,
             "GPMC0_A15": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C6",
@@ -1315,13 +1548,17 @@
             "PRG0_PWM3_B2": 3,
             "GPIO1_5": 7,
             "UART3_RTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C7",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C8",
@@ -1345,7 +1582,10 @@
             "EQEP1_A": 8,
             "GPMC0_A18": 9,
             "UART6_CTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C9",
@@ -1369,13 +1609,17 @@
             "SPI3_D1": 6,
             "GPIO1_14": 7,
             "GPMC0_A3": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C10",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C11",
@@ -1399,7 +1643,10 @@
             "GPIO1_35": 7,
             "GPMC0_A10": 9,
             "PRG0_ECAP0_IN_APWM_OUT": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C12",
@@ -1429,13 +1676,17 @@
             "GPIO0_84": 7,
             "UART5_RTSn": 8,
             "PRG1_ECAP0_IN_APWM_OUT": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C13",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C14",
@@ -1460,7 +1711,10 @@
             "GPIO0_17": 7,
             "PRG0_PWM2_TZ_IN": 9
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C15",
@@ -1485,37 +1739,45 @@
             "GPIO0_83": 7,
             "PRG0_PWM2_A1": 9
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C16",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C17",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C18",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C19",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C20",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C21",
@@ -1540,7 +1802,10 @@
             "GPIO0_27": 7,
             "EHRPWM7_B": 8
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C22",
@@ -1565,7 +1830,10 @@
             "TRC_DATA15": 6,
             "GPIO0_32": 7,
             "PRG0_PWM3_TZ_IN": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C23",
@@ -1590,7 +1858,10 @@
             "TRC_DATA17": 6,
             "GPIO0_34": 7,
             "PRG0_PWM3_B1": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C24",
@@ -1611,13 +1882,17 @@
             "TRC_DATA20": 6,
             "GPIO0_37": 7,
             "PRG0_PWM3_B2": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C25",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "C26",
@@ -1644,13 +1919,17 @@
             "GPIO0_39": 7,
             "EHRPWM6_A": 8,
             "PRG1_PWM2_A0": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C27",
           "label": "NC",
           "type": "NC",
-          "note": "The PROC101C and D schematics show this contact unconnected. Guide Table 2-26 lists a PRG0 function here."
+          "note": "The PROC101C and D schematics show this contact unconnected. Guide Table 2-26 lists a PRG0 function here.",
+          "voltage": "NC"
         },
         {
           "n": "C28",
@@ -1679,7 +1958,10 @@
             "PRG0_ECAP0_SYNC_OUT": 8,
             "PRG0_ECAP0_SYNC_IN": 10
           },
-          "note": "Shared with Ethernet routing through an onboard switch."
+          "note": "Shared with Ethernet routing through an onboard switch.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "C29",
@@ -1710,13 +1992,21 @@
             "EQEP2_B": 8,
             "UART0_DSRn": 9
           },
-          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2."
+          "additionalModes": {
+            "OBSCLK0": 15
+          },
+          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltageNote": "This is a 3.3 V logic signal at the HSE switch U67. For differential CAN, use J31 or J32."
         },
         {
           "n": "C30",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "D1",
@@ -1732,7 +2022,10 @@
             "SPI1_CS0": 0,
             "EHRPWM6_A": 3,
             "GPIO1_47": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D2",
@@ -1758,7 +2051,10 @@
             "ADC_EXT_TRIGGER1": 6,
             "GPIO1_48": 7,
             "TIMER_IO11": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D3",
@@ -1769,13 +2065,18 @@
           "mux": {
             "MCU_RESETz": 0
           },
-          "note": "MCU warm reset. Active low."
+          "note": "MCU warm reset. Active low.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The onboard reset circuit drives this 3.3 V net. The external warm reset input is J1 pin 21."
         },
         {
           "n": "D4",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "D5",
@@ -1801,7 +2102,10 @@
             "EQEP0_I": 8,
             "GPMC0_A8": 9,
             "UART5_RXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D6",
@@ -1821,13 +2125,17 @@
             "GPIO1_25": 7,
             "EQEP1_S": 8,
             "UART6_RTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D7",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "D8",
@@ -1849,7 +2157,10 @@
             "PRG0_PWM3_A1": 3,
             "GPIO1_6": 7,
             "UART4_CTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D9",
@@ -1873,13 +2184,17 @@
             "GPIO1_22": 7,
             "EQEP0_S": 8,
             "UART5_RTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D10",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "D11",
@@ -1901,7 +2216,10 @@
             "GPIO1_31": 7,
             "EQEP2_I": 8,
             "UART4_RXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D12",
@@ -1925,13 +2243,17 @@
             "SPI3_CS1": 6,
             "GPIO1_15": 7,
             "GPMC0_A16": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D13",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "D14",
@@ -1956,7 +2278,10 @@
             "GPIO0_16": 7,
             "PRG0_PWM2_TZ_OUT": 9
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D15",
@@ -1981,13 +2306,17 @@
             "GPIO0_82": 7,
             "PRG0_PWM2_B0": 9
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D16",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "D17",
@@ -2014,7 +2343,10 @@
             "GPIO0_22": 7,
             "PRG1_PWM2_A2": 9
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D18",
@@ -2038,7 +2370,10 @@
             "EHRPWM_TZn_IN4": 5,
             "GPIO0_43": 7,
             "PRG1_PWM2_TZ_IN": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D19",
@@ -2062,13 +2397,17 @@
             "GPMC0_A20": 4,
             "EHRPWM_TZn_IN5": 5,
             "GPIO0_44": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D20",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "D21",
@@ -2091,7 +2430,10 @@
             "GPIO0_28": 7,
             "PRG0_PWM3_A0": 9
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D22",
@@ -2116,7 +2458,10 @@
             "TRC_DATA16": 6,
             "GPIO0_33": 7,
             "PRG0_PWM3_A1": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D23",
@@ -2143,7 +2488,10 @@
             "EQEP2_B": 8,
             "UART4_TXD": 10
           },
-          "note": "Shared with Ethernet routing through an onboard switch."
+          "note": "Shared with Ethernet routing through an onboard switch.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D24",
@@ -2170,13 +2518,18 @@
             "EQEP2_I": 8,
             "UART0_DTRn": 9
           },
-          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2."
+          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltageNote": "This is a 3.3 V logic signal at the HSE switch U67. For differential CAN, use J31 or J32."
         },
         {
           "n": "D25",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "D26",
@@ -2197,13 +2550,17 @@
             "TRC_DATA23": 6,
             "GPIO0_41": 7,
             "EHRPWM6_SYNCI": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D27",
           "label": "NC",
           "type": "NC",
-          "note": "The PROC101C and D schematics show this contact unconnected. Guide Table 2-26 lists a PRG0 function here."
+          "note": "The PROC101C and D schematics show this contact unconnected. Guide Table 2-26 lists a PRG0 function here.",
+          "voltage": "NC"
         },
         {
           "n": "D28",
@@ -2232,7 +2589,10 @@
             "GPIO1_9": 7,
             "UART2_RXD": 10
           },
-          "note": "Shared with Ethernet routing through an onboard switch."
+          "note": "Shared with Ethernet routing through an onboard switch.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "D29",
@@ -2263,13 +2623,18 @@
             "EQEP2_A": 8,
             "UART0_DCDn": 9
           },
-          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2."
+          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltageNote": "This is a 3.3 V logic signal at the HSE switch U67. For differential CAN, use J31 or J32."
         },
         {
           "n": "D30",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E1",
@@ -2281,7 +2646,10 @@
           "mux": {
             "I2C0_SCL": 0,
             "GPIO1_64": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E2",
@@ -2293,7 +2661,10 @@
           "mux": {
             "I2C0_SDA": 0,
             "GPIO1_65": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E3",
@@ -2306,32 +2677,41 @@
             "MCU_RESETSTATz": 0,
             "MCU_GPIO0_22": 7
           },
-          "note": "MCU reset status output. Active low."
+          "note": "MCU reset status output. Active low.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E4",
           "label": "DETECT",
           "type": "Other",
           "signal": "HSE_DETECT",
-          "note": "Expansion board presence detect."
+          "note": "Expansion board presence detect.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS",
+          "voltageNote": "R224 pulls this input up to 3.3 V on sheet 15. An expansion card grounds it to indicate presence."
         },
         {
           "n": "E5",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E6",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E7",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E8",
@@ -2353,7 +2733,10 @@
             "PRG0_PWM3_B0": 3,
             "GPIO1_1": 7,
             "UART2_TXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E9",
@@ -2377,13 +2760,17 @@
             "SPI3_CLK": 6,
             "GPIO1_16": 7,
             "GPMC0_A4": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E10",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E11",
@@ -2407,7 +2794,10 @@
             "EQEP2_A": 8,
             "GPMC0_A19": 9,
             "UART4_CTSn": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E12",
@@ -2433,7 +2823,10 @@
             "EQEP1_I": 8,
             "GPMC0_A9": 9,
             "UART6_RXD": 10
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E13",
@@ -2461,7 +2854,10 @@
             "GPIO0_20": 7,
             "UART5_CTSn": 8,
             "PRG1_ECAP0_SYNC_IN": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E14",
@@ -2484,7 +2880,10 @@
             "TRC_CLK": 6,
             "GPIO0_15": 7
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E15",
@@ -2509,13 +2908,17 @@
             "GPIO0_18": 7,
             "PRG0_PWM2_A0": 9
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E16",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E17",
@@ -2540,7 +2943,10 @@
             "GPIO0_21": 7,
             "PRG0_PWM2_B1": 9
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E18",
@@ -2560,7 +2966,10 @@
             "GPIO0_40": 7,
             "EHRPWM6_B": 8,
             "PRG1_PWM2_B0": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E19",
@@ -2582,13 +2991,17 @@
             "GPIO0_42": 7,
             "EHRPWM6_SYNCO": 8,
             "PRG1_PWM2_TZ_OUT": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E20",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E21",
@@ -2613,13 +3026,17 @@
             "GPIO0_26": 7,
             "EHRPWM7_A": 8
           },
-          "note": "Boot strap signal during reset."
+          "note": "Boot strap signal during reset.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E22",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E23",
@@ -2648,7 +3065,10 @@
             "EQEP0_I": 8,
             "UART5_RXD": 10
           },
-          "note": "Shared with Ethernet routing through an onboard switch."
+          "note": "Shared with Ethernet routing through an onboard switch.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E24",
@@ -2675,13 +3095,18 @@
             "EQEP2_S": 8,
             "UART0_RIn": 9
           },
-          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2."
+          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltageNote": "This is a 3.3 V logic signal at the HSE switch U67. For differential CAN, use J31 or J32."
         },
         {
           "n": "E25",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E26",
@@ -2708,7 +3133,10 @@
             "TRC_DATA21": 6,
             "GPIO0_38": 7,
             "PRG1_PWM2_B1": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E27",
@@ -2739,19 +3167,24 @@
             "EQEP1_I": 8,
             "UART6_RXD": 10
           },
-          "note": "Shared with Ethernet routing through an onboard switch."
+          "note": "Shared with Ethernet routing through an onboard switch.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": "E28",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E29",
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": "E30",
@@ -2762,7 +3195,11 @@
           "mux": {
             "MCU_PORz": 0
           },
-          "note": "MCU power-on reset. Active low."
+          "note": "MCU power-on reset. Active low.",
+          "voltage": "1.8 V",
+          "supply": "VDDS_OSC",
+          "padVoltage": "1.8 V",
+          "voltageNote": "U35 drives this 1.8 V reset net directly on sheet 34. Do not apply 3.3 V here."
         }
       ]
     },
@@ -2770,133 +3207,184 @@
       "id": "J3",
       "name": "ADC header",
       "layout": "odd-even",
-      "note": "Pin 1 is at the lower left with Ethernet on the left. ADC0 exposes eight analog inputs. Check the ADC voltage limits in the AM64x datasheet before connecting a signal.",
+      "note": "Pin 1 is at the upper left. Odd pins run down the left column. ADC0 exposes eight analog inputs. Check the ADC voltage limits in the AM64x datasheet before connecting a signal.",
+      "view": {
+        "turn": 90
+      },
       "pins": [
         {
           "n": 1,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 2,
           "label": "NC",
-          "type": "NC"
+          "type": "NC",
+          "voltage": "NC"
         },
         {
           "n": 3,
           "label": "ADC0_AIN6",
           "type": "Analog",
           "signal": "ADC0_AIN6",
-          "ball": "F19"
+          "ball": "F19",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
         },
         {
           "n": 4,
           "label": "VDDA_ADC",
           "type": "Power",
-          "signal": "VDDA_ADC"
+          "signal": "VDDA_ADC",
+          "voltage": "1.8 V",
+          "supply": "VDDA_ADC",
+          "voltageNote": "Filtered analog supply from FB18 on sheet 9. Shared with the ADC inputs."
         },
         {
           "n": 5,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 6,
           "label": "ADC0_AIN2",
           "type": "Analog",
           "signal": "ADC0_AIN2",
-          "ball": "E21"
+          "ball": "E21",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
         },
         {
           "n": 7,
           "label": "ADC0_AIN5",
           "type": "Analog",
           "signal": "ADC0_AIN5",
-          "ball": "F21"
+          "ball": "F21",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
         },
         {
           "n": 8,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 9,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 10,
           "label": "ADC0_AIN4",
           "type": "Analog",
           "signal": "ADC0_AIN4",
-          "ball": "G21"
+          "ball": "G21",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
         },
         {
           "n": 11,
           "label": "ADC0_AIN7",
           "type": "Analog",
           "signal": "ADC0_AIN7",
-          "ball": "E20"
+          "ball": "E20",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
         },
         {
           "n": 12,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 13,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 14,
           "label": "ADC0_AIN1",
           "type": "Analog",
           "signal": "ADC0_AIN1",
-          "ball": "F20"
+          "ball": "F20",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
         },
         {
           "n": 15,
           "label": "ADC0_AIN0",
           "type": "Analog",
           "signal": "ADC0_AIN0",
-          "ball": "G20"
+          "ball": "G20",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
         },
         {
           "n": 16,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 17,
           "label": "VDDA_ADC",
           "type": "Power",
-          "signal": "VDDA_ADC"
+          "signal": "VDDA_ADC",
+          "voltage": "1.8 V",
+          "supply": "VDDA_ADC",
+          "voltageNote": "Filtered analog supply from FB18 on sheet 9. Shared with the ADC inputs."
         },
         {
           "n": 18,
           "label": "ADC0_AIN3",
           "type": "Analog",
           "signal": "ADC0_AIN3",
-          "ball": "D20"
+          "ball": "D20",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC0",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
         },
         {
           "n": 19,
           "label": "NC",
-          "type": "NC"
+          "type": "NC",
+          "voltage": "NC"
         },
         {
           "n": 20,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         }
       ]
     },
@@ -2904,7 +3392,11 @@
       "id": "J4",
       "name": "I2C1 test",
       "layout": "single",
-      "note": "Pin 1 is at the left end with Ethernet on the left. This bus is shared with current monitors, I/O expanders and the display.",
+      "note": "Pin 1 is at the top of the 2.54 mm friction-lock header. This bus is shared with current monitors, I/O expanders and the display.",
+      "view": {
+        "turn": 90,
+        "style": "lock"
+      },
       "pins": [
         {
           "n": 1,
@@ -2924,7 +3416,10 @@
             "TIMER_IO0": 2,
             "SPI2_CS1": 3,
             "GPIO1_66": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 2,
@@ -2945,25 +3440,33 @@
             "SPI2_CS2": 3,
             "GPIO1_67": 7
           },
-          "note": "PROC101C/D sheet 21 confirms I2C1. Table 2-31 in the user guide prints I2C0 for this line."
+          "note": "PROC101C/D sheet 21 confirms I2C1. Table 2-31 in the user guide prints I2C0 for this line.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 3,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 4,
           "label": "INA_ALERT",
           "type": "Other",
           "signal": "INA_ALERT",
-          "note": "The current monitor alert resistors are unpopulated in the reference schematic."
+          "note": "The current monitor alert resistors are unpopulated in the reference schematic.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS",
+          "voltageNote": "R47 pulls this contact up to 3.3 V on sheet 21."
         },
         {
           "n": 5,
           "label": "NC",
-          "type": "NC"
+          "type": "NC",
+          "voltage": "NC"
         }
       ]
     },
@@ -2971,13 +3474,17 @@
       "id": "J5",
       "name": "I2C0 test",
       "layout": "single",
-      "note": "Pin 1 is at the right end with Ethernet on the left. I2C0 is shared with the onboard identification EEPROM and J2.",
+      "note": "Pin 1 is at the top. I2C0 is shared with the onboard identification EEPROM and J2.",
+      "view": {
+        "turn": -90
+      },
       "pins": [
         {
           "n": 1,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 2,
@@ -2989,7 +3496,10 @@
           "mux": {
             "I2C0_SDA": 0,
             "GPIO1_65": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 3,
@@ -3001,7 +3511,10 @@
           "mux": {
             "I2C0_SCL": 0,
             "GPIO1_64": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         }
       ]
     },
@@ -3033,7 +3546,10 @@
             "TRC_DATA6": 6,
             "GPIO0_23": 7,
             "PRG0_PWM2_A2": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 2,
@@ -3055,19 +3571,24 @@
             "TRC_DATA19": 6,
             "GPIO0_36": 7,
             "PRG0_PWM3_A2": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 3,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 4,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 5,
@@ -3091,7 +3612,10 @@
             "TRC_DATA7": 6,
             "GPIO0_24": 7,
             "PRG0_PWM2_B2": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 6,
@@ -3115,7 +3639,10 @@
             "TRC_DATA12": 6,
             "GPIO0_29": 7,
             "PRG0_PWM3_B0": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 7,
@@ -3141,7 +3668,10 @@
             "TRC_DATA8": 6,
             "GPIO0_25": 7,
             "PRG1_PWM2_B2": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 8,
@@ -3163,19 +3693,25 @@
             "EHRPWM3_SYNCI": 3,
             "TRC_DATA13": 6,
             "GPIO0_30": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 9,
           "label": "NC",
           "type": "NC",
-          "note": "PROC101C/D sheet 28 marks this pin unconnected."
+          "note": "PROC101C/D sheet 28 marks this pin unconnected.",
+          "voltage": "NC"
         },
         {
           "n": 10,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VCC_3V3_SYS"
+          "signal": "VCC_3V3_SYS",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
         }
       ]
     },
@@ -3183,25 +3719,35 @@
       "id": "J31",
       "name": "CAN0 · CAN FD",
       "layout": "single",
-      "note": "J31 is the right-hand CAN header with Ethernet on the left. Pin 1 is on the left. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
+      "note": "With Ethernet at the top, J31 is the lower CAN header. Pin 1 is at the top. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
+      "view": {
+        "turn": 90
+      },
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCAN0_H"
+          "signal": "MCAN0_H",
+          "voltage": "Differential",
+          "supply": "VCC_CAN",
+          "voltageNote": "The TCAN1042HGV transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCAN0_L"
+          "signal": "MCAN0_L",
+          "voltage": "Differential",
+          "supply": "VCC_CAN",
+          "voltageNote": "The TCAN1042HGV transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     },
@@ -3209,25 +3755,35 @@
       "id": "J32",
       "name": "CAN1 · CAN FD",
       "layout": "single",
-      "note": "J32 is the left-hand CAN header with Ethernet on the left. Pin 1 is on the left. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
+      "note": "With Ethernet at the top, J32 is the upper CAN header. Pin 1 is at the top. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
+      "view": {
+        "turn": 90
+      },
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCAN1_H"
+          "signal": "MCAN1_H",
+          "voltage": "Differential",
+          "supply": "VCC_CAN",
+          "voltageNote": "The TCAN1042HGV transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCAN1_L"
+          "signal": "MCAN1_L",
+          "voltage": "Differential",
+          "supply": "VCC_CAN",
+          "voltageNote": "The TCAN1042HGV transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     }

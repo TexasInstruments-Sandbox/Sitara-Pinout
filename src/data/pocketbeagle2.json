@@ -10,7 +10,7 @@
       "url": "https://docs.beagleboard.org/boards/pocketbeagle-2/04-expansion.html"
     },
     {
-      "title": "Schematic · sheets 16 and 15",
+      "title": "Schematic · sheets 5–6, 10 and 14–16",
       "url": "https://github.com/beagleboard/pocketbeagle-2/blob/be5f0a4a84b8279968722a813887cf7cae3e22ff/pocketbeagle2_sch.pdf#page=16"
     },
     {
@@ -24,6 +24,14 @@
     {
       "title": "TI AM6254 · pin attributes, table 5-1",
       "url": "https://www.ti.com/lit/ds/symlink/am625.pdf"
+    },
+    {
+      "title": "TI BQ21040 · battery regulation and TS, pages 5–6",
+      "url": "https://www.ti.com/lit/ds/symlink/bq21040.pdf#page=5"
+    },
+    {
+      "title": "PCB layout · connector positions and pin numbers",
+      "url": "https://github.com/beagleboard/pocketbeagle-2/blob/be5f0a4a84b8279968722a813887cf7cae3e22ff/design/pocketbeagle2%20revA_241205.brd"
     }
   ],
   "headers": [
@@ -31,13 +39,19 @@
       "id": "P1",
       "name": "Cape header",
       "layout": "odd-even",
-      "note": "On the back, pin 1 is at the lower right of the socket. Odd pins run left along the lower row. Some contacts share two SoC pads. Drive only one output at a time.",
+      "note": "Back view. Pin 1 is at the upper right. Odd pins run down the right column. Some contacts share two SoC pads. Drive only one output at a time.",
+      "view": {
+        "turn": -90,
+        "swap": true
+      },
       "pins": [
         {
           "n": 1,
           "label": "5 V in",
           "type": "Power",
-          "signal": "VIN_5V"
+          "signal": "VIN_5V",
+          "voltage": "5 V",
+          "supply": "VIN_5V"
         },
         {
           "n": 2,
@@ -90,7 +104,11 @@
             "PR0_PRU1_GPI0": "AA19",
             "GPIO0_87": "AA19"
           },
-          "note": "This contact also connects to PA16 on the MSPM0L1105 ADC controller. Both processor pads share the contact. Enable only one output."
+          "note": "This contact also connects to PA16 on the MSPM0L1105 ADC controller. Both processor pads share the contact. Enable only one output.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDSHV0 / VDDSHV2",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The MSPM0 ADC and the shared AM62x digital pads run at 3.3 V. Use one driver at a time. See sheets 6, 15 and 16."
         },
         {
           "n": 3,
@@ -102,7 +120,10 @@
           "mux": {
             "USB1_DRVVBUS": 0,
             "GPIO1_51": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
@@ -148,7 +169,10 @@
             "PR0_PRU1_GPI2": "Y18",
             "GPIO0_89": "Y18"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 5,
@@ -156,7 +180,11 @@
           "type": "Other",
           "signal": "USB1_VBUS",
           "ball": "AB10",
-          "note": "USB1 VBUS sense input through R68 and R67. The separate VIN_USB supply is on pin 7."
+          "note": "USB1 VBUS sense input through R68 and R67. The separate VIN_USB supply is on pin 7.",
+          "voltage": "5 V",
+          "supply": "VDDA_1P8_USB / VDDA_3P3_USB",
+          "padVoltage": "1.8 V / 3.3 V",
+          "voltageNote": "The VBUS sense divider on sheet 14 feeds the USB PHY. The 1.8 V and 3.3 V values are its supply rails."
         },
         {
           "n": 6,
@@ -195,13 +223,18 @@
             "PR0_UART0_TXD": "AD18",
             "GPIO0_78": "AD18"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 7,
           "label": "USB 5 V",
           "type": "Power",
-          "signal": "USB_5V"
+          "signal": "USB_5V",
+          "voltage": "5 V",
+          "supply": "USB_5V"
         },
         {
           "n": 8,
@@ -223,14 +256,21 @@
             "EHRPWM0_B": 6,
             "GPIO1_14": 7,
             "EQEP1_I": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 9,
           "label": "USB1 D−",
           "type": "Other",
           "signal": "USB1_DM",
-          "ball": "AD10"
+          "ball": "AD10",
+          "voltage": "USB data",
+          "supply": "VDDA_1P8_USB / VDDA_3P3_USB",
+          "padVoltage": "1.8 V / 3.3 V",
+          "voltageNote": "USB differential pair. The two supply voltages power the USB PHY and do not describe a GPIO level."
         },
         {
           "n": 10,
@@ -296,14 +336,21 @@
             "GPIO1_7": "B19",
             "EQEP0_A": "B19"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 11,
           "label": "USB1 D+",
           "type": "Other",
           "signal": "USB1_DP",
-          "ball": "AE9"
+          "ball": "AE9",
+          "voltage": "USB data",
+          "supply": "VDDA_1P8_USB / VDDA_3P3_USB",
+          "padVoltage": "1.8 V / 3.3 V",
+          "voltageNote": "USB differential pair. The two supply voltages power the USB PHY and do not describe a GPIO level."
         },
         {
           "n": 12,
@@ -351,7 +398,10 @@
             "PR0_UART0_RXD": "AE18",
             "GPIO0_77": "AE18"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 13,
@@ -375,38 +425,51 @@
             "TRC_DATA11": 6,
             "GPIO0_36": 7
           },
-          "note": "The P1 connector symbol names this pin USB1.ID."
+          "note": "The P1 connector symbol names this pin USB1.ID.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 14,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VDD_3V3"
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3"
         },
         {
           "n": 15,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 16,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 17,
           "label": "AIN REF−",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 18,
           "label": "AIN REF+",
           "type": "Power",
           "signal": "VDD_3V3",
-          "note": "Connected through R48."
+          "note": "Connected through R48.",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3"
         },
         {
           "n": 19,
@@ -431,7 +494,11 @@
             "PR0_PRU0_GPI0": 4,
             "GPIO1_1": 7
           },
-          "note": "This contact also connects to PA26 on the MSPM0L1105 ADC controller."
+          "note": "This contact also connects to PA26 on the MSPM0L1105 ADC controller.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The MSPM0 ADC and the shared AM62x digital pads run at 3.3 V. Use one driver at a time. See sheets 6, 15 and 16."
         },
         {
           "n": 20,
@@ -458,7 +525,10 @@
             "PR0_PRU0_GPO13": 5,
             "PR0_PRU0_GPI13": 6,
             "GPIO0_50": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 21,
@@ -485,13 +555,19 @@
             "GPIO1_6": 7,
             "EQEP2_B": 8
           },
-          "note": "This contact also connects to PA25 on the MSPM0L1105 ADC controller."
+          "note": "This contact also connects to PA25 on the MSPM0L1105 ADC controller.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The MSPM0 ADC and the shared AM62x digital pads run at 3.3 V. Use one driver at a time. See sheets 6, 15 and 16."
         },
         {
           "n": 22,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 23,
@@ -518,13 +594,20 @@
             "GPIO1_5": 7,
             "EQEP2_A": 8
           },
-          "note": "This contact also connects to PA24 on the MSPM0L1105 ADC controller."
+          "note": "This contact also connects to PA24 on the MSPM0L1105 ADC controller.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The MSPM0 ADC and the shared AM62x digital pads run at 3.3 V. Use one driver at a time. See sheets 6, 15 and 16."
         },
         {
           "n": 24,
           "label": "VOUT",
           "type": "Power",
-          "signal": "VSYS"
+          "signal": "VSYS",
+          "voltage": "Variable",
+          "supply": "VSYS",
+          "voltageNote": "Follows the active VIN, USB or battery supply through the power path on sheet 5. This rail can fall below 5 V."
         },
         {
           "n": 25,
@@ -551,7 +634,11 @@
             "MCASP2_AXR7": 5,
             "GPIO1_4": 7
           },
-          "note": "This contact also connects to PA22 on the MSPM0L1105 ADC controller."
+          "note": "This contact also connects to PA22 on the MSPM0L1105 ADC controller.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The MSPM0 ADC and the shared AM62x digital pads run at 3.3 V. Use one driver at a time. See sheets 6, 15 and 16."
         },
         {
           "n": 26,
@@ -599,7 +686,10 @@
             "MCU_SPI0_CS3": "D6",
             "MCU_GPIO0_13": "D6"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3 / VDDSHV_CANUART",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 27,
@@ -626,7 +716,11 @@
             "PR0_UART0_RTSn": 6,
             "GPIO1_3": 7
           },
-          "note": "This contact also connects to PA21 on the MSPM0L1105 ADC controller."
+          "note": "This contact also connects to PA21 on the MSPM0L1105 ADC controller.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The MSPM0 ADC and the shared AM62x digital pads run at 3.3 V. Use one driver at a time. See sheets 6, 15 and 16."
         },
         {
           "n": 28,
@@ -677,7 +771,10 @@
             "MCU_SPI1_CS3": "B3",
             "MCU_GPIO0_14": "B3"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3 / VDDSHV_CANUART",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 29,
@@ -704,7 +801,10 @@
             "PR0_PRU0_GPO7": 5,
             "PR0_PRU0_GPI7": 6,
             "GPIO0_62": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 30,
@@ -724,7 +824,10 @@
             "SPI2_D1": 2,
             "EHRPWM2_B": 3,
             "GPIO1_21": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 31,
@@ -751,7 +854,10 @@
             "PR0_PRU0_GPO4": 5,
             "PR0_PRU0_GPI4": 6,
             "GPIO0_59": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 32,
@@ -771,7 +877,10 @@
             "SPI2_D0": 2,
             "EHRPWM2_A": 3,
             "GPIO1_20": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 33,
@@ -831,7 +940,10 @@
             "PR0_PRU0_GPI1": "AA23",
             "GPIO0_56": "AA23"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 34,
@@ -856,7 +968,10 @@
             "PR0_PRU0_GPI1": 4,
             "PR0_ECAP0_SYNC_IN": 5,
             "GPIO1_2": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 35,
@@ -879,7 +994,10 @@
             "PR0_PRU1_GPO1": 3,
             "PR0_PRU1_GPI1": 4,
             "GPIO0_88": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 36,
@@ -939,7 +1057,10 @@
             "EHRPWM2_A": "B17",
             "MMC2_SDCD": "B17"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3 / VDDSHV0",
+          "padVoltage": "3.3 V"
         }
       ]
     },
@@ -947,7 +1068,11 @@
       "id": "P2",
       "name": "Cape header",
       "layout": "odd-even",
-      "note": "On the back, pin 1 is at the lower right of the socket. Odd pins run left along the lower row. Some contacts share two SoC pads. Drive only one output at a time.",
+      "note": "Back view. Pin 1 is at the upper right. Odd pins run down the right column. Some contacts share two SoC pads. Drive only one output at a time.",
+      "view": {
+        "turn": -90,
+        "swap": true
+      },
       "pins": [
         {
           "n": 1,
@@ -980,7 +1105,10 @@
             "MDIO0_MDC": "AD24",
             "GPIO0_86": "AD24"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 2,
@@ -1007,7 +1135,10 @@
             "PR0_PRU0_GPO8": 5,
             "PR0_PRU0_GPI8": 6,
             "GPIO0_45": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 3,
@@ -1046,7 +1177,10 @@
             "MDIO0_MDIO": "AB22",
             "GPIO0_85": "AB22"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
@@ -1073,7 +1207,10 @@
             "PR0_PRU0_GPO9": 5,
             "PR0_PRU0_GPI9": 6,
             "GPIO0_46": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 5,
@@ -1121,7 +1258,10 @@
             "MCU_UART0_RXD": "B5",
             "MCU_GPIO0_5": "B5"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV_CANUART",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 6,
@@ -1148,7 +1288,10 @@
             "PR0_PRU0_GPO10": 5,
             "PR0_PRU0_GPI10": 6,
             "GPIO0_47": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 7,
@@ -1196,7 +1339,10 @@
             "MCU_UART0_TXD": "A5",
             "MCU_GPIO0_6": "A5"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV_CANUART",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 8,
@@ -1223,7 +1369,10 @@
             "PR0_PRU0_GPO11": 5,
             "PR0_PRU0_GPI11": 6,
             "GPIO0_48": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 9,
@@ -1283,7 +1432,10 @@
             "MCU_SPI1_CLK": "D4",
             "MCU_GPIO0_16": "D4"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV_CANUART",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 10,
@@ -1308,7 +1460,10 @@
             "PR0_ECAP0_IN_APWM_OUT": 5,
             "GPIO0_91": 7,
             "EQEP2_I": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 11,
@@ -1365,37 +1520,54 @@
             "MCU_EXT_REFCLK0": "E5",
             "MCU_GPIO0_15": "E5"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV_CANUART",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 12,
           "label": "Power button",
           "type": "Other",
-          "signal": "PWR_BTN"
+          "signal": "PWR_BTN",
+          "voltage": "Variable",
+          "supply": "VSYS",
+          "voltageNote": "R161 pulls the power button up to the active system rail. SW2 closes to ground. See sheets 5 and 15."
         },
         {
           "n": 13,
           "label": "VOUT",
           "type": "Power",
-          "signal": "VSYS"
+          "signal": "VSYS",
+          "voltage": "Variable",
+          "supply": "VSYS",
+          "voltageNote": "Follows the active VIN, USB or battery supply through the power path on sheet 5. This rail can fall below 5 V."
         },
         {
           "n": 14,
           "label": "VBAT",
           "type": "Power",
-          "signal": "VBAT"
+          "signal": "VBAT",
+          "voltage": "Battery",
+          "supply": "VBAT",
+          "voltageNote": "Single-cell battery rail at U5. Voltage follows the cell, with a nominal 4.2 V charge regulation point."
         },
         {
           "n": 15,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 16,
           "label": "Battery temp",
           "type": "Analog",
-          "signal": "BAT_TS"
+          "signal": "BAT_TS",
+          "voltage": "Variable",
+          "supply": "BQ21040 TS",
+          "voltageNote": "The charger senses battery temperature on this contact. Its voltage depends on the thermistor."
         },
         {
           "n": 17,
@@ -1424,7 +1596,10 @@
             "PR0_PRU0_GPI19": 6,
             "GPIO0_64": 7,
             "PR0_ECAP0_IN_APWM_OUT": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 18,
@@ -1451,7 +1626,10 @@
             "PR0_PRU0_GPO17": 5,
             "PR0_PRU0_GPI17": 6,
             "GPIO0_53": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 19,
@@ -1478,7 +1656,10 @@
             "PR0_UART0_CTSn": 6,
             "GPIO1_0": 7,
             "EQEP2_S": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 20,
@@ -1505,13 +1686,18 @@
             "PR0_PRU0_GPO12": 5,
             "PR0_PRU0_GPI12": 6,
             "GPIO0_49": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 21,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 22,
@@ -1538,13 +1724,18 @@
             "PR0_PRU0_GPO18": 5,
             "PR0_PRU0_GPI18": 6,
             "GPIO0_63": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 23,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VDD_3V3"
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3"
         },
         {
           "n": 24,
@@ -1571,7 +1762,10 @@
             "PR0_PRU0_GPO14": 5,
             "PR0_PRU0_GPI14": 6,
             "GPIO0_51": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 25,
@@ -1589,13 +1783,20 @@
             "CP_GEMAC_CPTS0_HW2TSPUSH": 1,
             "EHRPWM_TZn_IN0": 2,
             "GPIO1_19": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 26,
           "label": "Reset",
           "type": "Other",
-          "signal": "nRESET"
+          "signal": "nRESET",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3",
+          "padVoltage": "1.8 V",
+          "voltageNote": "R159 pulls nRESET up to 3.3 V. U4 buffers it into the 1.8 V reset circuit on sheet 10."
         },
         {
           "n": 27,
@@ -1613,7 +1814,10 @@
             "CP_GEMAC_CPTS0_HW1TSPUSH": 1,
             "EHRPWM1_B": 2,
             "GPIO1_18": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 28,
@@ -1640,7 +1844,10 @@
             "PR0_PRU0_GPO6": 5,
             "PR0_PRU0_GPI6": 6,
             "GPIO0_61": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 29,
@@ -1688,7 +1895,10 @@
             "GPIO0_40": "M22",
             "EQEP2_S": "M22"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 30,
@@ -1715,7 +1925,10 @@
             "PR0_PRU0_GPO3": 5,
             "PR0_PRU0_GPI3": 6,
             "GPIO0_58": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 31,
@@ -1760,7 +1973,10 @@
             "MCASP2_AXR8": "AA18",
             "GPIO0_90": "AA18"
           },
-          "note": "Both processor pads share the contact. Enable only one output."
+          "note": "Both processor pads share the contact. Enable only one output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0 / VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 32,
@@ -1787,7 +2003,10 @@
             "PR0_PRU0_GPO2": 5,
             "PR0_PRU0_GPI2": 6,
             "GPIO0_57": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 33,
@@ -1814,7 +2033,10 @@
             "PR0_PRU0_GPO15": 5,
             "PR0_PRU0_GPI15": 6,
             "GPIO0_52": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 34,
@@ -1841,7 +2063,10 @@
             "PR0_PRU0_GPO5": 5,
             "PR0_PRU0_GPI5": 6,
             "GPIO0_60": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 35,
@@ -1870,7 +2095,11 @@
             "PR0_PRU0_GPI16": 6,
             "GPIO0_54": 7
           },
-          "note": "This contact also connects to PA20 on the MSPM0L1105 ADC controller."
+          "note": "This contact also connects to PA20 on the MSPM0L1105 ADC controller.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The MSPM0 ADC and the shared AM62x digital pads run at 3.3 V. Use one driver at a time. See sheets 6, 15 and 16."
         },
         {
           "n": 36,
@@ -1895,7 +2124,11 @@
             "GPIO1_16": 7,
             "EHRPWM_TZn_IN5": 9
           },
-          "note": "This contact also connects to PA15 on the MSPM0L1105 ADC controller."
+          "note": "This contact also connects to PA15 on the MSPM0L1105 ADC controller.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The MSPM0 ADC and the shared AM62x digital pads run at 3.3 V. Use one driver at a time. See sheets 6, 15 and 16."
         }
       ]
     },
@@ -1903,27 +2136,66 @@
       "id": "J4",
       "name": "Debug UART",
       "layout": "single",
-      "note": "RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "note": "1 mm debug socket · Pin 1 is at the top. RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "view": {
+        "style": "debug"
+      },
       "pins": [
         {
           "n": 1,
           "label": "UART6_RXD",
           "type": "UART",
           "signal": "UART6_RXD",
-          "ball": "J23"
+          "ball": "J23",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "OSPI0_D4": 0,
+            "SPI1_CS0": 1,
+            "MCASP1_AXR1": 2,
+            "UART6_RXD": 3,
+            "GPIO0_7": 7
+          },
+          "gpio": "GPIO0_7",
+          "alt": [
+            "OSPI0_D4",
+            "SPI1_CS0",
+            "MCASP1_AXR1"
+          ],
+          "note": "The UART buffer drives the processor pad from the connector. Use this pin only as an input. Output modes can cause contention."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 3,
           "label": "UART6_TXD",
           "type": "UART",
           "signal": "UART6_TXD",
-          "ball": "J25"
+          "ball": "J25",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "OSPI0_D5": 0,
+            "SPI1_CLK": 1,
+            "MCASP1_AXR0": 2,
+            "UART6_TXD": 3,
+            "GPIO0_8": 7
+          },
+          "gpio": "GPIO0_8",
+          "alt": [
+            "OSPI0_D5",
+            "SPI1_CLK",
+            "MCASP1_AXR0"
+          ],
+          "note": "The UART buffer drives the connector from the processor pad. Use this pin only as an output. Input modes cannot receive signals from the connector."
         }
       ]
     }

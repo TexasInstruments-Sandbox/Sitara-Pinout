@@ -119,7 +119,8 @@ export function Masthead({ shareURL }) {
         )}
         <a
           className="github"
-          href="https://github.com/TexasInstruments-Sandbox/Sitara-Pinout"
+          href="https://github.com/TexasInstruments-Sandbox"
+          title="Texas Instruments Sandbox on GitHub"
           target="_blank"
           rel="noreferrer"
           aria-label="GitHub"
@@ -142,18 +143,24 @@ export function Masthead({ shareURL }) {
           <h3>Choose a board and header</h3>
           <p>
             Search by board name or processor. Open a board, then choose a header by its printed identifier.
-            The outline on the board shows where to find it.
+            The red outline locates the connector. Top-down views turn to match the diagram. For angled
+            photos, use the pin 1 note below the diagram. Zoom in to see the markings.
           </p>
           <h3>Find a pin</h3>
           <p>
-            Pick a color to highlight a signal group on the header. Search across the board by pin number,
-            signal, GPIO, processor ball or alternate function. Try J3.3 or I2C2_SDA on SK-AM62B.
+            Choose a function like UART to highlight all matching contacts on this header. A plus sign shows
+            how many other matches the pin has. Select a pin to see its modes. Search across the board by pin
+            number, signal, GPIO, processor ball or supply bank. Try J3.3 or UART4_TXD on SK-AM62B.
           </p>
           <h3>Check the wiring</h3>
           <p>
-            The diagram follows connector numbering. It can be rotated relative to the photo. Check the pin 1
-            mark and your board revision before wiring. Mux modes describe processor options. Onboard
-            circuitry and software can limit which ones work.
+            Check pin 1 and your board revision. Header voltage is the nominal level at the connector. SoC
+            supply shows the processor bank, which may run at a different voltage. Check the schematic before
+            wiring.
+          </p>
+          <p>
+            Mux modes are processor options. Switches, buffers and software can limit which ones work. When
+            two balls share a contact, compare their columns and enable only one output.
           </p>
           <h3>Share or print</h3>
           <p>

@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { ChevronDown } from 'lucide-react'
-import { matchedField, rows, types } from './pins'
+import { matchedField, modesFor, supports, types } from './pins'
+import { screenRows } from './layout'
+import { Connector } from './Connector'
 import { SearchField } from './ui'
 
 function PinSearch({ board, header, select }) {
@@ -78,41 +80,61 @@ function PinSearch({ board, header, select }) {
   )
 }
 
-function Pin({ p, header, current, filtered, select, matrix, right }) {
-  const line = p.label.length
+function Pin({ p, header, current, filter, select, matrix, right }) {
+  const names = modesFor(p, filter)
+  const filtered = !supports(p, filter)
+  const type = filter === 'All' || filtered ? p.type : filter
+  const label = names[0] || p.label
+  const more = names.length > 1 ? ' +' + (names.length - 1) : ''
+  const description = [
+    ...new Set([p.label, p.contact, ...names, p.voltage, p.signal, p.gpio, p.ball, p.supply].filter(Boolean)),
+  ].join(' · ')
   return (
     <button
       className={'contact ' + (right ? 'right' : 'left') + (filtered ? ' muted' : '')}
-      data-type={p.type}
+      data-type={type}
       aria-pressed={current}
       data-n={p.n}
       onClick={() => select(header, p)}
-      title={[p.label, p.signal, p.gpio, p.ball].filter(Boolean).join(' · ')}
-      aria-label={header.id + ' pin ' + p.n + ', ' + p.label}
+      title={description}
+      aria-label={header.id + ' pin ' + p.n + ', ' + description}
     >
       <span className="terminal" data-digits={String(p.n).length}>
         {p.n}
       </span>
       {!matrix && <span className="lead" />}
-      <span className="net" style={{ '--length': Math.max(9, line) }}>
-        {p.label}
+      <span className="net" style={{ '--length': Math.max(9, label.length + more.length) }}>
+        {label}
+        {more && <small>{more}</small>}
       </span>
+      {!matrix && (
+        <span className="level">
+          {/^(?:0–)?[1-5](?:[.]\d)? V$/.test(p.voltage) && p.type !== 'Power' && p.voltage}
+        </span>
+      )}
     </button>
   )
 }
 
 export function Diagram({ board, header, pin, chooseHeader, select, filter, setFilter }) {
-  const layout = rows(header)
+  const layout = screenRows(header)
+  const style = header.view?.style || ''
   const ref = useRef(null)
+  const horizontal = header.view?.horizontal
   const matrix = header.layout === 'matrix'
-  const groups = types.filter((type) => header.pins.some((p) => p.type === type))
+  const groups = types
+    .map((type) => ({ type, count: header.pins.filter((p) => supports(p, type)).length }))
+    .filter((g) => g.count)
+  const active = groups.find((g) => g.type === filter)
   useEffect(() => {
     const el = ref.current.querySelector('[aria-pressed="true"]')
     const box = ref.current.getBoundingClientRect(),
       bounds = el?.getBoundingClientRect()
     if (bounds && (bounds.top < box.top || bounds.bottom > box.bottom))
       ref.current.scrollTop += (bounds.top + bounds.bottom - box.top - box.bottom) / 2
-  }, [pin])
+    if (bounds && (bounds.left < box.left || bounds.right > box.right))
+      ref.current.scrollLeft += (bounds.left + bounds.right - box.left - box.right) / 2
+  }, [pin, filter])
   function navigate(e) {
     const moves = { ArrowDown: [1, 0], ArrowUp: [-1, 0], ArrowRight: [0, 1], ArrowLeft: [0, -1] }
     const step = moves[e.key]
@@ -146,9 +168,14 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
         role="group"
         aria-label="Highlight pin type"
       >
-        {['All', ...groups].map((type) => (
+        {[{ type: 'All', count: header.pins.length }, ...groups].map(({ type, count }) => (
           <button
             data-type={type}
+            title={
+              count +
+              (count === 1 ? ' pin' : ' pins') +
+              (type === 'All' ? '' : ' including alternate functions')
+            }
             aria-pressed={filter === type}
             key={type}
             onClick={() => setFilter(filter === type ? 'All' : type)}
@@ -158,13 +185,37 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
           </button>
         ))}
       </div>
+      {active && (
+        <div className="match-summary" role="status">
+          <strong>
+            {active.count} {filter} {active.count === 1 ? 'pin' : 'pins'}
+          </strong>
+          {!['Power', 'Ground', 'NC', 'Other'].includes(filter) &&
+            ' · Includes alternate functions. Check board routing.'}
+        </div>
+      )}
       <div
-        className="diagram-space"
-        style={{ '--mobile-height': layout.length * (matrix ? 86 : 36) + 54 + 'px' }}
+        className={'diagram-space ' + style}
+        style={{
+          '--mobile-height': horizontal
+            ? '430px'
+            : layout.length * (matrix ? 86 : 36) + (style ? 135 : 54) + 'px',
+        }}
         ref={ref}
         onKeyDown={navigate}
       >
-        <div className={'diagram ' + header.layout} style={{ '--rows': layout.length }}>
+        <div
+          className={'diagram ' + (horizontal ? 'horizontal' : header.layout)}
+          style={{ '--rows': layout.length, '--columns': layout[0].length }}
+        >
+          {horizontal ? (
+            <div className="bank-keys">
+              <span>J28 · 1–15</span>
+              <span>J27 · 16–30</span>
+            </div>
+          ) : (
+            style && <Connector {...{ board, header }} />
+          )}
           {layout.map((r) => (
             <div className="pin-row" key={r[0].n}>
               {r.map((p, i) => (
@@ -173,7 +224,7 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
                   {...{ p, header, select, matrix }}
                   right={i > 0 || header.layout === 'single'}
                   current={p === pin}
-                  filtered={filter !== 'All' && filter !== p.type}
+                  filter={filter}
                 />
               ))}
             </div>

@@ -6,7 +6,7 @@
   "description": "AI development board with a 40-pin HAT connector, a debug UART and a fan header.",
   "sources": [
     {
-      "title": "Rev A schematic · sheet 27",
+      "title": "Rev A schematic · sheets 9, 13–14, 16, 20 and 27",
       "url": "https://github.com/beagleboard/BeagleY-AI/blob/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/BeagleY-AI_SCH.pdf#page=27"
     },
     {
@@ -20,6 +20,10 @@
     {
       "title": "TI AM67A · pin attributes, table 5-1",
       "url": "https://www.ti.com/lit/ds/symlink/am67a.pdf"
+    },
+    {
+      "title": "PCB layout · connector positions and pin numbers",
+      "url": "https://github.com/beagleboard/BeagleY-AI/blob/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/design/BeagleY-AI_PCB_Rev%20A_240426.brd"
     }
   ],
   "headers": [
@@ -27,19 +31,26 @@
       "id": "J14",
       "name": "HAT expansion",
       "layout": "odd-even",
-      "note": "Pin 1 is at the upper right of the header in the photo. Rotate the board a quarter turn counterclockwise to match the diagram. HAT aliases follow Raspberry Pi numbering.",
+      "note": "Pin 1 is at the upper left. Odd pins run down the left column. HAT aliases follow Raspberry Pi numbering.",
+      "view": {
+        "turn": -90
+      },
       "pins": [
         {
           "n": 1,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VSYS_3V3_EXP"
+          "signal": "VSYS_3V3_EXP",
+          "voltage": "3.3 V",
+          "supply": "VSYS_3V3_EXP"
         },
         {
           "n": 2,
           "label": "5 V",
           "type": "Power",
-          "signal": "VCC_IN_5V"
+          "signal": "VCC_IN_5V",
+          "voltage": "5 V",
+          "supply": "VCC_IN_5V"
         },
         {
           "n": 3,
@@ -55,13 +66,18 @@
             "MCU_I2C0_SDA": 0,
             "MCU_GPIO0_18": 7
           },
-          "note": "HAT alias GPIO 2."
+          "note": "HAT alias GPIO 2.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
           "label": "5 V",
           "type": "Power",
-          "signal": "VCC_IN_5V"
+          "signal": "VCC_IN_5V",
+          "voltage": "5 V",
+          "supply": "VCC_IN_5V"
         },
         {
           "n": 5,
@@ -77,13 +93,18 @@
             "MCU_I2C0_SCL": 0,
             "MCU_GPIO0_17": 7
           },
-          "note": "HAT alias GPIO 3."
+          "note": "HAT alias GPIO 3.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 6,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 7,
@@ -109,7 +130,10 @@
             "GPIO0_38": 7,
             "EQEP2_I": 8
           },
-          "note": "HAT alias GPIO 4."
+          "note": "HAT alias GPIO 4.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 8,
@@ -133,13 +157,18 @@
             "GPIO1_14": 7,
             "EQEP1_I": 8
           },
-          "note": "HAT alias GPIO 14."
+          "note": "HAT alias GPIO 14.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 9,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 10,
@@ -163,7 +192,10 @@
             "GPIO1_13": 7,
             "EQEP1_S": 8
           },
-          "note": "HAT alias GPIO 15."
+          "note": "HAT alias GPIO 15.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 11,
@@ -189,7 +221,10 @@
             "GPIO1_8": 7,
             "EQEP0_B": 8
           },
-          "note": "HAT alias GPIO 17."
+          "note": "HAT alias GPIO 17.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 12,
@@ -211,7 +246,10 @@
             "GPIO1_11": 7,
             "EQEP1_A": 8
           },
-          "note": "HAT alias GPIO 18."
+          "note": "HAT alias GPIO 18.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 13,
@@ -232,13 +270,18 @@
             "TRC_DATA8": 6,
             "GPIO0_33": 7
           },
-          "note": "HAT alias GPIO 27."
+          "note": "HAT alias GPIO 27.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 14,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 15,
@@ -261,7 +304,10 @@
             "TRC_DATA15": 6,
             "GPIO0_41": 7
           },
-          "note": "HAT alias GPIO 22."
+          "note": "HAT alias GPIO 22.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 16,
@@ -282,13 +328,18 @@
             "MCU_SPI1_D0": 3,
             "MCU_GPIO0_7": 7
           },
-          "note": "HAT alias GPIO 23."
+          "note": "HAT alias GPIO 23.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 17,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VSYS_3V3_EXP"
+          "signal": "VSYS_3V3_EXP",
+          "voltage": "3.3 V",
+          "supply": "VSYS_3V3_EXP"
         },
         {
           "n": 18,
@@ -307,7 +358,10 @@
             "MCU_SPI1_CS2": 2,
             "MCU_GPIO0_10": 7
           },
-          "note": "HAT alias GPIO 24. Also carries WKUP_UART0_TXD in mode 0."
+          "note": "HAT alias GPIO 24. Also carries WKUP_UART0_TXD in mode 0.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 19,
@@ -323,13 +377,18 @@
             "MCU_SPI0_D0": 0,
             "MCU_GPIO0_3": 7
           },
-          "note": "HAT alias GPIO 10. MOSI on the HAT interface. The processor signal is MCU_SPI0_D0."
+          "note": "HAT alias GPIO 10. MOSI on the HAT interface. The processor signal is MCU_SPI0_D0.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 20,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 21,
@@ -345,7 +404,10 @@
             "MCU_SPI0_D1": 0,
             "MCU_GPIO0_4": 7
           },
-          "note": "HAT alias GPIO 9. MISO on the HAT interface. The processor signal is MCU_SPI0_D1."
+          "note": "HAT alias GPIO 9. MISO on the HAT interface. The processor signal is MCU_SPI0_D1.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 22,
@@ -368,7 +430,10 @@
             "TRC_DATA16": 6,
             "GPIO0_42": 7
           },
-          "note": "HAT alias GPIO 25."
+          "note": "HAT alias GPIO 25.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 23,
@@ -384,7 +449,10 @@
             "MCU_SPI0_CLK": 0,
             "MCU_GPIO0_2": 7
           },
-          "note": "HAT alias GPIO 11."
+          "note": "HAT alias GPIO 11.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 24,
@@ -402,13 +470,18 @@
             "WKUP_TIMER_IO1": 4,
             "MCU_GPIO0_0": 7
           },
-          "note": "HAT alias GPIO 8."
+          "note": "HAT alias GPIO 8.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 25,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 26,
@@ -426,7 +499,10 @@
             "MCU_SPI0_CS2": 2,
             "MCU_GPIO0_9": 7
           },
-          "note": "HAT alias GPIO 7. HAT CE1 connects to CS2 on MCU_SPI0. This pad can also receive WKUP_UART0_RXD."
+          "note": "HAT alias GPIO 7. HAT CE1 connects to CS2 on MCU_SPI0. This pad can also receive WKUP_UART0_RXD.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 27,
@@ -442,7 +518,10 @@
             "WKUP_I2C0_SDA": 0,
             "MCU_GPIO0_20": 7
           },
-          "note": "HAT alias GPIO 0. HAT ID_SD. The RTC shares this bus."
+          "note": "HAT alias GPIO 0. HAT ID_SD. The RTC shares this bus.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 28,
@@ -458,7 +537,10 @@
             "WKUP_I2C0_SCL": 0,
             "MCU_GPIO0_19": 7
           },
-          "note": "HAT alias GPIO 1. HAT ID_SC. The RTC shares this bus."
+          "note": "HAT alias GPIO 1. HAT ID_SC. The RTC shares this bus.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 29,
@@ -476,13 +558,18 @@
             "EHRPWM0_A": 2,
             "GPIO1_15": 7
           },
-          "note": "HAT alias GPIO 5."
+          "note": "HAT alias GPIO 5.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 30,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 31,
@@ -502,7 +589,10 @@
             "EHRPWM1_A": 2,
             "GPIO1_17": 7
           },
-          "note": "HAT alias GPIO 6."
+          "note": "HAT alias GPIO 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 32,
@@ -528,7 +618,10 @@
             "GPIO1_16": 7,
             "EHRPWM_TZn_IN5": 9
           },
-          "note": "HAT alias GPIO 12."
+          "note": "HAT alias GPIO 12.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 33,
@@ -548,13 +641,18 @@
             "EHRPWM1_B": 2,
             "GPIO1_18": 7
           },
-          "note": "HAT alias GPIO 13."
+          "note": "HAT alias GPIO 13.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 34,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 35,
@@ -576,7 +674,10 @@
             "GPIO1_12": 7,
             "EQEP1_B": 8
           },
-          "note": "HAT alias GPIO 19."
+          "note": "HAT alias GPIO 19.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 36,
@@ -602,7 +703,10 @@
             "GPIO1_7": 7,
             "EQEP0_A": 8
           },
-          "note": "HAT alias GPIO 16."
+          "note": "HAT alias GPIO 16.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 37,
@@ -623,7 +727,10 @@
             "TRC_DATA11": 6,
             "GPIO0_36": 7
           },
-          "note": "HAT alias GPIO 26."
+          "note": "HAT alias GPIO 26.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 38,
@@ -645,13 +752,18 @@
             "GPIO1_10": 7,
             "EQEP0_I": 8
           },
-          "note": "HAT alias GPIO 20."
+          "note": "HAT alias GPIO 20.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 39,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 40,
@@ -677,7 +789,10 @@
             "GPIO1_9": 7,
             "EQEP0_S": 8
           },
-          "note": "HAT alias GPIO 21."
+          "note": "HAT alias GPIO 21.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         }
       ]
     },
@@ -685,27 +800,68 @@
       "id": "J13",
       "name": "Debug UART",
       "layout": "single",
-      "note": "RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "note": "Top-entry socket · Pin 1 is at the bottom. RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "view": {
+        "turn": -90,
+        "reverse": true,
+        "style": "uart"
+      },
       "pins": [
         {
           "n": 1,
           "label": "UART0_RXD",
           "type": "UART",
           "signal": "UART0_RXD",
-          "ball": "F19"
+          "ball": "F19",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "UART0_RXD": 0,
+            "ECAP1_IN_APWM_OUT": 1,
+            "SPI2_D0": 2,
+            "EHRPWM2_A": 3,
+            "GPIO1_20": 7
+          },
+          "gpio": "GPIO1_20",
+          "alt": [
+            "ECAP1_IN_APWM_OUT",
+            "SPI2_D0",
+            "EHRPWM2_A"
+          ],
+          "note": "The UART buffer drives the processor pad from the connector. Use this pin only as an input. Output modes can cause contention."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 3,
           "label": "UART0_TXD",
           "type": "UART",
           "signal": "UART0_TXD",
-          "ball": "F20"
+          "ball": "F20",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "UART0_TXD": 0,
+            "ECAP2_IN_APWM_OUT": 1,
+            "SPI2_D1": 2,
+            "EHRPWM2_B": 3,
+            "GPIO1_21": 7
+          },
+          "gpio": "GPIO1_21",
+          "alt": [
+            "ECAP2_IN_APWM_OUT",
+            "SPI2_D1",
+            "EHRPWM2_B"
+          ],
+          "note": "The UART buffer drives the connector from the processor pad. Use this pin only as an output. Input modes cannot receive signals from the connector."
         }
       ]
     },
@@ -713,13 +869,18 @@
       "id": "J18",
       "name": "Fan",
       "layout": "single",
-      "note": "The fan connector uses dedicated level translation.",
+      "note": "Top-entry socket · Pin 1 is at the top. The fan connector uses dedicated level translation.",
+      "view": {
+        "style": "fan"
+      },
       "pins": [
         {
           "n": 1,
           "label": "5 V",
           "type": "Power",
-          "signal": "VCC_IN_5V"
+          "signal": "VCC_IN_5V",
+          "voltage": "5 V",
+          "supply": "VCC_IN_5V"
         },
         {
           "n": 2,
@@ -727,13 +888,35 @@
           "type": "PWM",
           "signal": "FAN_PWM",
           "ball": "F26",
-          "note": "EHRPWM2_A drives the fan through a level translator."
+          "note": "EHRPWM2_A in mode 4 drives the fan through U10. This path is output only. Alternate inputs cannot receive signals from the connector.",
+          "voltage": "5 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "1.8 V",
+          "voltageNote": "U10 translates the 1.8 V PWM output to 5 V with R102 fitted. R103 selects a 3.3 V assembly option. See sheet 27.",
+          "mux": {
+            "MMC2_SDCD": 0,
+            "MCASP1_ACLKX": 1,
+            "UART4_RXD": 3,
+            "EHRPWM2_A": 4,
+            "EHRPWM_TZn_IN1": 5,
+            "GPIO0_71": 7
+          },
+          "gpio": "GPIO0_71",
+          "alt": [
+            "MMC2_SDCD",
+            "MCASP1_ACLKX",
+            "UART4_RXD",
+            "EHRPWM2_A",
+            "EHRPWM_TZn_IN1"
+          ]
         },
         {
           "n": 3,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 4,
@@ -741,7 +924,33 @@
           "type": "Other",
           "signal": "FAN_TACH",
           "ball": "E22",
-          "note": "The tachometer signal reaches TIMER_IO6 through Q3."
+          "note": "Q3 connects the tachometer to the processor input. Use GPIO1_22 in mode 7 or TIMER_IO6 in mode 4 as an input. Do not drive the fan tachometer line.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltageNote": "R112 pulls the fan tachometer line up to 3.3 V on the standard assembly. The 5 V pull-up R111 is unpopulated. See sheet 27.",
+          "mux": {
+            "UART0_CTSn": 0,
+            "SPI0_CS2": 1,
+            "I2C3_SCL": 2,
+            "UART2_RXD": 3,
+            "TIMER_IO6": 4,
+            "AUDIO_EXT_REFCLK0": 5,
+            "GPIO1_22": 7,
+            "MCASP2_AFSX": 8,
+            "MMC2_SDCD": 9
+          },
+          "gpio": "GPIO1_22",
+          "alt": [
+            "UART0_CTSn",
+            "SPI0_CS2",
+            "I2C3_SCL",
+            "UART2_RXD",
+            "TIMER_IO6",
+            "AUDIO_EXT_REFCLK0",
+            "MCASP2_AFSX",
+            "MMC2_SDCD"
+          ]
         }
       ]
     }

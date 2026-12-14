@@ -2,7 +2,8 @@ import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync } from 'node:fs'
 import test from 'node:test'
-import { filterBoards, matchedField, rows } from '../src/pins.js'
+import { screenRows, rotateRect } from '../src/layout.js'
+import { filterBoards, matchedField, rows, supports, modesFor } from '../src/pins.js'
 
 const read = (name) => readFileSync(new URL('../' + name, import.meta.url))
 const boards = readdirSync(new URL('../src/data/', import.meta.url)).map((f) =>
@@ -61,4 +62,94 @@ test('Search handles processor names, GPIO lines, mux options, physical numbers 
   assert.equal(h.pins.filter((p) => matchedField(p, h, '3')).length, 1)
   const p9 = header('beaglebone-ai64', 'P9')
   assert.ok(matchedField(p9.pins[1], p9, 'P9.E2'))
+})
+
+test('UART highlights every candidate on SK-AM62B J3, including flow control, translated and PRU lines', () => {
+  const { pins } = header('sk-am62b', 'J3')
+  assert.deepEqual(
+    pins.filter((p) => supports(p, 'UART')).map((p) => p.n),
+    [3, 5, 8, 10, 12, 15, 16, 18, 22, 27, 28, 33, 35, 36, 38, 40],
+  )
+  assert.deepEqual(modesFor(pins[2], 'UART'), ['UART4_TXD'])
+  assert.deepEqual(modesFor(pins[7], 'UART'), ['UART5_TXD', 'UART1_RIn', 'PR0_UART0_TXD'])
+  assert.deepEqual(modesFor(pins[21], 'UART'), ['UART5_TXD'])
+  assert.deepEqual(modesFor(pins[21], 'I2C'), [])
+  assert.equal(matchedField(pins[21], header('sk-am62b', 'J3'), 'vddshv1'), 'VDDSHV1')
+})
+
+test('Peripheral filters cover both pads, dedicated analog inputs, translated and buffered signals', () => {
+  const contact = (b, h, n) => header(b, h).pins.find((p) => p.n === n)
+  const pair = contact('pocketbeagle2', 'P2', 1)
+  assert.deepEqual(modesFor(pair, 'GPIO'), ['GPIO1_11', 'GPIO0_86'])
+  assert.deepEqual(modesFor(pair, 'PWM'), ['ECAP2_IN_APWM_OUT'])
+  assert.deepEqual(modesFor(pair, 'Audio'), ['MCASP0_ACLKX'])
+  assert.deepEqual(modesFor(contact('beagleplay', 'J7', 1), 'Analog'), ['AIN2'])
+  assert.deepEqual(modesFor(contact('beagleplay', 'J18', 3), 'GPIO'), ['MCU_GPIO0_18'])
+  assert.deepEqual(modesFor(contact('beaglebone-ai64', 'P9', 33), 'CAN'), ['MCAN9_TX'])
+  assert.deepEqual(modesFor(contact('beagley-ai', 'J14', 16), 'UART'), ['MCU_UART0_CTSn'])
+  assert.equal(supports({ alt: ['HAT GPIO 4'], mux: { MAIN_ERRORn: 0 } }, 'GPIO'), false)
+  assert.equal(supports({ mux: { MAIN_ERRORn: 0 } }, 'Analog'), false)
+  assert.equal(header('beagley-ai', 'J14').pins.filter((p) => supports(p, 'SPI')).length, 18)
+  for (const board of boards)
+    for (const h of board.headers)
+      for (const p of h.pins) {
+        for (const signal of Object.keys(p.mux || {})) {
+          if (signal.includes('UART')) assert.ok(modesFor(p, 'UART').includes(signal), signal)
+          if (board.soc === 'TDA4VM') assert.doesNotMatch(signal, /^PRG[01]_/)
+        }
+      }
+})
+
+test('Physical orientation keeps the axes of each top-down connector and the diagram aligned', () => {
+  for (const board of boards)
+    for (const h of board.headers) {
+      const grid = screenRows(h)
+      assert.deepEqual(
+        grid
+          .flat()
+          .map((p) => p.n)
+          .sort(),
+        h.pins.map((p) => p.n).sort(),
+      )
+      if (['sk-am68', 'sk-am69'].includes(board.id)) {
+        assert.ok(!h.view?.turn)
+        continue
+      }
+      const source = [photos[board.id], photos[board.id + '-rear']].find((photo) => photo?.markers[h.id])
+      const angle = h.view?.turn || 0
+      const [l, t, r, b] = rotateRect(source.markers[h.id], angle)
+      assert.ok(l >= 0 && r <= 1 && l < r && t >= 0 && b <= 1 && t < b)
+      const sideways = Math.abs(angle) === 90
+      const w = (r - l) * (sideways ? source.height : source.width)
+      const height = (b - t) * (sideways ? source.width : source.height)
+      if (h.view?.horizontal) assert.ok(w > height, board.id + ' ' + h.id)
+      else if (h.layout !== 'sequential') assert.ok(height > w, board.id + ' ' + h.id)
+    }
+  const top = (slug, ref) => screenRows(header(slug, ref))[0].map((p) => p.n)
+  assert.deepEqual(top('pocketbeagle2', 'P2'), [2, 1])
+  assert.deepEqual(top('beagley-ai', 'J14'), [1, 2])
+  assert.deepEqual(top('beaglebone-ai64', 'P9'), ['E1', 'E2'])
+  assert.deepEqual(top('beagleplay', 'J21'), [9, 8])
+  assert.deepEqual(top('beaglebadge', 'J20-J21'), [1, 16])
+  assert.deepEqual(top('beagleplay', 'J7'), [4])
+  assert.deepEqual(top('beagleplay', 'J18'), [1])
+  assert.deepEqual(top('tmds62levm', 'J11'), ['B05', 'A05'])
+  assert.deepEqual(top('tmds64evm', 'J2'), ['E1', 'D1', 'C1', 'B1', 'A1'])
+})
+
+test('BeagleBadge GPIO positions run continuously from J28 to J27', () => {
+  const h = header('beaglebadge', 'J28-J27')
+  assert.equal(h.view.turn, undefined)
+  assert.deepEqual(screenRows(h), [h.pins])
+  assert.deepEqual(
+    h.pins.map((p) => p.n),
+    Array.from({ length: 30 }, (_, i) => i + 1),
+  )
+  assert.deepEqual(
+    [0, 14, 15, 29].map((i) => h.pins[i].contact),
+    ['J28.1', 'J28.15', 'J27.1', 'J27.15'],
+  )
+  assert.equal(matchedField(h.pins[15], h, 'J27.1'), 'J27.1')
+  assert.equal(h.pins[15].voltage, '3.3 V')
+  assert.equal(h.pins[16].voltage, '1.8 V')
 })

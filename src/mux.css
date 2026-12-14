@@ -1,0 +1,131 @@
+dialog:has(.mux-table th:nth-child(3)) {
+  width: min(96vw, 810px);
+}
+
+.mux-context strong {
+  display: inline-block;
+  font-weight: 650;
+  letter-spacing: normal;
+  color: var(--ink);
+  margin-right: 0.55em;
+}
+
+.mux-table {
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.mux-table thead {
+  position: sticky;
+  top: 66px;
+  z-index: 1;
+  background: #f2f4f7;
+}
+
+.mux-table thead th {
+  vertical-align: top;
+  padding: 12px;
+  line-height: 1.5;
+}
+
+.mux-table th:first-child {
+  width: 66px;
+  text-align: center;
+  color: var(--gray);
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+}
+
+.mux-table th + *,
+.mux-table td + td {
+  border-left: 1px solid var(--line);
+}
+
+.mux-table th strong {
+  display: block;
+  font-size: 1.1em;
+  letter-spacing: -0.01em;
+}
+
+.mux-supply {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 0.8em;
+  color: var(--gray);
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
+.mux-table td {
+  padding: 4px 8px 4px 12px;
+}
+
+.mux-signal {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3px;
+}
+
+.mux-signal code {
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.mux-signal .copy {
+  flex: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  scroll-margin-top: 175px;
+}
+
+.mux-signal .copy:hover {
+  background: #1112150a;
+}
+
+.mux-empty {
+  color: #77818b;
+}
+
+.mux-match {
+  box-shadow: inset 3px 0 var(--tone);
+  color: var(--label);
+  background: var(--tint);
+}
+
+dialog .mux-footnote {
+  margin-top: 14px;
+  font-size: 13px;
+}
+
+@media (max-width: 570px) {
+  dialog:has(.mux-table) > .modal-content {
+    padding-inline: 12px;
+  }
+
+  .mux-table {
+    font-size: 13px;
+  }
+
+  .mux-table thead th {
+    padding: 8px 6px;
+  }
+
+  .mux-table th:first-child {
+    width: 44px;
+    padding-inline: 2px;
+  }
+
+  .mux-table td {
+    padding: 5px 2px 5px 6px;
+  }
+
+  .mux-signal .copy {
+    width: 26px;
+    font-size: 15px;
+  }
+}

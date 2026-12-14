@@ -10,12 +10,12 @@
       "url": "https://www.ti.com/lit/ug/spruj21e/spruj21e.pdf#page=10"
     },
     {
-      "title": "PROC112A1/B schematics · Sheets 23 and 37 (ZIP)",
+      "title": "PROC112A1/B bills of materials and schematics · Sheets 18, 23 and 37 (ZIP)",
       "url": "https://www.ti.com/lit/zip/SPRR438"
     },
     {
-      "title": "TDA4VM datasheet SPRSP36L · Table 5-1",
-      "url": "https://www.ti.com/lit/ds/symlink/tda4vm.pdf"
+      "title": "TI TDA4VM · Tables 4-1 and 5-1, restrictions on p. 12",
+      "url": "https://www.ti.com/lit/ds/symlink/tda4vm.pdf#page=12"
     }
   ],
   "headers": [
@@ -23,19 +23,26 @@
       "id": "J3",
       "name": "Expansion header",
       "layout": "odd-even",
-      "note": "With Ethernet on the left, pin 1 is at the lower left of J3. Signal pins use 3.3 V logic.",
+      "note": "Pin 1 is at the upper left. Odd pins run down the left column. Signal pins use 3.3 V logic. PRG modes are omitted because TI excludes PRU_ICSSG on TDA4VM. See datasheet §5.2.",
+      "view": {
+        "turn": 90
+      },
       "pins": [
         {
           "n": 1,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VSYS_IO_3V3"
+          "signal": "VSYS_IO_3V3",
+          "voltage": "3.3 V",
+          "supply": "VSYS_IO_3V3"
         },
         {
           "n": 2,
           "label": "5 V",
           "type": "Power",
-          "signal": "VSYS_5V0"
+          "signal": "VSYS_5V0",
+          "voltage": "5 V",
+          "supply": "VSYS_5V0"
         },
         {
           "n": 3,
@@ -45,7 +52,6 @@
           "ball": "AA27",
           "gpio": "GPIO0_84",
           "alt": [
-            "PRG0_MDIO0_MDC",
             "MCAN13_RX",
             "GPMC0_A0",
             "DSS_FSYNC2",
@@ -53,7 +59,6 @@
             "MCASP2_AXR5"
           ],
           "mux": {
-            "PRG0_MDIO0_MDC": 0,
             "I2C5_SDA": 2,
             "MCAN13_RX": 6,
             "GPIO0_84": 7,
@@ -61,13 +66,18 @@
             "DSS_FSYNC2": 10,
             "MCASP2_ACLKR": 12,
             "MCASP2_AXR5": 13
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
           "label": "5 V",
           "type": "Power",
-          "signal": "VSYS_5V0"
+          "signal": "VSYS_5V0",
+          "voltage": "5 V",
+          "supply": "VSYS_5V0"
         },
         {
           "n": 5,
@@ -77,7 +87,6 @@
           "ball": "Y26",
           "gpio": "GPIO0_83",
           "alt": [
-            "PRG0_MDIO0_MDIO",
             "MCAN13_TX",
             "GPMC0_A27",
             "DSS_FSYNC0",
@@ -85,7 +94,6 @@
             "MCASP2_AXR4"
           ],
           "mux": {
-            "PRG0_MDIO0_MDIO": 0,
             "I2C5_SCL": 2,
             "MCAN13_TX": 6,
             "GPIO0_83": 7,
@@ -93,13 +101,17 @@
             "DSS_FSYNC0": 10,
             "MCASP2_AFSR": 12,
             "MCASP2_AXR4": 13
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 6,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 7,
@@ -109,10 +121,6 @@
           "ball": "AD22",
           "gpio": "GPIO0_7",
           "alt": [
-            "PRG1_PRU0_GPO6",
-            "PRG1_PRU0_GPI6",
-            "PRG1_RGMII1_RXC",
-            "PRG1_PWM3_A1",
             "RGMII1_RXC",
             "RMII1_TXD1",
             "AUDIO_EXT_REFCLK0",
@@ -123,10 +131,6 @@
             "UART2_TXD"
           ],
           "mux": {
-            "PRG1_PRU0_GPO6": 0,
-            "PRG1_PRU0_GPI6": 1,
-            "PRG1_RGMII1_RXC": 2,
-            "PRG1_PWM3_A1": 3,
             "RGMII1_RXC": 4,
             "RMII1_TXD1": 5,
             "AUDIO_EXT_REFCLK0": 6,
@@ -136,7 +140,10 @@
             "MCASP6_AXR3": 12,
             "MCASP6_AFSR": 13,
             "UART2_TXD": 14
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 8,
@@ -146,31 +153,29 @@
           "ball": "AA24",
           "gpio": "GPIO0_70",
           "alt": [
-            "PRG0_PRU1_GPO7",
-            "PRG0_PRU1_GPI7",
-            "PRG0_IEP1_EDC_LATCH_IN1",
             "SPI3_CS0",
             "MCAN11_TX",
             "GPMC0_AD9",
             "MCASP1_AXR4"
           ],
           "mux": {
-            "PRG0_PRU1_GPO7": 0,
-            "PRG0_PRU1_GPI7": 1,
-            "PRG0_IEP1_EDC_LATCH_IN1": 2,
             "SPI3_CS0": 4,
             "MCAN11_TX": 6,
             "GPIO0_70": 7,
             "GPMC0_AD9": 8,
             "MCASP1_AXR4": 12,
             "UART2_TXD": 14
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 9,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 10,
@@ -180,27 +185,22 @@
           "ball": "AA26",
           "gpio": "GPIO0_81",
           "alt": [
-            "PRG0_PRU1_GPO18",
-            "PRG0_PRU1_GPI18",
-            "PRG0_IEP1_EDC_LATCH_IN0",
-            "PRG0_PWM1_TZ_IN",
             "SPI3_D0",
             "MCAN12_TX",
             "GPMC0_AD14",
             "MCASP2_AFSX"
           ],
           "mux": {
-            "PRG0_PRU1_GPO18": 0,
-            "PRG0_PRU1_GPI18": 1,
-            "PRG0_IEP1_EDC_LATCH_IN0": 2,
-            "PRG0_PWM1_TZ_IN": 3,
             "SPI3_D0": 4,
             "MCAN12_TX": 6,
             "GPIO0_81": 7,
             "GPMC0_AD14": 8,
             "MCASP2_AFSX": 12,
             "UART2_RXD": 14
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 11,
@@ -210,22 +210,19 @@
           "ball": "AA28",
           "gpio": "GPIO0_71",
           "alt": [
-            "PRG0_PRU1_GPO8",
-            "PRG0_PRU1_GPI8",
-            "PRG0_PWM2_TZ_OUT",
             "MCAN11_RX",
             "GPMC0_AD10",
             "MCASP1_AFSX"
           ],
           "mux": {
-            "PRG0_PRU1_GPO8": 0,
-            "PRG0_PRU1_GPI8": 1,
-            "PRG0_PWM2_TZ_OUT": 3,
             "MCAN11_RX": 6,
             "GPIO0_71": 7,
             "GPMC0_AD10": 8,
             "MCASP1_AFSX": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 12,
@@ -235,10 +232,6 @@
           "ball": "AC23",
           "gpio": "GPIO0_1",
           "alt": [
-            "PRG1_PRU0_GPO0",
-            "PRG1_PRU0_GPI0",
-            "PRG1_RGMII1_RD0",
-            "PRG1_PWM3_A0",
             "RGMII1_RD0",
             "RMII1_RXD0",
             "GPMC0_BE1n",
@@ -246,10 +239,6 @@
             "UART0_RXD"
           ],
           "mux": {
-            "PRG1_PRU0_GPO0": 0,
-            "PRG1_PRU0_GPI0": 1,
-            "PRG1_RGMII1_RD0": 2,
-            "PRG1_PWM3_A0": 3,
             "RGMII1_RD0": 4,
             "RMII1_RXD0": 5,
             "GPIO0_1": 7,
@@ -258,7 +247,10 @@
             "MCASP6_ACLKX": 12,
             "UART0_RXD": 14
           },
-          "note": "I2S bit clock."
+          "note": "I2S bit clock.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 13,
@@ -268,32 +260,28 @@
           "ball": "AA29",
           "gpio": "GPIO0_82",
           "alt": [
-            "PRG0_PRU1_GPO19",
-            "PRG0_PRU1_GPI19",
-            "PRG0_IEP1_EDC_SYNC_OUT0",
-            "PRG0_PWM1_TZ_OUT",
             "SPI3_D1",
             "MCAN12_RX",
             "GPMC0_AD15",
             "MCASP2_ACLKX"
           ],
           "mux": {
-            "PRG0_PRU1_GPO19": 0,
-            "PRG0_PRU1_GPI19": 1,
-            "PRG0_IEP1_EDC_SYNC_OUT0": 2,
-            "PRG0_PWM1_TZ_OUT": 3,
             "SPI3_D1": 4,
             "MCAN12_RX": 6,
             "GPIO0_82": 7,
             "GPMC0_AD15": 8,
             "MCASP2_ACLKX": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 14,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 15,
@@ -303,30 +291,23 @@
           "ball": "AD21",
           "gpio": "GPIO0_11",
           "alt": [
-            "PRG1_PRU0_GPO10",
-            "PRG1_PRU0_GPI10",
-            "PRG1_UART0_RTSn",
-            "PRG1_PWM2_B1",
             "SPI6_CS2",
             "RMII5_CRS_DV",
             "GPMC0_BE0n_CLE",
-            "PRG1_IEP0_EDIO_DATA_IN_OUT29",
             "OBSCLK2",
             "MCASP3_AFSX"
           ],
           "mux": {
-            "PRG1_PRU0_GPO10": 0,
-            "PRG1_PRU0_GPI10": 1,
-            "PRG1_UART0_RTSn": 2,
-            "PRG1_PWM2_B1": 3,
             "SPI6_CS2": 4,
             "RMII5_CRS_DV": 5,
             "GPIO0_11": 7,
             "GPMC0_BE0n_CLE": 8,
-            "PRG1_IEP0_EDIO_DATA_IN_OUT29": 9,
             "OBSCLK2": 10,
             "MCASP3_AFSX": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 16,
@@ -336,10 +317,6 @@
           "ball": "AH23",
           "gpio": "GPIO0_5",
           "alt": [
-            "PRG1_PRU0_GPO4",
-            "PRG1_PRU0_GPI4",
-            "PRG1_RGMII1_RX_CTL",
-            "PRG1_PWM2_B0",
             "RGMII1_RX_CTL",
             "RMII1_TXD0",
             "GPMC0_CSn2",
@@ -349,10 +326,6 @@
             "UART2_RXD"
           ],
           "mux": {
-            "PRG1_PRU0_GPO4": 0,
-            "PRG1_PRU0_GPI4": 1,
-            "PRG1_RGMII1_RX_CTL": 2,
-            "PRG1_PWM2_B0": 3,
             "RGMII1_RX_CTL": 4,
             "RMII1_TXD0": 5,
             "GPIO0_5": 7,
@@ -361,13 +334,18 @@
             "MCASP6_AXR2": 12,
             "MCASP6_ACLKR": 13,
             "UART2_RXD": 14
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 17,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VSYS_IO_3V3"
+          "signal": "VSYS_IO_3V3",
+          "voltage": "3.3 V",
+          "supply": "VSYS_IO_3V3"
         },
         {
           "n": 18,
@@ -387,7 +365,10 @@
             "SPI7_CLK": 6,
             "GPIO1_12": 7
           },
-          "note": "Ball U3 belongs to GPIO bank 1. The schematic names the net after its alternate sync output."
+          "note": "Ball U3 belongs to GPIO bank 1. The schematic names the net after its alternate sync output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 19,
@@ -418,13 +399,17 @@
             "VOUT1_VP0_VSYNC": 9,
             "MCASP10_AXR4": 12
           },
-          "note": "SPI data 0 (MOSI)."
+          "note": "SPI data 0 (MOSI).",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV4",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 20,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 21,
@@ -453,7 +438,10 @@
             "GPMC0_BE1n": 8,
             "MCASP11_AXR6": 12
           },
-          "note": "SPI data 1 (MISO)."
+          "note": "SPI data 1 (MISO).",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV4",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 22,
@@ -463,24 +451,19 @@
           "ball": "AE20",
           "gpio": "GPIO0_8",
           "alt": [
-            "PRG1_PRU0_GPO7",
-            "PRG1_PRU0_GPI7",
-            "PRG1_IEP0_EDC_LATCH_IN1",
-            "PRG1_PWM3_B1",
             "AUDIO_EXT_REFCLK1",
             "MCAN4_TX",
             "MCASP3_AXR1"
           ],
           "mux": {
-            "PRG1_PRU0_GPO7": 0,
-            "PRG1_PRU0_GPI7": 1,
-            "PRG1_IEP0_EDC_LATCH_IN1": 2,
-            "PRG1_PWM3_B1": 3,
             "AUDIO_EXT_REFCLK1": 5,
             "MCAN4_TX": 6,
             "GPIO0_8": 7,
             "MCASP3_AXR1": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 23,
@@ -508,7 +491,10 @@
             "GPIO0_103": 7,
             "GPMC0_A19": 8,
             "MCASP10_AXR6": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV4",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 24,
@@ -538,13 +524,17 @@
             "GPMC0_A18": 8,
             "VOUT1_VP0_HSYNC": 9,
             "MCASP10_AXR5": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV4",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 25,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 26,
@@ -572,7 +562,10 @@
             "GPIO0_108": 7,
             "GPMC0_DIR": 8,
             "MCASP11_AXR7": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV4",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 27,
@@ -585,7 +578,10 @@
             "WKUP_I2C0_SDA": 0,
             "WKUP_GPIO0_63": 7
           },
-          "note": "ID bus shared with the onboard identification EEPROM."
+          "note": "ID bus shared with the onboard identification EEPROM.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 28,
@@ -598,7 +594,10 @@
             "WKUP_I2C0_SCL": 0,
             "WKUP_GPIO0_62": 7
           },
-          "note": "ID bus shared with the onboard identification EEPROM."
+          "note": "ID bus shared with the onboard identification EEPROM.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 29,
@@ -627,13 +626,17 @@
             "GPIO0_93": 7,
             "GPMC0_A9": 8,
             "MCASP11_AXR0": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 30,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 31,
@@ -662,7 +665,10 @@
             "GPIO0_94": 7,
             "GPMC0_A10": 8,
             "MCASP11_AXR1": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 32,
@@ -688,7 +694,10 @@
             "GPIO0_98": 7,
             "GPMC0_A14": 8,
             "MCASP10_AFSR": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV4",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 33,
@@ -716,13 +725,17 @@
             "GPIO0_99": 7,
             "GPMC0_A15": 8,
             "MCASP11_ACLKR": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV4",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 34,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 35,
@@ -732,10 +745,6 @@
           "ball": "AG22",
           "gpio": "GPIO0_2",
           "alt": [
-            "PRG1_PRU0_GPO1",
-            "PRG1_PRU0_GPI1",
-            "PRG1_RGMII1_RD1",
-            "PRG1_PWM3_B0",
             "RGMII1_RD1",
             "RMII1_RXD1",
             "GPMC0_WAIT0",
@@ -743,10 +752,6 @@
             "UART0_TXD"
           ],
           "mux": {
-            "PRG1_PRU0_GPO1": 0,
-            "PRG1_PRU0_GPI1": 1,
-            "PRG1_RGMII1_RD1": 2,
-            "PRG1_PWM3_B0": 3,
             "RGMII1_RD1": 4,
             "RMII1_RXD1": 5,
             "GPIO0_2": 7,
@@ -755,7 +760,10 @@
             "MCASP6_AFSX": 12,
             "UART0_TXD": 14
           },
-          "note": "I2S frame sync."
+          "note": "I2S frame sync.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 36,
@@ -780,7 +788,10 @@
             "GPIO0_97": 7,
             "GPMC0_A13": 8,
             "MCASP10_ACLKR": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV4",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 37,
@@ -797,7 +808,10 @@
             "SPI0_D1": 0,
             "I2C6_SCL": 2,
             "GPIO0_115": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 38,
@@ -807,10 +821,6 @@
           "ball": "AF22",
           "gpio": "GPIO0_3",
           "alt": [
-            "PRG1_PRU0_GPO2",
-            "PRG1_PRU0_GPI2",
-            "PRG1_RGMII1_RD2",
-            "PRG1_PWM2_A0",
             "RGMII1_RD2",
             "RMII1_CRS_DV",
             "GPMC0_WAIT1",
@@ -818,10 +828,6 @@
             "UART1_RXD"
           ],
           "mux": {
-            "PRG1_PRU0_GPO2": 0,
-            "PRG1_PRU0_GPI2": 1,
-            "PRG1_RGMII1_RD2": 2,
-            "PRG1_PWM2_A0": 3,
             "RGMII1_RD2": 4,
             "RMII1_CRS_DV": 5,
             "GPIO0_3": 7,
@@ -830,13 +836,17 @@
             "MCASP6_AXR0": 12,
             "UART1_RXD": 14
           },
-          "note": "I2S data input."
+          "note": "I2S data input.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 39,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 40,
@@ -846,10 +856,6 @@
           "ball": "AJ23",
           "gpio": "GPIO0_4",
           "alt": [
-            "PRG1_PRU0_GPO3",
-            "PRG1_PRU0_GPI3",
-            "PRG1_RGMII1_RD3",
-            "PRG1_PWM3_A2",
             "RGMII1_RD3",
             "RMII1_RX_ER",
             "GPMC0_DIR",
@@ -857,10 +863,6 @@
             "UART1_TXD"
           ],
           "mux": {
-            "PRG1_PRU0_GPO3": 0,
-            "PRG1_PRU0_GPI3": 1,
-            "PRG1_RGMII1_RD3": 2,
-            "PRG1_PWM3_A2": 3,
             "RGMII1_RD3": 4,
             "RMII1_RX_ER": 5,
             "GPIO0_4": 7,
@@ -869,7 +871,10 @@
             "MCASP6_AXR1": 12,
             "UART1_TXD": 14
           },
-          "note": "I2S data output."
+          "note": "I2S data output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         }
       ]
     },
@@ -877,25 +882,35 @@
       "id": "J1",
       "name": "MCU_CAN0 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet on the left, this is the lower right CAN header. Pin 1 is on the right.",
+      "note": "With Ethernet at the bottom, J1 is the upper right CAN header. Pin 1 is at the top.",
+      "view": {
+        "turn": -90
+      },
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCU_MCAN0_H"
+          "signal": "MCU_MCAN0_H",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCU_MCAN0_L"
+          "signal": "MCU_MCAN0_L",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     },
@@ -903,25 +918,35 @@
       "id": "J2",
       "name": "CAN9 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet on the left, this is the lower left CAN header. Pin 1 is on the right.",
+      "note": "With Ethernet at the bottom, J2 is the lower right CAN header. Pin 1 is at the top.",
+      "view": {
+        "turn": -90
+      },
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCAN9_H"
+          "signal": "MCAN9_H",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCAN9_L"
+          "signal": "MCAN9_L",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     },
@@ -929,25 +954,35 @@
       "id": "J5",
       "name": "CAN0 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet on the left, this is the upper right CAN header. Pin 1 is on the right.",
+      "note": "With Ethernet at the bottom, J5 is the upper left CAN header. Pin 1 is at the top.",
+      "view": {
+        "turn": -90
+      },
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCAN0_H"
+          "signal": "MCAN0_H",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCAN0_L"
+          "signal": "MCAN0_L",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     },
@@ -955,25 +990,35 @@
       "id": "J6",
       "name": "CAN5 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet on the left, this is the upper left CAN header. Pin 1 is on the right.",
+      "note": "With Ethernet at the bottom, J6 is the lower left CAN header. Pin 1 is at the top.",
+      "view": {
+        "turn": -90
+      },
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCAN5_H"
+          "signal": "MCAN5_H",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCAN5_L"
+          "signal": "MCAN5_L",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     }

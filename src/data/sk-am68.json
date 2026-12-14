@@ -10,11 +10,11 @@
       "url": "https://www.ti.com/lit/ug/spruj68a/spruj68a.pdf#page=10"
     },
     {
-      "title": "PROC125E2 schematic · Sheets 10 and 22 (ZIP)",
+      "title": "PROC125E2 sheets 10 and 22 · PROC131E2 sheet 15 (ZIP)",
       "url": "https://www.ti.com/lit/zip/SPRR463"
     },
     {
-      "title": "AM68x datasheet SPRSP91D · Table 5-1",
+      "title": "TI AM68x · Table 4-1, note 10 and Table 5-1",
       "url": "https://www.ti.com/lit/ds/symlink/am68a.pdf"
     }
   ],
@@ -29,13 +29,17 @@
           "n": 1,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VSYS_3V3"
+          "signal": "VSYS_3V3",
+          "voltage": "3.3 V",
+          "supply": "VSYS_3V3"
         },
         {
           "n": 2,
           "label": "5 V",
           "type": "Power",
-          "signal": "VSYS_5V0"
+          "signal": "VSYS_5V0",
+          "voltage": "5 V",
+          "supply": "VSYS_5V0"
         },
         {
           "n": 3,
@@ -61,13 +65,18 @@
             "I2C4_SDA": 8,
             "TRC_DATA1": 10,
             "UART6_TXD": 11
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
           "label": "5 V",
           "type": "Power",
-          "signal": "VSYS_5V0"
+          "signal": "VSYS_5V0",
+          "voltage": "5 V",
+          "supply": "VSYS_5V0"
         },
         {
           "n": 5,
@@ -91,13 +100,17 @@
             "I2C4_SCL": 8,
             "TRC_DATA2": 10,
             "UART6_RXD": 11
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 6,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 7,
@@ -109,7 +122,10 @@
           "mux": {
             "WKUP_GPIO0_66": 7
           },
-          "note": "The processor pin table specifies GPIO mode 7 only for this ball. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+          "note": "The processor pin table specifies GPIO mode 7 only for this ball. This line passes through U42, controlled by RPi_GPIO_BUF_EN.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 8,
@@ -133,13 +149,17 @@
             "TRC_CLK": 10,
             "UART5_TXD": 11,
             "GPMC0_CLK": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 9,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 10,
@@ -165,7 +185,10 @@
             "TRC_CTL": 10,
             "UART5_RXD": 11,
             "GPMC0_CSn3": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 11,
@@ -200,7 +223,10 @@
             "SPI2_D0": 10,
             "UART5_RTSn": 11,
             "UART7_TXD": 13
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 12,
@@ -231,7 +257,10 @@
             "SPI3_CS3": 12,
             "UART9_RTSn": 13
           },
-          "note": "I2S bit clock."
+          "note": "I2S bit clock.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 13,
@@ -260,13 +289,17 @@
             "RMII1_RXD0": 8,
             "EHRPWM_TZn_IN3": 9,
             "UART4_TXD": 11
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 14,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 15,
@@ -285,7 +318,10 @@
             "MCU_EXT_REFCLK0": 1,
             "MCU_CPTS0_RFT_CLK": 2,
             "WKUP_GPIO0_49": 7
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 16,
@@ -312,13 +348,18 @@
             "TRC_DATA0": 10,
             "UART4_TXD": 11,
             "GPMC0_WAIT2": 12
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 17,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VSYS_3V3"
+          "signal": "VSYS_3V3",
+          "voltage": "3.3 V",
+          "supply": "VSYS_3V3"
         },
         {
           "n": 18,
@@ -351,7 +392,10 @@
             "UART7_TXD": 13,
             "AUDIO_EXT_REFCLK0": 14
           },
-          "note": "Audio reference clock input or GPIO0_13 in mode 7."
+          "note": "Audio reference clock input or GPIO0_13 in mode 7.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 19,
@@ -364,13 +408,20 @@
             "MCU_SPI1_D0": 0,
             "WKUP_GPIO0_1": 7
           },
-          "note": "SPI data 0 (MOSI / PICO). TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+          "additionalModes": {
+            "MCU_SPI1_D0": 1
+          },
+          "note": "SPI data 0 (MOSI / PICO). TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 20,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 21,
@@ -383,7 +434,13 @@
             "MCU_SPI1_D1": 0,
             "WKUP_GPIO0_2": 7
           },
-          "note": "SPI data 1 (MISO / POCI). TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+          "additionalModes": {
+            "MCU_SPI1_D1": 1
+          },
+          "note": "SPI data 1 (MISO / POCI). TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 22,
@@ -399,7 +456,10 @@
             "WKUP_LF_CLKIN": 1,
             "WKUP_GPIO0_67": 7
           },
-          "note": "This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+          "note": "This line passes through U42, controlled by RPi_GPIO_BUF_EN.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 23,
@@ -412,7 +472,13 @@
             "MCU_SPI1_CLK": 0,
             "WKUP_GPIO0_0": 7
           },
-          "note": "SPI serial clock. TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+          "additionalModes": {
+            "MCU_SPI1_CLK": 1
+          },
+          "note": "SPI serial clock. TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 24,
@@ -425,13 +491,20 @@
             "MCU_SPI1_CS0": 0,
             "WKUP_GPIO0_3": 7
           },
-          "note": "SPI chip select 0. TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9."
+          "additionalModes": {
+            "MCU_SPI1_CS0": 1
+          },
+          "note": "SPI chip select 0. TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 25,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 26,
@@ -450,7 +523,10 @@
             "MCU_TIMER_IO9": 4,
             "WKUP_GPIO0_15": 7
           },
-          "note": "The header position called SPI_CS1 connects to MCU_SPI1_CS2. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+          "note": "The header position called SPI_CS1 connects to MCU_SPI1_CS2. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 27,
@@ -463,7 +539,10 @@
             "WKUP_I2C0_SDA": 0,
             "WKUP_GPIO0_64": 7
           },
-          "note": "ID bus shared with the onboard identification EEPROM."
+          "note": "ID bus shared with the onboard identification EEPROM.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 28,
@@ -476,7 +555,10 @@
             "WKUP_I2C0_SCL": 0,
             "WKUP_GPIO0_63": 7
           },
-          "note": "ID bus shared with the onboard identification EEPROM."
+          "note": "ID bus shared with the onboard identification EEPROM.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 29,
@@ -492,13 +574,17 @@
             "MCU_TIMER_IO6": 4,
             "WKUP_GPIO0_56": 7
           },
-          "note": "This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+          "note": "This line passes through U42, controlled by RPi_GPIO_BUF_EN.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 30,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 31,
@@ -514,7 +600,10 @@
             "MCU_TIMER_IO7": 4,
             "WKUP_GPIO0_57": 7
           },
-          "note": "This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+          "note": "This line passes through U42, controlled by RPi_GPIO_BUF_EN.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 32,
@@ -546,7 +635,10 @@
             "UART4_RXD": 11,
             "GPMC0_CSn2": 12,
             "USB0_DRVVBUS": 14
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 33,
@@ -568,13 +660,17 @@
             "EHRPWM0_A": 5,
             "GPIO0_51": 7,
             "MCAN14_TX": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 34,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 35,
@@ -601,7 +697,10 @@
             "EQEP0_I": 9,
             "UART0_RXD": 11
           },
-          "note": "I2S frame sync."
+          "note": "I2S frame sync.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 36,
@@ -634,7 +733,10 @@
             "SPI2_CS0": 10,
             "UART5_CTSn": 11,
             "UART7_RXD": 13
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 37,
@@ -647,7 +749,6 @@
             "MCAN1_TX",
             "MCASP4_AFSX",
             "VOUT0_EXTPCLKIN",
-            "HYP1_TXPMCLK",
             "DSS_FSYNC0",
             "GPMC0_AD7",
             "EHRPWM_TZn_IN5",
@@ -658,14 +759,17 @@
             "MCAN1_TX": 0,
             "MCASP4_AFSX": 1,
             "VOUT0_EXTPCLKIN": 2,
-            "HYP1_TXPMCLK": 3,
             "DSS_FSYNC0": 4,
             "GPMC0_AD7": 6,
             "GPIO0_27": 7,
             "EHRPWM_TZn_IN5": 9,
             "TRC_CTL": 10,
             "UART6_TXD": 11
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "note": "Mode 3 is omitted because AM68A does not support HyperLink. See TI Table 4-1, note 10."
         },
         {
           "n": 38,
@@ -696,13 +800,17 @@
             "GPMC0_WAIT3": 12,
             "SYNC2_OUT": 14
           },
-          "note": "I2S data input."
+          "note": "I2S data input.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 39,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 40,
@@ -727,7 +835,10 @@
             "EQEP1_B": 9,
             "UART4_RXD": 11
           },
-          "note": "I2S data output."
+          "note": "I2S data output.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
         }
       ]
     },
@@ -735,25 +846,32 @@
       "id": "J1",
       "name": "MCU_CAN0 · CAN FD",
       "layout": "single",
-      "note": "The photo shows the CAN group. With Ethernet on the right, this is the upper left header. Pin 1 is on the left.",
+      "note": "The fan obscures part of the CAN group. With Ethernet on the right, this is the upper left header. Pin 1 is on the left.",
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCU_MCAN0_H"
+          "signal": "MCU_MCAN0_H",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCU_MCAN0_L"
+          "signal": "MCU_MCAN0_L",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     },
@@ -761,25 +879,32 @@
       "id": "J2",
       "name": "CAN7 · CAN FD",
       "layout": "single",
-      "note": "The photo shows the CAN group. With Ethernet on the right, this is the upper right header. Pin 1 is on the left.",
+      "note": "The fan obscures part of the CAN group. With Ethernet on the right, this is the upper right header. Pin 1 is on the left.",
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCAN7_H"
+          "signal": "MCAN7_H",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCAN7_L"
+          "signal": "MCAN7_L",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     },
@@ -787,25 +912,32 @@
       "id": "J5",
       "name": "MCU_CAN1 · CAN FD",
       "layout": "single",
-      "note": "The photo shows the CAN group. With Ethernet on the right, this is the lower left header. Pin 1 is on the left.",
+      "note": "The fan obscures part of the CAN group. With Ethernet on the right, this is the lower left header. Pin 1 is on the left.",
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCU_MCAN1_H"
+          "signal": "MCU_MCAN1_H",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCU_MCAN1_L"
+          "signal": "MCU_MCAN1_L",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     },
@@ -813,25 +945,32 @@
       "id": "J6",
       "name": "CAN6 · CAN FD",
       "layout": "single",
-      "note": "The photo shows the CAN group. With Ethernet on the right, this is the lower right header. Pin 1 is on the left.",
+      "note": "The fan obscures part of the CAN group. With Ethernet on the right, this is the lower right header. Pin 1 is on the left.",
       "pins": [
         {
           "n": 1,
           "label": "CAN-H",
           "type": "CAN",
-          "signal": "MCAN6_H"
+          "signal": "MCAN6_H",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         },
         {
           "n": 2,
           "label": "GND",
           "type": "Ground",
-          "signal": "DGND"
+          "signal": "DGND",
+          "voltage": "0 V"
         },
         {
           "n": 3,
           "label": "CAN-L",
           "type": "CAN",
-          "signal": "MCAN6_L"
+          "signal": "MCAN6_L",
+          "voltage": "Differential",
+          "supply": "VSYS_5V0",
+          "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
       ]
     }

@@ -4,6 +4,8 @@ import { boards, boardLink } from './model'
 import { BoardView, assetFor } from './BoardView'
 import { Diagram } from './Diagram'
 import { Modal, CopyButton } from './ui'
+import { supports, modesFor } from './pins'
+import { Mux } from './Mux'
 import photos from './photos.json'
 
 function Sources({ board, header }) {
@@ -34,45 +36,33 @@ function Sources({ board, header }) {
   )
 }
 
-function Mux({ pin }) {
-  return (
-    <>
-      <p>
-        These modes belong to the processor pad. Board routing, switches and device tree settings can restrict
-        which functions reach this connector.
-      </p>
-      {pin.note && <p>{pin.note}</p>}
-      <table>
-        <thead>
-          <tr>
-            <th>Ball</th>
-            <th>Mode</th>
-            <th>Function</th>
-          </tr>
-        </thead>
-        <tbody>
-          {Object.entries(pin.mux).map(([name, mode]) => (
-            <tr key={name}>
-              <td>{pin.pads?.[name] || pin.ball || '—'}</td>
-              <td>{mode}</td>
-              <td>
-                <code>{name}</code> <CopyButton value={name} />
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </>
-  )
-}
-
-function Inspector({ board, header, pin, step, open }) {
+function Inspector({ board, header, pin, step, open, filter }) {
   const aliases = pin.alt?.filter((value) => !(value in (pin.mux || {})))
+  const matches = modesFor(pin, filter)
+  const count = Object.keys(pin.mux || {}).length + Object.keys(pin.additionalModes || {}).length
+  function modeLabel(name) {
+    const modes = [pin.mux?.[name], pin.additionalModes?.[name]]
+      .filter((mode) => mode != null)
+      .sort((a, b) => a - b)
+    return [
+      pin.pads?.[name],
+      pin.inputOnly?.includes(name) && 'Input only',
+      modes.length > 0 && (modes.length === 1 ? 'Mode ' : 'Modes ') + modes.join(', '),
+    ]
+      .filter(Boolean)
+      .join(' · ')
+  }
   const details = [
     ['Signal', pin.label],
-    ['GPIO', pin.gpio],
+    ['Contact', pin.contact],
+    ['Header voltage', pin.voltage],
+    ['GPIO', pin.gpio !== pin.label && pin.gpio],
     ['SoC ball', pin.ball],
-    ['Board net', pin.signal !== pin.label && pin.signal],
+    [
+      pin.padVoltage ? 'SoC supply' : 'Supply',
+      pin.supply && pin.supply !== pin.label && [pin.supply, pin.padVoltage].filter(Boolean).join(' · '),
+    ],
+    ['Board net', pin.signal !== pin.label && pin.signal !== pin.supply && pin.signal],
     ['Alias', aliases?.join(', ')],
   ]
   return (
@@ -83,6 +73,12 @@ function Inspector({ board, header, pin, step, open }) {
           <i className="dot" />
           {pin.type}
         </span>
+        {pin.mux && (
+          <button className="text-link mux-button" onClick={() => open('mux')}>
+            <ListTree />
+            Mux modes ({count})
+          </button>
+        )}
         <div className="arrows">
           <button aria-label="Previous pin" onClick={() => step(-1)}>
             <ChevronLeft />
@@ -92,6 +88,16 @@ function Inspector({ board, header, pin, step, open }) {
           </button>
         </div>
       </div>
+      {matches.length > 0 && (
+        <div className="mode-matches" data-type={filter}>
+          {matches.map((name) => (
+            <div key={name}>
+              <strong>{name}</strong>
+              <span>{modeLabel(name)}</span>
+            </div>
+          ))}
+        </div>
+      )}
       <dl>
         {details
           .filter(([, v]) => v)
@@ -105,14 +111,15 @@ function Inspector({ board, header, pin, step, open }) {
             </div>
           ))}
       </dl>
-      {pin.note && <p className="pin-note">{pin.note}</p>}
+      {[...new Set([pin.voltageNote, pin.note])].map(
+        (note) =>
+          note && (
+            <p className="pin-note" key={note}>
+              {note}
+            </p>
+          ),
+      )}
       <div className="detail-actions">
-        {pin.mux && (
-          <button className="text-link" onClick={() => open('mux')}>
-            <ListTree />
-            Mux modes ({Object.keys(pin.mux).length})
-          </button>
-        )}
         <button className="text-link" onClick={() => open('docs')}>
           <BookOpen />
           Board documentation <ArrowUpRight size={16} />
@@ -142,17 +149,27 @@ export function Explorer({ board, header, pin, select }) {
     details: board.name + ' · ' + header.id,
   }
   function pick(h, p, search = false) {
-    if (h !== header || search || (p && p.type !== filter)) setFilter('All')
-    select(h, p || h.pins[0])
+    const target = p || h.pins.find((candidate) => supports(candidate, filter)) || h.pins[0]
+    if (search || !supports(target, filter)) setFilter('All')
+    select(h, target)
     if (window.matchMedia('(max-width: 820px)').matches && p) open('details')
     else if (h !== header || !p) close()
   }
   function step(delta) {
-    const list = header.pins.filter((p) => filter === 'All' || p.type === filter)
+    const list = header.pins.filter((p) => supports(p, filter))
     const i = list.indexOf(pin)
+    if (!list.length) return
     select(header, list[(i < 0 ? (delta > 0 ? 0 : list.length - 1) : i + list.length + delta) % list.length])
   }
-  const inspector = <Inspector {...{ board, header, pin, step, open }} />
+  function highlight(type) {
+    setFilter(type)
+    if (!supports(pin, type))
+      select(
+        header,
+        header.pins.find((p) => supports(p, type)),
+      )
+  }
+  const inspector = <Inspector {...{ board, header, pin, step, open, filter }} />
   return (
     <main className="workspace">
       <section className="board-side" aria-label="Board and pin information">
@@ -170,7 +187,8 @@ export function Explorer({ board, header, pin, select }) {
         {inspector}
       </section>
       <Diagram
-        {...{ board, header, pin, filter, setFilter }}
+        {...{ board, header, pin, filter }}
+        setFilter={highlight}
         select={pick}
         chooseHeader={() => open('header')}
       />
@@ -194,13 +212,17 @@ export function Explorer({ board, header, pin, select }) {
                 <button key={h.id} onClick={() => pick(h)}>
                   <strong>{h.id}</strong>
                   {h.name}
-                  <small>{h.pins.length} pins</small>
+                  <small>
+                    {filter === 'All'
+                      ? h.pins.length + ' pins'
+                      : h.pins.filter((p) => supports(p, filter)).length + ' ' + filter}
+                  </small>
                   {h === header && <Check />}
                 </button>
               ))}
             </div>
           )}
-          {modal === 'mux' && <Mux pin={pin} />}
+          {modal === 'mux' && <Mux {...{ pin, filter }} />}
           {modal === 'docs' && <Sources {...{ board, header }} />}
           {modal === 'details' && inspector}
         </Modal>

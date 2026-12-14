@@ -6,7 +6,7 @@
   "description": "Connected development board with mikroBUS, Grove and Qwiic sensor interfaces.",
   "sources": [
     {
-      "title": "v1.0 schematic · sheets 22, 13, 16 and 18",
+      "title": "v1.0 schematic · sheets 6, 13, 16, 18 and 22",
       "url": "https://github.com/beagleboard/Beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_sch.pdf#page=22"
     },
     {
@@ -20,6 +20,14 @@
     {
       "title": "TI AM6254 · pin attributes, table 5-1",
       "url": "https://www.ti.com/lit/ds/symlink/am625.pdf"
+    },
+    {
+      "title": "TI ADC102S051 · input range, page 4",
+      "url": "https://www.ti.com/lit/ds/symlink/adc102s051.pdf#page=4"
+    },
+    {
+      "title": "PCB layout · connector positions and pin numbers",
+      "url": "https://github.com/beagleboard/Beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/20230215_beagleplayv022_10.brd"
     }
   ],
   "headers": [
@@ -27,20 +35,31 @@
       "id": "J21",
       "name": "mikroBUS",
       "layout": "sequential",
-      "note": "J21 uses schematic numbering. Rotate the board a quarter turn counterclockwise to match the diagram. The mikroBUS driver may already own these lines.",
+      "note": "J21 uses BeaglePlay schematic numbering. Pin 9 (AN) is at the upper left and pin 1 (GND) at the lower right. The mikroBUS driver may already own these lines.",
+      "view": {
+        "turn": 90,
+        "reverse": true,
+        "swap": true,
+        "style": "mikro"
+      },
       "pins": [
         {
           "n": 1,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 2,
           "label": "5 V",
           "type": "Power",
           "signal": "MB_5V",
-          "note": "Fed from VSYS_5V through D22."
+          "note": "Fed from VSYS_5V through D22.",
+          "voltage": "5 V",
+          "supply": "MB_5V",
+          "voltageNote": "The series diode reduces the actual socket voltage under load."
         },
         {
           "n": 3,
@@ -70,7 +89,10 @@
             "GPIO1_23": 7,
             "MCASP2_ACLKX": 8,
             "MMC2_SDWP": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 4,
@@ -100,7 +122,10 @@
             "GPIO1_22": 7,
             "MCASP2_AFSX": 8,
             "MMC2_SDCD": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 5,
@@ -130,7 +155,10 @@
             "GPIO1_25": 7,
             "MCASP2_AXR1": 8,
             "EHRPWM_TZn_IN4": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 6,
@@ -160,7 +188,10 @@
             "GPIO1_24": 7,
             "MCASP2_AXR0": 8,
             "EHRPWM_TZn_IN3": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 7,
@@ -185,7 +216,10 @@
             "EHRPWM1_A": 6,
             "GPIO1_9": 7,
             "EQEP0_S": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 8,
@@ -207,7 +241,10 @@
             "GPIO1_11": 7,
             "EQEP1_A": 8
           },
-          "note": "The socket PWM contact connects to a pad with an eCAP APWM output option."
+          "note": "The socket PWM contact connects to a pad with an eCAP APWM output option.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 9,
@@ -234,7 +271,11 @@
             "GPIO1_10": 7,
             "EQEP0_I": 8
           },
-          "note": "The AN contact is shared with input 1 of the ADC102S051 converter."
+          "note": "The AN contact is shared with input 1 of the ADC102S051 converter.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltageNote": "U11 runs from VDD_3V3A. The analog input shares its contact with the 3.3 V digital pad. See sheet 22."
         },
         {
           "n": 10,
@@ -255,7 +296,10 @@
             "AUDIO_EXT_REFCLK1": 2,
             "GPIO1_12": 7,
             "EQEP1_B": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 11,
@@ -277,7 +321,10 @@
             "EHRPWM0_A": 6,
             "GPIO1_13": 7,
             "EQEP1_S": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 12,
@@ -299,7 +346,10 @@
             "EHRPWM0_B": 6,
             "GPIO1_14": 7,
             "EQEP1_I": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 13,
@@ -327,7 +377,10 @@
             "PR0_UART0_RXD": 6,
             "GPIO1_7": 7,
             "EQEP0_A": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 14,
@@ -355,20 +408,28 @@
             "PR0_UART0_TXD": 6,
             "GPIO1_8": 7,
             "EQEP0_B": 8
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 15,
           "label": "3.3 V",
           "type": "Power",
           "signal": "MB_3V3",
-          "note": "Fed from VDD_3V3 through D21."
+          "note": "Fed from VDD_3V3 through D21.",
+          "voltage": "3.3 V",
+          "supply": "MB_3V3",
+          "voltageNote": "The series diode reduces the actual socket voltage under load."
         },
         {
           "n": 16,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         }
       ]
     },
@@ -376,7 +437,12 @@
       "id": "J7",
       "name": "Grove",
       "layout": "single",
-      "note": "Grove shares its clock line with analog input AIN2.",
+      "note": "2 mm Grove · Pin 1 is at the bottom. The clock line also connects to analog input AIN2.",
+      "view": {
+        "turn": -90,
+        "reverse": true,
+        "style": "grove"
+      },
       "pins": [
         {
           "n": 1,
@@ -404,7 +470,11 @@
             "EHRPWM2_A": 8,
             "MMC2_SDCD": 9
           },
-          "note": "Shared with input 2 of the ADC102S051 converter."
+          "note": "Shared with input 2 of the ADC102S051 converter.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "voltageNote": "The 3.3 V clock line also feeds ADC input 2 through R67. The ADC uses VDD_3V3A. See sheet 22."
         },
         {
           "n": 2,
@@ -430,19 +500,26 @@
             "GPIO1_29": 7,
             "EHRPWM2_B": 8,
             "MMC2_SDWP": 9
-          }
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
         },
         {
           "n": 3,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VDD_3V3"
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3"
         },
         {
           "n": 4,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         }
       ]
     },
@@ -450,33 +527,61 @@
       "id": "J18",
       "name": "Qwiic",
       "layout": "single",
-      "note": "The 3.3 V Qwiic bus connects to the 1.8 V MCU domain through level shifters.",
+      "note": "1 mm Qwiic · Pin 1 is at the top. The 3.3 V Qwiic bus connects to the 1.8 V MCU domain through level shifters.",
+      "view": {
+        "turn": -90,
+        "style": "qwiic"
+      },
       "pins": [
         {
           "n": 1,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 2,
           "label": "3.3 V",
           "type": "Power",
-          "signal": "VDD_3V3"
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3"
         },
         {
           "n": 3,
           "label": "MCU_I2C0_SDA",
           "type": "I2C",
           "signal": "MCU_I2C0_SDA",
-          "ball": "D10"
+          "ball": "D10",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Q6 and Q7 translate between the 1.8 V MCU bus and the 3.3 V Qwiic connector. These lines serve open-drain I²C. See sheets 6 and 22.",
+          "mux": {
+            "MCU_I2C0_SDA": 0,
+            "MCU_GPIO0_18": 7
+          },
+          "gpio": "MCU_GPIO0_18",
+          "note": "The Qwiic level shifter requires open-drain operation. In GPIO mode, release the line to read high. Never drive it high."
         },
         {
           "n": 4,
           "label": "MCU_I2C0_SCL",
           "type": "I2C",
           "signal": "MCU_I2C0_SCL",
-          "ball": "A8"
+          "ball": "A8",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "1.8 V",
+          "voltageNote": "Q6 and Q7 translate between the 1.8 V MCU bus and the 3.3 V Qwiic connector. These lines serve open-drain I²C. See sheets 6 and 22.",
+          "mux": {
+            "MCU_I2C0_SCL": 0,
+            "MCU_GPIO0_17": 7
+          },
+          "gpio": "MCU_GPIO0_17",
+          "note": "The Qwiic level shifter requires open-drain operation. In GPIO mode, release the line to read high. Never drive it high."
         }
       ]
     },
@@ -484,27 +589,66 @@
       "id": "J6",
       "name": "Debug UART",
       "layout": "single",
-      "note": "RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "note": "Pin 1 is at the bottom. RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "view": {
+        "reverse": true
+      },
       "pins": [
         {
           "n": 1,
           "label": "GND",
           "type": "Ground",
-          "signal": "GND"
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
         },
         {
           "n": 2,
           "label": "UART0_RXD",
           "type": "UART",
           "signal": "UART0_RXD",
-          "ball": "D14"
+          "ball": "D14",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "UART0_RXD": 0,
+            "ECAP1_IN_APWM_OUT": 1,
+            "SPI2_D0": 2,
+            "EHRPWM2_A": 3,
+            "GPIO1_20": 7
+          },
+          "gpio": "GPIO1_20",
+          "alt": [
+            "ECAP1_IN_APWM_OUT",
+            "SPI2_D0",
+            "EHRPWM2_A"
+          ],
+          "note": "The UART buffer drives the processor pad from the connector. Use this pin only as an input. Output modes can cause contention."
         },
         {
           "n": 3,
           "label": "UART0_TXD",
           "type": "UART",
           "signal": "UART0_TXD",
-          "ball": "E14"
+          "ball": "E14",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "UART0_TXD": 0,
+            "ECAP2_IN_APWM_OUT": 1,
+            "SPI2_D1": 2,
+            "EHRPWM2_B": 3,
+            "GPIO1_21": 7
+          },
+          "gpio": "GPIO1_21",
+          "alt": [
+            "ECAP2_IN_APWM_OUT",
+            "SPI2_D1",
+            "EHRPWM2_B"
+          ],
+          "note": "The UART buffer drives the connector from the processor pad. Use this pin only as an output. Input modes cannot receive signals from the connector."
         }
       ]
     }

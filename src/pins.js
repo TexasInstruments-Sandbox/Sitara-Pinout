@@ -35,6 +35,7 @@ export function matchedField(pin, header, query) {
     [pin.n, 'pin' + pin.n, header.id + pin.n, header.id + 'pin' + pin.n].some((x) => normalize(x) === needle)
   )
     return pin.label
+  if (pin.contact && normalize(pin.contact) === needle) return pin.contact
   if (/^\d+$/.test(needle)) return null
   const fields = [
     pin.label,
@@ -42,11 +43,15 @@ export function matchedField(pin, header, query) {
     pin.type,
     pin.gpio,
     pin.ball,
+    pin.supply,
+    pin.voltage,
     ...(pin.alt || []),
     ...Object.keys(pin.mux || {}),
     ...Object.values(pin.pads || {}),
   ]
-  return fields.find((f) => f && normalize(f).includes(needle))
+  return (
+    fields.find((f) => f && normalize(f) === needle) || fields.find((f) => f && normalize(f).includes(needle))
+  )
 }
 
 export function filterBoards(boards, vendor, query) {
@@ -59,3 +64,32 @@ export function filterBoards(boards, vendor, query) {
       ),
   )
 }
+
+// Match peripheral names at component boundaries. For example PRG0_UART0_RXD
+// is a UART signal, but MAIN_ERRORn is not an analog input.
+const families = {
+  GPIO: /(?:^|_)GPIO\d*_/,
+  I2C: /(?:^|_)I2C\d*_/,
+  SPI: /(?:^|_)(?:O|Q)?SPI\d*_/,
+  UART: /(?:^|_)UART\d*_/,
+  PWM: /(?:^|_)(?:EHR|A)?PWM\d*(?:_|$)/,
+  Audio: /(?:^|_)(?:MCASP|AUDIO|I2S)\d*_/,
+  Analog: /(?:^|_)AIN\d+$|^ADC102S051 IN/,
+  CAN: /(?:^|_)M?CAN\d*_/,
+}
+
+export function modesFor(pin, type) {
+  const pattern = families[type]
+  if (!pattern) return []
+  // Include dedicated functions, GPIO names on each ball and external
+  // converters as well as alternate modes. HAT aliases aren't SoC GPIOs.
+  const names = new Set([
+    ...Object.keys(pin.mux || {}),
+    ...Object.keys(pin.pads || {}),
+    ...(pin.gpio?.split(' / ') || []),
+    ...(pin.alt || []),
+  ])
+  return [...names].filter((name) => pattern.test(name))
+}
+
+export const supports = (pin, type) => type === 'All' || pin.type === type || modesFor(pin, type).length > 0
