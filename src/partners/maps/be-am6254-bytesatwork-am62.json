@@ -1,0 +1,2471 @@
+{
+  "description": "V1.0 module-side connector map. Cross-check revisions and power domains in the hardware documentation.",
+  "sources": [
+    {
+      "title": "byteENGINE AM62xx V1.0 · section 4, pinout",
+      "url": "https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteENGINE_AM62xx-3.pdf#page=12"
+    },
+    {
+      "title": "TI AM625 · processor pad functions, table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am625.pdf"
+    },
+    {
+      "title": "Product documentation",
+      "url": "https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteENGINE_AM62xx-3.pdf"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://dam.ti.com/transform/e8d5d8a5-7322-4bf3-9041-2abeb29b3909/BYTES-3P-BE-AM6254-angled"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X1",
+      "name": "Display, OSPI and Ethernet",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "PowerButton",
+          "signal": "PowerButton",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "OLDI0_A7P",
+          "signal": "OLDI0_A7P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 6,
+          "label": "OLDI0_A7N",
+          "signal": "OLDI0_A7N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 8,
+          "label": "OLDI0_A6P",
+          "signal": "OLDI0_A6P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 10,
+          "label": "OLDI0_A6N",
+          "signal": "OLDI0_A6N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 12,
+          "label": "OLDI0_CLK1P",
+          "signal": "OLDI0_CLK1P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 14,
+          "label": "OLDI0_CLK1N",
+          "signal": "OLDI0_CLK1N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "OLDI0_A3P",
+          "signal": "OLDI0_A3P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "OLDI0_A4P",
+          "signal": "OLDI0_A4P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "OLDI0_A3N",
+          "signal": "OLDI0_A3N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "OLDI0_A4N",
+          "signal": "OLDI0_A4N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "OLDI0_A2P",
+          "signal": "OLDI0_A2P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "OLDI0_A5P",
+          "signal": "OLDI0_A5P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 21,
+          "label": "OLDI0_A2N",
+          "signal": "OLDI0_A2N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 22,
+          "label": "OLDI0_A5N",
+          "signal": "OLDI0_A5N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 23,
+          "label": "OLDI0_CLK0P",
+          "signal": "OLDI0_CLK0P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "OLDI0_CLK0N",
+          "signal": "OLDI0_CLK0N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 26,
+          "label": "OSPI0_CLK",
+          "signal": "OSPI0_CLK",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_0"
+        },
+        {
+          "n": 27,
+          "label": "OLDI0_A1P",
+          "signal": "OLDI0_A1P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 28,
+          "label": "OSPI0_D0",
+          "signal": "OSPI0_D0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_3"
+        },
+        {
+          "n": 29,
+          "label": "OLDI0_A1N",
+          "signal": "OLDI0_A1N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 30,
+          "label": "OSPI0_D1",
+          "signal": "OSPI0_D1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_4"
+        },
+        {
+          "n": 31,
+          "label": "OLDI0_A0P",
+          "signal": "OLDI0_A0P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 32,
+          "label": "OSPI0_D2",
+          "signal": "OSPI0_D2",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_5"
+        },
+        {
+          "n": 33,
+          "label": "OLDI0_A0N",
+          "signal": "OLDI0_A0N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 34,
+          "label": "OSPI0_D3",
+          "signal": "OSPI0_D3",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_6"
+        },
+        {
+          "n": 35,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 36,
+          "label": "OSPI0_D4",
+          "signal": "OSPI0_D4",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_7"
+        },
+        {
+          "n": 37,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 38,
+          "label": "OSPI0_D5",
+          "signal": "OSPI0_D5",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_8"
+        },
+        {
+          "n": 39,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 40,
+          "label": "OSPI0_D6",
+          "signal": "OSPI0_D6",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_9"
+        },
+        {
+          "n": 41,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 42,
+          "label": "OSPI0_D7",
+          "signal": "OSPI0_D7",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_10"
+        },
+        {
+          "n": 43,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 44,
+          "label": "OSPI0_CSn1",
+          "signal": "OSPI0_CSn1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_12"
+        },
+        {
+          "n": 45,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 46,
+          "label": "OSPI0_CSn2",
+          "signal": "OSPI0_CSn2",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_13"
+        },
+        {
+          "n": 47,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 48,
+          "label": "OSPI0_DQS",
+          "signal": "OSPI0_DQS",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_2"
+        },
+        {
+          "n": 49,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 50,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 51,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 52,
+          "label": "OSPI0_LBCLKO",
+          "signal": "OSPI0_LBCLKO",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_1"
+        },
+        {
+          "n": 53,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 54,
+          "label": "EXT_REFCLK1",
+          "signal": "EXT_REFCLK1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_30"
+        },
+        {
+          "n": 55,
+          "label": "WKUP_CLKOUT0",
+          "signal": "WKUP_CLKOUT0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_23"
+        },
+        {
+          "n": 56,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 57,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 58,
+          "label": "RGMII2_TX_CTL",
+          "signal": "RGMII2_TX_CTL",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_87"
+        },
+        {
+          "n": 59,
+          "label": "CSI0_RXP3",
+          "signal": "CSI0_RXP3",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 60,
+          "label": "RGMII2_TXC",
+          "signal": "RGMII2_TXC",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_88"
+        },
+        {
+          "n": 61,
+          "label": "CSI0_RXN3",
+          "signal": "CSI0_RXN3",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 62,
+          "label": "RGMII2_TD0",
+          "signal": "RGMII2_TD0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_89"
+        },
+        {
+          "n": 63,
+          "label": "CSI0_RXP2",
+          "signal": "CSI0_RXP2",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 64,
+          "label": "RGMII2_TD1",
+          "signal": "RGMII2_TD1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_90"
+        },
+        {
+          "n": 65,
+          "label": "CSI0_RXN2",
+          "signal": "CSI0_RXN2",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 66,
+          "label": "RGMII2_TD2",
+          "signal": "RGMII2_TD2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_91"
+        },
+        {
+          "n": 67,
+          "label": "CSI0_RXCLKP",
+          "signal": "CSI0_RXCLKP",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 68,
+          "label": "RGMII2_TD3",
+          "signal": "RGMII2_TD3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_0"
+        },
+        {
+          "n": 69,
+          "label": "CSI0_RXCLKN",
+          "signal": "CSI0_RXCLKN",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 70,
+          "label": "RGMII2_RX_CTL",
+          "signal": "RGMII2_RX_CTL",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_1"
+        },
+        {
+          "n": 71,
+          "label": "CSI0_RXP1",
+          "signal": "CSI0_RXP1",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 72,
+          "label": "RGMII2_RXC",
+          "signal": "RGMII2_RXC",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_2"
+        },
+        {
+          "n": 73,
+          "label": "CSI0_RXN1",
+          "signal": "CSI0_RXN1",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 74,
+          "label": "RGMII2_RD0",
+          "signal": "RGMII2_RD0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_3"
+        },
+        {
+          "n": 75,
+          "label": "CSI0_RXP0",
+          "signal": "CSI0_RXP0",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 76,
+          "label": "RGMII2_RD1",
+          "signal": "RGMII2_RD1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_4"
+        },
+        {
+          "n": 77,
+          "label": "CSI0_RXN0",
+          "signal": "CSI0_RXN0",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 78,
+          "label": "RGMII2_RD2",
+          "signal": "RGMII2_RD2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_5"
+        },
+        {
+          "n": 79,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 80,
+          "label": "RGMII2_RD3",
+          "signal": "RGMII2_RD3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_6"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Use the module-side pin IDs. The carrier mating surface is mirrored. Unassigned positions have blank signal cells in the source. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use.",
+      "index": true
+    },
+    {
+      "id": "X2",
+      "name": "USB, CAN, debug and control",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "UART0_RXD",
+          "signal": "UART0_RXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "GPIO1_20",
+          "alt": [
+            "ECAP1_IN_APWM_OUT",
+            "SPI2_D0",
+            "EHRPWM2_A"
+          ]
+        },
+        {
+          "n": 4,
+          "label": "USB1_VBUS",
+          "signal": "USB1_VBUS",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "UART0_TXD",
+          "signal": "UART0_TXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "GPIO1_21",
+          "alt": [
+            "ECAP2_IN_APWM_OUT",
+            "SPI2_D1",
+            "EHRPWM2_B"
+          ]
+        },
+        {
+          "n": 6,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 7,
+          "label": "UART0_CTSn",
+          "signal": "UART0_CTSn",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "GPIO1_22",
+          "alt": [
+            "SPI0_CS2",
+            "I2C3_SCL",
+            "UART2_RXD",
+            "TIMER_IO6",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_ECAP0_SYNC_OUT",
+            "MCASP2_AFSX",
+            "MMC2_SDCD"
+          ]
+        },
+        {
+          "n": 8,
+          "label": "USB1_DRVVBUS",
+          "signal": "USB1_DRVVBUS",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_51"
+        },
+        {
+          "n": 9,
+          "label": "UART0_RTSn",
+          "signal": "UART0_RTSn",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "GPIO1_23",
+          "alt": [
+            "SPI0_CS3",
+            "I2C3_SDA",
+            "UART2_TXD",
+            "TIMER_IO7",
+            "AUDIO_EXT_REFCLK1",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "MCASP2_ACLKX",
+            "MMC2_SDWP"
+          ]
+        },
+        {
+          "n": 10,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 11,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "MCU_MCAN0_RX",
+          "signal": "MCU_MCAN0_RX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_14",
+          "alt": [
+            "MCU_TIMER_IO0",
+            "MCU_SPI1_CS3"
+          ]
+        },
+        {
+          "n": 14,
+          "label": "USB1_DM",
+          "signal": "USB1_DM",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "MCU_MCAN0_TX",
+          "signal": "MCU_MCAN0_TX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_13",
+          "alt": [
+            "WKUP_TIMER_IO0",
+            "MCU_SPI0_CS3"
+          ]
+        },
+        {
+          "n": 16,
+          "label": "USB1_DP",
+          "signal": "USB1_DP",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "MCU_MCAN1_RX",
+          "signal": "MCU_MCAN1_RX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_16",
+          "alt": [
+            "MCU_TIMER_IO3",
+            "MCU_SPI0_CS2",
+            "MCU_SPI1_CS2",
+            "MCU_SPI1_CLK"
+          ]
+        },
+        {
+          "n": 18,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 19,
+          "label": "MCU_MCAN1_TX",
+          "signal": "MCU_MCAN1_TX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_15",
+          "alt": [
+            "MCU_TIMER_IO2",
+            "MCU_SPI1_CS1",
+            "MCU_EXT_REFCLK0"
+          ]
+        },
+        {
+          "n": 20,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 21,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 22,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 23,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "MCAN0_RX",
+          "signal": "MCAN0_RX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "GPIO1_25"
+        },
+        {
+          "n": 26,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 27,
+          "label": "MCAN0_TX",
+          "signal": "MCAN0_TX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "GPIO1_24"
+        },
+        {
+          "n": 28,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 29,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 30,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 31,
+          "label": "TCK",
+          "signal": "TCK",
+          "type": "JTAG",
+          "voltage": null
+        },
+        {
+          "n": 32,
+          "label": "USB0_VBUS",
+          "signal": "USB0_VBUS",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 33,
+          "label": "TMS",
+          "signal": "TMS",
+          "type": "JTAG",
+          "voltage": null
+        },
+        {
+          "n": 34,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 35,
+          "label": "TDI",
+          "signal": "TDI",
+          "type": "JTAG",
+          "voltage": null
+        },
+        {
+          "n": 36,
+          "label": "USB0_DRVVBUS",
+          "signal": "USB0_DRVVBUS",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_50"
+        },
+        {
+          "n": 37,
+          "label": "TDO",
+          "signal": "TDO",
+          "type": "JTAG",
+          "voltage": null
+        },
+        {
+          "n": 38,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 39,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 40,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 41,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 42,
+          "label": "USB0_DM",
+          "signal": "USB0_DM",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 43,
+          "label": "TRSTn",
+          "signal": "TRSTn",
+          "type": "JTAG",
+          "voltage": null
+        },
+        {
+          "n": 44,
+          "label": "USB0_DP",
+          "signal": "USB0_DP",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 45,
+          "label": "EMU0",
+          "signal": "EMU0",
+          "type": "JTAG",
+          "voltage": null
+        },
+        {
+          "n": 46,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 47,
+          "label": "EMU1",
+          "signal": "EMU1",
+          "type": "JTAG",
+          "voltage": null
+        },
+        {
+          "n": 48,
+          "label": "WKUP_I2C0_SCL",
+          "signal": "WKUP_I2C0_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_19"
+        },
+        {
+          "n": 49,
+          "label": "MCU_ERRORn",
+          "signal": "MCU_ERRORn",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 50,
+          "label": "WKUP_I2C0_SDA",
+          "signal": "WKUP_I2C0_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_20"
+        },
+        {
+          "n": 51,
+          "label": "MCU_RESETSTATz",
+          "signal": "MCU_RESETSTATz",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_21"
+        },
+        {
+          "n": 52,
+          "label": "WKUP_UART0_RXD",
+          "signal": "WKUP_UART0_RXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_9",
+          "alt": [
+            "MCU_SPI0_CS2"
+          ]
+        },
+        {
+          "n": 53,
+          "label": "MCU_RESETz",
+          "signal": "MCU_RESETz",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 54,
+          "label": "WKUP_UART0_TXD",
+          "signal": "WKUP_UART0_TXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_10",
+          "alt": [
+            "MCU_SPI1_CS2"
+          ]
+        },
+        {
+          "n": 55,
+          "label": "PORz_OUT",
+          "signal": "PORz_OUT",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 56,
+          "label": "WKUP_UART0_RTSn",
+          "signal": "WKUP_UART0_RTSn",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_12",
+          "alt": [
+            "WKUP_TIMER_IO1",
+            "MCU_SPI1_CLK"
+          ]
+        },
+        {
+          "n": 57,
+          "label": "VPP",
+          "signal": "VPP",
+          "type": "Power",
+          "voltage": null,
+          "note": "Programming supply. Leave unused during normal operation."
+        },
+        {
+          "n": 58,
+          "label": "WKUP_UART0_CTSn",
+          "signal": "WKUP_UART0_CTSn",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_11",
+          "alt": [
+            "WKUP_TIMER_IO0",
+            "MCU_SPI1_CS0"
+          ]
+        },
+        {
+          "n": 59,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 60,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Use the module-side pin IDs. The carrier mating surface is mirrored. Unassigned positions have blank signal cells in the source. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use.",
+      "index": true
+    },
+    {
+      "id": "X3",
+      "name": "Power, storage and serial I/O",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "VSYS",
+          "signal": "VSYS",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 14,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "MMC1_CLK",
+          "signal": "MMC1_CLK",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_46"
+        },
+        {
+          "n": 18,
+          "label": "MDIO0_MDC",
+          "signal": "MDIO0_MDC",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_86"
+        },
+        {
+          "n": 19,
+          "label": "MMC1_CMD",
+          "signal": "MMC1_CMD",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_47"
+        },
+        {
+          "n": 20,
+          "label": "MDIO0_MDIO",
+          "signal": "MDIO0_MDIO",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_85"
+        },
+        {
+          "n": 21,
+          "label": "MMC1_DAT0",
+          "signal": "MMC1_DAT0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_45"
+        },
+        {
+          "n": 22,
+          "label": "RGMII1_TX_CTL",
+          "signal": "RGMII1_TX_CTL",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_73"
+        },
+        {
+          "n": 23,
+          "label": "MMC1_DAT1",
+          "signal": "MMC1_DAT1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_44"
+        },
+        {
+          "n": 24,
+          "label": "RGMII1_TXC",
+          "signal": "RGMII1_TXC",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_74"
+        },
+        {
+          "n": 25,
+          "label": "MMC1_DAT2",
+          "signal": "MMC1_DAT2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_43"
+        },
+        {
+          "n": 26,
+          "label": "RGMII1_TD0",
+          "signal": "RGMII1_TD0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_75"
+        },
+        {
+          "n": 27,
+          "label": "MMC1_DAT3",
+          "signal": "MMC1_DAT3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_42"
+        },
+        {
+          "n": 28,
+          "label": "RGMII1_TD1",
+          "signal": "RGMII1_TD1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_76"
+        },
+        {
+          "n": 29,
+          "label": "MMC1_SDCD",
+          "signal": "MMC1_SDCD",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_48"
+        },
+        {
+          "n": 30,
+          "label": "RGMII1_TD2",
+          "signal": "RGMII1_TD2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_77"
+        },
+        {
+          "n": 31,
+          "label": "MMC1_SDWP",
+          "signal": "MMC1_SDWP",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_49"
+        },
+        {
+          "n": 32,
+          "label": "RGMII1_TD3",
+          "signal": "RGMII1_TD3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_78"
+        },
+        {
+          "n": 33,
+          "label": "MCU_UART0_RXD",
+          "signal": "MCU_UART0_RXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_5"
+        },
+        {
+          "n": 34,
+          "label": "RGMII1_RX_CTL",
+          "signal": "RGMII1_RX_CTL",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_79"
+        },
+        {
+          "n": 35,
+          "label": "MCU_UART0_TXD",
+          "signal": "MCU_UART0_TXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_6"
+        },
+        {
+          "n": 36,
+          "label": "RGMII1_RXC",
+          "signal": "RGMII1_RXC",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_80"
+        },
+        {
+          "n": 37,
+          "label": "MCU_UART0_CTSn",
+          "signal": "MCU_UART0_CTSn",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_7",
+          "alt": [
+            "MCU_TIMER_IO0",
+            "MCU_SPI1_D0"
+          ]
+        },
+        {
+          "n": 38,
+          "label": "RGMII1_RD0",
+          "signal": "RGMII1_RD0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_81"
+        },
+        {
+          "n": 39,
+          "label": "MCU_UART0_RTSn",
+          "signal": "MCU_UART0_RTSn",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_8",
+          "alt": [
+            "MCU_TIMER_IO1",
+            "MCU_SPI1_D1"
+          ]
+        },
+        {
+          "n": 40,
+          "label": "RGMII1_RD1",
+          "signal": "RGMII1_RD1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_82"
+        },
+        {
+          "n": 41,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 42,
+          "label": "RGMII1_RD2",
+          "signal": "RGMII1_RD2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_83"
+        },
+        {
+          "n": 43,
+          "label": "MMC2_CLK",
+          "signal": "MMC2_CLK",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_69"
+        },
+        {
+          "n": 44,
+          "label": "RGMII1_RD3",
+          "signal": "RGMII1_RD3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_84"
+        },
+        {
+          "n": 45,
+          "label": "MMC2_CMD",
+          "signal": "MMC2_CMD",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_70"
+        },
+        {
+          "n": 46,
+          "label": "SPI0_CS1",
+          "signal": "SPI0_CS1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_16",
+          "alt": [
+            "CP_GEMAC_CPTS0_TS_COMP",
+            "EHRPWM0_B",
+            "ECAP0_IN_APWM_OUT",
+            "EHRPWM_TZn_IN5"
+          ]
+        },
+        {
+          "n": 47,
+          "label": "MMC2_DAT0",
+          "signal": "MMC2_DAT0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_68"
+        },
+        {
+          "n": 48,
+          "label": "SPI0_CS0",
+          "signal": "SPI0_CS0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_15",
+          "alt": [
+            "EHRPWM0_A",
+            "PR0_ECAP0_SYNC_IN"
+          ]
+        },
+        {
+          "n": 49,
+          "label": "MMC2_DAT1",
+          "signal": "MMC2_DAT1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_67"
+        },
+        {
+          "n": 50,
+          "label": "SPI0_D0",
+          "signal": "SPI0_D0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_18",
+          "alt": [
+            "CP_GEMAC_CPTS0_HW1TSPUSH",
+            "EHRPWM1_B"
+          ]
+        },
+        {
+          "n": 51,
+          "label": "MMC2_DAT2",
+          "signal": "MMC2_DAT2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_66"
+        },
+        {
+          "n": 52,
+          "label": "SPI0_D1",
+          "signal": "SPI0_D1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_19",
+          "alt": [
+            "CP_GEMAC_CPTS0_HW2TSPUSH",
+            "EHRPWM_TZn_IN0"
+          ]
+        },
+        {
+          "n": 53,
+          "label": "MMC2_DAT3",
+          "signal": "MMC2_DAT3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_65"
+        },
+        {
+          "n": 54,
+          "label": "SPI0_CLK",
+          "signal": "SPI0_CLK",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_17",
+          "alt": [
+            "CP_GEMAC_CPTS0_TS_SYNC",
+            "EHRPWM1_A"
+          ]
+        },
+        {
+          "n": 55,
+          "label": "MMC2_SDCD",
+          "signal": "MMC2_SDCD",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_71"
+        },
+        {
+          "n": 56,
+          "label": "MCU_SPI0_CS1",
+          "signal": "MCU_SPI0_CS1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_1",
+          "alt": [
+            "MCU_OBSCLK0",
+            "MCU_SYSCLKOUT0",
+            "MCU_EXT_REFCLK0",
+            "MCU_TIMER_IO1"
+          ]
+        },
+        {
+          "n": 57,
+          "label": "MMC2_SDWP",
+          "signal": "MMC2_SDWP",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_72"
+        },
+        {
+          "n": 58,
+          "label": "MCU_SPI0_CS0",
+          "signal": "MCU_SPI0_CS0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_0",
+          "alt": [
+            "WKUP_TIMER_IO1"
+          ]
+        },
+        {
+          "n": 59,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 60,
+          "label": "MCU_SPI0_D1",
+          "signal": "MCU_SPI0_D1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_4"
+        },
+        {
+          "n": 61,
+          "label": "VSELECT",
+          "signal": "VSELECT",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 62,
+          "label": "MCU_SPI0_D0",
+          "signal": "MCU_SPI0_D0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_3"
+        },
+        {
+          "n": 63,
+          "label": "VDD_3V3",
+          "signal": "VDD_3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 64,
+          "label": "MCU_SPI0_CLK",
+          "signal": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_2"
+        },
+        {
+          "n": 65,
+          "label": "VDD_IO",
+          "signal": "VDD_IO",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 66,
+          "label": "MCASP0_AXR2",
+          "signal": "MCASP0_AXR2",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_8",
+          "alt": [
+            "SPI2_D1",
+            "UART1_RTSn",
+            "UART6_TXD",
+            "PR0_IEP0_EDIO_DATA_IN_OUT29",
+            "ECAP2_IN_APWM_OUT",
+            "PR0_UART0_TXD",
+            "EQEP0_B"
+          ]
+        },
+        {
+          "n": 67,
+          "label": "VMMC_IO",
+          "signal": "VMMC_IO",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 68,
+          "label": "MCASP0_AXR3",
+          "signal": "MCASP0_AXR3",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_7",
+          "alt": [
+            "SPI2_D0",
+            "UART1_CTSn",
+            "UART6_RXD",
+            "PR0_IEP0_EDIO_DATA_IN_OUT28",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EQEP0_A"
+          ]
+        },
+        {
+          "n": 69,
+          "label": "RESET_REQz",
+          "signal": "RESET_REQz",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 70,
+          "label": "MCASP0_AFSX",
+          "signal": "MCASP0_AFSX",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_12",
+          "alt": [
+            "SPI2_CS3",
+            "AUDIO_EXT_REFCLK1",
+            "EQEP1_B"
+          ]
+        },
+        {
+          "n": 71,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 72,
+          "label": "MCASP0_ACLKX",
+          "signal": "MCASP0_ACLKX",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_11",
+          "alt": [
+            "SPI2_CS1",
+            "ECAP2_IN_APWM_OUT",
+            "EQEP1_A"
+          ]
+        },
+        {
+          "n": 73,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 74,
+          "label": "MCASP0_AXR1",
+          "signal": "MCASP0_AXR1",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_9",
+          "alt": [
+            "SPI2_CS2",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EHRPWM1_A",
+            "EQEP0_S"
+          ]
+        },
+        {
+          "n": 75,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 76,
+          "label": "MCASP0_AFSR",
+          "signal": "MCASP0_AFSR",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_13",
+          "alt": [
+            "SPI2_CS0",
+            "UART1_RXD",
+            "EHRPWM0_A",
+            "EQEP1_S"
+          ]
+        },
+        {
+          "n": 77,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 78,
+          "label": "MCASP0_ACLKR",
+          "signal": "MCASP0_ACLKR",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_14",
+          "alt": [
+            "SPI2_CLK",
+            "UART1_TXD",
+            "EHRPWM0_B",
+            "EQEP1_I"
+          ]
+        },
+        {
+          "n": 79,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 80,
+          "label": "MCASP0_AXR0",
+          "signal": "MCASP0_AXR0",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_10",
+          "alt": [
+            "PR0_ECAP0_IN_APWM_OUT",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_UART0_TXD",
+            "EHRPWM1_B",
+            "EQEP0_I"
+          ]
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Use the module-side pin IDs. The carrier mating surface is mirrored. Unassigned positions have blank signal cells in the source. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use.",
+      "index": true
+    },
+    {
+      "id": "X4",
+      "name": "Video, GPMC and I²C",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "GPMC0_CLK",
+          "signal": "GPMC0_CLK",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_31",
+          "alt": [
+            "MCASP1_AXR3",
+            "GPMC0_FCLK_MUX",
+            "PR0_PRU0_GPO8",
+            "PR0_PRU0_GPI8",
+            "TRC_DATA6"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "VOUT0_DATA0",
+          "signal": "VOUT0_DATA0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_45"
+        },
+        {
+          "n": 4,
+          "label": "GPMC0_AD0",
+          "signal": "GPMC0_AD0",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_15"
+        },
+        {
+          "n": 5,
+          "label": "VOUT0_DATA1",
+          "signal": "VOUT0_DATA1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_46"
+        },
+        {
+          "n": 6,
+          "label": "GPMC0_AD1",
+          "signal": "GPMC0_AD1",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_16"
+        },
+        {
+          "n": 7,
+          "label": "VOUT0_DATA2",
+          "signal": "VOUT0_DATA2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_47"
+        },
+        {
+          "n": 8,
+          "label": "GPMC0_AD2",
+          "signal": "GPMC0_AD2",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_17"
+        },
+        {
+          "n": 9,
+          "label": "VOUT0_DATA3",
+          "signal": "VOUT0_DATA3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_48"
+        },
+        {
+          "n": 10,
+          "label": "GPMC0_AD3",
+          "signal": "GPMC0_AD3",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_18"
+        },
+        {
+          "n": 11,
+          "label": "VOUT0_DATA4",
+          "signal": "VOUT0_DATA4",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_49"
+        },
+        {
+          "n": 12,
+          "label": "GPMC0_AD4",
+          "signal": "GPMC0_AD4",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_19"
+        },
+        {
+          "n": 13,
+          "label": "VOUT0_DATA5",
+          "signal": "VOUT0_DATA5",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_50"
+        },
+        {
+          "n": 14,
+          "label": "GPMC0_AD5",
+          "signal": "GPMC0_AD5",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_20"
+        },
+        {
+          "n": 15,
+          "label": "VOUT0_DATA6",
+          "signal": "VOUT0_DATA6",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_51"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "VOUT0_DATA7",
+          "signal": "VOUT0_DATA7",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_52"
+        },
+        {
+          "n": 18,
+          "label": "GPMC0_AD6",
+          "signal": "GPMC0_AD6",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_21"
+        },
+        {
+          "n": 19,
+          "label": "VOUT0_DATA8",
+          "signal": "VOUT0_DATA8",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_53"
+        },
+        {
+          "n": 20,
+          "label": "GPMC0_AD7",
+          "signal": "GPMC0_AD7",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_22"
+        },
+        {
+          "n": 21,
+          "label": "VOUT0_DATA9",
+          "signal": "VOUT0_DATA9",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_54"
+        },
+        {
+          "n": 22,
+          "label": "GPMC0_AD8",
+          "signal": "GPMC0_AD8",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_23"
+        },
+        {
+          "n": 23,
+          "label": "VOUT0_DATA10",
+          "signal": "VOUT0_DATA10",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_55"
+        },
+        {
+          "n": 24,
+          "label": "GPMC0_AD9",
+          "signal": "GPMC0_AD9",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_24"
+        },
+        {
+          "n": 25,
+          "label": "VOUT0_DATA11",
+          "signal": "VOUT0_DATA11",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_56"
+        },
+        {
+          "n": 26,
+          "label": "GPMC0_AD10",
+          "signal": "GPMC0_AD10",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_25"
+        },
+        {
+          "n": 27,
+          "label": "VOUT0_DATA12",
+          "signal": "VOUT0_DATA12",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_57"
+        },
+        {
+          "n": 28,
+          "label": "GPMC0_AD11",
+          "signal": "GPMC0_AD11",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_26"
+        },
+        {
+          "n": 29,
+          "label": "VOUT0_DATA13",
+          "signal": "VOUT0_DATA13",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_58"
+        },
+        {
+          "n": 30,
+          "label": "GPMC0_AD12",
+          "signal": "GPMC0_AD12",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_27"
+        },
+        {
+          "n": 31,
+          "label": "VOUT0_DATA14",
+          "signal": "VOUT0_DATA14",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_59"
+        },
+        {
+          "n": 32,
+          "label": "GPMC0_AD13",
+          "signal": "GPMC0_AD13",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_28"
+        },
+        {
+          "n": 33,
+          "label": "VOUT0_DATA15",
+          "signal": "VOUT0_DATA15",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_60"
+        },
+        {
+          "n": 34,
+          "label": "GPMC0_AD14",
+          "signal": "GPMC0_AD14",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_29"
+        },
+        {
+          "n": 35,
+          "label": "VOUT0_PCLK",
+          "signal": "VOUT0_PCLK",
+          "type": "Other",
+          "voltage": null,
+          "note": "Pin label follows the module net column. Check the display timing signals against your revision before use.",
+          "gpio": "GPIO0_64"
+        },
+        {
+          "n": 36,
+          "label": "GPMC0_AD15",
+          "signal": "GPMC0_AD15",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_30"
+        },
+        {
+          "n": 37,
+          "label": "VOUT0_DE",
+          "signal": "VOUT0_DE",
+          "type": "Other",
+          "voltage": null,
+          "note": "The V1.0 table pairs VOUT0_DE with a conflicting VOUT0_PCLK pad. Confirm the schematic before using this contact."
+        },
+        {
+          "n": 38,
+          "label": "GPMC0_CSn0",
+          "signal": "GPMC0_CSn0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_41",
+          "alt": [
+            "MCASP2_AXR14",
+            "PR0_PRU0_GPO17",
+            "PR0_PRU0_GPI17",
+            "TRC_DATA15"
+          ]
+        },
+        {
+          "n": 39,
+          "label": "VOUT0_VSYNC",
+          "signal": "VOUT0_VSYNC",
+          "type": "Other",
+          "voltage": null,
+          "note": "Pin label follows the module net column. Check the display timing signals against your revision before use.",
+          "gpio": "GPIO0_63"
+        },
+        {
+          "n": 40,
+          "label": "GPMC0_CSn1",
+          "signal": "GPMC0_CSn1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_42",
+          "alt": [
+            "PR0_PRU1_GPO16",
+            "PR0_PRU1_GPI16",
+            "MCASP2_AXR15",
+            "PR0_PRU0_GPO18",
+            "PR0_PRU0_GPI18",
+            "TRC_DATA16"
+          ]
+        },
+        {
+          "n": 41,
+          "label": "VOUT0_HSYNC",
+          "signal": "VOUT0_HSYNC",
+          "type": "Other",
+          "voltage": null,
+          "note": "Pin label follows the module net column. Check the display timing signals against your revision before use.",
+          "gpio": "GPIO0_61"
+        },
+        {
+          "n": 42,
+          "label": "GPMC0_CSn2",
+          "signal": "GPMC0_CSn2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_43",
+          "alt": [
+            "I2C2_SCL",
+            "MCASP1_AXR4",
+            "UART4_RXD",
+            "PR0_PRU0_GPO19",
+            "PR0_PRU0_GPI19",
+            "TRC_DATA17",
+            "MCASP1_AFSR"
+          ]
+        },
+        {
+          "n": 43,
+          "label": "Unassigned",
+          "signal": "Unassigned",
+          "type": "NC",
+          "voltage": null,
+          "note": "No net is assigned in the published pin table. Leave unused."
+        },
+        {
+          "n": 44,
+          "label": "GPMC0_CSn3",
+          "signal": "GPMC0_CSn3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_44",
+          "alt": [
+            "I2C2_SDA",
+            "GPMC0_A20",
+            "UART4_TXD",
+            "MCASP1_AXR5",
+            "TRC_DATA18",
+            "MCASP1_ACLKR"
+          ]
+        },
+        {
+          "n": 45,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 46,
+          "label": "GPMC0_ADVn_ALE",
+          "signal": "GPMC0_ADVn_ALE",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_32",
+          "alt": [
+            "MCASP1_AXR2",
+            "PR0_PRU0_GPO9",
+            "PR0_PRU0_GPI9",
+            "TRC_DATA7"
+          ]
+        },
+        {
+          "n": 47,
+          "label": "I2C1_SCL",
+          "signal": "I2C1_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "GPIO1_28"
+        },
+        {
+          "n": 48,
+          "label": "GPMC0_BE0n_CLE",
+          "signal": "GPMC0_BE0n_CLE",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_35",
+          "alt": [
+            "MCASP1_ACLKX",
+            "PR0_PRU0_GPO12",
+            "PR0_PRU0_GPI12",
+            "TRC_DATA10"
+          ]
+        },
+        {
+          "n": 49,
+          "label": "I2C1_SDA",
+          "signal": "I2C1_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "GPIO1_29"
+        },
+        {
+          "n": 50,
+          "label": "GPMC0_BE1n",
+          "signal": "GPMC0_BE1n",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_36",
+          "alt": [
+            "MCASP2_AXR12",
+            "PR0_PRU0_GPO13",
+            "PR0_PRU0_GPI13",
+            "TRC_DATA11"
+          ]
+        },
+        {
+          "n": 51,
+          "label": "MCU_I2C0_SCL",
+          "signal": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_17"
+        },
+        {
+          "n": 52,
+          "label": "GPMC0_DIR",
+          "signal": "GPMC0_DIR",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_40",
+          "alt": [
+            "PR0_ECAP0_IN_APWM_OUT",
+            "MCASP2_AXR13",
+            "PR0_PRU0_GPO16",
+            "PR0_PRU0_GPI16",
+            "TRC_DATA14",
+            "EQEP2_S"
+          ]
+        },
+        {
+          "n": 53,
+          "label": "MCU_I2C0_SDA",
+          "signal": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_18"
+        },
+        {
+          "n": 54,
+          "label": "GPMC0_WAIT0",
+          "signal": "GPMC0_WAIT0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_37",
+          "alt": [
+            "MCASP1_AFSX",
+            "PR0_PRU0_GPO14",
+            "PR0_PRU0_GPI14",
+            "TRC_DATA12"
+          ]
+        },
+        {
+          "n": 55,
+          "label": "GPMC0_WEn",
+          "signal": "GPMC0_WEn",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_34",
+          "alt": [
+            "MCASP1_AXR0",
+            "PR0_PRU0_GPO11",
+            "PR0_PRU0_GPI11",
+            "TRC_DATA9"
+          ]
+        },
+        {
+          "n": 56,
+          "label": "GPMC0_WAIT1",
+          "signal": "GPMC0_WAIT1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_38",
+          "alt": [
+            "VOUT0_EXTPCLKIN",
+            "GPMC0_A21",
+            "UART6_RXD",
+            "EQEP2_I"
+          ]
+        },
+        {
+          "n": 57,
+          "label": "GPMC0_OEn_REn",
+          "signal": "GPMC0_OEn_REn",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_33",
+          "alt": [
+            "MCASP1_AXR1",
+            "PR0_PRU0_GPO10",
+            "PR0_PRU0_GPI10",
+            "TRC_DATA8"
+          ]
+        },
+        {
+          "n": 58,
+          "label": "GPMC0_WPn",
+          "signal": "GPMC0_WPn",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_39",
+          "alt": [
+            "AUDIO_EXT_REFCLK1",
+            "GPMC0_A22",
+            "UART6_TXD",
+            "PR0_PRU0_GPO15",
+            "PR0_PRU0_GPI15",
+            "TRC_DATA13"
+          ]
+        },
+        {
+          "n": 59,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 60,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Use the module-side pin IDs. The carrier mating surface is mirrored. Unassigned positions have blank signal cells in the source. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use.",
+      "index": true
+    }
+  ]
+}

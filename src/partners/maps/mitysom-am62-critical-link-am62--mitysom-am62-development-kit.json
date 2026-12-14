@@ -1,0 +1,854 @@
+{
+  "description": "MITYSOM-AM62 with MitySOM-AM62 Development Kit. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "Development board · tables 4, 7 and 13",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf"
+    },
+    {
+      "title": "Development kit compatibility",
+      "url": "https://www.criticallink.com/product/mitysom-am62-development-kit/"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "P3",
+      "name": "Expansion port",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "GPMC_AD0_BM0",
+          "signal": "GPMC_AD0_BM0",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 154"
+        },
+        {
+          "n": 4,
+          "label": "MCU_I2C0_SDA",
+          "signal": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "contact": "SoM 231"
+        },
+        {
+          "n": 5,
+          "label": "GPMC_AD1_BM1",
+          "signal": "GPMC_AD1_BM1",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 148"
+        },
+        {
+          "n": 6,
+          "label": "MCU_I2C0_SCL",
+          "signal": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "contact": "SoM 233"
+        },
+        {
+          "n": 7,
+          "label": "GPMC_AD2_BM2",
+          "signal": "GPMC_AD2_BM2",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 150"
+        },
+        {
+          "n": 8,
+          "label": "MCU_SPI0_D1",
+          "signal": "MCU_SPI0_D1",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "contact": "SoM 235"
+        },
+        {
+          "n": 9,
+          "label": "GPMC_AD3_BM3",
+          "signal": "GPMC_AD3_BM3",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 152"
+        },
+        {
+          "n": 10,
+          "label": "MCU_SPI0_D0",
+          "signal": "MCU_SPI0_D0",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "contact": "SoM 237"
+        },
+        {
+          "n": 11,
+          "label": "GPMC_AD4_BM4",
+          "signal": "GPMC_AD4_BM4",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 156"
+        },
+        {
+          "n": 12,
+          "label": "MCU_SPI0_CS0",
+          "signal": "MCU_SPI0_CS0",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "contact": "SoM 239"
+        },
+        {
+          "n": 13,
+          "label": "GPMC_AD5_BM5",
+          "signal": "GPMC_AD5_BM5",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 155"
+        },
+        {
+          "n": 14,
+          "label": "MCU_SPI0_CS1",
+          "signal": "MCU_SPI0_CS1",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "contact": "SoM 241"
+        },
+        {
+          "n": 15,
+          "label": "GPMC_AD6_BM6",
+          "signal": "GPMC_AD6_BM6",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 146"
+        },
+        {
+          "n": 16,
+          "label": "MCU_SPI0_CLK",
+          "signal": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "contact": "SoM 243"
+        },
+        {
+          "n": 17,
+          "label": "GPMC_AD7_BM7",
+          "signal": "GPMC_AD7_BM7",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 142"
+        },
+        {
+          "n": 18,
+          "label": "WKUP_I2C0_SCL",
+          "signal": "WKUP_I2C0_SCL",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "contact": "SoM 247"
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "WKUP_I2C_SDA",
+          "signal": "WKUP_I2C_SDA",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "contact": "SoM 249"
+        },
+        {
+          "n": 21,
+          "label": "GPMC_DIR",
+          "signal": "GPMC_DIR",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 162"
+        },
+        {
+          "n": 22,
+          "label": "VDDSHV_MCU",
+          "signal": "VDDSHV_MCU",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 23,
+          "label": "GPMC_BE1",
+          "signal": "GPMC_BE1",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 159"
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "GPMC_BE0",
+          "signal": "GPMC_BE0",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 161"
+        },
+        {
+          "n": 26,
+          "label": "UART0_CTSn",
+          "signal": "UART0_CTSn",
+          "type": "UART",
+          "voltage": "3.3 V",
+          "contact": "SoM 218"
+        },
+        {
+          "n": 27,
+          "label": "GPMC_OEn",
+          "signal": "GPMC_OEn",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 163"
+        },
+        {
+          "n": 28,
+          "label": "UART0_RTSn",
+          "signal": "UART0_RTSn",
+          "type": "UART",
+          "voltage": "3.3 V",
+          "contact": "SoM 212"
+        },
+        {
+          "n": 29,
+          "label": "GPMC_WEn",
+          "signal": "GPMC_WEn",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 165"
+        },
+        {
+          "n": 30,
+          "label": "MCASP0_AXR3",
+          "signal": "MCASP0_AXR3",
+          "type": "Audio",
+          "voltage": "3.3 V",
+          "contact": "SoM 197"
+        },
+        {
+          "n": 31,
+          "label": "GPMC_ADVn_ALE",
+          "signal": "GPMC_ADVn_ALE",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 164"
+        },
+        {
+          "n": 32,
+          "label": "MCASP0_AXR2",
+          "signal": "MCASP0_AXR2",
+          "type": "Audio",
+          "voltage": "3.3 V",
+          "contact": "SoM 199"
+        },
+        {
+          "n": 33,
+          "label": "GPMC_CS0n",
+          "signal": "GPMC_CS0n",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 160"
+        },
+        {
+          "n": 34,
+          "label": "EXT_RCLK1",
+          "signal": "EXT_RCLK1",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 202"
+        },
+        {
+          "n": 35,
+          "label": "GPMC_CS2n",
+          "signal": "GPMC_CS2n",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 168"
+        },
+        {
+          "n": 36,
+          "label": "MCAN0_RX",
+          "signal": "MCAN0_RX",
+          "type": "CAN",
+          "voltage": "3.3 V",
+          "contact": "SoM 206"
+        },
+        {
+          "n": 37,
+          "label": "GPMC_CS3n",
+          "signal": "GPMC_CS3n",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 167"
+        },
+        {
+          "n": 38,
+          "label": "MCAN0_TX",
+          "signal": "MCAN0_TX",
+          "type": "CAN",
+          "voltage": "3.3 V",
+          "contact": "SoM 208"
+        },
+        {
+          "n": 39,
+          "label": "I2C1_SDA_3V3",
+          "signal": "I2C1_SDA_3V3",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "contact": "SoM 207"
+        },
+        {
+          "n": 40,
+          "label": "SPI0_CS0",
+          "signal": "SPI0_CS0",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "contact": "SoM 215"
+        },
+        {
+          "n": 41,
+          "label": "I2C1_SCL_3V3",
+          "signal": "I2C1_SCL_3V3",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "contact": "SoM 205"
+        },
+        {
+          "n": 42,
+          "label": "EXTINTn",
+          "signal": "EXTINTn",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 104"
+        },
+        {
+          "n": 43,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 44,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 45,
+          "label": "+3V3_VIO",
+          "signal": "+3V3_VIO",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 46,
+          "label": "+12V",
+          "signal": "+12V",
+          "type": "Power",
+          "voltage": "12 V"
+        }
+      ],
+      "note": "Use the development kit reference designators. Check the matching connector drawing before wiring.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "J15",
+      "name": "OLDI / LCD",
+      "pins": [
+        {
+          "n": 1,
+          "label": "OLDI_CLK0_P",
+          "signal": "OLDI_CLK0_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 44"
+        },
+        {
+          "n": 2,
+          "label": "OLDI_CLK1_P",
+          "signal": "OLDI_CLK1_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 45"
+        },
+        {
+          "n": 3,
+          "label": "OLDI_CLK0_N",
+          "signal": "OLDI_CLK0_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 46"
+        },
+        {
+          "n": 4,
+          "label": "OLDI_CLK1_N",
+          "signal": "OLDI_CLK1_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 43"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "ALDI_A0_P",
+          "signal": "ALDI_A0_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 56"
+        },
+        {
+          "n": 8,
+          "label": "OLDI_A4_P",
+          "signal": "OLDI_A4_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 61"
+        },
+        {
+          "n": 9,
+          "label": "OLDI_A0_N",
+          "signal": "OLDI_A0_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 54"
+        },
+        {
+          "n": 10,
+          "label": "OLDI_A4_N",
+          "signal": "OLDI_A4_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 63"
+        },
+        {
+          "n": 11,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "OLDI_A1_P",
+          "signal": "OLDI_A1_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 52"
+        },
+        {
+          "n": 14,
+          "label": "OLDI_A5_P",
+          "signal": "OLDI_A5_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 51"
+        },
+        {
+          "n": 15,
+          "label": "OLDI_A1_N",
+          "signal": "OLDI_A1_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 50"
+        },
+        {
+          "n": 16,
+          "label": "OLDI_A5_N",
+          "signal": "OLDI_A5_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 49"
+        },
+        {
+          "n": 17,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 18,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 19,
+          "label": "OLDI_A2_P",
+          "signal": "OLDI_A2_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 62"
+        },
+        {
+          "n": 20,
+          "label": "OLDI_A6_P",
+          "signal": "OLDI_A6_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 55"
+        },
+        {
+          "n": 21,
+          "label": "OLDI_A2_N",
+          "signal": "OLDI_A2_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 64"
+        },
+        {
+          "n": 22,
+          "label": "OLDI_A6_N",
+          "signal": "OLDI_A6_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 53"
+        },
+        {
+          "n": 23,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "ALDI_A3_P",
+          "signal": "ALDI_A3_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 60"
+        },
+        {
+          "n": 26,
+          "label": "OLDI_A7_P",
+          "signal": "OLDI_A7_P",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 57"
+        },
+        {
+          "n": 27,
+          "label": "OLDI_A3_N",
+          "signal": "OLDI_A3_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 58"
+        },
+        {
+          "n": 28,
+          "label": "OLDI_A7_N",
+          "signal": "OLDI_A7_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 59"
+        },
+        {
+          "n": 29,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 30,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 31,
+          "label": "I2C1_SCL_3V3",
+          "signal": "I2C1_SCL_3V3",
+          "type": "I2C",
+          "voltage": null,
+          "contact": "SoM 205"
+        },
+        {
+          "n": 32,
+          "label": "OLDI_RESETN",
+          "signal": "OLDI_RESETN",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 33,
+          "label": "I2C1_SDA_3V3",
+          "signal": "I2C1_SDA_3V3",
+          "type": "I2C",
+          "voltage": null,
+          "contact": "SoM 207"
+        },
+        {
+          "n": 34,
+          "label": "OLDI_PWM",
+          "signal": "OLDI_PWM",
+          "type": "PWM",
+          "voltage": null,
+          "contact": "SoM 200"
+        },
+        {
+          "n": 35,
+          "label": "OLDI_IRQ_N",
+          "signal": "OLDI_IRQ_N",
+          "type": "Other",
+          "voltage": null,
+          "contact": "SoM 244"
+        },
+        {
+          "n": 36,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 37,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 38,
+          "label": "+12V",
+          "signal": "+12V",
+          "type": "Power",
+          "voltage": "12 V"
+        },
+        {
+          "n": 39,
+          "label": "+3V3_VIO",
+          "signal": "+3V3_VIO",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 40,
+          "label": "+12V",
+          "signal": "+12V",
+          "type": "Power",
+          "voltage": "12 V"
+        }
+      ],
+      "note": "Use the development kit reference designators. Check the matching connector drawing before wiring.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "J9",
+      "name": "JTAG",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TMS",
+          "signal": "TMS",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 230"
+        },
+        {
+          "n": 2,
+          "label": "TRST_N",
+          "signal": "TRST_N",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 234"
+        },
+        {
+          "n": 3,
+          "label": "TDI",
+          "signal": "TDI",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 232"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "+3.3V",
+          "signal": "+3.3V",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 6,
+          "label": "Key",
+          "signal": "Key",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "TDO",
+          "signal": "TDO",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 224"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 9,
+          "label": "N/C",
+          "signal": "N/C",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 11,
+          "label": "TCK",
+          "signal": "TCK",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 236"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "EMU0",
+          "signal": "EMU0",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 222"
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "signal": "EMU1",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 228"
+        },
+        {
+          "n": 15,
+          "label": "EMU_RSTn",
+          "signal": "EMU_RSTn",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 226"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "N/C",
+          "signal": "N/C",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "N/C",
+          "signal": "N/C",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "N/C",
+          "signal": "N/C",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Use the development kit reference designators. Check the matching connector drawing before wiring.",
+      "layout": "odd-even"
+    }
+  ]
+}

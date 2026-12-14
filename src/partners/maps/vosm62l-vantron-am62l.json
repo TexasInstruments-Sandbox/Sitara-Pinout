@@ -1,0 +1,2563 @@
+{
+  "description": "Partial contact list. Unlisted contacts have no verified assignment. Digital logic defaults to 1.8 V.",
+  "sources": [
+    {
+      "title": "Vantron VOSM62L datasheet v1.5 · Pinout",
+      "url": "https://vt-website-service.s3.us-west-1.amazonaws.com/VOSM_62_L_System_on_Module_Datasheet_V1_5_2e1e788ffc.pdf#page=4"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://vt-website-service.s3.us-west-1.amazonaws.com/62_L_ae9443bc07.jpg"
+    }
+  ],
+  "headers": [
+    {
+      "id": "OSM",
+      "name": "Documented pads",
+      "pins": [
+        {
+          "n": "A4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A7",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A14",
+          "label": "UART1_RXD",
+          "type": "UART",
+          "signal": "UART1_RXD",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCASP0_AFSR.",
+          "alt": [
+            "MCASP0_AFSR"
+          ]
+        },
+        {
+          "n": "A22",
+          "label": "UART3_RXD",
+          "type": "UART",
+          "signal": "UART3_RXD",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC1_CLK.",
+          "alt": [
+            "MMC1_CLK"
+          ]
+        },
+        {
+          "n": "A26",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A29",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A32",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B5",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B8",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B9",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B13",
+          "label": "UART1_TXD",
+          "type": "UART",
+          "signal": "UART1_TXD",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCASP0_ACLKR.",
+          "alt": [
+            "MCASP0_ACLKR"
+          ]
+        },
+        {
+          "n": "B23",
+          "label": "UART3_TXD",
+          "type": "UART",
+          "signal": "UART3_TXD",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC1_CMD.",
+          "alt": [
+            "MMC1_CMD"
+          ]
+        },
+        {
+          "n": "B27",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B28",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B29",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B30",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B33",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "C5",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "C6",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "C7",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "C11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "C13",
+          "label": "UART1_RTSn",
+          "type": "UART",
+          "signal": "UART1_RTSn",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCASP0_AXR2.",
+          "alt": [
+            "MCASP0_AXR2"
+          ]
+        },
+        {
+          "n": "C14",
+          "label": "UART1_CTSn",
+          "type": "UART",
+          "signal": "UART1_CTSn",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCASP0_AXR3.",
+          "alt": [
+            "MCASP0_AXR3"
+          ]
+        },
+        {
+          "n": "C20",
+          "label": "VCC_SD",
+          "type": "Power",
+          "signal": "VCC_SD",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "C22",
+          "label": "UART4_RXD",
+          "type": "UART",
+          "signal": "UART4_RXD",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_CSN2.",
+          "alt": [
+            "GPMC0_CSN2"
+          ]
+        },
+        {
+          "n": "C23",
+          "label": "UART4_TXD",
+          "type": "UART",
+          "signal": "UART4_TXD",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_CSN3.",
+          "alt": [
+            "GPMC0_CSN3"
+          ]
+        },
+        {
+          "n": "C25",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "C29",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "C30",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "C32",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "C35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "D1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "D2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "D3",
+          "label": "GPIO_C_0",
+          "type": "GPIO",
+          "signal": "GPIO_C_0",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_DQS.",
+          "alt": [
+            "OSPI0_DQS"
+          ]
+        },
+        {
+          "n": "D4",
+          "label": "GPIO_C_1",
+          "type": "GPIO",
+          "signal": "GPIO_C_1",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_LBCLKO.",
+          "alt": [
+            "OSPI0_LBCLKO"
+          ]
+        },
+        {
+          "n": "D5",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "D8",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "D13",
+          "label": "UART2_TXD",
+          "type": "UART",
+          "signal": "UART2_TXD",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC1_DAT2.",
+          "alt": [
+            "MMC1_DAT2"
+          ]
+        },
+        {
+          "n": "D14",
+          "label": "UART2_RXD",
+          "type": "UART",
+          "signal": "UART2_RXD",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC1_DAT3.",
+          "alt": [
+            "MMC1_DAT3"
+          ]
+        },
+        {
+          "n": "D15",
+          "label": "UART2_RTSn",
+          "type": "UART",
+          "signal": "UART2_RTSn",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC1_DAT1.",
+          "alt": [
+            "MMC1_DAT1"
+          ]
+        },
+        {
+          "n": "D16",
+          "label": "UART2_CTSn",
+          "type": "UART",
+          "signal": "UART2_CTSn",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC1_DAT0.",
+          "alt": [
+            "MMC1_DAT0"
+          ]
+        },
+        {
+          "n": "D17",
+          "label": "GPIO_A_0",
+          "type": "GPIO",
+          "signal": "GPIO_A_0",
+          "voltage": "1.8 V",
+          "note": "Processor pad UART0_RTSN.",
+          "alt": [
+            "UART0_RTSN"
+          ]
+        },
+        {
+          "n": "D18",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "D19",
+          "label": "GPIO_B_0",
+          "type": "GPIO",
+          "signal": "GPIO_B_0",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_D4.",
+          "alt": [
+            "OSPI0_D4"
+          ]
+        },
+        {
+          "n": "D21",
+          "label": "MMC2_PWR_EN",
+          "type": "Other",
+          "signal": "MMC2_PWR_EN",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC2_SDWP.",
+          "alt": [
+            "MMC2_SDWP"
+          ]
+        },
+        {
+          "n": "D22",
+          "label": "UART0_RXD",
+          "type": "UART",
+          "signal": "UART0_RXD",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "D23",
+          "label": "UART0_TXD",
+          "type": "UART",
+          "signal": "UART0_TXD",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "D28",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "D29",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "D30",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "D34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E1",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "E2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E3",
+          "label": "GPIO_C_2",
+          "type": "GPIO",
+          "signal": "GPIO_C_2",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_OEN_REN.",
+          "alt": [
+            "GPMC0_OEN_REN"
+          ]
+        },
+        {
+          "n": "E15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E16",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "E17",
+          "label": "GPIO_A_1",
+          "type": "GPIO",
+          "signal": "GPIO_A_1",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_CLK.",
+          "alt": [
+            "OSPI0_CLK"
+          ]
+        },
+        {
+          "n": "E18",
+          "label": "BL_PWM",
+          "type": "PWM",
+          "signal": "BL_PWM",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_CLK.",
+          "alt": [
+            "GPMC0_CLK"
+          ]
+        },
+        {
+          "n": "E19",
+          "label": "GPIO_B_1",
+          "type": "GPIO",
+          "signal": "GPIO_B_1",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_D5.",
+          "alt": [
+            "OSPI0_D5"
+          ]
+        },
+        {
+          "n": "E20",
+          "label": "MMC2_CMD",
+          "type": "Other",
+          "signal": "MMC2_CMD",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "E21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F1",
+          "label": "ENET_B_RGMII_TXD1",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_TXD1",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_TD1.",
+          "alt": [
+            "RGMII2_TD1"
+          ]
+        },
+        {
+          "n": "F2",
+          "label": "ENET_B_RGMII_TXD3",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_TXD3",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_TD3.",
+          "alt": [
+            "RGMII2_TD3"
+          ]
+        },
+        {
+          "n": "F3",
+          "label": "LCD_EN",
+          "type": "Other",
+          "signal": "LCD_EN",
+          "voltage": "1.8 V",
+          "note": "Processor pad UART0_CTSN.",
+          "alt": [
+            "UART0_CTSN"
+          ]
+        },
+        {
+          "n": "F4",
+          "label": "LCD_BL_EN",
+          "type": "Other",
+          "signal": "LCD_BL_EN",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_WPN.",
+          "alt": [
+            "GPMC0_WPN"
+          ]
+        },
+        {
+          "n": "F15",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "F16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F17",
+          "label": "GPIO_A_2",
+          "type": "GPIO",
+          "signal": "GPIO_A_2",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_D0.",
+          "alt": [
+            "OSPI0_D0"
+          ]
+        },
+        {
+          "n": "F18",
+          "label": "PWM_1",
+          "type": "PWM",
+          "signal": "PWM_1",
+          "voltage": "1.8 V",
+          "note": "Processor pad EXT_REFCLK1.",
+          "alt": [
+            "EXT_REFCLK1"
+          ]
+        },
+        {
+          "n": "F20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F21",
+          "label": "MMC2_CLK",
+          "type": "Other",
+          "signal": "MMC2_CLK",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "F33",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "G1",
+          "label": "ENET_B_RGMII_TXD0",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_TXD0",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_TD0.",
+          "alt": [
+            "RGMII2_TD0"
+          ]
+        },
+        {
+          "n": "G2",
+          "label": "ENET_B_RGMII_TXD2",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_TXD2",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_TD2.",
+          "alt": [
+            "RGMII2_TD2"
+          ]
+        },
+        {
+          "n": "G15",
+          "label": "ENET_A_RGMII_TXD1",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_TXD1",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_TD1.",
+          "alt": [
+            "RGMII1_TD1"
+          ]
+        },
+        {
+          "n": "G16",
+          "label": "ENET_A_RGMII_TXD3",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_TXD3",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_TD3.",
+          "alt": [
+            "RGMII1_TD3"
+          ]
+        },
+        {
+          "n": "G17",
+          "label": "GPIO_A_3",
+          "type": "GPIO",
+          "signal": "GPIO_A_3",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_D1.",
+          "alt": [
+            "OSPI0_D1"
+          ]
+        },
+        {
+          "n": "G18",
+          "label": "PWM_2",
+          "type": "PWM",
+          "signal": "PWM_2",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_WEN.",
+          "alt": [
+            "GPMC0_WEN"
+          ]
+        },
+        {
+          "n": "G20",
+          "label": "MMC2_D0",
+          "type": "Other",
+          "signal": "MMC2_D0",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC2_DAT0.",
+          "alt": [
+            "MMC2_DAT0"
+          ]
+        },
+        {
+          "n": "G21",
+          "label": "MMC2_D1",
+          "type": "Other",
+          "signal": "MMC2_D1",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC2_DAT1.",
+          "alt": [
+            "MMC2_DAT1"
+          ]
+        },
+        {
+          "n": "G34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "H1",
+          "label": "ENET_B_RGMII_TXCLK",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_TXCLK",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_TXC.",
+          "alt": [
+            "RGMII2_TXC"
+          ]
+        },
+        {
+          "n": "H2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "H4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "H15",
+          "label": "ENET_A_RGMII_TXD0",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_TXD0",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_TD0.",
+          "alt": [
+            "RGMII1_TD0"
+          ]
+        },
+        {
+          "n": "H16",
+          "label": "ENET_A_RGMII_TXD2",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_TXD2",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_TD2.",
+          "alt": [
+            "RGMII1_TD2"
+          ]
+        },
+        {
+          "n": "H17",
+          "label": "GPIO_A_4",
+          "type": "GPIO",
+          "signal": "GPIO_A_4",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_D2.",
+          "alt": [
+            "OSPI0_D2"
+          ]
+        },
+        {
+          "n": "H18",
+          "label": "PWM_3",
+          "type": "PWM",
+          "signal": "PWM_3",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_AD0.",
+          "alt": [
+            "GPMC0_AD0"
+          ]
+        },
+        {
+          "n": "H19",
+          "label": "GPIO_B_4",
+          "type": "GPIO",
+          "signal": "GPIO_B_4",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_CSN0.",
+          "alt": [
+            "OSPI0_CSN0"
+          ]
+        },
+        {
+          "n": "H20",
+          "label": "MMC2_D2",
+          "type": "Other",
+          "signal": "MMC2_D2",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC2_DAT2.",
+          "alt": [
+            "MMC2_DAT2"
+          ]
+        },
+        {
+          "n": "H21",
+          "label": "MMC2_D3",
+          "type": "Other",
+          "signal": "MMC2_D3",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC2_DAT3.",
+          "alt": [
+            "MMC2_DAT3"
+          ]
+        },
+        {
+          "n": "H32",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "J1",
+          "label": "ENET_B_RGMII_RXD0",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_RXD0",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_RD0.",
+          "alt": [
+            "RGMII2_RD0"
+          ]
+        },
+        {
+          "n": "J2",
+          "label": "ENET_B_RGMII_TXCTL",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_TXCTL",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_TX_CTL.",
+          "alt": [
+            "RGMII2_TX_CTL"
+          ]
+        },
+        {
+          "n": "J15",
+          "label": "ENET_A_RGMII_TXCLK",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_TXCLK",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_TXC.",
+          "alt": [
+            "RGMII1_TXC"
+          ]
+        },
+        {
+          "n": "J16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "J17",
+          "label": "GPIO_A_5",
+          "type": "GPIO",
+          "signal": "GPIO_A_5",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_D3.",
+          "alt": [
+            "OSPI0_D3"
+          ]
+        },
+        {
+          "n": "J18",
+          "label": "PWM_4",
+          "type": "PWM",
+          "signal": "PWM_4",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_AD1.",
+          "alt": [
+            "GPMC0_AD1"
+          ]
+        },
+        {
+          "n": "J19",
+          "label": "GPIO_B_5",
+          "type": "GPIO",
+          "signal": "GPIO_B_5",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_CSN1.",
+          "alt": [
+            "OSPI0_CSN1"
+          ]
+        },
+        {
+          "n": "J20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "J21",
+          "label": "MMC2_CD",
+          "type": "Other",
+          "signal": "MMC2_CD",
+          "voltage": "1.8 V",
+          "note": "Processor pad MMC2_SDCD.",
+          "alt": [
+            "MMC2_SDCD"
+          ]
+        },
+        {
+          "n": "J33",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "J35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K1",
+          "label": "ENET_B_RGMII_RXD1",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_RXD1",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_RD1.",
+          "alt": [
+            "RGMII2_RD1"
+          ]
+        },
+        {
+          "n": "K2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "K15",
+          "label": "ENET_A_RGMII_RXD0",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_RXD0",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_RD0.",
+          "alt": [
+            "RGMII1_RD0"
+          ]
+        },
+        {
+          "n": "K16",
+          "label": "ENET_A_RGMII_TXCTL",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_TXCTL",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_TX_CTL.",
+          "alt": [
+            "RGMII1_TX_CTL"
+          ]
+        },
+        {
+          "n": "K18",
+          "label": "PWM_5",
+          "type": "PWM",
+          "signal": "PWM_5",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_AD9.",
+          "alt": [
+            "GPMC0_AD9"
+          ]
+        },
+        {
+          "n": "K19",
+          "label": "GPIO_B_6",
+          "type": "GPIO",
+          "signal": "GPIO_B_6",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_CSN2.",
+          "alt": [
+            "OSPI0_CSN2"
+          ]
+        },
+        {
+          "n": "K34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L1",
+          "label": "ENET_B_RGMII_RXCTL",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_RXCTL",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_RX_CTL.",
+          "alt": [
+            "RGMII2_RX_CTL"
+          ]
+        },
+        {
+          "n": "L2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L15",
+          "label": "ENET_A_RGMII_RXD1",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_RXD1",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_RD1.",
+          "alt": [
+            "RGMII1_RD1"
+          ]
+        },
+        {
+          "n": "L16",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "L18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L19",
+          "label": "GPIO_B_7",
+          "type": "GPIO",
+          "signal": "GPIO_B_7",
+          "voltage": "1.8 V",
+          "note": "Processor pad OSPI0_CSN3.",
+          "alt": [
+            "OSPI0_CSN3"
+          ]
+        },
+        {
+          "n": "M1",
+          "label": "ENET_B_RGMII_RXD2",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_RXD2",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_RD2.",
+          "alt": [
+            "RGMII2_RD2"
+          ]
+        },
+        {
+          "n": "M2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "M15",
+          "label": "ENET_A_RGMII_RXCTL",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_RXCTL",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_RX_CTL.",
+          "alt": [
+            "RGMII1_RX_CTL"
+          ]
+        },
+        {
+          "n": "M16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "M17",
+          "label": "VDD_1V8",
+          "type": "Power",
+          "signal": "VDD_1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "M18",
+          "label": "ADC0_AIN0",
+          "type": "Analog",
+          "signal": "ADC0_AIN0",
+          "voltage": "1.8 V",
+          "note": "Processor pad ADC_0.",
+          "alt": [
+            "ADC_0"
+          ]
+        },
+        {
+          "n": "M19",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "M20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "M35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N1",
+          "label": "ENET_B_RGMII_RXD3",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_RXD3",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_RD3.",
+          "alt": [
+            "RGMII2_RD3"
+          ]
+        },
+        {
+          "n": "N15",
+          "label": "ENET_A_RGMII_RXD2",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_RXD2",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_RD2.",
+          "alt": [
+            "RGMII1_RD2"
+          ]
+        },
+        {
+          "n": "N16",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "N17",
+          "label": "JTAG_TCK",
+          "type": "JTAG",
+          "signal": "JTAG_TCK",
+          "voltage": "1.8 V",
+          "note": "Processor pad TCK.",
+          "alt": [
+            "TCK"
+          ]
+        },
+        {
+          "n": "N18",
+          "label": "ADC0_AIN1",
+          "type": "Analog",
+          "signal": "ADC0_AIN1",
+          "voltage": "1.8 V",
+          "note": "Processor pad ADC_1.",
+          "alt": [
+            "ADC_1"
+          ]
+        },
+        {
+          "n": "N19",
+          "label": "JTAG_TMS",
+          "type": "JTAG",
+          "signal": "JTAG_TMS",
+          "voltage": "1.8 V",
+          "note": "Processor pad TMS.",
+          "alt": [
+            "TMS"
+          ]
+        },
+        {
+          "n": "N34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P1",
+          "label": "ENET_B_RGMII_RXCLK",
+          "type": "Other",
+          "signal": "ENET_B_RGMII_RXCLK",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII2_RXC.",
+          "alt": [
+            "RGMII2_RXC"
+          ]
+        },
+        {
+          "n": "P2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P15",
+          "label": "ENET_A_RGMII_RXD3",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_RXD3",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_RD3.",
+          "alt": [
+            "RGMII1_RD3"
+          ]
+        },
+        {
+          "n": "P17",
+          "label": "JTAG_TDI",
+          "type": "JTAG",
+          "signal": "JTAG_TDI",
+          "voltage": "1.8 V",
+          "note": "Processor pad TDI.",
+          "alt": [
+            "TDI"
+          ]
+        },
+        {
+          "n": "P18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P19",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "R15",
+          "label": "ENET_A_RGMII_RXCLK",
+          "type": "Other",
+          "signal": "ENET_A_RGMII_RXCLK",
+          "voltage": "1.8 V",
+          "note": "Processor pad RGMII1_RXC.",
+          "alt": [
+            "RGMII1_RXC"
+          ]
+        },
+        {
+          "n": "R16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "R17",
+          "label": "JTAG_TDO",
+          "type": "JTAG",
+          "signal": "JTAG_TDO",
+          "voltage": "1.8 V",
+          "note": "Processor pad TDO.",
+          "alt": [
+            "TDO"
+          ]
+        },
+        {
+          "n": "R18",
+          "label": "BOOTMODE1",
+          "type": "Other",
+          "signal": "BOOTMODE1",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_AD15.",
+          "alt": [
+            "GPMC0_AD15"
+          ]
+        },
+        {
+          "n": "R19",
+          "label": "JTAG_TRSTN",
+          "type": "JTAG",
+          "signal": "JTAG_TRSTN",
+          "voltage": "1.8 V",
+          "note": "Processor pad TRSTN.",
+          "alt": [
+            "TRSTN"
+          ]
+        },
+        {
+          "n": "R20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "T15",
+          "label": "ENET_MDIO",
+          "type": "Other",
+          "signal": "ENET_MDIO",
+          "voltage": "1.8 V",
+          "note": "Processor pad MDIO0_MDIO.",
+          "alt": [
+            "MDIO0_MDIO"
+          ]
+        },
+        {
+          "n": "T16",
+          "label": "ENET_MDC",
+          "type": "Other",
+          "signal": "ENET_MDC",
+          "voltage": "1.8 V",
+          "note": "Processor pad MDIO0_MDC.",
+          "alt": [
+            "MDIO0_MDC"
+          ]
+        },
+        {
+          "n": "T17",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "U2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "U4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "U15",
+          "label": "SPI0_DI",
+          "type": "SPI",
+          "signal": "SPI0_DI",
+          "voltage": "1.8 V",
+          "note": "Processor pad SPI0_D0.",
+          "alt": [
+            "SPI0_D0"
+          ]
+        },
+        {
+          "n": "U16",
+          "label": "SPI0_CLK",
+          "type": "SPI",
+          "signal": "SPI0_CLK",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "U17",
+          "label": "RESETN",
+          "type": "Other",
+          "signal": "RESETN",
+          "voltage": "1.8 V",
+          "note": "Processor pad RESETZ.",
+          "alt": [
+            "RESETZ"
+          ]
+        },
+        {
+          "n": "U18",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "U19",
+          "label": "BOOTMODE0",
+          "type": "Other",
+          "signal": "BOOTMODE0",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_AD14.",
+          "alt": [
+            "GPMC0_AD14"
+          ]
+        },
+        {
+          "n": "V1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "V15",
+          "label": "SPI0_DO",
+          "type": "SPI",
+          "signal": "SPI0_DO",
+          "voltage": "1.8 V",
+          "note": "Processor pad SPI0_D1.",
+          "alt": [
+            "SPI0_D1"
+          ]
+        },
+        {
+          "n": "V16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "V17",
+          "label": "EXT_EN",
+          "type": "Other",
+          "signal": "EXT_EN",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_BE1N.",
+          "alt": [
+            "GPMC0_BE1N"
+          ]
+        },
+        {
+          "n": "V19",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "V20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "V21",
+          "label": "I2S0_RXD0",
+          "type": "Audio",
+          "signal": "I2S0_RXD0",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCASP0_AXR0.",
+          "alt": [
+            "MCASP0_AXR0"
+          ]
+        },
+        {
+          "n": "W3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "W17",
+          "label": "RTC_VBAT",
+          "type": "Power",
+          "signal": "RTC_VBAT",
+          "voltage": "3 V"
+        },
+        {
+          "n": "W18",
+          "label": "I2S0_LCLK",
+          "type": "Audio",
+          "signal": "I2S0_LCLK",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCASP0_AFSX.",
+          "alt": [
+            "MCASP0_AFSX"
+          ]
+        },
+        {
+          "n": "W19",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "W20",
+          "label": "I2S0_BCLK",
+          "type": "Audio",
+          "signal": "I2S0_BCLK",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCASP0_ACLKX.",
+          "alt": [
+            "MCASP0_ACLKX"
+          ]
+        },
+        {
+          "n": "W21",
+          "label": "I2S0_TXD0",
+          "type": "Audio",
+          "signal": "I2S0_TXD0",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCASP0_AXR1.",
+          "alt": [
+            "MCASP0_AXR1"
+          ]
+        },
+        {
+          "n": "W34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "Y3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "Y8",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "Y9",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "Y10",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "Y11",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "Y15",
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "signal": "SPI0_CS0",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "Y16",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "Y17",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "Y18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "Y19",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "Y20",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "Y21",
+          "label": "SPI1_CLK",
+          "type": "SPI",
+          "signal": "SPI1_CLK",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_AD5.",
+          "alt": [
+            "GPMC0_AD5"
+          ]
+        },
+        {
+          "n": "Y22",
+          "label": "SPI1_DI",
+          "type": "SPI",
+          "signal": "SPI1_DI",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_AD2.",
+          "alt": [
+            "GPMC0_AD2"
+          ]
+        },
+        {
+          "n": "Y23",
+          "label": "SPI1_DO",
+          "type": "SPI",
+          "signal": "SPI1_DO",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_AD3.",
+          "alt": [
+            "GPMC0_AD3"
+          ]
+        },
+        {
+          "n": "Y25",
+          "label": "VCC_IN_5V",
+          "type": "Power",
+          "signal": "VCC_IN_5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": "Y26",
+          "label": "VCC_IN_5V",
+          "type": "Power",
+          "signal": "VCC_IN_5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": "Y27",
+          "label": "VCC_IN_5V",
+          "type": "Power",
+          "signal": "VCC_IN_5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": "Y28",
+          "label": "VCC_IN_5V",
+          "type": "Power",
+          "signal": "VCC_IN_5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": "AA3",
+          "label": "LCD_ID",
+          "type": "Other",
+          "signal": "LCD_ID",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_CSN1.",
+          "alt": [
+            "GPMC0_CSN1"
+          ]
+        },
+        {
+          "n": "AA8",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA9",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AA10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA14",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA15",
+          "label": "I2C_A_SCL",
+          "type": "I2C",
+          "signal": "I2C_A_SCL",
+          "voltage": "1.8 V",
+          "note": "Processor pad I2C1_SCL.",
+          "alt": [
+            "I2C1_SCL"
+          ]
+        },
+        {
+          "n": "AA16",
+          "label": "I2C_A_SDA",
+          "type": "I2C",
+          "signal": "I2C_A_SDA",
+          "voltage": "1.8 V",
+          "note": "Processor pad I2C1_SDA.",
+          "alt": [
+            "I2C1_SDA"
+          ]
+        },
+        {
+          "n": "AA17",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA18",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AA19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA20",
+          "label": "I2C_B_SCL",
+          "type": "I2C",
+          "signal": "I2C_B_SCL",
+          "voltage": "1.8 V",
+          "note": "Processor pad I2C2_SCL.",
+          "alt": [
+            "I2C2_SCL"
+          ]
+        },
+        {
+          "n": "AA21",
+          "label": "I2C_B_SDA",
+          "type": "I2C",
+          "signal": "I2C_B_SDA",
+          "voltage": "1.8 V",
+          "note": "Processor pad I2C2_SDA.",
+          "alt": [
+            "I2C2_SDA"
+          ]
+        },
+        {
+          "n": "AA22",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA23",
+          "label": "SPI1_CS0",
+          "type": "SPI",
+          "signal": "SPI1_CS0",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_AD4.",
+          "alt": [
+            "GPMC0_AD4"
+          ]
+        },
+        {
+          "n": "AA25",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA26",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA27",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA28",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA32",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AA33",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AB3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AB4",
+          "label": "MIPI_DSI1_DP3",
+          "type": "Other",
+          "signal": "MIPI_DSI1_DP3",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_DATA3_P.",
+          "alt": [
+            "DSI_DATA3_P"
+          ]
+        },
+        {
+          "n": "AB5",
+          "label": "MIPI_DSI1_DN3",
+          "type": "Other",
+          "signal": "MIPI_DSI1_DN3",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_DATA3_N.",
+          "alt": [
+            "DSI_DATA3_N"
+          ]
+        },
+        {
+          "n": "AB6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AB7",
+          "label": "MIPI_DSI1_CKP",
+          "type": "Other",
+          "signal": "MIPI_DSI1_CKP",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_CLOCK_P.",
+          "alt": [
+            "DSI_CLOCK_P"
+          ]
+        },
+        {
+          "n": "AB8",
+          "label": "MIPI_DSI1_CKN",
+          "type": "Other",
+          "signal": "MIPI_DSI1_CKN",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_CLOCK_N.",
+          "alt": [
+            "DSI_CLOCK_N"
+          ]
+        },
+        {
+          "n": "AB9",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AB10",
+          "label": "MIPI_DSI1_DP0",
+          "type": "Other",
+          "signal": "MIPI_DSI1_DP0",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_DATA0_P.",
+          "alt": [
+            "DSI_DATA0_P"
+          ]
+        },
+        {
+          "n": "AB11",
+          "label": "MIPI_DSI1_DN0",
+          "type": "Other",
+          "signal": "MIPI_DSI1_DN0",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_DATA0_N.",
+          "alt": [
+            "DSI_DATA0_N"
+          ]
+        },
+        {
+          "n": "AB13",
+          "label": "USB0_DM",
+          "type": "Other",
+          "signal": "USB0_DM",
+          "voltage": "Differential"
+        },
+        {
+          "n": "AB14",
+          "label": "USB0_ID",
+          "type": "Other",
+          "signal": "USB0_ID",
+          "voltage": "1.8 V",
+          "note": "Processor pad SPI0_CS1.",
+          "alt": [
+            "SPI0_CS1"
+          ]
+        },
+        {
+          "n": "AB15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AB16",
+          "label": "USB0_VBUS",
+          "type": "Other",
+          "signal": "USB0_VBUS",
+          "voltage": "5 V"
+        },
+        {
+          "n": "AB17",
+          "label": "CAN0_TX",
+          "type": "CAN",
+          "signal": "CAN0_TX",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCAN0_TX.",
+          "alt": [
+            "MCAN0_TX"
+          ]
+        },
+        {
+          "n": "AB18",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AB19",
+          "label": "CAN1_TX",
+          "type": "CAN",
+          "signal": "CAN1_TX",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_DIR.",
+          "alt": [
+            "GPMC0_DIR"
+          ]
+        },
+        {
+          "n": "AB20",
+          "label": "USB1_VBUS",
+          "type": "Other",
+          "signal": "USB1_VBUS",
+          "voltage": "5 V"
+        },
+        {
+          "n": "AB21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AB22",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AB23",
+          "label": "USB1_DM",
+          "type": "Other",
+          "signal": "USB1_DM",
+          "voltage": "Differential"
+        },
+        {
+          "n": "AB28",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AB31",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AB34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AC4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AC5",
+          "label": "MIPI_DSI1_DP2",
+          "type": "Other",
+          "signal": "MIPI_DSI1_DP2",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_DATA2_P.",
+          "alt": [
+            "DSI_DATA2_P"
+          ]
+        },
+        {
+          "n": "AC6",
+          "label": "MIPI_DSI1_DN2",
+          "type": "Other",
+          "signal": "MIPI_DSI1_DN2",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_DATA2_N.",
+          "alt": [
+            "DSI_DATA2_N"
+          ]
+        },
+        {
+          "n": "AC7",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AC8",
+          "label": "MIPI_DSI1_DP1",
+          "type": "Other",
+          "signal": "MIPI_DSI1_DP1",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_DATA1_P.",
+          "alt": [
+            "DSI_DATA1_P"
+          ]
+        },
+        {
+          "n": "AC9",
+          "label": "MIPI_DSI1_DN1",
+          "type": "Other",
+          "signal": "MIPI_DSI1_DN1",
+          "voltage": "Differential",
+          "note": "Processor pad DSI_DATA1_N.",
+          "alt": [
+            "DSI_DATA1_N"
+          ]
+        },
+        {
+          "n": "AC10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AC14",
+          "label": "USB0_DP",
+          "type": "Other",
+          "signal": "USB0_DP",
+          "voltage": "Differential"
+        },
+        {
+          "n": "AC15",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AC16",
+          "label": "USB0_DRVVBUS",
+          "type": "Other",
+          "signal": "USB0_DRVVBUS",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "AC17",
+          "label": "CAN0_RX",
+          "type": "CAN",
+          "signal": "CAN0_RX",
+          "voltage": "1.8 V",
+          "note": "Processor pad MCAN0_RX.",
+          "alt": [
+            "MCAN0_RX"
+          ]
+        },
+        {
+          "n": "AC18",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AC19",
+          "label": "CAN1_RX",
+          "type": "CAN",
+          "signal": "CAN1_RX",
+          "voltage": "1.8 V",
+          "note": "Processor pad GPMC0_WAIT1.",
+          "alt": [
+            "GPMC0_WAIT1"
+          ]
+        },
+        {
+          "n": "AC20",
+          "label": "USB1_DRVVBUS",
+          "type": "Other",
+          "signal": "USB1_DRVVBUS",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "AC21",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AC22",
+          "label": "USB1_DP",
+          "type": "Other",
+          "signal": "USB1_DP",
+          "voltage": "Differential"
+        },
+        {
+          "n": "AE2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AE4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AE34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AF4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AF35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AG3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AG4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AH2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AH3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AH4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AH34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AJ3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AJ4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AJ35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AK3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AK4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "AL2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AL34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AM13",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AM16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AM19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AM22",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AM35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AN3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AN6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AN9",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AN11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AN15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AN18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AN21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AN33",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP5",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP8",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP13",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP22",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP25",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP28",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP31",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AP34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AR14",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AR17",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AR20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AR26",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AR29",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "AR32",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Top view through the module, using Vantron’s OSM pad identifiers. Only contacts explicitly listed on pages 4–6 are included.",
+      "layout": "single",
+      "index": true
+    }
+  ]
+}

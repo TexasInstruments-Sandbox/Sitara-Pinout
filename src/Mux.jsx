@@ -44,13 +44,13 @@ function Signal({ name, match }) {
 }
 
 export function Mux({ pin, filter = 'All' }) {
-  const balls = pin.ball.split(' / ')
+  const balls = pin.ball?.split(' / ') || [undefined]
   const gpios = pin.gpio?.split(' / ') ?? []
   const matches = modesFor(pin, filter)
   return (
     <>
       <p className="mux-context">
-        <strong>Connector {pin.voltage}</strong>
+        {pin.voltage && <strong>Connector {pin.voltage}</strong>}
         {pin.note && ' ' + pin.note}
       </p>
       {pin.voltageNote && pin.voltageNote !== pin.note && <p>{pin.voltageNote}</p>}
@@ -59,12 +59,12 @@ export function Mux({ pin, filter = 'All' }) {
           <tr>
             <th scope="col">Mode</th>
             {balls.map((ball, i) => (
-              <th scope="col" key={ball}>
-                <strong>Ball {ball}</strong>
+              <th scope="col" key={ball || 'signal'}>
+                <strong>{ball ? 'Ball ' + ball : 'Function'}</strong>
                 <code>{gpios.find((gpio) => !pin.pads || pin.pads[gpio] === ball) ?? 'No GPIO'}</code>
                 <div className="mux-supply">
                   <code>{padField(pin.supply, i)}</code>
-                  <span>Pad {padField(pin.padVoltage, i)}</span>
+                  {pin.padVoltage && <span>Pad {padField(pin.padVoltage, i)}</span>}
                 </div>
               </th>
             ))}
@@ -76,7 +76,7 @@ export function Mux({ pin, filter = 'All' }) {
               <th scope="row">{mode === -2 ? 'Input only' : mode === -1 ? 'Fixed' : mode}</th>
               {balls.map((ball) => {
                 const name = signals.get(ball)
-                return <Signal key={ball} name={name} match={matches.includes(name) && filter} />
+                return <Signal key={ball || 'signal'} name={name} match={matches.includes(name) && filter} />
               })}
             </tr>
           ))}

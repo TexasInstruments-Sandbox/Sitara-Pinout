@@ -1,0 +1,137 @@
+{
+  "Aaeon": {
+    "logo": "aaeon.png",
+    "color": "#025690",
+    "url": "https://www.ti.com/partner/AAEON"
+  },
+  "Beacon Embedded": {
+    "logo": "beacon-embedded.png",
+    "color": "#214680",
+    "url": "https://www.ti.com/partner/BEACN"
+  },
+  "BytesAtWork": {
+    "logo": "bytesatwork.png",
+    "color": "#eeb42d",
+    "url": "https://www.ti.com/partner/BYTES"
+  },
+  "Critical Link": {
+    "logo": "critical-link.png",
+    "color": "#2586bf",
+    "url": "https://www.ti.com/partner/CRLNK"
+  },
+  "Conclusive Engineering": {
+    "logo": "conclusive-engineering.png",
+    "color": "#27518b",
+    "url": "https://www.ti.com/partner/CONCL"
+  },
+  "Engicam": {
+    "logo": "engicam.png",
+    "color": "#354e9f",
+    "url": "https://www.ti.com/partner/ENGCM"
+  },
+  "Ezurio": {
+    "logo": "ezurio.png",
+    "color": "#d9272c",
+    "url": "https://www.ti.com/partner/EZURI"
+  },
+  "Forlinx": {
+    "logo": "forlinx.png",
+    "color": "#e47b26",
+    "url": "https://www.ti.com/partner/FORLX"
+  },
+  "HZHYTECH": {
+    "logo": "hzhytech.png",
+    "color": "#277eb4",
+    "url": "https://www.ti.com/partner/HZHYT"
+  },
+  "Iesy": {
+    "logo": "iesy.png",
+    "color": "#005884",
+    "url": "https://www.ti.com/partner/IESY"
+  },
+  "InHand": {
+    "logo": "inhand.png",
+    "color": "#3b9a42",
+    "url": "https://www.ti.com/partner/INHAND"
+  },
+  "iWave": {
+    "logo": "iwave.png",
+    "color": "#f27b21",
+    "url": "https://www.ti.com/partner/IWAVE"
+  },
+  "Kontron": {
+    "logo": "kontron.png",
+    "color": "#0094c4",
+    "url": "https://www.ti.com/partner/KON"
+  },
+  "MYIR": {
+    "logo": "myir.png",
+    "color": "#1263a2",
+    "url": "https://www.ti.com/partner/MYIR"
+  },
+  "Octavo": {
+    "logo": "octavo.jpg",
+    "color": "#222428",
+    "url": "https://www.ti.com/partner/OCTVO"
+  },
+  "Phytec": {
+    "logo": "phytec.png",
+    "color": "#618b43",
+    "url": "https://www.ti.com/partner/PHYTC"
+  },
+  "Technexion": {
+    "logo": "technexion.png",
+    "color": "#0068a9",
+    "url": "https://www.ti.com/partner/TECHNX"
+  },
+  "Tessolve": {
+    "logo": "tessolve.png",
+    "color": "#225480",
+    "url": "https://www.ti.com/partner/TSSLV"
+  },
+  "Toradex": {
+    "logo": "toradex.png",
+    "color": "#1685b7",
+    "url": "https://www.ti.com/partner/TRDX"
+  },
+  "TQ": {
+    "logo": "tq.png",
+    "color": "#00a1df",
+    "url": "https://www.ti.com/partner/TQ"
+  },
+  "Tronlong": {
+    "logo": "tronlong.png",
+    "color": "#b62b2b",
+    "url": "https://www.ti.com/partner/TRONL"
+  },
+  "Vanteon": {
+    "logo": "vanteon.png",
+    "color": "#007bb5",
+    "url": "https://www.ti.com/partner/VANWS"
+  },
+  "Vantron": {
+    "logo": "vantron.png",
+    "color": "#07a2c5",
+    "url": "https://www.ti.com/partner/VTR"
+  },
+  "Variscite": {
+    "logo": "variscite.png",
+    "color": "#60a540",
+    "url": "https://www.ti.com/partner/VARIS"
+  },
+  "WEATHINK": {
+    "logo": "weathink.png",
+    "color": "#ef8626",
+    "url": "https://www.ti.com/partner/WEATH"
+  },
+  "ZLG": {
+    "logo": "zlg.png",
+    "color": "#18334d",
+    "url": "https://www.ti.com/partner/ZLG"
+  },
+  "congatec": {
+    "logo": "congatec.png",
+    "color": "#1d567c",
+    "url": "https://www.ti.com/partner/CONGA"
+  }
+}

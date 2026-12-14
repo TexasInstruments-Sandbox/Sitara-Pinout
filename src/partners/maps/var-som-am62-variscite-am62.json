@@ -1,0 +1,1861 @@
+{
+  "description": "Assembly-specific assignments are listed on individual contacts. Verify the order code before wiring.",
+  "sources": [
+    {
+      "title": "J1 · table 2 and assembly options",
+      "url": "https://variscite.com/wp-content/uploads/2026/11/VAR-SOM-AM62_Datasheet.pdf#page=26"
+    },
+    {
+      "title": "Optional JTAG · table 91",
+      "url": "https://variscite.com/wp-content/uploads/2026/11/VAR-SOM-AM62_Datasheet.pdf#page=102"
+    },
+    {
+      "title": "Product documentation",
+      "url": "https://variscite.com/system-on-module-som/ti-sitara-am62x/var-som-am62/"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://variscite.com/wp-content/uploads/2025/08/new_VAR-SOM-AM62.webp"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J1",
+      "name": "VAR-SOM SO-DIMM · 200 contacts",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "RGMII1_TX_CTL",
+          "type": "Other",
+          "signal": "RGMII1_TX_CTL",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_73",
+          "ball": "AD19",
+          "note": "Assembly options include no EC → RGMII1_TX_CTL, EC → NC. RG2CM changes the RGMII bank to 1.8 V. Some carriers ground this contact. Verify the carrier and configure as input in that case."
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "RGMII1_TD3",
+          "type": "Other",
+          "signal": "RGMII1_TD3",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_78",
+          "ball": "AD18",
+          "note": "Assembly options include no EC → RGMII1_TD3, EC → ETH0_MDI_A_P. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 4,
+          "label": "RGMII1_RD0",
+          "type": "Other",
+          "signal": "RGMII1_RD0",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_81",
+          "ball": "AB17",
+          "note": "Assembly options include no EC → RGMII1_RD0, EC → ETH0_MDI_C_P. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 5,
+          "label": "RGMII1_TD2",
+          "type": "Other",
+          "signal": "RGMII1_TD2",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_77",
+          "ball": "AE18",
+          "note": "Assembly options include no EC → RGMII1_TD2, EC → ETH0_MDI_A_M. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 6,
+          "label": "RGMII1_RD1",
+          "type": "Other",
+          "signal": "RGMII1_RD1",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_82",
+          "ball": "AC17",
+          "note": "Assembly options include no EC → RGMII1_RD1, EC → ETH0_MDI_C_M. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 7,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 9,
+          "label": "RGMII1_TD1",
+          "type": "Other",
+          "signal": "RGMII1_TD1",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_76",
+          "ball": "AD20",
+          "note": "Assembly options include no EC → RGMII1_TD1, EC → ETH0_MDI_B_P. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 10,
+          "label": "RGMII1_RD2",
+          "type": "Other",
+          "signal": "RGMII1_RD2",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_83",
+          "ball": "AB16",
+          "note": "Assembly options include no EC → RGMII1_RD2, EC → ETH0_MDI_D_P. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 11,
+          "label": "RGMII1_TD0",
+          "type": "Other",
+          "signal": "RGMII1_TD0",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_75",
+          "ball": "AE20",
+          "note": "Assembly options include no EC → RGMII1_TD0, EC → ETH0_MDI_B_M. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 12,
+          "label": "RGMII1_RD3",
+          "type": "Other",
+          "signal": "RGMII1_RD3",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_84",
+          "ball": "AA15",
+          "note": "Assembly options include no EC → RGMII1_RD3, EC → ETH0_MDI_D_M. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 13,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 14,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 15,
+          "label": "RGMII1_RX_CTL",
+          "type": "Other",
+          "signal": "RGMII1_RX_CTL",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_79",
+          "ball": "AE17",
+          "note": "Assembly options include no EC → RGMII1_RX_CTL, EC → ETH0_LED_ACT. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 16,
+          "label": "RGMII1_RXC",
+          "type": "Other",
+          "signal": "RGMII1_RXC",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_80",
+          "ball": "AD17",
+          "note": "Assembly options include no EC → RGMII1_RXC, EC → ETH0_LED_LINK_10_100_1000. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 17,
+          "label": "MCASP0_AXR1",
+          "type": "Audio",
+          "signal": "MCASP0_AXR1",
+          "voltage": null,
+          "gpio": "GPIO1_9",
+          "ball": "B18"
+        },
+        {
+          "n": 18,
+          "label": "GPMC0_WEN",
+          "type": "Other",
+          "signal": "GPMC0_WEN",
+          "voltage": null,
+          "gpio": "GPIO0_34",
+          "ball": "L25",
+          "note": "Assembly options include no AC or GPMC → GPMC0_WEN, AC → DMIC_CLK."
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "GPMC0_WPN",
+          "type": "Other",
+          "signal": "GPMC0_WPN",
+          "voltage": null,
+          "gpio": "GPIO0_39",
+          "ball": "K25",
+          "note": "Assembly options include no AC or GPMC → GPMC0_WPN, AC → DMIC_DATA."
+        },
+        {
+          "n": 21,
+          "label": "GPMC0_AD10",
+          "type": "Other",
+          "signal": "GPMC0_AD10",
+          "voltage": null,
+          "gpio": "GPIO0_25",
+          "ball": "T25",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 22,
+          "label": "GPMC0_AD15",
+          "type": "Other",
+          "signal": "GPMC0_AD15",
+          "voltage": null,
+          "gpio": "GPIO0_30",
+          "ball": "U24",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 23,
+          "label": "GPMC0_AD14",
+          "type": "Other",
+          "signal": "GPMC0_AD14",
+          "voltage": null,
+          "gpio": "GPIO0_29",
+          "ball": "U25",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 24,
+          "label": "GPMC0_AD12",
+          "type": "Other",
+          "signal": "GPMC0_AD12",
+          "voltage": null,
+          "gpio": "GPIO0_27",
+          "ball": "T22",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 25,
+          "label": "GPMC0_AD13",
+          "type": "Other",
+          "signal": "GPMC0_AD13",
+          "voltage": null,
+          "gpio": "GPIO0_28",
+          "ball": "T24",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 26,
+          "label": "GPMC0_AD11",
+          "type": "Other",
+          "signal": "GPMC0_AD11",
+          "voltage": null,
+          "gpio": "GPIO0_26",
+          "ball": "R21",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 28,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 29,
+          "label": "EXT_REFCLK1",
+          "type": "Other",
+          "signal": "EXT_REFCLK1",
+          "voltage": null,
+          "gpio": "GPIO1_30",
+          "ball": "A18"
+        },
+        {
+          "n": 30,
+          "label": "MDIO0_MDIO",
+          "type": "Other",
+          "signal": "MDIO0_MDIO",
+          "voltage": null,
+          "gpio": "GPIO0_85",
+          "ball": "AB22"
+        },
+        {
+          "n": 31,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "Assembly options include standard → NC, GPMC → GPMC0_AD0, OSPI → OSPI0_CLK, MMC2 → MMC2_DAT3."
+        },
+        {
+          "n": 32,
+          "label": "VCC_SOM",
+          "type": "Power",
+          "signal": "VCC_SOM",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 33,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "Assembly options include standard → NC, GPMC → GPMC0_AD1, OSPI → OSPI_LBCLKO, MMC2 → MMC2_DAT2."
+        },
+        {
+          "n": 34,
+          "label": "VCC_SOM",
+          "type": "Power",
+          "signal": "VCC_SOM",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 35,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "Assembly options include standard → NC, GPMC → GPMC0_DIR, OSPI → OSPI0_D1, MMC2 → MMC2_DAT1."
+        },
+        {
+          "n": 36,
+          "label": "VCC_SOM",
+          "type": "Power",
+          "signal": "VCC_SOM",
+          "voltage": "3.3 V",
+          "note": "Assembly options include standard → VCC_SOM, GPMC → GPMC0_OEN_REN, OSPI → OSPI0_DQS, MMC2 → VDDSHV6."
+        },
+        {
+          "n": 37,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 38,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 39,
+          "label": "MCASP0_AFSR",
+          "type": "Audio",
+          "signal": "MCASP0_AFSR",
+          "voltage": null,
+          "gpio": "GPIO1_13",
+          "ball": "E19"
+        },
+        {
+          "n": 40,
+          "label": "GPMC0_AD7",
+          "type": "Other",
+          "signal": "GPMC0_AD7",
+          "voltage": null,
+          "gpio": "GPIO0_22",
+          "ball": "R23",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 41,
+          "label": "MCASP0_AXR2",
+          "type": "Audio",
+          "signal": "MCASP0_AXR2",
+          "voltage": null,
+          "gpio": "GPIO1_8",
+          "ball": "A19"
+        },
+        {
+          "n": 42,
+          "label": "BOOT_SEL",
+          "type": "Other",
+          "signal": "BOOT_SEL",
+          "voltage": null,
+          "note": "Boot source selection."
+        },
+        {
+          "n": 43,
+          "label": "MCASP0_ACLKR",
+          "type": "Audio",
+          "signal": "MCASP0_ACLKR",
+          "voltage": null,
+          "gpio": "GPIO1_14",
+          "ball": "A20"
+        },
+        {
+          "n": 44,
+          "label": "MCAN0_TX",
+          "type": "CAN",
+          "signal": "MCAN0_TX",
+          "voltage": null,
+          "gpio": "GPIO1_24",
+          "ball": "C15"
+        },
+        {
+          "n": 45,
+          "label": "MCASP0_AXR3",
+          "type": "Audio",
+          "signal": "MCASP0_AXR3",
+          "voltage": null,
+          "gpio": "GPIO1_7",
+          "ball": "B19"
+        },
+        {
+          "n": 46,
+          "label": "MCAN0_RX",
+          "type": "CAN",
+          "signal": "MCAN0_RX",
+          "voltage": null,
+          "gpio": "GPIO1_25",
+          "ball": "E15"
+        },
+        {
+          "n": 47,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "note": "Assembly options include standard → GND, GPMC → GPMC0_BE1N, OSPI → OSPI0_CSN3, MMC2 → MMC2_SDCD."
+        },
+        {
+          "n": 48,
+          "label": "GPMC0_AD5",
+          "type": "Other",
+          "signal": "GPMC0_AD5",
+          "voltage": null,
+          "gpio": "GPIO0_20",
+          "ball": "P22",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 49,
+          "label": "SOM_PGOOD",
+          "type": "Power",
+          "signal": "SOM_PGOOD",
+          "voltage": "3.3 V",
+          "note": "Peripheral rail output for carrier sequencing. 200 mA maximum."
+        },
+        {
+          "n": 50,
+          "label": "VOUT0_DATA12",
+          "type": "Other",
+          "signal": "VOUT0_DATA12",
+          "voltage": null,
+          "gpio": "GPIO0_58",
+          "ball": "AB25"
+        },
+        {
+          "n": 51,
+          "label": "VOUT0_DATA13",
+          "type": "Other",
+          "signal": "VOUT0_DATA13",
+          "voltage": null,
+          "gpio": "GPIO0_57",
+          "ball": "AA24"
+        },
+        {
+          "n": 52,
+          "label": "VOUT0_DATA7",
+          "type": "Other",
+          "signal": "VOUT0_DATA7",
+          "voltage": null,
+          "gpio": "GPIO0_52",
+          "ball": "AA25"
+        },
+        {
+          "n": 53,
+          "label": "VOUT0_DATA6",
+          "type": "Other",
+          "signal": "VOUT0_DATA6",
+          "voltage": null,
+          "gpio": "GPIO0_51",
+          "ball": "Y23"
+        },
+        {
+          "n": 54,
+          "label": "RGMII2_RD3",
+          "type": "Other",
+          "signal": "RGMII2_RD3",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_6",
+          "ball": "AE22",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 55,
+          "label": "RGMII2_TD3",
+          "type": "Other",
+          "signal": "RGMII2_TD3",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_0",
+          "ball": "AC20",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 56,
+          "label": "RGMII2_TD2",
+          "type": "Other",
+          "signal": "RGMII2_TD2",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_91",
+          "ball": "AD21",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 57,
+          "label": "RGMII2_RXC",
+          "type": "Other",
+          "signal": "RGMII2_RXC",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_2",
+          "ball": "AD23",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 58,
+          "label": "MCU_UART0_CTSN",
+          "type": "UART",
+          "signal": "MCU_UART0_CTSN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_7",
+          "ball": "A6"
+        },
+        {
+          "n": 59,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "note": "Assembly options include standard → GND, GPMC → GPMC0_CLK, OSPI → OSPI0_D3, MMC2 → MMC2_SDWP."
+        },
+        {
+          "n": 60,
+          "label": "MMC1_CLK",
+          "type": "Other",
+          "signal": "MMC1_CLK",
+          "voltage": "1.8 / 3.3 V",
+          "gpio": "GPIO1_46",
+          "ball": "B22"
+        },
+        {
+          "n": 61,
+          "label": "MMC1_DAT2",
+          "type": "Other",
+          "signal": "MMC1_DAT2",
+          "voltage": "1.8 / 3.3 V",
+          "gpio": "GPIO1_43",
+          "ball": "C21"
+        },
+        {
+          "n": 62,
+          "label": "MMC1_DAT0",
+          "type": "Other",
+          "signal": "MMC1_DAT0",
+          "voltage": "1.8 / 3.3 V",
+          "gpio": "GPIO1_45",
+          "ball": "A22"
+        },
+        {
+          "n": 63,
+          "label": "MMC1_DAT1",
+          "type": "Other",
+          "signal": "MMC1_DAT1",
+          "voltage": "1.8 / 3.3 V",
+          "gpio": "GPIO1_44",
+          "ball": "B21"
+        },
+        {
+          "n": 64,
+          "label": "MMC1_CMD",
+          "type": "Other",
+          "signal": "MMC1_CMD",
+          "voltage": "1.8 / 3.3 V",
+          "gpio": "GPIO1_47",
+          "ball": "A21"
+        },
+        {
+          "n": 65,
+          "label": "MMC1_DAT3",
+          "type": "Other",
+          "signal": "MMC1_DAT3",
+          "voltage": "1.8 / 3.3 V",
+          "gpio": "GPIO1_42",
+          "ball": "D22"
+        },
+        {
+          "n": 66,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 67,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 68,
+          "label": "SPI0_CS1",
+          "type": "SPI",
+          "signal": "SPI0_CS1",
+          "voltage": null,
+          "gpio": "GPIO1_16",
+          "ball": "C13"
+        },
+        {
+          "n": 69,
+          "label": "MCASP0_AXR0",
+          "type": "Audio",
+          "signal": "MCASP0_AXR0",
+          "voltage": null,
+          "gpio": "GPIO1_10",
+          "ball": "E18"
+        },
+        {
+          "n": 70,
+          "label": "OSPI0_D6",
+          "type": "SPI",
+          "signal": "OSPI0_D6",
+          "voltage": null,
+          "gpio": "GPIO0_9",
+          "ball": "H25"
+        },
+        {
+          "n": 71,
+          "label": "RGMII2_RD2",
+          "type": "Other",
+          "signal": "RGMII2_RD2",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_5",
+          "ball": "AC21",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 72,
+          "label": "MCASP0_AFSX",
+          "type": "Audio",
+          "signal": "MCASP0_AFSX",
+          "voltage": null,
+          "gpio": "GPIO1_12",
+          "ball": "D20"
+        },
+        {
+          "n": 73,
+          "label": "RGMII2_TD0",
+          "type": "Other",
+          "signal": "RGMII2_TD0",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_89",
+          "ball": "Y18",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 74,
+          "label": "MDIO0_MDC",
+          "type": "Other",
+          "signal": "MDIO0_MDC",
+          "voltage": null,
+          "gpio": "GPIO0_86",
+          "ball": "AD24"
+        },
+        {
+          "n": 75,
+          "label": "OSPI0_D5",
+          "type": "SPI",
+          "signal": "OSPI0_D5",
+          "voltage": null,
+          "gpio": "GPIO0_8",
+          "ball": "J25"
+        },
+        {
+          "n": 76,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "note": "Assembly options include standard → GND, GPMC → GPMC0_AD2, OSPI → OSPI0_D0, MMC2 → MMC2_CLK."
+        },
+        {
+          "n": 77,
+          "label": "OSPI0_D7",
+          "type": "SPI",
+          "signal": "OSPI0_D7",
+          "voltage": null,
+          "gpio": "GPIO0_10",
+          "ball": "J22"
+        },
+        {
+          "n": 78,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 79,
+          "label": "OSPI0_D4",
+          "type": "SPI",
+          "signal": "OSPI0_D4",
+          "voltage": null,
+          "gpio": "GPIO0_7",
+          "ball": "J23"
+        },
+        {
+          "n": 80,
+          "label": "MMC1_SDCD",
+          "type": "Other",
+          "signal": "MMC1_SDCD",
+          "voltage": null,
+          "gpio": "GPIO1_48",
+          "ball": "D17"
+        },
+        {
+          "n": 81,
+          "label": "RGMII2_RD1",
+          "type": "Other",
+          "signal": "RGMII2_RD1",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_4",
+          "ball": "AB20",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 82,
+          "label": "USB1_DRVVBUS",
+          "type": "Other",
+          "signal": "USB1_DRVVBUS",
+          "voltage": null,
+          "gpio": "GPIO1_51",
+          "ball": "F18"
+        },
+        {
+          "n": 83,
+          "label": "UART0_RXD",
+          "type": "UART",
+          "signal": "UART0_RXD",
+          "voltage": null,
+          "gpio": "GPIO1_20",
+          "ball": "D14"
+        },
+        {
+          "n": 84,
+          "label": "GPMC0_AD4",
+          "type": "Other",
+          "signal": "GPMC0_AD4",
+          "voltage": null,
+          "gpio": "GPIO0_19",
+          "ball": "P24",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 85,
+          "label": "UART0_TXD",
+          "type": "UART",
+          "signal": "UART0_TXD",
+          "voltage": null,
+          "gpio": "GPIO1_21",
+          "ball": "E14"
+        },
+        {
+          "n": 86,
+          "label": "GPMC0_AD6",
+          "type": "Other",
+          "signal": "GPMC0_AD6",
+          "voltage": null,
+          "gpio": "GPIO0_21",
+          "ball": "P21",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 87,
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "I2C0_SDA",
+          "voltage": null,
+          "gpio": "GPIO1_27",
+          "ball": "A16"
+        },
+        {
+          "n": 88,
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "I2C0_SCL",
+          "voltage": null,
+          "gpio": "GPIO1_26",
+          "ball": "B16"
+        },
+        {
+          "n": 89,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 90,
+          "label": "I2C1_SDA",
+          "type": "I2C",
+          "signal": "I2C1_SDA",
+          "voltage": null,
+          "gpio": "GPIO1_29",
+          "ball": "A17"
+        },
+        {
+          "n": 91,
+          "label": "MCU_UART0_RXD",
+          "type": "UART",
+          "signal": "MCU_UART0_RXD",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_5",
+          "ball": "B5"
+        },
+        {
+          "n": 92,
+          "label": "I2C1_SCL",
+          "type": "I2C",
+          "signal": "I2C1_SCL",
+          "voltage": null,
+          "gpio": "GPIO1_28",
+          "ball": "B17"
+        },
+        {
+          "n": 93,
+          "label": "MCU_UART0_RTSN",
+          "type": "UART",
+          "signal": "MCU_UART0_RTSN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_8",
+          "ball": "B6"
+        },
+        {
+          "n": 94,
+          "label": "USB0_DRVVBUS",
+          "type": "Other",
+          "signal": "USB0_DRVVBUS",
+          "voltage": null,
+          "gpio": "GPIO1_50",
+          "ball": "C20"
+        },
+        {
+          "n": 95,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 96,
+          "label": "RGMII2_TXC",
+          "type": "Other",
+          "signal": "RGMII2_TXC",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_88",
+          "ball": "AE21",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 97,
+          "label": "RGMII1_TXC",
+          "type": "Other",
+          "signal": "RGMII1_TXC",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_74",
+          "ball": "AE19",
+          "note": "Assembly options include no EC → RGMII1_TXC, EC → NC. RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 98,
+          "label": "SYS_NRSTIN_3V3",
+          "type": "Other",
+          "signal": "SYS_NRSTIN_3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 99,
+          "label": "MCU_UART0_TXD",
+          "type": "UART",
+          "signal": "MCU_UART0_TXD",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_6",
+          "ball": "A5"
+        },
+        {
+          "n": 100,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "Assembly options include standard → NC, GPMC → GPMC0_CSN0, OSPI → OSPI0_D2, MMC2 → MMC2_CMD."
+        },
+        {
+          "n": 101,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 102,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "Assembly options include standard → NC, GPMC → GPMC0_CSN1, OSPI → OSPI0_CSN0, MMC2 → MMC2_DAT0."
+        },
+        {
+          "n": 103,
+          "label": "VCC_SOM",
+          "type": "Power",
+          "signal": "VCC_SOM",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 104,
+          "label": "USB1_VBUS",
+          "type": "Other",
+          "signal": "USB1_VBUS",
+          "voltage": null,
+          "ball": "AB10"
+        },
+        {
+          "n": 105,
+          "label": "VCC_SOM",
+          "type": "Power",
+          "signal": "VCC_SOM",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 106,
+          "label": "USB0_VBUS",
+          "type": "Other",
+          "signal": "USB0_VBUS",
+          "voltage": null,
+          "ball": "AC11"
+        },
+        {
+          "n": 107,
+          "label": "VCC_SOM",
+          "type": "Power",
+          "signal": "VCC_SOM",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 108,
+          "label": "USB1_DM",
+          "type": "Other",
+          "signal": "USB1_DM",
+          "voltage": null,
+          "ball": "AD10"
+        },
+        {
+          "n": 109,
+          "label": "VCC_SOM",
+          "type": "Power",
+          "signal": "VCC_SOM",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 110,
+          "label": "USB1_DP",
+          "type": "Other",
+          "signal": "USB1_DP",
+          "voltage": null,
+          "ball": "AE9"
+        },
+        {
+          "n": 111,
+          "label": "VCC_SOM",
+          "type": "Power",
+          "signal": "VCC_SOM",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 112,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 113,
+          "label": "RGMII2_TX_CTL",
+          "type": "Other",
+          "signal": "RGMII2_TX_CTL",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_87",
+          "ball": "AA19",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 114,
+          "label": "USB0_DM",
+          "type": "Other",
+          "signal": "USB0_DM",
+          "voltage": null,
+          "ball": "AE11"
+        },
+        {
+          "n": 115,
+          "label": "GPMC0_AD8",
+          "type": "Other",
+          "signal": "GPMC0_AD8",
+          "voltage": null,
+          "gpio": "GPIO0_23",
+          "ball": "R24",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 116,
+          "label": "USB0_DP",
+          "type": "Other",
+          "signal": "USB0_DP",
+          "voltage": null,
+          "ball": "AD11"
+        },
+        {
+          "n": 117,
+          "label": "MCASP0_ACLKX",
+          "type": "Audio",
+          "signal": "MCASP0_ACLKX",
+          "voltage": null,
+          "gpio": "GPIO1_11",
+          "ball": "B20"
+        },
+        {
+          "n": 118,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 119,
+          "label": "CSI0_RXP0",
+          "type": "Other",
+          "signal": "CSI0_RXP0",
+          "voltage": null,
+          "ball": "AC15"
+        },
+        {
+          "n": 120,
+          "label": "RGMII2_RX_CTL",
+          "type": "Other",
+          "signal": "RGMII2_RX_CTL",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_1",
+          "ball": "AD22",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 121,
+          "label": "CSI0_RXN0",
+          "type": "Other",
+          "signal": "CSI0_RXN0",
+          "voltage": null,
+          "ball": "AB14"
+        },
+        {
+          "n": 122,
+          "label": "RGMII2_RD0",
+          "type": "Other",
+          "signal": "RGMII2_RD0",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_3",
+          "ball": "AE23",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 123,
+          "label": "CSI0_RXN1",
+          "type": "Other",
+          "signal": "CSI0_RXN1",
+          "voltage": null,
+          "ball": "AD14"
+        },
+        {
+          "n": 124,
+          "label": "MMC1_SDWP",
+          "type": "Other",
+          "signal": "MMC1_SDWP",
+          "voltage": null,
+          "gpio": "GPIO1_49",
+          "ball": "C17"
+        },
+        {
+          "n": 125,
+          "label": "CSI0_RXP1",
+          "type": "Other",
+          "signal": "CSI0_RXP1",
+          "voltage": null,
+          "ball": "AE14"
+        },
+        {
+          "n": 126,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 127,
+          "label": "CSI0_RXP2",
+          "type": "Other",
+          "signal": "CSI0_RXP2",
+          "voltage": null,
+          "ball": "AE13"
+        },
+        {
+          "n": 128,
+          "label": "MCU_RESETSTATZ",
+          "type": "Other",
+          "signal": "MCU_RESETSTATZ",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_21",
+          "ball": "B12"
+        },
+        {
+          "n": 129,
+          "label": "CSI0_RXN2",
+          "type": "Other",
+          "signal": "CSI0_RXN2",
+          "voltage": null,
+          "ball": "AD13"
+        },
+        {
+          "n": 130,
+          "label": "MCU_RESETZ",
+          "type": "Other",
+          "signal": "MCU_RESETZ",
+          "voltage": null,
+          "ball": "E11"
+        },
+        {
+          "n": 131,
+          "label": "CSI0_RXN3",
+          "type": "Other",
+          "signal": "CSI0_RXN3",
+          "voltage": null,
+          "ball": "AB12"
+        },
+        {
+          "n": 132,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 133,
+          "label": "CSI0_RXP3",
+          "type": "Other",
+          "signal": "CSI0_RXP3",
+          "voltage": null,
+          "ball": "AC13"
+        },
+        {
+          "n": 134,
+          "label": "RESET_REQZ",
+          "type": "Other",
+          "signal": "RESET_REQZ",
+          "voltage": null,
+          "ball": "F20"
+        },
+        {
+          "n": 135,
+          "label": "CSI0_RXCLKP",
+          "type": "Other",
+          "signal": "CSI0_RXCLKP",
+          "voltage": null,
+          "ball": "AE15"
+        },
+        {
+          "n": 136,
+          "label": "MCU_ERRORN",
+          "type": "Other",
+          "signal": "MCU_ERRORN",
+          "voltage": null,
+          "ball": "D1"
+        },
+        {
+          "n": 137,
+          "label": "CSI0_RXCLKN",
+          "type": "Other",
+          "signal": "CSI0_RXCLKN",
+          "voltage": null,
+          "ball": "AD15"
+        },
+        {
+          "n": 138,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 139,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 140,
+          "label": "WKUP_I2C0_SCL",
+          "type": "I2C",
+          "signal": "WKUP_I2C0_SCL",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_19",
+          "ball": "B9"
+        },
+        {
+          "n": 141,
+          "label": "WKUP_I2C0_SDA",
+          "type": "I2C",
+          "signal": "WKUP_I2C0_SDA",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_20",
+          "ball": "A9"
+        },
+        {
+          "n": 142,
+          "label": "WKUP_UART0_CTSN",
+          "type": "UART",
+          "signal": "WKUP_UART0_CTSN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_11",
+          "ball": "C6"
+        },
+        {
+          "n": 143,
+          "label": "WKUP_UART0_RTSN",
+          "type": "UART",
+          "signal": "WKUP_UART0_RTSN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_12",
+          "ball": "A4"
+        },
+        {
+          "n": 144,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 145,
+          "label": "WKUP_UART0_RXD",
+          "type": "UART",
+          "signal": "WKUP_UART0_RXD",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_9",
+          "ball": "B4"
+        },
+        {
+          "n": 146,
+          "label": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SCL",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_17",
+          "ball": "A8"
+        },
+        {
+          "n": 147,
+          "label": "WKUP_UART0_TXD",
+          "type": "UART",
+          "signal": "WKUP_UART0_TXD",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_10",
+          "ball": "C5"
+        },
+        {
+          "n": 148,
+          "label": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SDA",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_18",
+          "ball": "D10"
+        },
+        {
+          "n": 149,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 150,
+          "label": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CLK",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_2",
+          "ball": "A7"
+        },
+        {
+          "n": 151,
+          "label": "MCU_SPI0_D0",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D0",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_3",
+          "ball": "D9"
+        },
+        {
+          "n": 152,
+          "label": "MCU_SPI0_D1",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D1",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_4",
+          "ball": "C9"
+        },
+        {
+          "n": 153,
+          "label": "MCU_SPI0_CS1",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CS1",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_1",
+          "ball": "B8"
+        },
+        {
+          "n": 154,
+          "label": "MCU_MCAN1_RX",
+          "type": "CAN",
+          "signal": "MCU_MCAN1_RX",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_16",
+          "ball": "D4"
+        },
+        {
+          "n": 155,
+          "label": "MCU_MCAN0_RX",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_RX",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_14",
+          "ball": "B3"
+        },
+        {
+          "n": 156,
+          "label": "MCU_MCAN1_TX",
+          "type": "CAN",
+          "signal": "MCU_MCAN1_TX",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_15",
+          "ball": "E5"
+        },
+        {
+          "n": 157,
+          "label": "MCU_MCAN0_TX",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_TX",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_13",
+          "ball": "D6"
+        },
+        {
+          "n": 158,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 159,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 160,
+          "label": "OLDI0_A1N",
+          "type": "Other",
+          "signal": "OLDI0_A1N",
+          "voltage": null,
+          "ball": "AD3"
+        },
+        {
+          "n": 161,
+          "label": "OLDI0_A0N",
+          "type": "Other",
+          "signal": "OLDI0_A0N",
+          "voltage": null,
+          "ball": "AA5"
+        },
+        {
+          "n": 162,
+          "label": "OLDI0_A1P",
+          "type": "Other",
+          "signal": "OLDI0_A1P",
+          "voltage": null,
+          "ball": "AB4"
+        },
+        {
+          "n": 163,
+          "label": "OLDI0_A0P",
+          "type": "Other",
+          "signal": "OLDI0_A0P",
+          "voltage": null,
+          "ball": "Y6"
+        },
+        {
+          "n": 164,
+          "label": "OLDI0_A2N",
+          "type": "Other",
+          "signal": "OLDI0_A2N",
+          "voltage": null,
+          "ball": "Y8"
+        },
+        {
+          "n": 165,
+          "label": "OLDI0_A3N",
+          "type": "Other",
+          "signal": "OLDI0_A3N",
+          "voltage": null,
+          "ball": "AB6"
+        },
+        {
+          "n": 166,
+          "label": "OLDI0_A2P",
+          "type": "Other",
+          "signal": "OLDI0_A2P",
+          "voltage": null,
+          "ball": "AA8"
+        },
+        {
+          "n": 167,
+          "label": "OLDI0_A3P",
+          "type": "Other",
+          "signal": "OLDI0_A3P",
+          "voltage": null,
+          "ball": "AA7"
+        },
+        {
+          "n": 168,
+          "label": "OLDI0_CLK0N",
+          "type": "Other",
+          "signal": "OLDI0_CLK0N",
+          "voltage": null,
+          "ball": "AD4"
+        },
+        {
+          "n": 169,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 170,
+          "label": "OLDI0_CLK0P",
+          "type": "Other",
+          "signal": "OLDI0_CLK0P",
+          "voltage": null,
+          "ball": "AE3"
+        },
+        {
+          "n": 171,
+          "label": "GPMC0_AD9",
+          "type": "Other",
+          "signal": "GPMC0_AD9",
+          "voltage": null,
+          "gpio": "GPIO0_24",
+          "ball": "R25",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 172,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 173,
+          "label": "GPMC0_AD3",
+          "type": "Other",
+          "signal": "GPMC0_AD3",
+          "voltage": null,
+          "gpio": "GPIO0_18",
+          "ball": "N25",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
+        },
+        {
+          "n": 174,
+          "label": "GPMC0_CSN2",
+          "type": "Other",
+          "signal": "GPMC0_CSN2",
+          "voltage": null,
+          "gpio": "GPIO0_43",
+          "ball": "K22"
+        },
+        {
+          "n": 175,
+          "label": "GPMC0_WAIT1",
+          "type": "Other",
+          "signal": "GPMC0_WAIT1",
+          "voltage": null,
+          "gpio": "GPIO0_38",
+          "ball": "V25"
+        },
+        {
+          "n": 176,
+          "label": "GPMC0_CSN3",
+          "type": "Other",
+          "signal": "GPMC0_CSN3",
+          "voltage": null,
+          "gpio": "GPIO0_44",
+          "ball": "K24"
+        },
+        {
+          "n": 177,
+          "label": "RGMII2_TD1",
+          "type": "Other",
+          "signal": "RGMII2_TD1",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_90",
+          "ball": "AA18",
+          "note": "RG2CM changes the RGMII bank to 1.8 V."
+        },
+        {
+          "n": 178,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 179,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 180,
+          "label": "OLDI0_CLK1N",
+          "type": "Other",
+          "signal": "OLDI0_CLK1N",
+          "voltage": null,
+          "ball": "AE4"
+        },
+        {
+          "n": 181,
+          "label": "OLDI0_A7P",
+          "type": "Other",
+          "signal": "OLDI0_A7P",
+          "voltage": null,
+          "ball": "AE7"
+        },
+        {
+          "n": 182,
+          "label": "OLDI0_CLK1P",
+          "type": "Other",
+          "signal": "OLDI0_CLK1P",
+          "voltage": null,
+          "ball": "AD5"
+        },
+        {
+          "n": 183,
+          "label": "OLDI0_A7N",
+          "type": "Other",
+          "signal": "OLDI0_A7N",
+          "voltage": null,
+          "ball": "AD8"
+        },
+        {
+          "n": 184,
+          "label": "OLDI0_A4N",
+          "type": "Other",
+          "signal": "OLDI0_A4N",
+          "voltage": null,
+          "ball": "AC6"
+        },
+        {
+          "n": 185,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 186,
+          "label": "OLDI0_A4P",
+          "type": "Other",
+          "signal": "OLDI0_A4P",
+          "voltage": null,
+          "ball": "AC5"
+        },
+        {
+          "n": 187,
+          "label": "SPI0_D0",
+          "type": "SPI",
+          "signal": "SPI0_D0",
+          "voltage": null,
+          "gpio": "GPIO1_18",
+          "ball": "B13",
+          "note": "Assembly options include no TP → SPI0_D0, TP → TS_X-."
+        },
+        {
+          "n": 188,
+          "label": "OLDI0_A5N",
+          "type": "Other",
+          "signal": "OLDI0_A5N",
+          "voltage": null,
+          "ball": "AE5"
+        },
+        {
+          "n": 189,
+          "label": "SPI0_CLK",
+          "type": "SPI",
+          "signal": "SPI0_CLK",
+          "voltage": null,
+          "gpio": "GPIO1_17",
+          "ball": "A14",
+          "note": "Assembly options include no TP → SPI0_CLK, TP → TS_X+."
+        },
+        {
+          "n": 190,
+          "label": "OLDI0_A5P",
+          "type": "Other",
+          "signal": "OLDI0_A5P",
+          "voltage": null,
+          "ball": "AD6"
+        },
+        {
+          "n": 191,
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "signal": "SPI0_CS0",
+          "voltage": null,
+          "gpio": "GPIO1_15",
+          "ball": "A13",
+          "note": "Assembly options include no TP → SPI0_CS0, TP → TS_Y+."
+        },
+        {
+          "n": 192,
+          "label": "OLDI0_A6N",
+          "type": "Other",
+          "signal": "OLDI0_A6N",
+          "voltage": null,
+          "ball": "AE6"
+        },
+        {
+          "n": 193,
+          "label": "SPI0_D1",
+          "type": "SPI",
+          "signal": "SPI0_D1",
+          "voltage": null,
+          "gpio": "GPIO1_19",
+          "ball": "B14",
+          "note": "Assembly options include no TP → SPI0_D1, TP → TS_Y-."
+        },
+        {
+          "n": 194,
+          "label": "OLDI0_A6P",
+          "type": "Other",
+          "signal": "OLDI0_A6P",
+          "voltage": null,
+          "ball": "AD7"
+        },
+        {
+          "n": 195,
+          "label": "AGND",
+          "type": "Ground",
+          "signal": "AGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 196,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "Assembly options include no AC or GPMC → NC, GPMC without AC → GPMC0_WEN, AC → HPOUTFB."
+        },
+        {
+          "n": 197,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "Assembly options include no AC or GPMC → NC, GPMC without AC → GPMC0_WPN, AC → LINEIN1_LP."
+        },
+        {
+          "n": 198,
+          "label": "GPMC0_ADVN_ALE",
+          "type": "Other",
+          "signal": "GPMC0_ADVN_ALE",
+          "voltage": null,
+          "gpio": "GPIO0_32",
+          "ball": "L23",
+          "note": "Assembly options include no AC → GPMC0_ADVN_ALE, AC → HPLOUT."
+        },
+        {
+          "n": 199,
+          "label": "GPMC0_WAIT0",
+          "type": "Other",
+          "signal": "GPMC0_WAIT0",
+          "voltage": null,
+          "gpio": "GPIO0_37",
+          "ball": "U23",
+          "note": "Assembly options include no AC → GPMC0_WAIT0, AC → LINEIN1_RP."
+        },
+        {
+          "n": 200,
+          "label": "GPMC0_BE0N_CLE",
+          "type": "Other",
+          "signal": "GPMC0_BE0N_CLE",
+          "voltage": null,
+          "gpio": "GPIO0_35",
+          "ball": "M24",
+          "note": "Assembly options include no AC → GPMC0_BE0N_CLE, AC → HPROUT."
+        }
+      ],
+      "note": "Read from the pin 1 end, odd and even contacts on opposite sides. Labels assume no optional assembly routes. Check each contact against your order code, including ground and power pins.",
+      "index": true
+    },
+    {
+      "id": "JTAG",
+      "name": "Optional JTAG · 14 positions",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VDD_3V3",
+          "type": "Power",
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "TMS",
+          "voltage": "3.3 V",
+          "ball": "B11"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "TCK",
+          "voltage": "3.3 V",
+          "ball": "A10"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "TDO",
+          "voltage": "3.3 V",
+          "ball": "D12"
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "No signal shown in the module pin table."
+        },
+        {
+          "n": 8,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "TDI",
+          "voltage": "3.3 V",
+          "ball": "A11"
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 10,
+          "label": "JTAG_EMU_RSTn",
+          "type": "JTAG",
+          "signal": "JTAG_EMU_RSTn",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "TRST#",
+          "type": "JTAG",
+          "signal": "TRST#",
+          "voltage": "3.3 V",
+          "ball": "B10"
+        },
+        {
+          "n": 12,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "EMU0",
+          "voltage": "3.3 V",
+          "ball": "E12"
+        },
+        {
+          "n": 13,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "No signal shown in the module pin table."
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "EMU1",
+          "voltage": "3.3 V",
+          "ball": "C11"
+        }
+      ],
+      "note": "Usually unpopulated. Read from position 1 at the 3.3 V reference end. Positions 7 and 13 have no assigned signal in the datasheet."
+    }
+  ]
+}

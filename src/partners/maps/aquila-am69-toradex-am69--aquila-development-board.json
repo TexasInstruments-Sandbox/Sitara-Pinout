@@ -1,0 +1,1450 @@
+{
+  "description": "Jumper banks link the module with on-board peripherals. Read from contact 1 and check the V1.2A routing before connecting external hardware.",
+  "sources": [
+    {
+      "title": "Aquila Development Board V1.2A · sheets 32–33",
+      "url": "https://docs.toradex.com/115721-aquila-development-board-v1.2a-schematics.pdf#page=32"
+    },
+    {
+      "title": "Development board V1.2 · tables 23–30 and 33–35",
+      "url": "https://docs.toradex.com/116997-aquila_development_board_datasheet.pdf#page=35"
+    },
+    {
+      "title": "Module connector · tables 3–5",
+      "url": "https://docs.toradex.com/115514-aquila_am69_datasheet.pdf#page=17"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/aquila-development-board/"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://docs.toradex.com/115452-aquila-development-board.png"
+    },
+    {
+      "title": "Aquila V1.3 · assembly, sheet 2",
+      "url": "https://docs.toradex.com/117140-aquila-development-board-v1.3-assembly-drawing.zip"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J9",
+      "name": "GPIO · jumper bank",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GPIO_01",
+          "type": "GPIO",
+          "signal": "GPIO_01",
+          "voltage": "1.8 V",
+          "contact": "X1.D23"
+        },
+        {
+          "n": 2,
+          "label": "GPIO_01_JMP",
+          "type": "GPIO",
+          "signal": "GPIO_01_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D23"
+        },
+        {
+          "n": 3,
+          "label": "GPIO_02",
+          "type": "GPIO",
+          "signal": "GPIO_02",
+          "voltage": "1.8 V",
+          "contact": "X1.D24"
+        },
+        {
+          "n": 4,
+          "label": "GPIO_02_JMP",
+          "type": "GPIO",
+          "signal": "GPIO_02_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D24"
+        },
+        {
+          "n": 5,
+          "label": "GPIO_03",
+          "type": "GPIO",
+          "signal": "GPIO_03",
+          "voltage": "1.8 V",
+          "contact": "X1.D25"
+        },
+        {
+          "n": 6,
+          "label": "GPIO_03_JMP",
+          "type": "GPIO",
+          "signal": "GPIO_03_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D25"
+        },
+        {
+          "n": 7,
+          "label": "GPIO_04",
+          "type": "GPIO",
+          "signal": "GPIO_04",
+          "voltage": "1.8 V",
+          "contact": "X1.C20"
+        },
+        {
+          "n": 8,
+          "label": "GPIO_04_JMP",
+          "type": "GPIO",
+          "signal": "GPIO_04_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.C20"
+        },
+        {
+          "n": 9,
+          "label": "GPIO_05",
+          "type": "GPIO",
+          "signal": "GPIO_05",
+          "voltage": "1.8 V",
+          "contact": "X1.C21"
+        },
+        {
+          "n": 10,
+          "label": "GPIO_05_JMP",
+          "type": "GPIO",
+          "signal": "GPIO_05_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.C21"
+        },
+        {
+          "n": 11,
+          "label": "GPIO_06",
+          "type": "GPIO",
+          "signal": "GPIO_06",
+          "voltage": "1.8 V",
+          "contact": "X1.C22"
+        },
+        {
+          "n": 12,
+          "label": "GPIO_06_JMP",
+          "type": "GPIO",
+          "signal": "GPIO_06_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.C22"
+        },
+        {
+          "n": 13,
+          "label": "GPIO_07",
+          "type": "GPIO",
+          "signal": "GPIO_07",
+          "voltage": "1.8 V",
+          "contact": "X1.C23"
+        },
+        {
+          "n": 14,
+          "label": "GPIO_07_JMP",
+          "type": "GPIO",
+          "signal": "GPIO_07_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.C23"
+        },
+        {
+          "n": 15,
+          "label": "GPIO_08",
+          "type": "GPIO",
+          "signal": "GPIO_08",
+          "voltage": "1.8 V",
+          "contact": "X1.C24"
+        },
+        {
+          "n": 16,
+          "label": "GPIO_08_JMP",
+          "type": "GPIO",
+          "signal": "GPIO_08_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.C24"
+        },
+        {
+          "n": 17,
+          "label": "PWR_1V8_MOCI",
+          "type": "Power",
+          "signal": "PWR_1V8_MOCI",
+          "voltage": "1.8 V",
+          "contact": "X1.B96"
+        },
+        {
+          "n": 18,
+          "label": "PWR_1V8_MOCI_JMP",
+          "type": "Power",
+          "signal": "PWR_1V8_MOCI_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B96"
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. J9A mirrors the odd contacts on the module side. J9B mirrors the even contacts on the peripheral side. Check jumper placement before use.",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
+    },
+    {
+      "id": "J8",
+      "name": "UART · jumper bank",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "UART_1_RXD",
+          "type": "UART",
+          "signal": "UART_1_RXD",
+          "voltage": "1.8 V",
+          "contact": "X1.B35"
+        },
+        {
+          "n": 2,
+          "label": "UART_1_RXD_JMP",
+          "type": "UART",
+          "signal": "UART_1_RXD_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B35"
+        },
+        {
+          "n": 3,
+          "label": "UART_1_TXD",
+          "type": "UART",
+          "signal": "UART_1_TXD",
+          "voltage": "1.8 V",
+          "contact": "X1.B37"
+        },
+        {
+          "n": 4,
+          "label": "UART_1_TXD_JMP",
+          "type": "UART",
+          "signal": "UART_1_TXD_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B37"
+        },
+        {
+          "n": 5,
+          "label": "UART_1_RTS",
+          "type": "UART",
+          "signal": "UART_1_RTS",
+          "voltage": "1.8 V",
+          "contact": "X1.B38"
+        },
+        {
+          "n": 6,
+          "label": "UART_1_RTS_JMP",
+          "type": "UART",
+          "signal": "UART_1_RTS_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B38"
+        },
+        {
+          "n": 7,
+          "label": "UART_1_CTS",
+          "type": "UART",
+          "signal": "UART_1_CTS",
+          "voltage": "1.8 V",
+          "contact": "X1.B36"
+        },
+        {
+          "n": 8,
+          "label": "UART_1_CTS_JMP",
+          "type": "UART",
+          "signal": "UART_1_CTS_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B36"
+        },
+        {
+          "n": 9,
+          "label": "UART_2_RXD",
+          "type": "UART",
+          "signal": "UART_2_RXD",
+          "voltage": "1.8 V",
+          "contact": "X1.B31"
+        },
+        {
+          "n": 10,
+          "label": "UART_2_RXD_JMP",
+          "type": "UART",
+          "signal": "UART_2_RXD_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B31"
+        },
+        {
+          "n": 11,
+          "label": "UART_2_TXD",
+          "type": "UART",
+          "signal": "UART_2_TXD",
+          "voltage": "1.8 V",
+          "contact": "X1.B33"
+        },
+        {
+          "n": 12,
+          "label": "UART_2_TXD_JMP",
+          "type": "UART",
+          "signal": "UART_2_TXD_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B33"
+        },
+        {
+          "n": 13,
+          "label": "UART_2_RTS",
+          "type": "UART",
+          "signal": "UART_2_RTS",
+          "voltage": "1.8 V",
+          "contact": "X1.B34"
+        },
+        {
+          "n": 14,
+          "label": "UART_2_RTS_JMP",
+          "type": "UART",
+          "signal": "UART_2_RTS_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B34"
+        },
+        {
+          "n": 15,
+          "label": "UART_2_CTS",
+          "type": "UART",
+          "signal": "UART_2_CTS",
+          "voltage": "1.8 V",
+          "contact": "X1.B32"
+        },
+        {
+          "n": 16,
+          "label": "UART_2_CTS_JMP",
+          "type": "UART",
+          "signal": "UART_2_CTS_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B32"
+        },
+        {
+          "n": 17,
+          "label": "UART_3_RXD",
+          "type": "UART",
+          "signal": "UART_3_RXD",
+          "voltage": "1.8 V",
+          "contact": "X1.D19"
+        },
+        {
+          "n": 18,
+          "label": "UART_3_RXD_JMP",
+          "type": "UART",
+          "signal": "UART_3_RXD_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D19"
+        },
+        {
+          "n": 19,
+          "label": "UART_3_TXD",
+          "type": "UART",
+          "signal": "UART_3_TXD",
+          "voltage": "1.8 V",
+          "contact": "X1.D20"
+        },
+        {
+          "n": 20,
+          "label": "UART_3_TXD_JMP",
+          "type": "UART",
+          "signal": "UART_3_TXD_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D20"
+        },
+        {
+          "n": 21,
+          "label": "UART_4_RXD",
+          "type": "UART",
+          "signal": "UART_4_RXD",
+          "voltage": "1.8 V",
+          "contact": "X1.D21"
+        },
+        {
+          "n": 22,
+          "label": "UART_4_RXD_JMP",
+          "type": "UART",
+          "signal": "UART_4_RXD_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D21"
+        },
+        {
+          "n": 23,
+          "label": "UART_4_TXD",
+          "type": "UART",
+          "signal": "UART_4_TXD",
+          "voltage": "1.8 V",
+          "contact": "X1.D22"
+        },
+        {
+          "n": 24,
+          "label": "UART_4_TXD_JMP",
+          "type": "UART",
+          "signal": "UART_4_TXD_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D22"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. J8A mirrors the odd contacts on the module side. J8B mirrors the even contacts on the peripheral side. Check jumper placement before use.",
+      "view": {
+        "reverse": true,
+        "swap": true
+      }
+    },
+    {
+      "id": "J1",
+      "name": "PWM and CAN · jumper bank",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "PWM_1",
+          "type": "PWM",
+          "signal": "PWM_1",
+          "voltage": "1.8 V",
+          "contact": "X1.C25"
+        },
+        {
+          "n": 2,
+          "label": "PWM_1_JMP",
+          "type": "PWM",
+          "signal": "PWM_1_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.C25"
+        },
+        {
+          "n": 3,
+          "label": "PWM_2",
+          "type": "PWM",
+          "signal": "PWM_2",
+          "voltage": "1.8 V",
+          "contact": "X1.C26"
+        },
+        {
+          "n": 4,
+          "label": "PWM_2_JMP",
+          "type": "PWM",
+          "signal": "PWM_2_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.C26"
+        },
+        {
+          "n": 5,
+          "label": "CAN_1_TX",
+          "type": "CAN",
+          "signal": "CAN_1_TX",
+          "voltage": "1.8 V",
+          "contact": "X1.B48"
+        },
+        {
+          "n": 6,
+          "label": "CAN_1_TX_JMP",
+          "type": "CAN",
+          "signal": "CAN_1_TX_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B48"
+        },
+        {
+          "n": 7,
+          "label": "CAN_1_RX",
+          "type": "CAN",
+          "signal": "CAN_1_RX",
+          "voltage": "1.8 V",
+          "contact": "X1.B49"
+        },
+        {
+          "n": 8,
+          "label": "CAN_1_RX_JMP",
+          "type": "CAN",
+          "signal": "CAN_1_RX_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B49"
+        },
+        {
+          "n": 9,
+          "label": "CAN_2_TX",
+          "type": "CAN",
+          "signal": "CAN_2_TX",
+          "voltage": "1.8 V",
+          "contact": "X1.B50"
+        },
+        {
+          "n": 10,
+          "label": "CAN_2_TX_JMP",
+          "type": "CAN",
+          "signal": "CAN_2_TX_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B50"
+        },
+        {
+          "n": 11,
+          "label": "CAN_2_RX",
+          "type": "CAN",
+          "signal": "CAN_2_RX",
+          "voltage": "1.8 V",
+          "contact": "X1.B51"
+        },
+        {
+          "n": 12,
+          "label": "CAN_2_RX_JMP",
+          "type": "CAN",
+          "signal": "CAN_2_RX_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B51"
+        },
+        {
+          "n": 13,
+          "label": "CAN_3_TX",
+          "type": "CAN",
+          "signal": "CAN_3_TX",
+          "voltage": "1.8 V",
+          "contact": "X1.B53"
+        },
+        {
+          "n": 14,
+          "label": "CAN_3_TX_JMP",
+          "type": "CAN",
+          "signal": "CAN_3_TX_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B53"
+        },
+        {
+          "n": 15,
+          "label": "CAN_3_RX",
+          "type": "CAN",
+          "signal": "CAN_3_RX",
+          "voltage": "1.8 V",
+          "contact": "X1.B54"
+        },
+        {
+          "n": 16,
+          "label": "CAN_3_RX_JMP",
+          "type": "CAN",
+          "signal": "CAN_3_RX_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B54"
+        },
+        {
+          "n": 17,
+          "label": "CAN_4_TX",
+          "type": "CAN",
+          "signal": "CAN_4_TX",
+          "voltage": "1.8 V",
+          "contact": "X1.B55"
+        },
+        {
+          "n": 18,
+          "label": "CAN_4_TX_JMP",
+          "type": "CAN",
+          "signal": "CAN_4_TX_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B55"
+        },
+        {
+          "n": 19,
+          "label": "CAN_4_RX",
+          "type": "CAN",
+          "signal": "CAN_4_RX",
+          "voltage": "1.8 V",
+          "contact": "X1.B56"
+        },
+        {
+          "n": 20,
+          "label": "CAN_4_RX_JMP",
+          "type": "CAN",
+          "signal": "CAN_4_RX_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.B56"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. J1A mirrors the odd contacts on the module side. J1B mirrors the even contacts on the peripheral side. Check jumper placement before use.",
+      "view": {}
+    },
+    {
+      "id": "J2",
+      "name": "SPI · jumper bank",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "SPI_1_CLK",
+          "type": "SPI",
+          "signal": "SPI_1_CLK",
+          "voltage": "1.8 V",
+          "contact": "X1.D12"
+        },
+        {
+          "n": 2,
+          "label": "SPI_1_CLK_JMP",
+          "type": "SPI",
+          "signal": "SPI_1_CLK_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D12"
+        },
+        {
+          "n": 3,
+          "label": "SPI_1_CS",
+          "type": "SPI",
+          "signal": "SPI_1_CS",
+          "voltage": "1.8 V",
+          "contact": "X1.D9"
+        },
+        {
+          "n": 4,
+          "label": "SPI_1_CS_JMP",
+          "type": "SPI",
+          "signal": "SPI_1_CS_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D9"
+        },
+        {
+          "n": 5,
+          "label": "SPI_1_MISO",
+          "type": "SPI",
+          "signal": "SPI_1_MISO",
+          "voltage": "1.8 V",
+          "contact": "X1.D10"
+        },
+        {
+          "n": 6,
+          "label": "SPI_1_MISO_JMP",
+          "type": "SPI",
+          "signal": "SPI_1_MISO_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D10"
+        },
+        {
+          "n": 7,
+          "label": "SPI_1_MOSI",
+          "type": "SPI",
+          "signal": "SPI_1_MOSI",
+          "voltage": "1.8 V",
+          "contact": "X1.D11"
+        },
+        {
+          "n": 8,
+          "label": "SPI_1_MOSI_JMP",
+          "type": "SPI",
+          "signal": "SPI_1_MOSI_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D11"
+        },
+        {
+          "n": 9,
+          "label": "SPI_2_CLK",
+          "type": "SPI",
+          "signal": "SPI_2_CLK",
+          "voltage": "1.8 V",
+          "contact": "X1.D14"
+        },
+        {
+          "n": 10,
+          "label": "SPI_2_CLK_JMP",
+          "type": "SPI",
+          "signal": "SPI_2_CLK_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D14"
+        },
+        {
+          "n": 11,
+          "label": "SPI_2_CS",
+          "type": "SPI",
+          "signal": "SPI_2_CS",
+          "voltage": "1.8 V",
+          "contact": "X1.D16"
+        },
+        {
+          "n": 12,
+          "label": "SPI_2_CS_JMP",
+          "type": "SPI",
+          "signal": "SPI_2_CS_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D16"
+        },
+        {
+          "n": 13,
+          "label": "SPI_2_MISO",
+          "type": "SPI",
+          "signal": "SPI_2_MISO",
+          "voltage": "1.8 V",
+          "contact": "X1.D15"
+        },
+        {
+          "n": 14,
+          "label": "SPI_2_MISO_JMP",
+          "type": "SPI",
+          "signal": "SPI_2_MISO_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D15"
+        },
+        {
+          "n": 15,
+          "label": "SPI_2_MOSI",
+          "type": "SPI",
+          "signal": "SPI_2_MOSI",
+          "voltage": "1.8 V",
+          "contact": "X1.D17"
+        },
+        {
+          "n": 16,
+          "label": "SPI_2_MOSI_JMP",
+          "type": "SPI",
+          "signal": "SPI_2_MOSI_JMP",
+          "voltage": "1.8 V",
+          "contact": "X1.D17"
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "signal": "CTRL_TAMPER1",
+          "voltage": null,
+          "contact": "X1.C15",
+          "note": "This carrier net reaches a contact with no connection on Aquila AM69/TDA4."
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "type": "NC",
+          "signal": "CTRL_TAMPER1_JMP",
+          "voltage": null,
+          "contact": "X1.C15",
+          "note": "This carrier net reaches a contact with no connection on Aquila AM69/TDA4."
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "signal": "CTRL_TAMPER0",
+          "voltage": null,
+          "contact": "X1.C14",
+          "note": "This carrier net reaches a contact with no connection on Aquila AM69/TDA4."
+        },
+        {
+          "n": 20,
+          "label": "NC",
+          "type": "NC",
+          "signal": "CTRL_TAMPER0_JMP",
+          "voltage": null,
+          "contact": "X1.C14",
+          "note": "This carrier net reaches a contact with no connection on Aquila AM69/TDA4."
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. J2A mirrors the odd contacts on the module side. J2B mirrors the even contacts on the peripheral side. Check jumper placement before use.",
+      "view": {}
+    },
+    {
+      "id": "J7",
+      "name": "Board controls · jumper bank",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CTRL_RECOVERY_MICO#",
+          "type": "Other",
+          "signal": "CTRL_RECOVERY_MICO#",
+          "voltage": null,
+          "contact": "X1.B91"
+        },
+        {
+          "n": 2,
+          "label": "CTRL_RECOVERY_MICO#_JMP",
+          "type": "Other",
+          "signal": "CTRL_RECOVERY_MICO#_JMP",
+          "voltage": null,
+          "contact": "X1.B91"
+        },
+        {
+          "n": 3,
+          "label": "CTRL_RESET_MICO#",
+          "type": "Other",
+          "signal": "CTRL_RESET_MICO#",
+          "voltage": null,
+          "contact": "X1.B92"
+        },
+        {
+          "n": 4,
+          "label": "CTRL_RESET_MICO#_JMP",
+          "type": "Other",
+          "signal": "CTRL_RESET_MICO#_JMP",
+          "voltage": null,
+          "contact": "X1.B92"
+        },
+        {
+          "n": 5,
+          "label": "CTRL_PWR_BTN_MICO#",
+          "type": "Other",
+          "signal": "CTRL_PWR_BTN_MICO#",
+          "voltage": null,
+          "contact": "X1.B93"
+        },
+        {
+          "n": 6,
+          "label": "CTRL_PWR_BTN_MICO#_JMP",
+          "type": "Other",
+          "signal": "CTRL_PWR_BTN_MICO#_JMP",
+          "voltage": null,
+          "contact": "X1.B93"
+        },
+        {
+          "n": 7,
+          "label": "CTRL_FORCE_OFF_MOCI#",
+          "type": "Other",
+          "signal": "CTRL_FORCE_OFF_MOCI#",
+          "voltage": null,
+          "contact": "X1.B94"
+        },
+        {
+          "n": 8,
+          "label": "CTRL_FORCE_OFF_MOCI#_JMP",
+          "type": "Other",
+          "signal": "CTRL_FORCE_OFF_MOCI#_JMP",
+          "voltage": null,
+          "contact": "X1.B94"
+        },
+        {
+          "n": 9,
+          "label": "CTRL_PWR_EN_MOCI",
+          "type": "Other",
+          "signal": "CTRL_PWR_EN_MOCI",
+          "voltage": null,
+          "contact": "X1.B95"
+        },
+        {
+          "n": 10,
+          "label": "CTRL_PWR_EN_MOCI_JMP",
+          "type": "Other",
+          "signal": "CTRL_PWR_EN_MOCI_JMP",
+          "voltage": null,
+          "contact": "X1.B95"
+        },
+        {
+          "n": 11,
+          "label": "CTRL_RESET_MOCI#",
+          "type": "Other",
+          "signal": "CTRL_RESET_MOCI#",
+          "voltage": null,
+          "contact": "X1.D5"
+        },
+        {
+          "n": 12,
+          "label": "CTRL_RESET_MOCI#_JMP",
+          "type": "Other",
+          "signal": "CTRL_RESET_MOCI#_JMP",
+          "voltage": null,
+          "contact": "X1.D5"
+        },
+        {
+          "n": 13,
+          "label": "CTRL_WAKE1_MICO#",
+          "type": "Other",
+          "signal": "CTRL_WAKE1_MICO#",
+          "voltage": null,
+          "contact": "X1.D6"
+        },
+        {
+          "n": 14,
+          "label": "CTRL_WAKE1_MICO#_JMP",
+          "type": "Other",
+          "signal": "CTRL_WAKE1_MICO#_JMP",
+          "voltage": null,
+          "contact": "X1.D6"
+        },
+        {
+          "n": 15,
+          "label": "CTRL_MCLK_MOCI",
+          "type": "Other",
+          "signal": "CTRL_MCLK_MOCI",
+          "voltage": null,
+          "contact": "X1.A14"
+        },
+        {
+          "n": 16,
+          "label": "CTRL_MCLK_MOCI_JMP",
+          "type": "Other",
+          "signal": "CTRL_MCLK_MOCI_JMP",
+          "voltage": null,
+          "contact": "X1.A14"
+        },
+        {
+          "n": 17,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 18,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. J7A mirrors the odd contacts on the module side. J7B mirrors the even contacts on the peripheral side. Check jumper placement before use.",
+      "index": true,
+      "view": {}
+    },
+    {
+      "id": "J13",
+      "name": "Translated I²C",
+      "layout": "single",
+      "pins": [
+        {
+          "n": 1,
+          "label": "I2C1_SDA_3V",
+          "type": "I2C",
+          "signal": "I2C1_SDA_3V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "I2C1_SCL_3V",
+          "type": "I2C",
+          "signal": "I2C1_SCL_3V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "I2C2_SDA_3V",
+          "type": "I2C",
+          "signal": "I2C2_SDA_3V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 5,
+          "label": "I2C2_SCL_3V",
+          "type": "I2C",
+          "signal": "I2C2_SCL_3V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "I2C6_SDA_3V",
+          "type": "I2C",
+          "signal": "I2C6_SDA_3V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 8,
+          "label": "I2C6_SCL_3V",
+          "type": "I2C",
+          "signal": "I2C6_SCL_3V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 9,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 10,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        }
+      ],
+      "note": "Read in order from the pin 1 end. Check J11 routing."
+    },
+    {
+      "id": "J48",
+      "name": "Analog inputs",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "ADC_4",
+          "type": "Analog",
+          "signal": "ADC_4",
+          "voltage": "0–1.8 V",
+          "contact": "X1.D4"
+        },
+        {
+          "n": 2,
+          "label": "ADC_3",
+          "type": "Analog",
+          "signal": "ADC_3",
+          "voltage": "0–1.8 V",
+          "contact": "X1.D3"
+        },
+        {
+          "n": 3,
+          "label": "ADC_2",
+          "type": "Analog",
+          "signal": "ADC_2",
+          "voltage": "0–1.8 V",
+          "contact": "X1.D2"
+        },
+        {
+          "n": 4,
+          "label": "ADC_1",
+          "type": "Analog",
+          "signal": "ADC_1",
+          "voltage": "0–1.8 V",
+          "contact": "X1.D1"
+        },
+        {
+          "n": 5,
+          "label": "PWR_1V8_MOCI",
+          "type": "Power",
+          "signal": "PWR_1V8_MOCI",
+          "voltage": "1.8 V",
+          "contact": "X1.B96"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. 2.54 mm female header."
+    },
+    {
+      "id": "J59",
+      "name": "JTAG · 10 positions",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "JTAG_1_VREF",
+          "type": "Power",
+          "signal": "JTAG_1_VREF",
+          "voltage": "1.8 V",
+          "contact": "X1.C12"
+        },
+        {
+          "n": 2,
+          "label": "EXT_JTAG_TMS",
+          "type": "JTAG",
+          "signal": "EXT_JTAG_TMS",
+          "voltage": "1.8 V",
+          "contact": "X1.C13"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "EXT_JTAG_TCK",
+          "type": "JTAG",
+          "signal": "EXT_JTAG_TCK",
+          "voltage": "1.8 V",
+          "contact": "X1.C11"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "EXT_JTAG_TDO",
+          "type": "JTAG",
+          "signal": "EXT_JTAG_TDO",
+          "voltage": "1.8 V",
+          "contact": "X1.C10"
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "EXT_JTAG_TDI",
+          "type": "JTAG",
+          "signal": "EXT_JTAG_TDI",
+          "voltage": "1.8 V",
+          "contact": "X1.C8"
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 10,
+          "label": "CTRL_RESET_MICO#",
+          "type": "Other",
+          "signal": "CTRL_RESET_MICO#",
+          "voltage": null,
+          "contact": "X1.B92"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. Remove J58 before using an external probe. Pin 10 is the open-drain module reset."
+    },
+    {
+      "id": "J60",
+      "name": "1.8 V level shifter",
+      "layout": "single",
+      "pins": [
+        {
+          "n": 1,
+          "label": "LS_1V8_GPIO_1",
+          "type": "GPIO",
+          "signal": "LS_1V8_GPIO_1",
+          "voltage": "1.8 V",
+          "note": "Level shifter output."
+        },
+        {
+          "n": 2,
+          "label": "LS_1V8_GPIO_2",
+          "type": "GPIO",
+          "signal": "LS_1V8_GPIO_2",
+          "voltage": "1.8 V",
+          "note": "Level shifter output."
+        },
+        {
+          "n": 3,
+          "label": "LS_1V8_GPIO_3",
+          "type": "GPIO",
+          "signal": "LS_1V8_GPIO_3",
+          "voltage": "1.8 V",
+          "note": "Level shifter output."
+        },
+        {
+          "n": 4,
+          "label": "LS_1V8_GPIO_4",
+          "type": "GPIO",
+          "signal": "LS_1V8_GPIO_4",
+          "voltage": "1.8 V",
+          "note": "Level shifter output."
+        },
+        {
+          "n": 5,
+          "label": "LS_1V8_GPIO_5",
+          "type": "GPIO",
+          "signal": "LS_1V8_GPIO_5",
+          "voltage": "1.8 V",
+          "note": "Level shifter input."
+        },
+        {
+          "n": 6,
+          "label": "LS_1V8_GPIO_6",
+          "type": "GPIO",
+          "signal": "LS_1V8_GPIO_6",
+          "voltage": "1.8 V",
+          "note": "Level shifter input."
+        },
+        {
+          "n": 7,
+          "label": "LS_1V8_GPIO_7",
+          "type": "GPIO",
+          "signal": "LS_1V8_GPIO_7",
+          "voltage": "1.8 V",
+          "note": "Level shifter input."
+        },
+        {
+          "n": 8,
+          "label": "LS_1V8_GPIO_8",
+          "type": "GPIO",
+          "signal": "LS_1V8_GPIO_8",
+          "voltage": "1.8 V",
+          "note": "Level shifter input."
+        },
+        {
+          "n": 9,
+          "label": "LS_1V8_SCL",
+          "type": "I2C",
+          "signal": "LS_1V8_SCL",
+          "voltage": "1.8 V",
+          "note": "Bidirectional open-drain line."
+        },
+        {
+          "n": 10,
+          "label": "LS_1V8_SDA",
+          "type": "I2C",
+          "signal": "LS_1V8_SDA",
+          "voltage": "1.8 V",
+          "note": "Bidirectional open-drain line."
+        }
+      ],
+      "note": "Read in order from the pin 1 end. General-purpose level translation between J60 and J61. Patch to signals as needed."
+    },
+    {
+      "id": "J61",
+      "name": "3.3 V level shifter",
+      "layout": "single",
+      "pins": [
+        {
+          "n": 1,
+          "label": "LS_3V3_GPIO_1",
+          "type": "GPIO",
+          "signal": "LS_3V3_GPIO_1",
+          "voltage": "3.3 V",
+          "note": "Level shifter input."
+        },
+        {
+          "n": 2,
+          "label": "LS_3V3_GPIO_2",
+          "type": "GPIO",
+          "signal": "LS_3V3_GPIO_2",
+          "voltage": "3.3 V",
+          "note": "Level shifter input."
+        },
+        {
+          "n": 3,
+          "label": "LS_3V3_GPIO_3",
+          "type": "GPIO",
+          "signal": "LS_3V3_GPIO_3",
+          "voltage": "3.3 V",
+          "note": "Level shifter input."
+        },
+        {
+          "n": 4,
+          "label": "LS_3V3_GPIO_4",
+          "type": "GPIO",
+          "signal": "LS_3V3_GPIO_4",
+          "voltage": "3.3 V",
+          "note": "Level shifter input."
+        },
+        {
+          "n": 5,
+          "label": "LS_3V3_GPIO_5",
+          "type": "GPIO",
+          "signal": "LS_3V3_GPIO_5",
+          "voltage": "3.3 V",
+          "note": "Level shifter output."
+        },
+        {
+          "n": 6,
+          "label": "LS_3V3_GPIO_6",
+          "type": "GPIO",
+          "signal": "LS_3V3_GPIO_6",
+          "voltage": "3.3 V",
+          "note": "Level shifter output."
+        },
+        {
+          "n": 7,
+          "label": "LS_3V3_GPIO_7",
+          "type": "GPIO",
+          "signal": "LS_3V3_GPIO_7",
+          "voltage": "3.3 V",
+          "note": "Level shifter output."
+        },
+        {
+          "n": 8,
+          "label": "LS_3V3_GPIO_8",
+          "type": "GPIO",
+          "signal": "LS_3V3_GPIO_8",
+          "voltage": "3.3 V",
+          "note": "Level shifter output."
+        },
+        {
+          "n": 9,
+          "label": "LS_3V3_SCL",
+          "type": "I2C",
+          "signal": "LS_3V3_SCL",
+          "voltage": "3.3 V",
+          "note": "Bidirectional open-drain line."
+        },
+        {
+          "n": 10,
+          "label": "LS_3V3_SDA",
+          "type": "I2C",
+          "signal": "LS_3V3_SDA",
+          "voltage": "3.3 V",
+          "note": "Bidirectional open-drain line."
+        }
+      ],
+      "note": "Read in order from the pin 1 end. General-purpose level translation between J60 and J61. Patch to signals as needed."
+    },
+    {
+      "id": "J53",
+      "name": "Switches",
+      "layout": "single",
+      "pins": [
+        {
+          "n": 1,
+          "label": "S4_SW",
+          "type": "Other",
+          "signal": "S4_SW",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "S3_SW",
+          "type": "Other",
+          "signal": "S3_SW",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "S2_SW",
+          "type": "Other",
+          "signal": "S2_SW",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "S1_SW",
+          "type": "Other",
+          "signal": "S1_SW",
+          "voltage": "1.8 V"
+        }
+      ],
+      "note": "Read in order from the pin 1 end. Carrier controls for jumper wiring."
+    },
+    {
+      "id": "J55",
+      "name": "LEDs",
+      "layout": "single",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "LED4",
+          "type": "Other",
+          "signal": "LED4",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "LED3",
+          "type": "Other",
+          "signal": "LED3",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "LED2",
+          "type": "Other",
+          "signal": "LED2",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 5,
+          "label": "LED1",
+          "type": "Other",
+          "signal": "LED1",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 6,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        }
+      ],
+      "note": "Read in order from the pin 1 end. Carrier controls for jumper wiring."
+    },
+    {
+      "id": "J50",
+      "name": "Push buttons",
+      "layout": "single",
+      "pins": [
+        {
+          "n": 1,
+          "label": "B9_SW",
+          "type": "Other",
+          "signal": "B9_SW",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "B10_SW",
+          "type": "Other",
+          "signal": "B10_SW",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "B11_SW",
+          "type": "Other",
+          "signal": "B11_SW",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "B12_SW",
+          "type": "Other",
+          "signal": "B12_SW",
+          "voltage": "1.8 V"
+        }
+      ],
+      "note": "Read in order from the pin 1 end. Carrier controls for jumper wiring."
+    },
+    {
+      "id": "J20",
+      "name": "RS-485",
+      "layout": "single",
+      "pins": [
+        {
+          "n": 1,
+          "label": "RS485_A",
+          "type": "UART",
+          "signal": "RS485_A",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "RS485_B",
+          "type": "UART",
+          "signal": "RS485_B",
+          "voltage": null
+        }
+      ],
+      "note": "Read in order from the pin 1 end. Differential serial bus via transceiver."
+    }
+  ]
+}

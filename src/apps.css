@@ -1,0 +1,93 @@
+.app-switch {
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  gap: clamp(12px, 1.65vw, 28px);
+  margin-right: auto;
+  padding-left: clamp(12px, 1.5vw, 25px);
+}
+.app-switch::before {
+  content: '';
+  height: 43%;
+  border-left: 1px solid #a5aab2;
+}
+.app-switch a {
+  display: flex;
+  align-items: center;
+  position: relative;
+  height: 100%;
+  white-space: nowrap;
+  text-decoration: none;
+  font-size: clamp(15px, 1.22vw, 20px);
+  font-weight: 540;
+  letter-spacing: -0.022em;
+  color: #57616c;
+}
+.app-switch a[aria-current] {
+  font-weight: 650;
+  color: #111215;
+}
+.app-switch a[aria-current]::after {
+  position: absolute;
+  content: '';
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #c00;
+}
+.app-switch a:hover {
+  color: #c00;
+}
+.app-switch .full {
+  white-space: pre;
+}
+@media (max-width: 720px) {
+  .app-switch {
+    gap: 13px;
+    padding-left: 13px;
+  }
+  .app-switch a {
+    font-size: 14px;
+  }
+}
+@media (max-width: 570px) {
+  .app-switch {
+    padding-left: 10px;
+    gap: 10px;
+  }
+  .masthead:has(.share) .github {
+    display: none;
+  }
+}
+@media (max-width: 480px) {
+  .masthead {
+    padding-inline: 10px;
+  }
+  .masthead .brand {
+    font-size: 19px;
+  }
+  .app-switch a {
+    font-size: 13px;
+  }
+  .app-switch a:first-child .full {
+    display: none;
+  }
+}
+@media (max-width: 360px) {
+  .masthead .brand {
+    font-size: 17px;
+  }
+  .app-switch {
+    padding-left: 7px;
+    gap: 7px;
+  }
+  .app-switch a {
+    font-size: 12px;
+  }
+}
+@media (max-width: 314px) {
+  .app-switch a:last-child .full {
+    display: none;
+  }
+}

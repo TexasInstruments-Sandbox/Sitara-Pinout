@@ -109,9 +109,11 @@ function Pin({ p, header, current, filter, select, matrix, right }) {
           {more && <small>{more}</small>}
         </span>
         <span className="level">
-          {/^(?:0–)?[1-5](?:[.]\d)? V$/.test(p.voltage) &&
-            (p.type !== 'Power' || !p.label.includes(p.voltage)) &&
-            p.voltage}
+          {header.index
+            ? p.voltage || '—'
+            : /^(?:0–)?[1-5](?:[.]\d)? V$/.test(p.voltage) &&
+              (p.type !== 'Power' || !p.label.includes(p.voltage)) &&
+              p.voltage}
         </span>
       </span>
     </button>
@@ -119,7 +121,8 @@ function Pin({ p, header, current, filter, select, matrix, right }) {
 }
 
 export function Diagram({ board, header, pin, chooseHeader, select, filter, setFilter }) {
-  const layout = screenRows(header)
+  const indexed = header.index
+  const layout = indexed ? header.pins.map((p) => [p]) : screenRows(header)
   const style = header.view?.style || ''
   const ref = useRef(null)
   const horizontal = header.view?.horizontal
@@ -208,8 +211,15 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
             ' · Includes alternate functions. Check board routing.'}
         </div>
       )}
+      {indexed && (
+        <div className="index-key">
+          <span>Contact</span>
+          <span>Signal</span>
+          <span>Voltage</span>
+        </div>
+      )}
       <div
-        className={'diagram-space ' + style}
+        className={'diagram-space ' + (indexed ? 'contact-list' : style)}
         style={{
           '--mobile-height': matrix
             ? '740px'
@@ -221,10 +231,10 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
         onKeyDown={navigate}
       >
         <div
-          className={'diagram ' + direction + (leadsLeft ? ' leads-left' : '')}
+          className={indexed ? 'pin-index' : 'diagram ' + direction + (leadsLeft ? ' leads-left' : '')}
           style={{ '--rows': layout.length, '--columns': layout[0].length }}
         >
-          {style === 'bank' ? (
+          {indexed ? null : style === 'bank' ? (
             <div className="bank-keys">
               <span>J28 · 1–15</span>
               <span>J27 · 16–30</span>
@@ -249,7 +259,10 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
           ))}
         </div>
       </div>
-      <p className="orientation">{header.note}</p>
+      <p className="orientation">
+        {indexed && 'Listed by contact ID. '}
+        {header.note}
+      </p>
     </section>
   )
 }

@@ -1,0 +1,531 @@
+{
+  "description": "Headers follow the carrier manual. Check the silkscreen for orientation and verify the voltage of any unlabeled signal.",
+  "sources": [
+    {
+      "title": "MBa62xx user manual · PDF pages 28, 33, 41",
+      "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf#page=28"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X27",
+      "name": "GPIO and PRU",
+      "pins": [
+        {
+          "n": 1,
+          "label": "V_3V3_SW",
+          "type": "Power",
+          "signal": "V_3V3_SW",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "V_1V8",
+          "type": "Power",
+          "signal": "V_1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "PR0_UART0_TXD",
+          "type": "UART",
+          "signal": "PR0_UART0_TXD",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 6,
+          "label": "PR0_PRU0_GPO2",
+          "type": "GPIO",
+          "signal": "PR0_PRU0_GPO2",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 7,
+          "label": "PR0_UART0_RXD",
+          "type": "UART",
+          "signal": "PR0_UART0_RXD",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 8,
+          "label": "PR0_PRU0_GPO3",
+          "type": "GPIO",
+          "signal": "PR0_PRU0_GPO3",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 9,
+          "label": "PR0_PRU1_GPI2",
+          "type": "GPIO",
+          "signal": "PR0_PRU1_GPI2",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 10,
+          "label": "PR0_PRU0_GPO4",
+          "type": "GPIO",
+          "signal": "PR0_PRU0_GPO4",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 11,
+          "label": "PR0_PRU1_GPI3",
+          "type": "GPIO",
+          "signal": "PR0_PRU1_GPI3",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 12,
+          "label": "PR0_PRU0_GPO5",
+          "type": "GPIO",
+          "signal": "PR0_PRU0_GPO5",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 13,
+          "label": "PR0_PRU1_GPI4",
+          "type": "GPIO",
+          "signal": "PR0_PRU1_GPI4",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 14,
+          "label": "RTC_CLKOUT",
+          "type": "Other",
+          "signal": "RTC_CLKOUT",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "PR0_PRU1_GPI5",
+          "type": "GPIO",
+          "signal": "PR0_PRU1_GPI5",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 16,
+          "label": "RTC_INT#",
+          "type": "Other",
+          "signal": "RTC_INT#",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "CUST_EEPROM_WC#",
+          "type": "Other",
+          "signal": "CUST_EEPROM_WC#",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "TEMP_ALERT",
+          "type": "Other",
+          "signal": "TEMP_ALERT",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "TQMa62xx_PGOOD",
+          "type": "Other",
+          "signal": "TQMa62xx_PGOOD",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "MCU_SAFETY_ERROR#",
+          "type": "Other",
+          "signal": "MCU_SAFETY_ERROR#",
+          "voltage": null
+        }
+      ],
+      "note": "PDF page 41. Follow the pin 1 mark on X27. ",
+      "layout": "odd-even"
+    },
+    {
+      "id": "X26",
+      "name": "Control",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TQMa62xx_HARD_RST#",
+          "type": "Other",
+          "signal": "TQMa62xx_HARD_RST#",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "V_1V8",
+          "type": "Power",
+          "signal": "V_1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "MCU_PORz",
+          "type": "Other",
+          "signal": "MCU_PORz",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "PORz_OUT",
+          "type": "Other",
+          "signal": "PORz_OUT",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "MCU_RESETz",
+          "type": "Other",
+          "signal": "MCU_RESETz",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "MCU_RESETSTATz",
+          "type": "Other",
+          "signal": "MCU_RESETSTATz",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "RESET_REQz",
+          "type": "Other",
+          "signal": "RESET_REQz",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "RESETSTATz",
+          "type": "Other",
+          "signal": "RESETSTATz",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "TQ_EEPROM_WC#",
+          "type": "Other",
+          "signal": "TQ_EEPROM_WC#",
+          "voltage": null,
+          "note": "Leave this contact open."
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "PDF page 41. Follow the pin 1 mark on X26. ",
+      "layout": "odd-even",
+      "index": true
+    },
+    {
+      "id": "X28",
+      "name": "Secure element",
+      "pins": [
+        {
+          "n": 1,
+          "label": "V_3V3_SW",
+          "type": "Power",
+          "signal": "V_3V3_SW",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "V_1V8",
+          "type": "Power",
+          "signal": "V_1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "SE_7816_IO1",
+          "type": "Other",
+          "signal": "SE_7816_IO1",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "SE_14443_LA",
+          "type": "Other",
+          "signal": "SE_14443_LA",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "SE_7816_IO2",
+          "type": "Other",
+          "signal": "SE_7816_IO2",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "SE_14443_LB",
+          "type": "Other",
+          "signal": "SE_14443_LB",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "SE_7816_CLK",
+          "type": "Other",
+          "signal": "SE_7816_CLK",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "SE_ENA",
+          "type": "Other",
+          "signal": "SE_ENA",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "SE_7816_RST#",
+          "type": "Other",
+          "signal": "SE_7816_RST#",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "PDF page 41. Follow the pin 1 mark on X28. ",
+      "layout": "odd-even"
+    },
+    {
+      "id": "X29",
+      "name": "JTAG",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "TMS",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "TRST",
+          "type": "JTAG",
+          "signal": "TRST",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "TDI",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VTref",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 6,
+          "label": "Key",
+          "type": "NC",
+          "signal": "Key",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "TDO",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 9,
+          "label": "RTCK",
+          "type": "JTAG",
+          "signal": "RTCK",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 11,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "TCK",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "EMU0",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "EMU1",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 15,
+          "label": "NSRST",
+          "type": "JTAG",
+          "signal": "NSRST",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "PDF page 33. Position 6 is the connector key.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "X12",
+      "name": "Isolated CAN",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CAN0_H",
+          "type": "CAN",
+          "signal": "CAN0_H",
+          "voltage": "Differential"
+        },
+        {
+          "n": 2,
+          "label": "CAN0_L",
+          "type": "CAN",
+          "signal": "CAN0_L",
+          "voltage": "Differential"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND_CAN",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "PDF page 28. Follow the pin 1 mark on X12. Use the isolated CAN return.",
+      "layout": "single"
+    },
+    {
+      "id": "X13",
+      "name": "Isolated CAN",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CAN1_H",
+          "type": "CAN",
+          "signal": "CAN1_H",
+          "voltage": "Differential"
+        },
+        {
+          "n": 2,
+          "label": "CAN1_L",
+          "type": "CAN",
+          "signal": "CAN1_L",
+          "voltage": "Differential"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND_CAN",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "PDF page 28. Follow the pin 1 mark on X13. Use the isolated CAN return.",
+      "layout": "single"
+    }
+  ]
+}

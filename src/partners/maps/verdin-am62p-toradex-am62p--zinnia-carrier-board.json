@@ -1,0 +1,193 @@
+{
+  "description": "Field-side contacts with separate CAN, serial and board references. Confirm hardware revision before wiring.",
+  "sources": [
+    {
+      "title": "Zinnia Carrier Board schematic · sheet 16",
+      "url": "https://docs.toradex.com/118574-zinnia-v1.1-pdf-schematics.zip"
+    },
+    {
+      "title": "Zinnia · isolated CAN and digital I/O, serial table 13",
+      "url": "https://docs.toradex.com/118843-zinnia-carrier-board-datasheet.pdf#page=14"
+    },
+    {
+      "title": "Verdin AM62P · X1 pin assignment",
+      "url": "https://docs.toradex.com/117145-verdin_am62p_datasheet.pdf#page=20"
+    },
+    {
+      "title": "Verdin AM62P · alternate functions, table 10",
+      "url": "https://docs.toradex.com/117145-verdin_am62p_datasheet.pdf#page=35"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/zinnia-carrier-board/"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://docs.toradex.com/118458-zinnia_front.jpg"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J13",
+      "name": "Field connector",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND_CAN1",
+          "type": "Ground",
+          "signal": "GND_CAN1",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "CAN1_H",
+          "type": "CAN",
+          "signal": "CAN1_H",
+          "voltage": null,
+          "note": "Isolated CAN bus line."
+        },
+        {
+          "n": 3,
+          "label": "GND_CAN1",
+          "type": "Ground",
+          "signal": "GND_CAN1",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "CAN1_L",
+          "type": "CAN",
+          "signal": "CAN1_L",
+          "voltage": null,
+          "note": "Isolated CAN bus line."
+        },
+        {
+          "n": 5,
+          "label": "GND_RS",
+          "type": "Ground",
+          "signal": "GND_RS",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "RS232_RXD",
+          "type": "UART",
+          "signal": "RS232_RXD",
+          "voltage": null,
+          "note": "Isolated serial bus. Do not wire to a logic-level UART."
+        },
+        {
+          "n": 7,
+          "label": "RS485_P",
+          "type": "UART",
+          "signal": "RS485_P",
+          "voltage": null,
+          "note": "Isolated serial bus. Do not wire to a logic-level UART."
+        },
+        {
+          "n": 8,
+          "label": "RS232_TXD",
+          "type": "UART",
+          "signal": "RS232_TXD",
+          "voltage": null,
+          "note": "Isolated serial bus. Do not wire to a logic-level UART."
+        },
+        {
+          "n": 9,
+          "label": "RS485_N",
+          "type": "UART",
+          "signal": "RS485_N",
+          "voltage": null,
+          "note": "Isolated serial bus. Do not wire to a logic-level UART."
+        },
+        {
+          "n": 10,
+          "label": "RS232_RTS",
+          "type": "UART",
+          "signal": "RS232_RTS",
+          "voltage": null,
+          "note": "Isolated serial bus. Do not wire to a logic-level UART."
+        },
+        {
+          "n": 11,
+          "label": "GND_RS",
+          "type": "Ground",
+          "signal": "GND_RS",
+          "voltage": "0 V"
+        },
+        {
+          "n": 12,
+          "label": "RS232_CTS",
+          "type": "UART",
+          "signal": "RS232_CTS",
+          "voltage": null,
+          "note": "Isolated serial bus. Do not wire to a logic-level UART."
+        },
+        {
+          "n": 13,
+          "label": "-DIO_1",
+          "type": "Other",
+          "signal": "-DIO_1",
+          "voltage": "5–24 V",
+          "note": "Isolated field I/O pair. In output mode this is a floating relay contact."
+        },
+        {
+          "n": 14,
+          "label": "+DIO_1",
+          "type": "Other",
+          "signal": "+DIO_1",
+          "voltage": "5–24 V",
+          "note": "Isolated field I/O pair. In output mode this is a floating relay contact."
+        },
+        {
+          "n": 15,
+          "label": "-DIO_2",
+          "type": "Other",
+          "signal": "-DIO_2",
+          "voltage": "5–24 V",
+          "note": "Isolated field I/O pair. In output mode this is a floating relay contact."
+        },
+        {
+          "n": 16,
+          "label": "+DIO_2",
+          "type": "Other",
+          "signal": "+DIO_2",
+          "voltage": "5–24 V",
+          "note": "Isolated field I/O pair. In output mode this is a floating relay contact."
+        },
+        {
+          "n": 17,
+          "label": "-DIO_3",
+          "type": "Other",
+          "signal": "-DIO_3",
+          "voltage": "5–24 V",
+          "note": "Isolated field I/O pair. In output mode this is a floating relay contact."
+        },
+        {
+          "n": 18,
+          "label": "+DIO_3",
+          "type": "Other",
+          "signal": "+DIO_3",
+          "voltage": "5–24 V",
+          "note": "Isolated field I/O pair. In output mode this is a floating relay contact."
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. V1.1 schematic sheet 16 overrides conflicting DIO numbers in the preliminary datasheet. Keep isolated field references distinct from board ground."
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "description": "phyCORE-AM62x with phyBOARD-Lyra (PBA-C-24.A5). Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "PHYTEC development kit",
+      "url": "https://phytec.com/products/phyboard-am62x-development-kit"
+    },
+    {
+      "title": "PHYTEC expansion connector tables",
+      "url": "https://docs.phytec.com/projects/yocto-phycore-am62x/en/latest/interfaceguides/expansionconnector.html"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://phytec.com/cdn/shop/files/phyBOARD_AM62x_front_new.png?v=1795225559&width=1200"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X17",
+      "name": "Expansion",
+      "pins": [
+        {
+          "n": 1,
+          "label": "USB-C_PP_HV1",
+          "type": "Power",
+          "signal": "USB-C_PP_HV1",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "VCC_5V0_SW",
+          "type": "Power",
+          "signal": "VCC_5V0_SW",
+          "voltage": "5 V"
+        },
+        {
+          "n": 3,
+          "label": "VCC_3V3_SW",
+          "type": "Power",
+          "signal": "VCC_3V3_SW",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "VCC_5V0_MAIN",
+          "type": "Power",
+          "signal": "VCC_5V0_MAIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": 5,
+          "label": "VCC_1V8_EXP_CON",
+          "type": "Power",
+          "signal": "VCC_1V8_EXP_CON",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 8,
+          "label": "JTAG_EMU0",
+          "type": "JTAG",
+          "signal": "X_JTAG_EMU0",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "WKUP_CLKOUT0",
+          "type": "Other",
+          "signal": "X_WKUP_CLKOUT0",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "JTAG_EMU1",
+          "type": "JTAG",
+          "signal": "X_JTAG_EMU1",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "MCU_UART0_RTSN",
+          "type": "UART",
+          "signal": "X_MCU_UART0_RTSN",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "MCASP0_AXR3",
+          "type": "Audio",
+          "signal": "X_MCASP0_AXR3/UART1_CTSn",
+          "voltage": null,
+          "alt": [
+            "UART1_CTSn"
+          ]
+        },
+        {
+          "n": 13,
+          "label": "MCU_UART0_CTSN",
+          "type": "UART",
+          "signal": "X_MCU_UART0_CTSN",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "MCASP0_ACLKR",
+          "type": "Audio",
+          "signal": "X_MCASP0_ACLKR/UART1_TXD",
+          "voltage": null,
+          "alt": [
+            "UART1_TXD"
+          ]
+        },
+        {
+          "n": 15,
+          "label": "WKUP_UART0_RXD",
+          "type": "UART",
+          "signal": "X_WKUP_UART0_RXD",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "MCASP0_AXR2",
+          "type": "Audio",
+          "signal": "X_MCASP0_AXR2/UART1_RTSn",
+          "voltage": null,
+          "alt": [
+            "UART1_RTSn"
+          ]
+        },
+        {
+          "n": 17,
+          "label": "WKUP_UART0_TXD",
+          "type": "UART",
+          "signal": "X_WKUP_UART0_TXD",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "GPMC0_BE1n",
+          "type": "Other",
+          "signal": "X_GPMC0_BE1n/GPIO0_36",
+          "voltage": null,
+          "alt": [
+            "GPIO0_36"
+          ],
+          "gpio": "GPIO0_36"
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "MCASP0_AFSR",
+          "type": "Audio",
+          "signal": "X_MCASP0_AFSR/UART1_RXD",
+          "voltage": null,
+          "alt": [
+            "UART1_RXD"
+          ]
+        },
+        {
+          "n": 21,
+          "label": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "signal": "X_MCU_SPI0_CLK",
+          "voltage": null
+        },
+        {
+          "n": 22,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 23,
+          "label": "MCU_SPI0_D0",
+          "type": "SPI",
+          "signal": "X_MCU_SPI0_D0",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 25,
+          "label": "MCU_SPI0_D1",
+          "type": "SPI",
+          "signal": "X_MCU_SPI0_D1",
+          "voltage": null
+        },
+        {
+          "n": 26,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 27,
+          "label": "MCU_SPI0_CS1",
+          "type": "SPI",
+          "signal": "X_MCU_SPI0_CS1",
+          "voltage": null
+        },
+        {
+          "n": 28,
+          "label": "LEFT_LOP",
+          "type": "Other",
+          "signal": "LEFT_LOP",
+          "voltage": null
+        },
+        {
+          "n": 29,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 30,
+          "label": "RIGHT_LOP",
+          "type": "Other",
+          "signal": "RIGHT_LOP",
+          "voltage": null
+        },
+        {
+          "n": 31,
+          "label": "MCU_MCAN0_TX",
+          "type": "CAN",
+          "signal": "X_MCU_MCAN0_TX",
+          "voltage": null
+        },
+        {
+          "n": 32,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 33,
+          "label": "MCU_MCAN0_RX",
+          "type": "CAN",
+          "signal": "X_MCU_MCAN0_RX",
+          "voltage": null
+        },
+        {
+          "n": 34,
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "signal": "X_SPI0_CS0",
+          "voltage": null
+        },
+        {
+          "n": 35,
+          "label": "MCU_MCAN1_RX",
+          "type": "CAN",
+          "signal": "X_MCU_MCAN1_RX",
+          "voltage": null
+        },
+        {
+          "n": 36,
+          "label": "SPI0_CS1",
+          "type": "SPI",
+          "signal": "X_SPI0_CS1/EHRPWM0_B/LVDS_PWM",
+          "voltage": null,
+          "alt": [
+            "EHRPWM0_B",
+            "LVDS_PWM"
+          ]
+        },
+        {
+          "n": 37,
+          "label": "MCU_MCAN1_TX",
+          "type": "CAN",
+          "signal": "X_MCU_MCAN1_TX",
+          "voltage": null
+        },
+        {
+          "n": 38,
+          "label": "SPI0_CLK",
+          "type": "SPI",
+          "signal": "X_SPI0_CLK",
+          "voltage": null
+        },
+        {
+          "n": 39,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 40,
+          "label": "SPI0_D0",
+          "type": "SPI",
+          "signal": "X_SPI0_D0",
+          "voltage": null
+        },
+        {
+          "n": 41,
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "X_I2C0_SCL",
+          "voltage": null
+        },
+        {
+          "n": 42,
+          "label": "SPI0_D1",
+          "type": "SPI",
+          "signal": "X_SPI0_D1",
+          "voltage": null
+        },
+        {
+          "n": 43,
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "X_I2C0_SDA",
+          "voltage": null
+        },
+        {
+          "n": 44,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 45,
+          "label": "WKUP_I2C0_SCL",
+          "type": "I2C",
+          "signal": "X_WKUP_I2C0_SCL",
+          "voltage": null
+        },
+        {
+          "n": 46,
+          "label": "CPSW_ETH1_GPIO_0",
+          "type": "GPIO",
+          "signal": "X_CPSW_ETH1_GPIO_0",
+          "voltage": null
+        },
+        {
+          "n": 47,
+          "label": "WKUP_I2C0_SDA",
+          "type": "I2C",
+          "signal": "X_WKUP_I2C0_SDA",
+          "voltage": null
+        },
+        {
+          "n": 48,
+          "label": "CPSW_ETH1_GPIO_1",
+          "type": "GPIO",
+          "signal": "X_CPSW_ETH1_GPIO_1",
+          "voltage": null
+        },
+        {
+          "n": 49,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 50,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 51,
+          "label": "MCU_SAFETY_ERRORn",
+          "type": "Other",
+          "signal": "X_MCU_SAFETY_ERRORn",
+          "voltage": null
+        },
+        {
+          "n": 52,
+          "label": "RTC_INT",
+          "type": "Other",
+          "signal": "X_RTC_INT",
+          "voltage": null
+        },
+        {
+          "n": 53,
+          "label": "RESETSTATz",
+          "type": "Other",
+          "signal": "X_RESETSTATz",
+          "voltage": null
+        },
+        {
+          "n": 54,
+          "label": "WKUP_UART0_RTSN",
+          "type": "UART",
+          "signal": "X_WKUP_UART0_RTSN",
+          "voltage": null
+        },
+        {
+          "n": 55,
+          "label": "MCU_RESETSTATz",
+          "type": "Other",
+          "signal": "X_MCU_RESETSTATz",
+          "voltage": null
+        },
+        {
+          "n": 56,
+          "label": "WKUP_UART0_CTSN",
+          "type": "UART",
+          "signal": "X_WKUP_UART0_CTSN",
+          "voltage": null
+        },
+        {
+          "n": 57,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 58,
+          "label": "USB0_DRVVBUS",
+          "type": "Other",
+          "signal": "X_USB0_DRVVBUS",
+          "voltage": null
+        },
+        {
+          "n": 59,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 60,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "2 mm pitch. Follow the pin 1 mark on the carrier. Shared lines may already be active in the board configuration.",
+      "layout": "odd-even",
+      "index": true
+    }
+  ]
+}

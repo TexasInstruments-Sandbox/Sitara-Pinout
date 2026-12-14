@@ -1,0 +1,788 @@
+{
+  "description": "R5.0 carrier net names. The module and interposer determine which interfaces are routed. Confirm signal levels and multiplexing before wiring.",
+  "sources": [
+    {
+      "title": "Ezurio R5.0 · SPI, JTAG, UART, GPIO, MCK and PWM schematics",
+      "url": "https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit"
+    },
+    {
+      "title": "Supported module and interposer",
+      "url": "https://www.ezurio.com/system-on-module/osm-som/carbon-am67-som"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J26",
+      "name": "UART A",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VDD_OSM_1V8",
+          "signal": "VDD_OSM_1V8",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "UART_A_TX",
+          "signal": "UART_A_TX",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "UART_A_CTS",
+          "signal": "UART_A_CTS",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "UART_A_RX",
+          "signal": "UART_A_RX",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "UART_A_RTS",
+          "signal": "UART_A_RTS",
+          "type": "UART",
+          "voltage": null
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. 2.54 mm header. Confirm the module pin selection."
+    },
+    {
+      "id": "J14",
+      "name": "UART C",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VDD_OSM_1V8",
+          "signal": "VDD_OSM_1V8",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "UART_C_ALT_TX",
+          "signal": "UART_C_ALT_TX",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "UART_C_ALT_CTS",
+          "signal": "UART_C_ALT_CTS / GPIO_B_1",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "GPIO_B_1"
+        },
+        {
+          "n": 5,
+          "label": "UART_C_ALT_RX",
+          "signal": "UART_C_ALT_RX",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "UART_C_ALT_RTS",
+          "signal": "UART_C_ALT_RTS / GPIO_B_0",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "GPIO_B_0"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. 2.54 mm header. Confirm the module pin selection."
+    },
+    {
+      "id": "J18",
+      "name": "UART D",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VDD_OSM_1V8",
+          "signal": "VDD_OSM_1V8",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "UART_D_TX",
+          "signal": "UART_D_TX",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "UART_D_CTS",
+          "signal": "UART_D_CTS / GPIO_B_3",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "GPIO_B_3"
+        },
+        {
+          "n": 5,
+          "label": "UART_D_RX",
+          "signal": "UART_D_RX",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "UART_D_RTS",
+          "signal": "UART_D_RTS / GPIO_B_2",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "GPIO_B_2"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. 2.54 mm header. Confirm the module pin selection."
+    },
+    {
+      "id": "J44",
+      "name": "SPI A",
+      "pins": [
+        {
+          "n": 1,
+          "label": "SPI_A_SDO",
+          "signal": "SPI_A_SDO / SPI_A_IO0",
+          "type": "SPI",
+          "voltage": null,
+          "alt": [
+            "SPI_A_IO0"
+          ]
+        },
+        {
+          "n": 2,
+          "label": "SPI_A_WP#",
+          "signal": "SPI_A_WP# / SPI_A_IO2",
+          "type": "SPI",
+          "voltage": null,
+          "alt": [
+            "SPI_A_IO2"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "SPI_A_SCK",
+          "signal": "SPI_A_SCK",
+          "type": "SPI",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "SPI_A_SDI",
+          "signal": "SPI_A_SDI / SPI_A_IO1",
+          "type": "SPI",
+          "voltage": null,
+          "alt": [
+            "SPI_A_IO1"
+          ]
+        },
+        {
+          "n": 5,
+          "label": "SPI_A_HOLD#",
+          "signal": "SPI_A_HOLD# / SPI_A_IO3",
+          "type": "SPI",
+          "voltage": null,
+          "alt": [
+            "SPI_A_IO3"
+          ]
+        },
+        {
+          "n": 6,
+          "label": "SPI_A_CS0#",
+          "signal": "SPI_A_CS0#",
+          "type": "SPI",
+          "voltage": null
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. J27 carries chip select 1."
+    },
+    {
+      "id": "J27",
+      "name": "SPI A · second chip select",
+      "pins": [
+        {
+          "n": 1,
+          "label": "SPI_A_CS1#",
+          "signal": "SPI_A_CS1# / GPIO_A_6",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO_A_6"
+        },
+        {
+          "n": 2,
+          "label": "VCC_OUT_IO",
+          "signal": "VCC_OUT_IO",
+          "type": "Power",
+          "voltage": null
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. Check the interposer I/O supply."
+    },
+    {
+      "id": "J19",
+      "name": "SPI B and SPI C",
+      "pins": [
+        {
+          "n": 1,
+          "label": "SPI_B_MCU_CS0#",
+          "signal": "SPI_B_MCU_CS0#",
+          "type": "SPI",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "SPI_C_SDO",
+          "signal": "SPI_C_SDO",
+          "type": "SPI",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "SPI_B_MCU_CS1#",
+          "signal": "SPI_B_MCU_CS1# / GPIO_A_7",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO_A_7"
+        },
+        {
+          "n": 4,
+          "label": "SPI_C_SDI",
+          "signal": "SPI_C_SDI",
+          "type": "SPI",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "SPI_B_MCU_SCK",
+          "signal": "SPI_B_MCU_SCK",
+          "type": "SPI",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "SPI_C_SCK",
+          "signal": "SPI_C_SCK",
+          "type": "SPI",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "SPI_B_MCU_SDI",
+          "signal": "SPI_B_MCU_SDI",
+          "type": "SPI",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "SPI_C_CS1#",
+          "signal": "SPI_C_CS1# / GPIO_D_7",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO_D_7"
+        },
+        {
+          "n": 9,
+          "label": "SPI_B_MCU_SDO",
+          "signal": "SPI_B_MCU_SDO",
+          "type": "SPI",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "SPI_C_CS0#",
+          "signal": "SPI_C_CS0#",
+          "type": "SPI",
+          "voltage": null
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Odd pins carry SPI B. Even pins carry SPI C. Position 3 is shared with wake. Position 8 uses solder bridge SB1 as shown in the SPI schematic."
+    },
+    {
+      "id": "J23",
+      "name": "Camera GPIO",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GPIO_C_6",
+          "signal": "GPIO_C_6 / CAM_A_PWR",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "CAM_A_PWR"
+          ]
+        },
+        {
+          "n": 2,
+          "label": "GPIO_D_2",
+          "signal": "GPIO_D_2 / CAM_C_PWR",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "CAM_C_PWR"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "GPIO_C_7",
+          "signal": "GPIO_C_7 / CAM_A_RST#",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "CAM_A_RST#"
+          ]
+        },
+        {
+          "n": 4,
+          "label": "GPIO_D_3",
+          "signal": "GPIO_D_3 / CAM_C_RST#",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "CAM_C_RST#"
+          ]
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "GPIO_D_0",
+          "signal": "GPIO_D_0 / CAM_B_PWR",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "CAM_B_PWR"
+          ]
+        },
+        {
+          "n": 8,
+          "label": "GPIO_D_4",
+          "signal": "GPIO_D_4 / CAM_D_PWR",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "CAM_D_PWR"
+          ]
+        },
+        {
+          "n": 9,
+          "label": "GPIO_D_1",
+          "signal": "GPIO_D_1 / CAM_B_RST#",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "CAM_B_RST#"
+          ]
+        },
+        {
+          "n": 10,
+          "label": "GPIO_D_5",
+          "signal": "GPIO_D_5 / CAM_D_RST#",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "CAM_D_RST#"
+          ]
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Shared with camera power and active-low reset lines."
+    },
+    {
+      "id": "J28",
+      "name": "Camera clocks and PWM",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CAM_A_MCK",
+          "signal": "CAM_A_MCK",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "CAM_C_MCK",
+          "signal": "CAM_C_MCK / PWM_4",
+          "type": "Other",
+          "voltage": null,
+          "alt": [
+            "PWM_4"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "CAM_D_MCK",
+          "signal": "CAM_D_MCK / PWM_5",
+          "type": "Other",
+          "voltage": null,
+          "alt": [
+            "PWM_5"
+          ]
+        },
+        {
+          "n": 5,
+          "label": "CAM_B_MCK",
+          "signal": "CAM_B_MCK / PWM_3",
+          "type": "Other",
+          "voltage": null,
+          "alt": [
+            "PWM_3"
+          ]
+        },
+        {
+          "n": 6,
+          "label": "GPIO_D_6",
+          "signal": "GPIO_D_6",
+          "type": "GPIO",
+          "voltage": null
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Clock outputs share PWM routes."
+    },
+    {
+      "id": "J16",
+      "name": "Display I²C and GPIO",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GPIO_B_4",
+          "signal": "GPIO_B_4 / I2C_C_SCL I2C_DISPLAY_CLK",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "I2C_C_SCL",
+            "I2C_DISPLAY_CLK"
+          ]
+        },
+        {
+          "n": 2,
+          "label": "GPIO_C_5",
+          "signal": "GPIO_C_5 / DSI_A_BL_EN LVDS_A_BL_EN",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "DSI_A_BL_EN",
+            "LVDS_A_BL_EN"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "GPIO_B_5",
+          "signal": "GPIO_B_5 / I2C_C_SDA I2C_DISPLAY_DATA",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "I2C_C_SDA",
+            "I2C_DISPLAY_DATA"
+          ]
+        },
+        {
+          "n": 4,
+          "label": "GPIO_C_4",
+          "signal": "GPIO_C_4 / DSI_A_VDD_EN LVDS_A_VDD_EN",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "DSI_A_VDD_EN",
+            "LVDS_A_VDD_EN"
+          ]
+        },
+        {
+          "n": 5,
+          "label": "PWM_0",
+          "signal": "PWM_0 / DSI_A_BL_PWM LVDS_A_BL_PWM",
+          "type": "PWM",
+          "voltage": null,
+          "alt": [
+            "DSI_A_BL_PWM",
+            "LVDS_A_BL_PWM"
+          ]
+        },
+        {
+          "n": 6,
+          "label": "DSI_A_TE",
+          "signal": "DSI_A_TE",
+          "type": "Other",
+          "voltage": null
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Shared with LVDS A and MIPI DSI A."
+    },
+    {
+      "id": "J13",
+      "name": "LVDS D controls",
+      "pins": [
+        {
+          "n": 1,
+          "label": "PWM_1",
+          "signal": "PWM_1 / LVDS_D_BL_PWM",
+          "type": "PWM",
+          "voltage": null,
+          "alt": [
+            "LVDS_D_BL_PWM"
+          ]
+        },
+        {
+          "n": 2,
+          "label": "GPIO_B_7",
+          "signal": "GPIO_B_7 / LVDS_D_BL_EN",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "LVDS_D_BL_EN"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "GPIO_B_6",
+          "signal": "GPIO_B_6 / LVDS_D_VDD_EN",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "LVDS_D_VDD_EN"
+          ]
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. Shared with LVDS D."
+    },
+    {
+      "id": "J20",
+      "name": "RGB / LVDS E controls",
+      "pins": [
+        {
+          "n": 1,
+          "label": "PWM_2",
+          "signal": "PWM_2 / RGB_BL_PWM LVDS_E_BL_PWM",
+          "type": "PWM",
+          "voltage": null,
+          "alt": [
+            "RGB_BL_PWM",
+            "LVDS_E_BL_PWM"
+          ]
+        },
+        {
+          "n": 2,
+          "label": "GPIO_C_3",
+          "signal": "GPIO_C_3 / RGB_BL_EN LVDS_E_BL_EN",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "RGB_BL_EN",
+            "LVDS_E_BL_EN"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "GPIO_C_2",
+          "signal": "GPIO_C_2 / RGB_VDD_EN LVDS_E_VDD_EN",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "RGB_VDD_EN",
+            "LVDS_E_VDD_EN"
+          ]
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. Shared with the display."
+    },
+    {
+      "id": "J38",
+      "name": "GPIO A4",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "GPIO_A_4",
+          "signal": "GPIO_A_4 / USB_C_PD_RST",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "USB_C_PD_RST"
+          ]
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. Also used for USB-C power delivery reset."
+    },
+    {
+      "id": "J39",
+      "name": "GPIO A5",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "GPIO_A_5",
+          "signal": "GPIO_A_5 / I2S_AB_RST",
+          "type": "GPIO",
+          "voltage": null,
+          "alt": [
+            "I2S_AB_RST"
+          ]
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. The I²S reset alias is unused on this carrier."
+    },
+    {
+      "id": "J24",
+      "name": "Tag-Connect JTAG",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VDD_1V8",
+          "signal": "VDD_1V8",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "JTAG_TMS",
+          "signal": "JTAG_TMS / SWDIO",
+          "type": "JTAG",
+          "voltage": "1.8 V",
+          "alt": [
+            "SWDIO"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "JTAG_TCK",
+          "signal": "JTAG_TCK / SWCLK",
+          "type": "JTAG",
+          "voltage": "1.8 V",
+          "alt": [
+            "SWCLK"
+          ]
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null,
+          "note": "R510 ground link is not fitted by default."
+        },
+        {
+          "n": 6,
+          "label": "JTAG_TDO",
+          "signal": "JTAG_TDO / SWO",
+          "type": "JTAG",
+          "voltage": "1.8 V",
+          "alt": [
+            "SWO"
+          ]
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "JTAG_TDI",
+          "signal": "JTAG_TDI",
+          "type": "JTAG",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 9,
+          "label": "JTAG_nTRST",
+          "signal": "JTAG_nTRST",
+          "type": "JTAG",
+          "voltage": "1.8 V",
+          "note": "Reset control input. A low or floating contact asserts nTRST."
+        },
+        {
+          "n": 10,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null,
+          "note": "R517 reset link is not fitted by default."
+        }
+      ],
+      "layout": "sequential",
+      "note": "Read by contact number from the pin 1 mark. TC2050 footprint. Pin 1 is opposite pin 10. Pins 5 and 10 have unpopulated links in the schematic."
+    }
+  ]
+}

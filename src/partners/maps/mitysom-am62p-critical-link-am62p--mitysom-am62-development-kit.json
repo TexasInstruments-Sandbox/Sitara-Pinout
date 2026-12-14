@@ -1,0 +1,175 @@
+{
+  "description": "J9 on the common AM62 / AM62A / AM62P development board. Check the fitted module and board revision before connecting a probe.",
+  "sources": [
+    {
+      "title": "Development board · tables 4, 7 and 13",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf"
+    },
+    {
+      "title": "Development kit compatibility",
+      "url": "https://www.criticallink.com/product/mitysom-am62-development-kit/"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J9",
+      "name": "JTAG",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TMS",
+          "signal": "TMS",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 230"
+        },
+        {
+          "n": 2,
+          "label": "TRST_N",
+          "signal": "TRST_N",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 234"
+        },
+        {
+          "n": 3,
+          "label": "TDI",
+          "signal": "TDI",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 232"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "+3.3V",
+          "signal": "+3.3V",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 6,
+          "label": "Key",
+          "signal": "Key",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "TDO",
+          "signal": "TDO",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 224"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 9,
+          "label": "N/C",
+          "signal": "N/C",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 11,
+          "label": "TCK",
+          "signal": "TCK",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 236"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "EMU0",
+          "signal": "EMU0",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 222"
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "signal": "EMU1",
+          "type": "JTAG",
+          "voltage": "3.3 V",
+          "contact": "SoM 228"
+        },
+        {
+          "n": 15,
+          "label": "EMU_RSTn",
+          "signal": "EMU_RSTn",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 226"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "N/C",
+          "signal": "N/C",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "N/C",
+          "signal": "N/C",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "N/C",
+          "signal": "N/C",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Use the development kit reference designators. Check the matching connector drawing before wiring.",
+      "layout": "odd-even"
+    }
+  ]
+}

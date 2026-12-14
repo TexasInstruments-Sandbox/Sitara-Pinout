@@ -52,7 +52,8 @@ function Bank({ bank, bits, toggle }) {
               aria-label={label}
               aria-checked={on}
               title={label + (on ? ' · ON' : ' · OFF')}
-              onClick={() => toggle(i)}
+              disabled={!toggle}
+              onClick={() => toggle?.(i)}
             >
               <span className="lever" />
               <span className="switch-index">{i + 1}</span>
@@ -236,7 +237,23 @@ function BootButton({ config, value, change }) {
   const result = presets[selected]
   return (
     <>
-      {button ? (
+      {config.presetBank ? (
+        <>
+          <label className="boot-field">
+            <span>Boot preset</span>
+            <select value={selected} onChange={(e) => change(Number(e.target.value))}>
+              {presets.map((preset, i) => (
+                <option key={preset.name} value={i}>
+                  {preset.name} · {preset.pattern}
+                </option>
+              ))}
+            </select>
+          </label>
+          <div className="switch-panel dots">
+            <Bank bank={config.presetBank} bits={result.pattern} />
+          </div>
+        </>
+      ) : button ? (
         <Selector title={button} labels={presets.map((p) => p.name)} selected={selected} choose={change} />
       ) : (
         <div className="fixed-boot">
@@ -256,7 +273,7 @@ function BootButton({ config, value, change }) {
 }
 
 export function BootModes({ board, value, change }) {
-  const config = modes['./boot/' + board.id + '.json']
+  const config = board.boot || modes['./boot/' + board.id + '.json']
   return (
     <section className="boot-config" aria-label="Boot configuration">
       {config.banks.length ? (

@@ -1,0 +1,557 @@
+{
+  "description": "V1.1 schematic pin order. Confirm the revision before wiring. Digital expansion uses 1.8 V.",
+  "sources": [
+    {
+      "title": "Clover V1.1 · schematic sheet 24",
+      "url": "https://docs.toradex.com/119866-clover-v1.1-pdf-schematics.zip"
+    },
+    {
+      "title": "Preliminary pin tables 18–20 and 22",
+      "url": "https://docs.toradex.com/116992-clover-carrier-board-datasheet.pdf#page=34"
+    },
+    {
+      "title": "Module connector · tables 3–5",
+      "url": "https://docs.toradex.com/115514-aquila_am69_datasheet.pdf#page=17"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/clover-carrier-board/"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://docs.toradex.com/117194-clover-carrier-board.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J22",
+      "name": "Main expansion · ADC and UART",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "ADC_1",
+          "type": "Analog",
+          "signal": "ADC_1",
+          "voltage": "0–1.8 V",
+          "contact": "X1.D1"
+        },
+        {
+          "n": 2,
+          "label": "ADC_2",
+          "type": "Analog",
+          "signal": "ADC_2",
+          "voltage": "0–1.8 V",
+          "contact": "X1.D2"
+        },
+        {
+          "n": 3,
+          "label": "ADC_3",
+          "type": "Analog",
+          "signal": "ADC_3",
+          "voltage": "0–1.8 V",
+          "contact": "X1.D3"
+        },
+        {
+          "n": 4,
+          "label": "ADC_4",
+          "type": "Analog",
+          "signal": "ADC_4",
+          "voltage": "0–1.8 V",
+          "contact": "X1.D4"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "PWM_1",
+          "type": "PWM",
+          "signal": "PWM_1",
+          "voltage": "1.8 V",
+          "contact": "X1.C25"
+        },
+        {
+          "n": 8,
+          "label": "PWM_2",
+          "type": "PWM",
+          "signal": "PWM_2",
+          "voltage": "1.8 V",
+          "contact": "X1.C26"
+        },
+        {
+          "n": 9,
+          "label": "UART_1_RXD",
+          "type": "UART",
+          "signal": "UART_1_RXD",
+          "voltage": "1.8 V",
+          "contact": "X1.B35"
+        },
+        {
+          "n": 10,
+          "label": "UART_1_CTS",
+          "type": "UART",
+          "signal": "UART_1_CTS",
+          "voltage": "1.8 V",
+          "contact": "X1.B36"
+        },
+        {
+          "n": 11,
+          "label": "UART_1_TXD",
+          "type": "UART",
+          "signal": "UART_1_TXD",
+          "voltage": "1.8 V",
+          "contact": "X1.B37"
+        },
+        {
+          "n": 12,
+          "label": "UART_1_RTS",
+          "type": "UART",
+          "signal": "UART_1_RTS",
+          "voltage": "1.8 V",
+          "contact": "X1.B38"
+        },
+        {
+          "n": 13,
+          "label": "UART_2_RXD",
+          "type": "UART",
+          "signal": "UART_2_RXD",
+          "voltage": "1.8 V",
+          "contact": "X1.B31"
+        },
+        {
+          "n": 14,
+          "label": "UART_2_CTS",
+          "type": "UART",
+          "signal": "UART_2_CTS",
+          "voltage": "1.8 V",
+          "contact": "X1.B32"
+        },
+        {
+          "n": 15,
+          "label": "UART_2_TXD",
+          "type": "UART",
+          "signal": "UART_2_TXD",
+          "voltage": "1.8 V",
+          "contact": "X1.B33"
+        },
+        {
+          "n": 16,
+          "label": "UART_2_RTS",
+          "type": "UART",
+          "signal": "UART_2_RTS",
+          "voltage": "1.8 V",
+          "contact": "X1.B34"
+        },
+        {
+          "n": 17,
+          "label": "CTRL_PWR_BTN_MICO#",
+          "type": "Other",
+          "signal": "CTRL_PWR_BTN_MICO#",
+          "voltage": null,
+          "contact": "X1.B93"
+        },
+        {
+          "n": 18,
+          "label": "CTRL_FORCE_OFF_MOCI#",
+          "type": "Other",
+          "signal": "CTRL_FORCE_OFF_MOCI#",
+          "voltage": null,
+          "contact": "X1.B94"
+        },
+        {
+          "n": 19,
+          "label": "CTRL_RESET_MICO#",
+          "type": "Other",
+          "signal": "CTRL_RESET_MICO#",
+          "voltage": null,
+          "contact": "X1.B92"
+        },
+        {
+          "n": 20,
+          "label": "CTRL_WAKE1_MICO#",
+          "type": "Other",
+          "signal": "CTRL_WAKE1_MICO#",
+          "voltage": null,
+          "contact": "X1.D6"
+        },
+        {
+          "n": 21,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 22,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 23,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 24,
+          "label": "5V_S",
+          "type": "Power",
+          "signal": "5V_S",
+          "voltage": "5 V"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. V1.1 schematic sheet 24 connects control signals at 17–20 and switched 5 V at 24. The preliminary table 19 differs.",
+      "index": true
+    },
+    {
+      "id": "J23",
+      "name": "Main expansion · GPIO, I²C and SPI",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GPIO_01",
+          "type": "GPIO",
+          "signal": "GPIO_01",
+          "voltage": "1.8 V",
+          "contact": "X1.D23"
+        },
+        {
+          "n": 2,
+          "label": "GPIO_02",
+          "type": "GPIO",
+          "signal": "GPIO_02",
+          "voltage": "1.8 V",
+          "contact": "X1.D24"
+        },
+        {
+          "n": 3,
+          "label": "GPIO_03",
+          "type": "GPIO",
+          "signal": "GPIO_03",
+          "voltage": "1.8 V",
+          "contact": "X1.D25"
+        },
+        {
+          "n": 4,
+          "label": "GPIO_04",
+          "type": "GPIO",
+          "signal": "GPIO_04",
+          "voltage": "1.8 V",
+          "contact": "X1.C20"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "I2C_2_SDA",
+          "type": "I2C",
+          "signal": "I2C_2_SDA",
+          "voltage": "1.8 V",
+          "contact": "X1.C16"
+        },
+        {
+          "n": 8,
+          "label": "I2C_6_SDA",
+          "type": "I2C",
+          "signal": "I2C_6_SDA",
+          "voltage": "1.8 V",
+          "contact": "X1.C18"
+        },
+        {
+          "n": 9,
+          "label": "I2C_2_SCL",
+          "type": "I2C",
+          "signal": "I2C_2_SCL",
+          "voltage": "1.8 V",
+          "contact": "X1.C17"
+        },
+        {
+          "n": 10,
+          "label": "I2C_6_SCL",
+          "type": "I2C",
+          "signal": "I2C_6_SCL",
+          "voltage": "1.8 V",
+          "contact": "X1.C19"
+        },
+        {
+          "n": 11,
+          "label": "SPI_1_CS",
+          "type": "SPI",
+          "signal": "SPI_1_CS",
+          "voltage": "1.8 V",
+          "contact": "X1.D9"
+        },
+        {
+          "n": 12,
+          "label": "SPI_1_CLK",
+          "type": "SPI",
+          "signal": "SPI_1_CLK",
+          "voltage": "1.8 V",
+          "contact": "X1.D12"
+        },
+        {
+          "n": 13,
+          "label": "SPI_1_MISO",
+          "type": "SPI",
+          "signal": "SPI_1_MISO",
+          "voltage": "1.8 V",
+          "contact": "X1.D10"
+        },
+        {
+          "n": 14,
+          "label": "SPI_1_MOSI",
+          "type": "SPI",
+          "signal": "SPI_1_MOSI",
+          "voltage": "1.8 V",
+          "contact": "X1.D11"
+        },
+        {
+          "n": 15,
+          "label": "SPI_2_CLK",
+          "type": "SPI",
+          "signal": "SPI_2_CLK",
+          "voltage": "1.8 V",
+          "contact": "X1.D14"
+        },
+        {
+          "n": 16,
+          "label": "SPI_2_MOSI",
+          "type": "SPI",
+          "signal": "SPI_2_MOSI",
+          "voltage": "1.8 V",
+          "contact": "X1.D17"
+        },
+        {
+          "n": 17,
+          "label": "SPI_2_MISO",
+          "type": "SPI",
+          "signal": "SPI_2_MISO",
+          "voltage": "1.8 V",
+          "contact": "X1.D15"
+        },
+        {
+          "n": 18,
+          "label": "SPI_2_CS",
+          "type": "SPI",
+          "signal": "SPI_2_CS",
+          "voltage": "1.8 V",
+          "contact": "X1.D16"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "signal": "CTRL_TAMPER0",
+          "voltage": null,
+          "contact": "X1.C14",
+          "note": "This carrier net reaches a contact with no connection on Aquila AM69/TDA4."
+        },
+        {
+          "n": 20,
+          "label": "NC",
+          "type": "NC",
+          "signal": "CTRL_TAMPER1",
+          "voltage": null,
+          "contact": "X1.C15",
+          "note": "This carrier net reaches a contact with no connection on Aquila AM69/TDA4."
+        },
+        {
+          "n": 21,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 22,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 23,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 24,
+          "label": "5V_S",
+          "type": "Power",
+          "signal": "5V_S",
+          "voltage": "5 V"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. SPI2 order follows the V1.1 schematic sheet 24. The preliminary table 20 differs."
+    },
+    {
+      "id": "J21",
+      "name": "Debug UART",
+      "layout": "single",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "UART_3_RXD",
+          "type": "UART",
+          "signal": "UART_3_RXD",
+          "voltage": "1.8 V",
+          "contact": "X1.D19"
+        },
+        {
+          "n": 4,
+          "label": "UART_3_TXD",
+          "type": "UART",
+          "signal": "UART_3_TXD",
+          "voltage": "1.8 V",
+          "contact": "X1.D20"
+        },
+        {
+          "n": 5,
+          "label": "UART_4_RXD",
+          "type": "UART",
+          "signal": "UART_4_RXD",
+          "voltage": "1.8 V",
+          "contact": "X1.D21"
+        },
+        {
+          "n": 6,
+          "label": "UART_4_TXD",
+          "type": "UART",
+          "signal": "UART_4_TXD",
+          "voltage": "1.8 V",
+          "contact": "X1.D22"
+        }
+      ],
+      "note": "Read in order from the pin 1 end. Logic-level signals. J2 carries a separately translated interface."
+    },
+    {
+      "id": "J59",
+      "name": "JTAG · 10 positions",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "JTAG_1_VREF",
+          "type": "Power",
+          "signal": "JTAG_1_VREF",
+          "voltage": "1.8 V",
+          "contact": "X1.C12"
+        },
+        {
+          "n": 2,
+          "label": "JTAG_1_TMS",
+          "type": "JTAG",
+          "signal": "JTAG_1_TMS",
+          "voltage": "1.8 V",
+          "contact": "X1.C13"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "JTAG_1_TCK",
+          "type": "JTAG",
+          "signal": "JTAG_1_TCK",
+          "voltage": "1.8 V",
+          "contact": "X1.C11"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "JTAG_1_TDO",
+          "type": "JTAG",
+          "signal": "JTAG_1_TDO",
+          "voltage": "1.8 V",
+          "contact": "X1.C10"
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "JTAG_1_TDI",
+          "type": "JTAG",
+          "signal": "JTAG_1_TDI",
+          "voltage": "1.8 V",
+          "contact": "X1.C8"
+        },
+        {
+          "n": 9,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "R225, the ground link, is marked DNP on the V1.1 schematic."
+        },
+        {
+          "n": 10,
+          "label": "CTRL_RESET_MICO#",
+          "type": "Other",
+          "signal": "CTRL_RESET_MICO#",
+          "voltage": null,
+          "contact": "X1.B92"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. Check on-board debug routing before use. Pin 9 ground depends on R225, marked DNP in V1.1. Pin 10 is the open-drain module reset."
+    }
+  ]
+}

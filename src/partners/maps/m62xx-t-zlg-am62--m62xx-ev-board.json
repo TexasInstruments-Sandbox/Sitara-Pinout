@@ -1,0 +1,1729 @@
+{
+  "description": "M62xx-T with M62xx-EV-Board. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "ZLG evaluation board · Interface definitions",
+      "url": "https://manual.zlg.cn/web/#/235/9169"
+    },
+    {
+      "title": "Module signal levels",
+      "url": "https://manual.zlg.cn/web/#/235/9168"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://manual.zlg.cn/server/index.php?s=/api/attachment/visitFile/sign/d4e2f7db8de9c90f77c2fb3e00aa1b46"
+    }
+  ],
+  "headers": [
+    {
+      "id": "EXP1",
+      "name": "Expansion 1",
+      "pins": [
+        {
+          "n": 1,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "MERR",
+          "type": "Other",
+          "signal": "MERR",
+          "voltage": "1.8 V",
+          "ball": "D1",
+          "note": "Module contact A22 · MCU_ERRORn.",
+          "alt": [
+            "MCU_ERRORn"
+          ]
+        },
+        {
+          "n": 7,
+          "label": "UTX1",
+          "type": "UART",
+          "signal": "UTX1",
+          "voltage": "3.3 V",
+          "ball": "A20",
+          "note": "Module contact C46 · UART1_TX.",
+          "alt": [
+            "UART1_TX"
+          ]
+        },
+        {
+          "n": 8,
+          "label": "URX1",
+          "type": "UART",
+          "signal": "URX1",
+          "voltage": "3.3 V",
+          "ball": "E19",
+          "note": "Module contact C45 · UART1_RX.",
+          "alt": [
+            "UART1_RX"
+          ]
+        },
+        {
+          "n": 9,
+          "label": "UTX6",
+          "type": "UART",
+          "signal": "UTX6",
+          "voltage": "3.3 V",
+          "ball": "W21",
+          "note": "Module contact C32 · UART6_TX.",
+          "alt": [
+            "UART6_TX"
+          ]
+        },
+        {
+          "n": 10,
+          "label": "URX6",
+          "type": "UART",
+          "signal": "URX6",
+          "voltage": "3.3 V",
+          "ball": "V21",
+          "note": "Module contact C31 · UART6_RX.",
+          "alt": [
+            "UART6_RX"
+          ]
+        },
+        {
+          "n": 11,
+          "label": "UTX7",
+          "type": "UART",
+          "signal": "UTX7",
+          "voltage": "3.3 V",
+          "ball": "A5",
+          "note": "Module contact C30 · UART7_TX.",
+          "alt": [
+            "UART7_TX"
+          ]
+        },
+        {
+          "n": 12,
+          "label": "URX7",
+          "type": "UART",
+          "signal": "URX7",
+          "voltage": "3.3 V",
+          "ball": "B5",
+          "note": "Module contact C29 · UART7_RX.",
+          "alt": [
+            "UART7_RX"
+          ]
+        },
+        {
+          "n": 13,
+          "label": "UTX8",
+          "type": "UART",
+          "signal": "UTX8",
+          "voltage": "3.3 V",
+          "ball": "C5",
+          "note": "Module contact A21 · UART8_TX.",
+          "alt": [
+            "UART8_TX"
+          ]
+        },
+        {
+          "n": 14,
+          "label": "URX8",
+          "type": "UART",
+          "signal": "URX8",
+          "voltage": "3.3 V",
+          "ball": "B4",
+          "note": "Module contact A23 · UART8_RX.",
+          "alt": [
+            "UART8_RX"
+          ]
+        },
+        {
+          "n": 15,
+          "label": "WSCL",
+          "type": "I2C",
+          "signal": "WSCL",
+          "voltage": "3.3 V",
+          "ball": "B9",
+          "note": "Module contact D14 · WKUP_I2C0_SCL.",
+          "alt": [
+            "WKUP_I2C0_SCL"
+          ]
+        },
+        {
+          "n": 16,
+          "label": "WSDA",
+          "type": "I2C",
+          "signal": "WSDA",
+          "voltage": "3.3 V",
+          "ball": "A9",
+          "note": "Module contact D12 · WKUP_I2C0_SDA.",
+          "alt": [
+            "WKUP_I2C0_SDA"
+          ]
+        },
+        {
+          "n": 17,
+          "label": "CTX1",
+          "type": "CAN",
+          "signal": "CTX1",
+          "voltage": "3.3 V",
+          "ball": "D6",
+          "note": "Module contact C58 · CAN1_TX.",
+          "alt": [
+            "CAN1_TX"
+          ]
+        },
+        {
+          "n": 18,
+          "label": "CRX1",
+          "type": "CAN",
+          "signal": "CRX1",
+          "voltage": "3.3 V",
+          "ball": "B3",
+          "note": "Module contact C57 · CAN1_RX.",
+          "alt": [
+            "CAN1_RX"
+          ]
+        },
+        {
+          "n": 19,
+          "label": "CTX2",
+          "type": "CAN",
+          "signal": "CTX2",
+          "voltage": "3.3 V",
+          "ball": "E5",
+          "note": "Module contact C60 · CAN2_TX.",
+          "alt": [
+            "CAN2_TX"
+          ]
+        },
+        {
+          "n": 20,
+          "label": "CRX2",
+          "type": "CAN",
+          "signal": "CRX2",
+          "voltage": "3.3 V",
+          "ball": "D4",
+          "note": "Module contact C59 · CAN2_RX.",
+          "alt": [
+            "CAN2_RX"
+          ]
+        },
+        {
+          "n": 21,
+          "label": "SCL0",
+          "type": "I2C",
+          "signal": "SCL0",
+          "voltage": "3.3 V",
+          "ball": "B17",
+          "note": "Module contact C23 · I2C0_SCL.",
+          "alt": [
+            "I2C0_SCL"
+          ]
+        },
+        {
+          "n": 22,
+          "label": "SDA0",
+          "type": "I2C",
+          "signal": "SDA0",
+          "voltage": "3.3 V",
+          "ball": "A17",
+          "note": "Module contact C21 · I2C0_SDA.",
+          "alt": [
+            "I2C0_SDA"
+          ]
+        },
+        {
+          "n": 23,
+          "label": "0MO",
+          "type": "SPI",
+          "signal": "0MO",
+          "voltage": "3.3 V",
+          "ball": "B13",
+          "note": "Module contact C4 · SPI0_MOSI.",
+          "alt": [
+            "SPI0_MOSI"
+          ]
+        },
+        {
+          "n": 24,
+          "label": "0MI",
+          "type": "SPI",
+          "signal": "0MI",
+          "voltage": "3.3 V",
+          "ball": "B14",
+          "note": "Module contact C6 · SPI0_MISO.",
+          "alt": [
+            "SPI0_MISO"
+          ]
+        },
+        {
+          "n": 25,
+          "label": "0CS0",
+          "type": "SPI",
+          "signal": "0CS0",
+          "voltage": "3.3 V",
+          "ball": "A15",
+          "note": "Module contact C8 · SPI0_CS0.",
+          "alt": [
+            "SPI0_CS0"
+          ]
+        },
+        {
+          "n": 26,
+          "label": "0CK",
+          "type": "SPI",
+          "signal": "0CK",
+          "voltage": "3.3 V",
+          "ball": "A14",
+          "note": "Module contact C2 · SPI0_CLK.",
+          "alt": [
+            "SPI0_CLK"
+          ]
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 28,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 29,
+          "label": "RTS1",
+          "type": "UART",
+          "signal": "RTS1",
+          "voltage": "3.3 V",
+          "ball": "A19",
+          "note": "Module contact C44 · UART1_RTS.",
+          "alt": [
+            "UART1_RTS"
+          ]
+        },
+        {
+          "n": 30,
+          "label": "CTS1",
+          "type": "UART",
+          "signal": "CTS1",
+          "voltage": "3.3 V",
+          "ball": "B19",
+          "note": "Module contact C43 · UART1_CTS.",
+          "alt": [
+            "UART1_CTS"
+          ]
+        },
+        {
+          "n": 31,
+          "label": "0CS1",
+          "type": "SPI",
+          "signal": "0CS1",
+          "voltage": "3.3 V",
+          "ball": "B15",
+          "note": "Module contact C10 · SPI0_CS1.",
+          "alt": [
+            "SPI0_CS1"
+          ]
+        },
+        {
+          "n": 32,
+          "label": "1CS1",
+          "type": "SPI",
+          "signal": "1CS1",
+          "voltage": "3.3 V",
+          "ball": "B8",
+          "note": "Module contact C20 · SPI1_CS1.",
+          "alt": [
+            "SPI1_CS1"
+          ]
+        },
+        {
+          "n": 33,
+          "label": "1MO",
+          "type": "SPI",
+          "signal": "1MO",
+          "voltage": "3.3 V",
+          "ball": "D9",
+          "note": "Module contact C14 · SPI1_MOSI.",
+          "alt": [
+            "SPI1_MOSI"
+          ]
+        },
+        {
+          "n": 34,
+          "label": "1MI",
+          "type": "SPI",
+          "signal": "1MI",
+          "voltage": "3.3 V",
+          "ball": "C9",
+          "note": "Module contact C16 · SPI1_MISO.",
+          "alt": [
+            "SPI1_MISO"
+          ]
+        },
+        {
+          "n": 35,
+          "label": "1CS0",
+          "type": "SPI",
+          "signal": "1CS0",
+          "voltage": "3.3 V",
+          "ball": "E8",
+          "note": "Module contact C18 · SPI1_CS0.",
+          "alt": [
+            "SPI1_CS0"
+          ]
+        },
+        {
+          "n": 36,
+          "label": "1CK",
+          "type": "SPI",
+          "signal": "1CK",
+          "voltage": "3.3 V",
+          "ball": "A7",
+          "note": "Module contact C12 · SPI1_CLK.",
+          "alt": [
+            "SPI1_CLK"
+          ]
+        },
+        {
+          "n": 37,
+          "label": "SCL1",
+          "type": "I2C",
+          "signal": "SCL1",
+          "voltage": "3.3 V",
+          "ball": "K22",
+          "note": "Module contact C26 · I2C1_SCL.",
+          "alt": [
+            "I2C1_SCL"
+          ]
+        },
+        {
+          "n": 38,
+          "label": "SDA1",
+          "type": "I2C",
+          "signal": "SDA1",
+          "voltage": "3.3 V",
+          "ball": "K24",
+          "note": "Module contact C24 · I2C1_SDA.",
+          "alt": [
+            "I2C1_SDA"
+          ]
+        },
+        {
+          "n": 39,
+          "label": "SCL2",
+          "type": "I2C",
+          "signal": "SCL2",
+          "voltage": "3.3 V",
+          "ball": "A8",
+          "note": "Module contact C27 · I2C2_SCL.",
+          "alt": [
+            "I2C2_SCL"
+          ]
+        },
+        {
+          "n": 40,
+          "label": "SDA2",
+          "type": "I2C",
+          "signal": "SDA2",
+          "voltage": "3.3 V",
+          "ball": "D10",
+          "note": "Module contact C25 · I2C2_SDA.",
+          "alt": [
+            "I2C2_SDA"
+          ]
+        }
+      ],
+      "note": "Manual section 2.16. Match the pin 1 mark to the connector drawing. 2.54 mm pitch.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "EXP2",
+      "name": "Expansion 2",
+      "pins": [
+        {
+          "n": 1,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": 2,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "IOA0",
+          "type": "GPIO",
+          "signal": "IOA0",
+          "voltage": "3.3 V",
+          "ball": "AA24",
+          "note": "Module contact A12 · GPIO_A0.",
+          "alt": [
+            "GPIO_A0"
+          ]
+        },
+        {
+          "n": 6,
+          "label": "IOA1",
+          "type": "GPIO",
+          "signal": "IOA1",
+          "voltage": "3.3 V",
+          "ball": "AB25",
+          "note": "Module contact A14 · GPIO_A1.",
+          "alt": [
+            "GPIO_A1"
+          ]
+        },
+        {
+          "n": 7,
+          "label": "IOA2",
+          "type": "GPIO",
+          "signal": "IOA2",
+          "voltage": "3.3 V",
+          "ball": "AA23",
+          "note": "Module contact A16 · GPIO_A2.",
+          "alt": [
+            "GPIO_A2"
+          ]
+        },
+        {
+          "n": 8,
+          "label": "IOA3",
+          "type": "GPIO",
+          "signal": "IOA3",
+          "voltage": "3.3 V",
+          "ball": "V20",
+          "note": "Module contact A18 · GPIO_A3.",
+          "alt": [
+            "GPIO_A3"
+          ]
+        },
+        {
+          "n": 9,
+          "label": "IOP0",
+          "type": "GPIO",
+          "signal": "IOP0",
+          "voltage": "3.3 V",
+          "ball": "B18",
+          "note": "Module contact D2 · GPIO_P0.",
+          "alt": [
+            "GPIO_P0"
+          ]
+        },
+        {
+          "n": 10,
+          "label": "IOP3",
+          "type": "GPIO",
+          "signal": "IOP3",
+          "voltage": "3.3 V",
+          "ball": "C13",
+          "note": "Module contact D8 · GPIO_P3.",
+          "alt": [
+            "GPIO_P3"
+          ]
+        },
+        {
+          "n": 11,
+          "label": "IO6",
+          "type": "GPIO",
+          "signal": "IO6",
+          "voltage": "3.3 V",
+          "ball": "B20",
+          "note": "Module contact A60 · GPIO6.",
+          "alt": [
+            "GPIO6"
+          ]
+        },
+        {
+          "n": 12,
+          "label": "IO9",
+          "type": "GPIO",
+          "signal": "IO9",
+          "voltage": "3.3 V",
+          "ball": "A6",
+          "note": "Module contact A35 · GPIO9.",
+          "alt": [
+            "GPIO9"
+          ]
+        },
+        {
+          "n": 13,
+          "label": "UTX2",
+          "type": "UART",
+          "signal": "UTX2",
+          "voltage": "3.3 V",
+          "ball": "V24",
+          "note": "Module contact C42 · UART2_TX.",
+          "alt": [
+            "UART2_TX"
+          ]
+        },
+        {
+          "n": 14,
+          "label": "URX2",
+          "type": "UART",
+          "signal": "URX2",
+          "voltage": "3.3 V",
+          "ball": "U22",
+          "note": "Module contact C41 · UART2_RX.",
+          "alt": [
+            "UART2_RX"
+          ]
+        },
+        {
+          "n": 15,
+          "label": "RTS2",
+          "type": "UART",
+          "signal": "RTS2",
+          "voltage": "3.3 V",
+          "ball": "AC25",
+          "note": "Module contact C40 · UART2_RTS.",
+          "alt": [
+            "UART2_RTS"
+          ]
+        },
+        {
+          "n": 16,
+          "label": "CTS2",
+          "type": "UART",
+          "signal": "CTS2",
+          "voltage": "3.3 V",
+          "ball": "AC24",
+          "note": "Module contact C39 · UART2_CTS.",
+          "alt": [
+            "UART2_CTS"
+          ]
+        },
+        {
+          "n": 17,
+          "label": "SDWP",
+          "type": "Other",
+          "signal": "SDWP",
+          "voltage": "1.8 V",
+          "ball": "B23",
+          "note": "Module contact A51 · SD2_WP.",
+          "alt": [
+            "SD2_WP"
+          ]
+        },
+        {
+          "n": 18,
+          "label": "SDCD",
+          "type": "Other",
+          "signal": "SDCD",
+          "voltage": "1.8 V",
+          "ball": "A23",
+          "note": "Module contact A53 · SD2_CD.",
+          "alt": [
+            "SD2_CD"
+          ]
+        },
+        {
+          "n": 19,
+          "label": "SDCK",
+          "type": "Other",
+          "signal": "SDCK",
+          "voltage": "1.8 V",
+          "ball": "D25",
+          "note": "Module contact A47 · SD/SDIO2_CLK.",
+          "alt": [
+            "SD/SDIO2_CLK"
+          ]
+        },
+        {
+          "n": 20,
+          "label": "SDCM",
+          "type": "Other",
+          "signal": "SDCM",
+          "voltage": "1.8 V",
+          "ball": "C24",
+          "note": "Module contact A49 · SD/SDIO2_CMD.",
+          "alt": [
+            "SD/SDIO2_CMD"
+          ]
+        },
+        {
+          "n": 21,
+          "label": "SDD0",
+          "type": "Other",
+          "signal": "SDD0",
+          "voltage": "1.8 V",
+          "ball": "B24",
+          "note": "Module contact A43 · SD/SDIO2_D0.",
+          "alt": [
+            "SD/SDIO2_D0"
+          ]
+        },
+        {
+          "n": 22,
+          "label": "SDD1",
+          "type": "Other",
+          "signal": "SDD1",
+          "voltage": "1.8 V",
+          "ball": "C25",
+          "note": "Module contact A45 · SD/SDIO2_D1.",
+          "alt": [
+            "SD/SDIO2_D1"
+          ]
+        },
+        {
+          "n": 23,
+          "label": "SDD2",
+          "type": "Other",
+          "signal": "SDD2",
+          "voltage": "1.8 V",
+          "ball": "E23",
+          "note": "Module contact A39 · SD/SDIO2_D2.",
+          "alt": [
+            "SD/SDIO2_D2"
+          ]
+        },
+        {
+          "n": 24,
+          "label": "SDD3",
+          "type": "Other",
+          "signal": "SDD3",
+          "voltage": "1.8 V",
+          "ball": "D24",
+          "note": "Module contact A41 · SD/SDIO2_D3.",
+          "alt": [
+            "SD/SDIO2_D3"
+          ]
+        },
+        {
+          "n": 25,
+          "label": "SDEN",
+          "type": "Other",
+          "signal": "SDEN",
+          "voltage": "3.3 V",
+          "ball": "L21",
+          "note": "Module contact A55 · SD/SDIO2_PWREN.",
+          "alt": [
+            "SD/SDIO2_PWREN"
+          ]
+        },
+        {
+          "n": 26,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 27,
+          "label": "BM0",
+          "type": "GPIO",
+          "signal": "BM0",
+          "voltage": "3.3 V",
+          "ball": "M25",
+          "note": "Module contact A11 · BOOTMODE0_GPIO0_15.",
+          "alt": [
+            "BOOTMODE0_GPIO0_15"
+          ]
+        },
+        {
+          "n": 28,
+          "label": "nRST",
+          "type": "Other",
+          "signal": "nRST",
+          "voltage": "3.3 V",
+          "ball": "B12",
+          "note": "Module contact A44 · nRST_OUT.",
+          "alt": [
+            "nRST_OUT"
+          ]
+        },
+        {
+          "n": 29,
+          "label": "BM1",
+          "type": "GPIO",
+          "signal": "BM1",
+          "voltage": "3.3 V",
+          "ball": "N23",
+          "note": "Module contact A13 · BOOTMODE1_GPIO0_16.",
+          "alt": [
+            "BOOTMODE1_GPIO0_16"
+          ]
+        },
+        {
+          "n": 30,
+          "label": "BM2",
+          "type": "GPIO",
+          "signal": "BM2",
+          "voltage": "3.3 V",
+          "ball": "N24",
+          "note": "Module contact A15 · BOOTMODE2_GPIO0_17.",
+          "alt": [
+            "BOOTMODE2_GPIO0_17"
+          ]
+        },
+        {
+          "n": 31,
+          "label": "BM7",
+          "type": "GPIO",
+          "signal": "BM7",
+          "voltage": "3.3 V",
+          "ball": "R23",
+          "note": "Module contact A31 · BOOTMODE7_GPIO0_22.",
+          "alt": [
+            "BOOTMODE7_GPIO0_22"
+          ]
+        },
+        {
+          "n": 32,
+          "label": "BM8",
+          "type": "GPIO",
+          "signal": "BM8",
+          "voltage": "3.3 V",
+          "ball": "R24",
+          "note": "Module contact A33 · BOOTMODE8_GPIO0_23.",
+          "alt": [
+            "BOOTMODE8_GPIO0_23"
+          ]
+        },
+        {
+          "n": 33,
+          "label": "BM9",
+          "type": "GPIO",
+          "signal": "BM9",
+          "voltage": "3.3 V",
+          "ball": "R25",
+          "note": "Module contact D20 · BOOTMODE9_GPIO0_24.",
+          "alt": [
+            "BOOTMODE9_GPIO0_24"
+          ]
+        },
+        {
+          "n": 34,
+          "label": "BM10",
+          "type": "GPIO",
+          "signal": "BM10",
+          "voltage": "3.3 V",
+          "ball": "T25",
+          "note": "Module contact D26 · BOOTMODE10_GPIO0_25.",
+          "alt": [
+            "BOOTMODE10_GPIO0_25"
+          ]
+        },
+        {
+          "n": 35,
+          "label": "BM11",
+          "type": "GPIO",
+          "signal": "BM11",
+          "voltage": "3.3 V",
+          "ball": "R21",
+          "note": "Module contact D24 · BOOTMODE11_GPIO0_26.",
+          "alt": [
+            "BOOTMODE11_GPIO0_26"
+          ]
+        },
+        {
+          "n": 36,
+          "label": "BM13",
+          "type": "GPIO",
+          "signal": "BM13",
+          "voltage": "3.3 V",
+          "ball": "T24",
+          "note": "Module contact D18 · BOOTMODE13_GPIO0_28.",
+          "alt": [
+            "BOOTMODE13_GPIO0_28"
+          ]
+        },
+        {
+          "n": 37,
+          "label": "BM14",
+          "type": "GPIO",
+          "signal": "BM14",
+          "voltage": "3.3 V",
+          "ball": "U25",
+          "note": "Module contact A17 · BOOTMODE14_GPIO0_29.",
+          "alt": [
+            "BOOTMODE14_GPIO0_29"
+          ]
+        },
+        {
+          "n": 38,
+          "label": "BM15",
+          "type": "GPIO",
+          "signal": "BM15",
+          "voltage": "3.3 V",
+          "ball": "U24",
+          "note": "Module contact A19 · BOOTMODE15_GPIO0_30.",
+          "alt": [
+            "BOOTMODE15_GPIO0_30"
+          ]
+        },
+        {
+          "n": 39,
+          "label": "SD1WP",
+          "type": "Other",
+          "signal": "SD1WP",
+          "voltage": "3.3 V",
+          "ball": "C17",
+          "note": "Module contact C13 · SD1_WP.",
+          "alt": [
+            "SD1_WP"
+          ]
+        },
+        {
+          "n": 40,
+          "label": "SD1EN",
+          "type": "Other",
+          "signal": "SD1EN",
+          "voltage": "3.3 V",
+          "ball": "M21",
+          "note": "Module contact C17 · SD/SDIO1_PWREN.",
+          "alt": [
+            "SD/SDIO1_PWREN"
+          ]
+        }
+      ],
+      "note": "Manual section 2.17. Match the pin 1 mark to the connector drawing. 2.54 mm pitch.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "DBG",
+      "name": "Debug UART",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "RXD",
+          "type": "UART",
+          "signal": "RXD",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "TXD",
+          "type": "UART",
+          "signal": "TXD",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        }
+      ],
+      "note": "Manual section 2.3. Match the pin 1 mark to the connector drawing.",
+      "layout": "single"
+    },
+    {
+      "id": "CAN",
+      "name": "CAN",
+      "pins": [
+        {
+          "n": 1,
+          "label": "H",
+          "type": "CAN",
+          "signal": "H",
+          "voltage": "Differential"
+        },
+        {
+          "n": 2,
+          "label": "L",
+          "type": "CAN",
+          "signal": "L",
+          "voltage": "Differential"
+        },
+        {
+          "n": 3,
+          "label": "G3",
+          "type": "Ground",
+          "signal": "G3",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Manual section 2.8. Match the pin 1 mark to the connector drawing. Isolated return.",
+      "layout": "single"
+    },
+    {
+      "id": "RS232",
+      "name": "RS-232",
+      "pins": [
+        {
+          "n": 1,
+          "label": "RXD1",
+          "type": "UART",
+          "signal": "RXD1",
+          "voltage": "RS-232"
+        },
+        {
+          "n": 2,
+          "label": "TXD1",
+          "type": "UART",
+          "signal": "TXD1",
+          "voltage": "RS-232"
+        },
+        {
+          "n": 3,
+          "label": "G1",
+          "type": "Ground",
+          "signal": "G1",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "RXD2",
+          "type": "UART",
+          "signal": "RXD2",
+          "voltage": "RS-232"
+        },
+        {
+          "n": 5,
+          "label": "TXD2",
+          "type": "UART",
+          "signal": "TXD2",
+          "voltage": "RS-232"
+        }
+      ],
+      "note": "Manual section 2.6. Match the pin 1 mark to the connector drawing. Isolated return.",
+      "layout": "single"
+    },
+    {
+      "id": "RS485",
+      "name": "RS-485",
+      "pins": [
+        {
+          "n": 1,
+          "label": "A",
+          "type": "UART",
+          "signal": "A",
+          "voltage": "RS-485"
+        },
+        {
+          "n": 2,
+          "label": "B",
+          "type": "UART",
+          "signal": "B",
+          "voltage": "RS-485"
+        },
+        {
+          "n": 3,
+          "label": "G2",
+          "type": "Ground",
+          "signal": "G2",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Manual section 2.7. Match the pin 1 mark to the connector drawing. Isolated return.",
+      "layout": "single"
+    },
+    {
+      "id": "I2S",
+      "name": "Audio",
+      "pins": [
+        {
+          "n": 1,
+          "label": "5V_AMP",
+          "type": "Power",
+          "signal": "5V_AMP",
+          "voltage": "5 V"
+        },
+        {
+          "n": 2,
+          "label": "3V3_AUD",
+          "type": "Power",
+          "signal": "3V3_AUD",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "1V8_AUD",
+          "type": "Power",
+          "signal": "1V8_AUD",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "GPIO7",
+          "type": "GPIO",
+          "signal": "GPIO7",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "AUD_RSTn",
+          "type": "Other",
+          "signal": "AUD_RSTn",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "I2S_SCLK",
+          "type": "Audio",
+          "signal": "I2S_SCLK",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "AUD_DETECT",
+          "type": "Other",
+          "signal": "AUD_DETECT",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "I2S_LRCKTX",
+          "type": "Audio",
+          "signal": "I2S_LRCKTX",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "AMP_SHDN",
+          "type": "Other",
+          "signal": "AMP_SHDN",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "I2S_SDI",
+          "type": "Audio",
+          "signal": "I2S_SDI",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "AUD_I2C_SCL",
+          "type": "I2C",
+          "signal": "AUD_I2C_SCL",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "I2S_SDO",
+          "type": "Audio",
+          "signal": "I2S_SDO",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "AUD_I2C_SDA",
+          "type": "I2C",
+          "signal": "AUD_I2C_SDA",
+          "voltage": null
+        }
+      ],
+      "note": "Manual section 2.14. Match the pin 1 mark to the connector drawing.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "LVDS",
+      "name": "LVDS display",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VDD_5.0",
+          "type": "Power",
+          "signal": "VDD_5.0",
+          "voltage": "5 V"
+        },
+        {
+          "n": 2,
+          "label": "VDD_5.0",
+          "type": "Power",
+          "signal": "VDD_5.0",
+          "voltage": "5 V"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "VCC_LVDS",
+          "type": "Power",
+          "signal": "VCC_LVDS",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "VCC_LVDS",
+          "type": "Power",
+          "signal": "VCC_LVDS",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "TS_XM",
+          "type": "Other",
+          "signal": "TS_XM",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "TS_XP",
+          "type": "Other",
+          "signal": "TS_XP",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "TS_YM",
+          "type": "Other",
+          "signal": "TS_YM",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "TS_YP",
+          "type": "Other",
+          "signal": "TS_YP",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "TS_SG",
+          "type": "Other",
+          "signal": "TS_SG",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "CAP_RST",
+          "type": "Other",
+          "signal": "CAP_RST",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "CAP_INT",
+          "type": "Other",
+          "signal": "CAP_INT",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "CAP_SCL",
+          "type": "Other",
+          "signal": "CAP_SCL",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "CAP_SDA",
+          "type": "Other",
+          "signal": "CAP_SDA",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "BL_PWM",
+          "type": "PWM",
+          "signal": "BL_PWM",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "LCD_nRST",
+          "type": "Other",
+          "signal": "LCD_nRST",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 21,
+          "label": "VLED_EN",
+          "type": "Other",
+          "signal": "VLED_EN",
+          "voltage": null
+        },
+        {
+          "n": 22,
+          "label": "USBDN_DM",
+          "type": "Other",
+          "signal": "USBDN_DM",
+          "voltage": null
+        },
+        {
+          "n": 23,
+          "label": "USBDN_DP",
+          "type": "Other",
+          "signal": "USBDN_DP",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "LVDS_TXD0_N",
+          "type": "Other",
+          "signal": "LVDS_TXD0_N",
+          "voltage": null
+        },
+        {
+          "n": 26,
+          "label": "LVDS_TXD0_P",
+          "type": "Other",
+          "signal": "LVDS_TXD0_P",
+          "voltage": null
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 28,
+          "label": "LVDS_TXD1_N",
+          "type": "Other",
+          "signal": "LVDS_TXD1_N",
+          "voltage": null
+        },
+        {
+          "n": 29,
+          "label": "LVDS_TXD1_P",
+          "type": "Other",
+          "signal": "LVDS_TXD1_P",
+          "voltage": null
+        },
+        {
+          "n": 30,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 31,
+          "label": "LVDS_TXD2_N",
+          "type": "Other",
+          "signal": "LVDS_TXD2_N",
+          "voltage": null
+        },
+        {
+          "n": 32,
+          "label": "LVDS_TXD2_P",
+          "type": "Other",
+          "signal": "LVDS_TXD2_P",
+          "voltage": null
+        },
+        {
+          "n": 33,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 34,
+          "label": "LVDS_CLK_N",
+          "type": "Other",
+          "signal": "LVDS_CLK_N",
+          "voltage": null
+        },
+        {
+          "n": 35,
+          "label": "LVDS_CLK_P",
+          "type": "Other",
+          "signal": "LVDS_CLK_P",
+          "voltage": null
+        },
+        {
+          "n": 36,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 37,
+          "label": "LVDS_TXD3_N",
+          "type": "Other",
+          "signal": "LVDS_TXD3_N",
+          "voltage": null
+        },
+        {
+          "n": 38,
+          "label": "LVDS_TXD3_P",
+          "type": "Other",
+          "signal": "LVDS_TXD3_P",
+          "voltage": null
+        },
+        {
+          "n": 39,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 40,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Manual section 2.12. Match the pin 1 mark to the connector drawing.",
+      "layout": "single",
+      "index": true
+    },
+    {
+      "id": "CSI",
+      "name": "MIPI camera",
+      "pins": [
+        {
+          "n": 1,
+          "label": "5V_VDD",
+          "type": "Power",
+          "signal": "5V_VDD",
+          "voltage": "5 V"
+        },
+        {
+          "n": 2,
+          "label": "5V_VDD",
+          "type": "Power",
+          "signal": "5V_VDD",
+          "voltage": "5 V"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "Flash_LED+/NC",
+          "type": "Other",
+          "signal": "Flash_LED+/NC",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "Flash_LED-/NC",
+          "type": "Other",
+          "signal": "Flash_LED-/NC",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "SCL",
+          "type": "Other",
+          "signal": "SCL",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "SDA",
+          "type": "Other",
+          "signal": "SDA",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "SYS_EN",
+          "type": "Other",
+          "signal": "SYS_EN",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "SYS_RST",
+          "type": "Other",
+          "signal": "SYS_RST",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "SYS_CLK",
+          "type": "Other",
+          "signal": "SYS_CLK",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 12,
+          "label": "GPIO0",
+          "type": "GPIO",
+          "signal": "GPIO0",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "GPIO1",
+          "type": "GPIO",
+          "signal": "GPIO1",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "GPIO2",
+          "type": "GPIO",
+          "signal": "GPIO2",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 16,
+          "label": "GPIO3",
+          "type": "GPIO",
+          "signal": "GPIO3",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "GPIO4",
+          "type": "GPIO",
+          "signal": "GPIO4",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 19,
+          "label": "CSI_CLK_P",
+          "type": "Other",
+          "signal": "CSI_CLK_P",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "CSI_CLK_N",
+          "type": "Other",
+          "signal": "CSI_CLK_N",
+          "voltage": null
+        },
+        {
+          "n": 21,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 22,
+          "label": "CSI_D0_P",
+          "type": "Other",
+          "signal": "CSI_D0_P",
+          "voltage": null
+        },
+        {
+          "n": 23,
+          "label": "CSI_D0_N",
+          "type": "Other",
+          "signal": "CSI_D0_N",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "CSI_D1_P",
+          "type": "Other",
+          "signal": "CSI_D1_P",
+          "voltage": null
+        },
+        {
+          "n": 26,
+          "label": "CSI_D1_N",
+          "type": "Other",
+          "signal": "CSI_D1_N",
+          "voltage": null
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 28,
+          "label": "CSI_D2_P",
+          "type": "Other",
+          "signal": "CSI_D2_P",
+          "voltage": null
+        },
+        {
+          "n": 29,
+          "label": "CSI_D2_N",
+          "type": "Other",
+          "signal": "CSI_D2_N",
+          "voltage": null
+        },
+        {
+          "n": 30,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 31,
+          "label": "CSI_D3_P",
+          "type": "Other",
+          "signal": "CSI_D3_P",
+          "voltage": null
+        },
+        {
+          "n": 32,
+          "label": "CSI_D3_N",
+          "type": "Other",
+          "signal": "CSI_D3_N",
+          "voltage": null
+        }
+      ],
+      "note": "Manual section 2.13. Match the pin 1 mark to the connector drawing.",
+      "layout": "single",
+      "index": true
+    },
+    {
+      "id": "PWR",
+      "name": "Power input",
+      "pins": [
+        {
+          "n": 1,
+          "label": "12V/24V",
+          "type": "Power",
+          "signal": "12V/24V",
+          "voltage": "9–27 V"
+        },
+        {
+          "n": 2,
+          "label": "PGND",
+          "type": "Ground",
+          "signal": "PGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "0V",
+          "type": "Ground",
+          "signal": "0V",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Manual section 2.1. Match the pin 1 mark to the connector drawing.",
+      "layout": "single"
+    }
+  ]
+}

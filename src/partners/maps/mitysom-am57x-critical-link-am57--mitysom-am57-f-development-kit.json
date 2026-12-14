@@ -1,0 +1,899 @@
+{
+  "description": "MITYSOM-AM57X with MitySOM-AM57(F) Development Kit. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "Carrier documentation",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-DevKit-datasheet.pdf"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Development-Kit-900x600-1.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J5",
+      "name": "GPIO expansion",
+      "pins": [
+        {
+          "n": 1,
+          "label": "+1.8V",
+          "signal": "+1.8V",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "+1.8V",
+          "signal": "+1.8V",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "GPIO1_29",
+          "signal": "GPIO1_29",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "P5"
+        },
+        {
+          "n": 6,
+          "label": "EXT_WAKE",
+          "signal": "EXT_WAKE",
+          "type": "Other",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 7,
+          "label": "GPIO1_14",
+          "signal": "GPIO1_14",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "G20"
+        },
+        {
+          "n": 8,
+          "label": "GPIO2_1",
+          "signal": "GPIO2_1",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "P9"
+        },
+        {
+          "n": 9,
+          "label": "GPIO7_23",
+          "signal": "GPIO7_23",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "C26"
+        },
+        {
+          "n": 10,
+          "label": "GPIO2_0",
+          "signal": "GPIO2_0",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "N9"
+        },
+        {
+          "n": 11,
+          "label": "GPIO7_8",
+          "signal": "GPIO7_8",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "F16"
+        },
+        {
+          "n": 12,
+          "label": "GPIO1_30",
+          "signal": "GPIO1_30",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "N7"
+        },
+        {
+          "n": 13,
+          "label": "GPIO1_31",
+          "signal": "GPIO1_31",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "R4"
+        },
+        {
+          "n": 14,
+          "label": "GPIO5_5",
+          "signal": "GPIO5_5",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "J11"
+        },
+        {
+          "n": 15,
+          "label": "GPIO1_28",
+          "signal": "GPIO1_28",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "R5"
+        },
+        {
+          "n": 16,
+          "label": "GPIO5_4",
+          "signal": "GPIO5_4",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "G13"
+        },
+        {
+          "n": 17,
+          "label": "GPIO4_20",
+          "signal": "GPIO4_20",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "B10"
+        },
+        {
+          "n": 18,
+          "label": "GPIO7_15",
+          "signal": "GPIO7_15",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "B22"
+        },
+        {
+          "n": 19,
+          "label": "GPIO4_19",
+          "signal": "GPIO4_19",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "D11"
+        },
+        {
+          "n": 20,
+          "label": "GPIO4_10",
+          "signal": "GPIO4_10",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "E6"
+        },
+        {
+          "n": 21,
+          "label": "GPIO3_28",
+          "signal": "GPIO3_28",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "E1"
+        },
+        {
+          "n": 22,
+          "label": "GPIO4_9",
+          "signal": "GPIO4_9",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "F5"
+        },
+        {
+          "n": 23,
+          "label": "GPIO4_4",
+          "signal": "GPIO4_4",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "E2"
+        },
+        {
+          "n": 24,
+          "label": "GPIO2_9",
+          "signal": "GPIO2_9",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "K7"
+        },
+        {
+          "n": 25,
+          "label": "GPIO4_12",
+          "signal": "GPIO4_12",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "F6"
+        },
+        {
+          "n": 26,
+          "label": "GPIO2_10",
+          "signal": "GPIO2_10",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "M7"
+        },
+        {
+          "n": 27,
+          "label": "GPIO4_0",
+          "signal": "GPIO4_0",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "G6"
+        },
+        {
+          "n": 28,
+          "label": "No Connect",
+          "signal": "No Connect",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 29,
+          "label": "No Connect",
+          "signal": "No Connect",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 30,
+          "label": "No Connect",
+          "signal": "No Connect",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 31,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 32,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 33,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Use pin 1 on J5 as the reference. Check the processor and FPGA variant against the development kit datasheet.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "J11",
+      "name": "GPIO expansion",
+      "pins": [
+        {
+          "n": 1,
+          "label": "+1.8V",
+          "signal": "+1.8V",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "+1.8V",
+          "signal": "+1.8V",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "GPIO4_23",
+          "signal": "GPIO4_23",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "E11"
+        },
+        {
+          "n": 6,
+          "label": "GPIO7_7",
+          "signal": "GPIO7_7",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "A25"
+        },
+        {
+          "n": 7,
+          "label": "GPIO4_1",
+          "signal": "GPIO4_1",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "F4"
+        },
+        {
+          "n": 8,
+          "label": "GPIO2_2",
+          "signal": "GPIO2_2",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "P4"
+        },
+        {
+          "n": 9,
+          "label": "GPIO1_15",
+          "signal": "GPIO1_15",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "G19"
+        },
+        {
+          "n": 10,
+          "label": "GPIO5_19",
+          "signal": "GPIO5_19",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "Y1"
+        },
+        {
+          "n": 11,
+          "label": "GPIO7_6",
+          "signal": "GPIO7_6",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "T7"
+        },
+        {
+          "n": 12,
+          "label": "GPIO5_18",
+          "signal": "GPIO5_18",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "V2"
+        },
+        {
+          "n": 13,
+          "label": "GPIO7_5",
+          "signal": "GPIO7_5",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "T6"
+        },
+        {
+          "n": 14,
+          "label": "GPIO7_16",
+          "signal": "GPIO7_16",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "G17"
+        },
+        {
+          "n": 15,
+          "label": "GPIO6_16",
+          "signal": "GPIO6_16",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "F21"
+        },
+        {
+          "n": 16,
+          "label": "GPIO7_4",
+          "signal": "GPIO7_4",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "T9"
+        },
+        {
+          "n": 17,
+          "label": "GPIO7_3",
+          "signal": "GPIO7_3",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "R6"
+        },
+        {
+          "n": 18,
+          "label": "GPIO4_2",
+          "signal": "GPIO4_2",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "F3"
+        },
+        {
+          "n": 19,
+          "label": "GPIO3_29",
+          "signal": "GPIO3_29",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "G2"
+        },
+        {
+          "n": 20,
+          "label": "GPIO7_9",
+          "signal": "GPIO7_9",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "B25"
+        },
+        {
+          "n": 21,
+          "label": "GPIO4_3",
+          "signal": "GPIO4_3",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "D1"
+        },
+        {
+          "n": 22,
+          "label": "GPIO4_11",
+          "signal": "GPIO4_11",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "D3"
+        },
+        {
+          "n": 23,
+          "label": "GPIO2_11",
+          "signal": "GPIO2_11",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "J5"
+        },
+        {
+          "n": 24,
+          "label": "GPIO4_7",
+          "signal": "GPIO4_7",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "C1"
+        },
+        {
+          "n": 25,
+          "label": "GPIO2_12",
+          "signal": "GPIO2_12",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "K6"
+        },
+        {
+          "n": 26,
+          "label": "GPIO4_8",
+          "signal": "GPIO4_8",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "E4"
+        },
+        {
+          "n": 27,
+          "label": "No Connect",
+          "signal": "No Connect",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 28,
+          "label": "GPIO7_14",
+          "signal": "GPIO7_14",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "A26"
+        },
+        {
+          "n": 29,
+          "label": "No Connect",
+          "signal": "No Connect",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 30,
+          "label": "No Connect",
+          "signal": "No Connect",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 31,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 32,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 33,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Use pin 1 on J11 as the reference. Check the processor and FPGA variant against the development kit datasheet.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "J18",
+      "name": "GPIO expansion",
+      "pins": [
+        {
+          "n": 1,
+          "label": "+1.8V",
+          "signal": "+1.8V",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "+1.8V",
+          "signal": "+1.8V",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "PR2_PRU1_GPO4",
+          "signal": "PR2_PRU1_GPO4",
+          "type": "Other",
+          "voltage": "1.8 V",
+          "ball": "AA4"
+        },
+        {
+          "n": 6,
+          "label": "PR2_PRU1_GPO1",
+          "signal": "PR2_PRU1_GPO1",
+          "type": "Other",
+          "voltage": "1.8 V",
+          "ball": "AA3"
+        },
+        {
+          "n": 7,
+          "label": "PR2_PRU1_GPO3",
+          "signal": "PR2_PRU1_GPO3",
+          "type": "Other",
+          "voltage": "1.8 V",
+          "ball": "AB3"
+        },
+        {
+          "n": 8,
+          "label": "PR2_PRU1_GPO2",
+          "signal": "PR2_PRU1_GPO2",
+          "type": "Other",
+          "voltage": "1.8 V",
+          "ball": "AB9"
+        },
+        {
+          "n": 9,
+          "label": "GPIO7_10",
+          "signal": "GPIO7_10",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "A24"
+        },
+        {
+          "n": 10,
+          "label": "GPIO3_16",
+          "signal": "GPIO3_16",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AF2"
+        },
+        {
+          "n": 11,
+          "label": "GPIO2_30",
+          "signal": "GPIO2_30",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AG8"
+        },
+        {
+          "n": 12,
+          "label": "GPIO3_20",
+          "signal": "GPIO3_20",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AF1"
+        },
+        {
+          "n": 13,
+          "label": "GPIO3_17",
+          "signal": "GPIO3_17",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AF6"
+        },
+        {
+          "n": 14,
+          "label": "GPIO3_18",
+          "signal": "GPIO3_18",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AF3"
+        },
+        {
+          "n": 15,
+          "label": "GPIO3_25",
+          "signal": "GPIO3_25",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AE6"
+        },
+        {
+          "n": 16,
+          "label": "GPIO3_24",
+          "signal": "GPIO3_24",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AE2"
+        },
+        {
+          "n": 17,
+          "label": "GPIO3_12",
+          "signal": "GPIO3_12",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AG4"
+        },
+        {
+          "n": 18,
+          "label": "GPIO3_26",
+          "signal": "GPIO3_26",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AD2"
+        },
+        {
+          "n": 19,
+          "label": "GPIO3_11",
+          "signal": "GPIO3_11",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AH4"
+        },
+        {
+          "n": 20,
+          "label": "GPIO3_21",
+          "signal": "GPIO3_21",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AE3"
+        },
+        {
+          "n": 21,
+          "label": "GPIO3_14",
+          "signal": "GPIO3_14",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AG3"
+        },
+        {
+          "n": 22,
+          "label": "GPIO3_19",
+          "signal": "GPIO3_19",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AF4"
+        },
+        {
+          "n": 23,
+          "label": "GPIO3_8",
+          "signal": "GPIO3_8",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AH3"
+        },
+        {
+          "n": 24,
+          "label": "GPIO3_22",
+          "signal": "GPIO3_22",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AE5"
+        },
+        {
+          "n": 25,
+          "label": "GPIO3_13",
+          "signal": "GPIO3_13",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AG2"
+        },
+        {
+          "n": 26,
+          "label": "GPIO3_27",
+          "signal": "GPIO3_27",
+          "type": "GPIO",
+          "voltage": "1.8 V",
+          "ball": "AD3"
+        },
+        {
+          "n": 27,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 28,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 29,
+          "label": "Unverified",
+          "signal": "Unverified",
+          "type": "Other",
+          "voltage": null,
+          "note": "Kit table 19 and module table 7 disagree. Leave this pin open until the board revision is verified."
+        },
+        {
+          "n": 30,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 31,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 32,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 33,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Use pin 1 on J18 as the reference. Check the processor and FPGA variant against the development kit datasheet.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "J4",
+      "name": "I²C expansion",
+      "pins": [
+        {
+          "n": 1,
+          "label": "I2C5_SCL_1v8",
+          "signal": "I2C5_SCL_1v8",
+          "type": "I2C",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 2,
+          "label": "I2C5_SCL_3v3",
+          "signal": "I2C5_SCL_3v3",
+          "type": "I2C",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "I2C5_SDA_1v8",
+          "signal": "I2C5_SDA_1v8",
+          "type": "I2C",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "I2C5_SDA_3v3",
+          "signal": "I2C5_SDA_3v3",
+          "type": "I2C",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 5,
+          "label": "+1.8V",
+          "signal": "+1.8V",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 6,
+          "label": "+3.3V",
+          "signal": "+3.3V",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 7,
+          "label": "No Connect",
+          "signal": "No Connect",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "No Connect",
+          "signal": "No Connect",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Use pin 1 on J4 as the reference. Check the processor and FPGA variant against the development kit datasheet.",
+      "layout": "odd-even"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "description": "M65xx with EPCM5300A-LI. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "ZLG hardware manual · Pin assignments",
+      "url": "https://manual.zlg.cn/web/#/27/3952"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://www.zlg.cn/ipc/ipc/product/id/315.html"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://manual.zlg.cn/Public/Uploads/2021-07-14/60eea128c9b7d.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "CAN-FD",
+      "name": "Isolated CAN",
+      "pins": [
+        {
+          "n": "1",
+          "label": "CAN_H1",
+          "type": "CAN",
+          "signal": "H1",
+          "voltage": "Differential"
+        },
+        {
+          "n": "2",
+          "label": "CAN_L1",
+          "type": "CAN",
+          "signal": "L1",
+          "voltage": "Differential"
+        },
+        {
+          "n": "3",
+          "label": "G1",
+          "type": "Ground",
+          "signal": "G1",
+          "voltage": "0 V"
+        },
+        {
+          "n": "4",
+          "label": "CAN_H2",
+          "type": "CAN",
+          "signal": "H2",
+          "voltage": "Differential"
+        },
+        {
+          "n": "5",
+          "label": "CAN_L2",
+          "type": "CAN",
+          "signal": "L2",
+          "voltage": "Differential"
+        },
+        {
+          "n": "6",
+          "label": "G2",
+          "type": "Ground",
+          "signal": "G2",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "3.81 mm terminal block with separate isolated returns.",
+      "layout": "single"
+    },
+    {
+      "id": "LVDS",
+      "name": "Display",
+      "pins": [
+        {
+          "n": "1",
+          "label": "OLDI0_A2_N",
+          "type": "Other",
+          "signal": "OLDI0_A2_N",
+          "voltage": null
+        },
+        {
+          "n": "2",
+          "label": "OLDI0_A2_P",
+          "type": "Other",
+          "signal": "OLDI0_A2_P",
+          "voltage": null
+        },
+        {
+          "n": "3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "4",
+          "label": "OLDI0_PWM",
+          "type": "PWM",
+          "signal": "OLDI0_PWM",
+          "voltage": null
+        },
+        {
+          "n": "5",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "6",
+          "label": "5.0V",
+          "type": "Power",
+          "signal": "5.0V",
+          "voltage": "5 V"
+        },
+        {
+          "n": "7",
+          "label": "5.0V",
+          "type": "Power",
+          "signal": "5.0V",
+          "voltage": "5 V"
+        },
+        {
+          "n": "8",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "9",
+          "label": "OLDI0_A1_N",
+          "type": "Other",
+          "signal": "OLDI0_A1_N",
+          "voltage": null
+        },
+        {
+          "n": "10",
+          "label": "OLDI0_A1_P",
+          "type": "Other",
+          "signal": "OLDI0_A1_P",
+          "voltage": null
+        },
+        {
+          "n": "11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "12",
+          "label": "OLDI0_A3_N",
+          "type": "Other",
+          "signal": "OLDI0_A3_N",
+          "voltage": null
+        },
+        {
+          "n": "13",
+          "label": "OLDI0_A3_P",
+          "type": "Other",
+          "signal": "OLDI0_A3_P",
+          "voltage": null
+        },
+        {
+          "n": "14",
+          "label": "5.0V",
+          "type": "Power",
+          "signal": "5.0V",
+          "voltage": "5 V"
+        },
+        {
+          "n": "15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "17",
+          "label": "OLDI0_A0_N",
+          "type": "Other",
+          "signal": "OLDI0_A0_N",
+          "voltage": null
+        },
+        {
+          "n": "18",
+          "label": "OLDI0_A0_P",
+          "type": "Other",
+          "signal": "OLDI0_A0_P",
+          "voltage": null
+        },
+        {
+          "n": "19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "20",
+          "label": "USB_TS_N",
+          "type": "Other",
+          "signal": "USB_TS_N",
+          "voltage": null
+        },
+        {
+          "n": "21",
+          "label": "USB_TS_P",
+          "type": "Other",
+          "signal": "USB_TS_P",
+          "voltage": null
+        },
+        {
+          "n": "22",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "23",
+          "label": "OLDI0_CLK_P",
+          "type": "Other",
+          "signal": "OLDI0_CLK_P",
+          "voltage": null
+        },
+        {
+          "n": "24",
+          "label": "OLDI0_CLK_N",
+          "type": "Other",
+          "signal": "OLDI0_CLK_N",
+          "voltage": null
+        },
+        {
+          "n": "25",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "26",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "27",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "28",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "29",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "DVI-style connector carrying LVDS and USB touch signals.",
+      "layout": "single",
+      "index": true
+    },
+    {
+      "id": "COM1",
+      "name": "Debug RS-232",
+      "pins": [
+        {
+          "n": "2",
+          "label": "TXD",
+          "type": "UART",
+          "signal": "TXD",
+          "voltage": "RS-232"
+        },
+        {
+          "n": "3",
+          "label": "RXD",
+          "type": "UART",
+          "signal": "RXD",
+          "voltage": "RS-232"
+        },
+        {
+          "n": "5",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "DB9. Only pins listed in the manual are shown.",
+      "layout": "single"
+    },
+    {
+      "id": "COM2",
+      "name": "RS-232",
+      "pins": [
+        {
+          "n": "2",
+          "label": "RXD",
+          "type": "UART",
+          "signal": "RXD",
+          "voltage": "RS-232"
+        },
+        {
+          "n": "3",
+          "label": "TXD",
+          "type": "UART",
+          "signal": "TXD",
+          "voltage": "RS-232"
+        },
+        {
+          "n": "5",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "7",
+          "label": "RTS",
+          "type": "UART",
+          "signal": "RTS",
+          "voltage": "RS-232"
+        },
+        {
+          "n": "8",
+          "label": "CTS",
+          "type": "UART",
+          "signal": "CTS",
+          "voltage": "RS-232"
+        }
+      ],
+      "note": "DB9. Only pins listed in the manual are shown.",
+      "layout": "single"
+    }
+  ]
+}

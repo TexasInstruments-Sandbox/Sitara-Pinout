@@ -1,0 +1,832 @@
+{
+  "description": "Unprotected 1.8 V I/O. The board allocates up to 0.5 A per expansion supply rail. Toradex’s reference photo shows an i.MX module on this carrier.",
+  "sources": [
+    {
+      "title": "Yavia V1.0 · J3, J4 and J20",
+      "url": "https://docs.toradex.com/111745-yavia-v1.0-datasheet.pdf#page=16"
+    },
+    {
+      "title": "Verdin AM62 · X1 pin assignment",
+      "url": "https://docs.toradex.com/116792-verdin_am62_datasheet.pdf#page=24"
+    },
+    {
+      "title": "Verdin AM62 · alternate functions, table 12",
+      "url": "https://docs.toradex.com/116792-verdin_am62_datasheet.pdf#page=39"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/yavia/"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://docs.toradex.com/111723-yavia-v1.0a-with-verdin-imx8mp-som-front.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J3",
+      "name": "Extension · serial and GPIO",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": 4,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 5,
+          "label": "SPI1_MOSI",
+          "type": "SPI",
+          "signal": "SPI1_MOSI",
+          "voltage": "1.8 V",
+          "contact": "X1.200 · OSPI0_D6",
+          "ball": "H25",
+          "gpio": "GPIO0_9",
+          "alt": [
+            "OSPI0_D6",
+            "SPI1_D0",
+            "MCASP1_ACLKX",
+            "UART6_RTSn"
+          ]
+        },
+        {
+          "n": 6,
+          "label": "SPI1_MISO",
+          "type": "SPI",
+          "signal": "SPI1_MISO",
+          "voltage": "1.8 V",
+          "contact": "X1.198 · OSPI0_D7",
+          "ball": "J22",
+          "gpio": "GPIO0_10",
+          "alt": [
+            "OSPI0_D7",
+            "SPI1_D1",
+            "MCASP1_AFSX",
+            "UART6_CTSn"
+          ]
+        },
+        {
+          "n": 7,
+          "label": "SPI1_CS",
+          "type": "SPI",
+          "signal": "SPI1_CS",
+          "voltage": "1.8 V",
+          "contact": "X1.202 · OSPI0_D4",
+          "ball": "J23",
+          "gpio": "GPIO0_7",
+          "alt": [
+            "OSPI0_D4",
+            "SPI1_CS0",
+            "MCASP1_AXR1",
+            "UART6_RXD"
+          ]
+        },
+        {
+          "n": 8,
+          "label": "SPI1_CLK",
+          "type": "SPI",
+          "signal": "SPI1_CLK",
+          "voltage": "1.8 V",
+          "contact": "X1.196 · OSPI0_D5",
+          "ball": "J25",
+          "gpio": "GPIO0_8",
+          "alt": [
+            "OSPI0_D5",
+            "SPI1_CLK",
+            "MCASP1_AXR0",
+            "UART6_TXD"
+          ]
+        },
+        {
+          "n": 9,
+          "label": "I2C1_SCL",
+          "type": "I2C",
+          "signal": "I2C1_SCL",
+          "voltage": "1.8 V",
+          "contact": "X1.14 · I2C1_SCL",
+          "ball": "B17",
+          "gpio": "GPIO1_28",
+          "alt": [
+            "I2C1_SCL",
+            "UART1_RXD",
+            "TIMER_IO0",
+            "SPI2_CS1",
+            "EHRPWM0_SYNCI",
+            "DDR0_IO_PLL_TESTOUT0P",
+            "DDR0_IO_PLL_TESTOUT1P",
+            "EHRPWM2_A",
+            "MMC2_SDCD"
+          ]
+        },
+        {
+          "n": 10,
+          "label": "I2C1_SDA",
+          "type": "I2C",
+          "signal": "I2C1_SDA",
+          "voltage": "1.8 V",
+          "contact": "X1.12 · I2C1_SDA",
+          "ball": "A17",
+          "gpio": "GPIO1_29",
+          "alt": [
+            "I2C1_SDA",
+            "UART1_TXD",
+            "TIMER_IO1",
+            "SPI2_CLK",
+            "EHRPWM0_SYNCO",
+            "DDR0_IO_PLL_REFCLK_TEST0P",
+            "DDR0_IO_PLL_REFCLK_TEST1P",
+            "EHRPWM2_B",
+            "MMC2_SDWP"
+          ]
+        },
+        {
+          "n": 11,
+          "label": "CAN2_TX",
+          "type": "CAN",
+          "signal": "CAN2_TX",
+          "voltage": "1.8 V",
+          "contact": "X1.24 · MCU_MCAN0_TX",
+          "note": "Interrupts are available only on the M4F core.",
+          "ball": "D6",
+          "gpio": "MCU_GPIO0_13",
+          "alt": [
+            "MCU_MCAN0_TX",
+            "WKUP_TIMER_IO0",
+            "MCU_SPI0_CS3"
+          ]
+        },
+        {
+          "n": 12,
+          "label": "CAN2_RX",
+          "type": "CAN",
+          "signal": "CAN2_RX",
+          "voltage": "1.8 V",
+          "contact": "X1.26 · MCU_MCAN0_RX",
+          "note": "Interrupts are available only on the M4F core.",
+          "ball": "B3",
+          "gpio": "MCU_GPIO0_14",
+          "alt": [
+            "MCU_MCAN0_RX",
+            "MCU_TIMER_IO0",
+            "MCU_SPI1_CS3"
+          ]
+        },
+        {
+          "n": 13,
+          "label": "UART1_TX",
+          "type": "UART",
+          "signal": "UART1_TX",
+          "voltage": "1.8 V",
+          "contact": "X1.131 · MCASP0_ACLKR",
+          "ball": "A20",
+          "gpio": "GPIO1_14",
+          "alt": [
+            "MCASP0_ACLKR",
+            "SPI2_CLK",
+            "UART1_TXD",
+            "EHRPWM0_B",
+            "EQEP1_I"
+          ]
+        },
+        {
+          "n": 14,
+          "label": "UART1_RX",
+          "type": "UART",
+          "signal": "UART1_RX",
+          "voltage": "1.8 V",
+          "contact": "X1.129 · MCASP0_AFSR",
+          "ball": "E19",
+          "gpio": "GPIO1_13",
+          "alt": [
+            "MCASP0_AFSR",
+            "SPI2_CS0",
+            "UART1_RXD",
+            "EHRPWM0_A",
+            "EQEP1_S"
+          ]
+        },
+        {
+          "n": 15,
+          "label": "UART1_RTS",
+          "type": "UART",
+          "signal": "UART1_RTS",
+          "voltage": "1.8 V",
+          "contact": "X1.133 · MCASP0_AXR2",
+          "ball": "A19",
+          "gpio": "GPIO1_8",
+          "alt": [
+            "MCASP0_AXR2",
+            "SPI2_D1",
+            "UART1_RTSn",
+            "UART6_TXD",
+            "ECAP2_IN_APWM_OUT",
+            "PR0_UART0_TXD",
+            "EQEP0_B"
+          ]
+        },
+        {
+          "n": 16,
+          "label": "UART1_CTS",
+          "type": "UART",
+          "signal": "UART1_CTS",
+          "voltage": "1.8 V",
+          "contact": "X1.135 · MCASP0_AXR3",
+          "ball": "B19",
+          "gpio": "GPIO1_7",
+          "alt": [
+            "MCASP0_AXR3",
+            "SPI2_D0",
+            "UART1_CTSn",
+            "UART6_RXD",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EQEP0_A"
+          ]
+        },
+        {
+          "n": 17,
+          "label": "UART2_TX",
+          "type": "UART",
+          "signal": "UART2_TX",
+          "voltage": "1.8 V",
+          "contact": "X1.139 · WKUP_UART0_TXD",
+          "ball": "C5",
+          "gpio": "MCU_GPIO0_10",
+          "alt": [
+            "WKUP_UART0_TXD",
+            "MCU_SPI1_CS2"
+          ]
+        },
+        {
+          "n": 18,
+          "label": "UART2_RX",
+          "type": "UART",
+          "signal": "UART2_RX",
+          "voltage": "1.8 V",
+          "contact": "X1.137 · WKUP_UART0_RXD",
+          "ball": "B4",
+          "gpio": "MCU_GPIO0_9",
+          "alt": [
+            "WKUP_UART0_RXD",
+            "MCU_SPI0_CS2"
+          ]
+        },
+        {
+          "n": 19,
+          "label": "UART2_RTS",
+          "type": "UART",
+          "signal": "UART2_RTS",
+          "voltage": "1.8 V",
+          "contact": "X1.141 · WKUP_UART0_RTSn",
+          "ball": "A4",
+          "gpio": "MCU_GPIO0_12",
+          "alt": [
+            "WKUP_UART0_RTSn",
+            "WKUP_TIMER_IO1",
+            "MCU_SPI1_CLK"
+          ]
+        },
+        {
+          "n": 20,
+          "label": "UART2_CTS",
+          "type": "UART",
+          "signal": "UART2_CTS",
+          "voltage": "1.8 V",
+          "contact": "X1.143 · WKUP_UART0_CTSn",
+          "ball": "C6",
+          "gpio": "MCU_GPIO0_11",
+          "alt": [
+            "WKUP_UART0_CTSn",
+            "WKUP_TIMER_IO0",
+            "MCU_SPI1_CS0"
+          ]
+        },
+        {
+          "n": 21,
+          "label": "GPIO1",
+          "type": "GPIO",
+          "signal": "GPIO1",
+          "voltage": "1.8 V",
+          "contact": "X1.206 · MCU_SPI0_CS1",
+          "ball": "B8",
+          "gpio": "MCU_GPIO0_1",
+          "alt": [
+            "MCU_SPI0_CS1",
+            "MCU_OBSCLK0",
+            "MCU_SYSCLKOUT0",
+            "MCU_EXT_REFCLK0",
+            "MCU_TIMER_IO1"
+          ]
+        },
+        {
+          "n": 22,
+          "label": "GPIO2",
+          "type": "GPIO",
+          "signal": "GPIO2",
+          "voltage": "1.8 V",
+          "contact": "X1.208 · MCU_SPI0_CLK",
+          "ball": "A7",
+          "gpio": "MCU_GPIO0_2",
+          "alt": [
+            "MCU_SPI0_CLK"
+          ]
+        },
+        {
+          "n": 23,
+          "label": "GPIO3",
+          "type": "GPIO",
+          "signal": "GPIO3",
+          "voltage": "1.8 V",
+          "contact": "X1.210 · MCU_SPI0_D0",
+          "ball": "D9",
+          "gpio": "MCU_GPIO0_3",
+          "alt": [
+            "MCU_SPI0_D0"
+          ]
+        },
+        {
+          "n": 24,
+          "label": "GPIO4",
+          "type": "GPIO",
+          "signal": "GPIO4",
+          "voltage": "1.8 V",
+          "contact": "X1.212 · MCU_SPI0_D1",
+          "ball": "C9",
+          "gpio": "MCU_GPIO0_4",
+          "alt": [
+            "MCU_SPI0_D1"
+          ]
+        },
+        {
+          "n": 25,
+          "label": "I2C2_SDA",
+          "type": "I2C",
+          "signal": "I2C2_SDA",
+          "voltage": "1.8 V",
+          "contact": "X1.53 · GPMC0_CSn3",
+          "ball": "K24",
+          "gpio": "GPIO0_44",
+          "alt": [
+            "GPMC0_CSn3",
+            "I2C2_SDA",
+            "GPMC0_A20",
+            "UART4_TXD",
+            "MCASP1_AXR5",
+            "TRC_DATA18",
+            "MCASP1_ACLKR"
+          ]
+        },
+        {
+          "n": 26,
+          "label": "I2C2_SCL",
+          "type": "I2C",
+          "signal": "I2C2_SCL",
+          "voltage": "1.8 V",
+          "contact": "X1.55 · GPMC0_CSn2",
+          "ball": "K22",
+          "gpio": "GPIO0_43",
+          "alt": [
+            "GPMC0_CSn2",
+            "I2C2_SCL",
+            "MCASP1_AXR4",
+            "UART4_RXD",
+            "PR0_PRU0_GPO19",
+            "PR0_PRU0_GPI19",
+            "TRC_DATA17",
+            "MCASP1_AFSR"
+          ]
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. Pin 1 is beside the triangle near the PCB edge. J3A duplicates these signals.",
+      "view": {}
+    },
+    {
+      "id": "J4",
+      "name": "Extension · audio, control and analog",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": 4,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 5,
+          "label": "I2S1_BCLK",
+          "type": "Audio",
+          "signal": "I2S1_BCLK",
+          "voltage": "1.8 V",
+          "contact": "X1.30 · MCASP0_ACLKX",
+          "ball": "B20",
+          "gpio": "GPIO1_11",
+          "alt": [
+            "MCASP0_ACLKX",
+            "SPI2_CS1",
+            "ECAP2_IN_APWM_OUT",
+            "EQEP1_A"
+          ]
+        },
+        {
+          "n": 6,
+          "label": "I2S1_SYNC",
+          "type": "Audio",
+          "signal": "I2S1_SYNC",
+          "voltage": "1.8 V",
+          "contact": "X1.32 · MCASP0_AFSX",
+          "ball": "D20",
+          "gpio": "GPIO1_12",
+          "alt": [
+            "MCASP0_AFSX",
+            "SPI2_CS3",
+            "AUDIO_EXT_REFCLK1",
+            "EQEP1_B"
+          ]
+        },
+        {
+          "n": 7,
+          "label": "I2S1_DOUT",
+          "type": "Audio",
+          "signal": "I2S1_DOUT",
+          "voltage": "1.8 V",
+          "contact": "X1.34 · MCASP0_AXR0",
+          "ball": "E18",
+          "gpio": "GPIO1_10",
+          "alt": [
+            "MCASP0_AXR0",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_UART0_TXD",
+            "EHRPWM1_B",
+            "EQEP0_I"
+          ]
+        },
+        {
+          "n": 8,
+          "label": "I2S1_DIN",
+          "type": "Audio",
+          "signal": "I2S1_DIN",
+          "voltage": "1.8 V",
+          "contact": "X1.36 · MCASP0_AXR1",
+          "ball": "B18",
+          "gpio": "GPIO1_9",
+          "alt": [
+            "MCASP0_AXR1",
+            "SPI2_CS2",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EHRPWM1_A",
+            "EQEP0_S"
+          ]
+        },
+        {
+          "n": 9,
+          "label": "I2S1_MCLK",
+          "type": "Audio",
+          "signal": "I2S1_MCLK",
+          "voltage": "1.8 V",
+          "contact": "X1.38 · GPMC0_WPn"
+        },
+        {
+          "n": 10,
+          "label": "CTRL_PWR_EN_MOCI",
+          "type": "Other",
+          "signal": "CTRL_PWR_EN_MOCI",
+          "voltage": "1.8 V",
+          "contact": "X1.254"
+        },
+        {
+          "n": 11,
+          "label": "CTRL_RESET_MOCI#",
+          "type": "Other",
+          "signal": "CTRL_RESET_MOCI#",
+          "voltage": "1.8 V",
+          "contact": "X1.258"
+        },
+        {
+          "n": 12,
+          "label": "CTRL_SLEEP_MOCI#",
+          "type": "Other",
+          "signal": "CTRL_SLEEP_MOCI#",
+          "voltage": "1.8 V",
+          "contact": "X1.256 · GPMC0_CLK",
+          "ball": "P25",
+          "gpio": "GPIO0_31",
+          "alt": [
+            "GPMC0_CLK",
+            "MCASP1_AXR3",
+            "GPMC0_FCLK_MUX",
+            "PR0_PRU0_GPO8",
+            "PR0_PRU0_GPI8",
+            "TRC_DATA6"
+          ]
+        },
+        {
+          "n": 13,
+          "label": "CTRL_FORCE_OFF_MOCI#",
+          "type": "Other",
+          "signal": "CTRL_FORCE_OFF_MOCI#",
+          "voltage": "1.8 V",
+          "contact": "X1.250"
+        },
+        {
+          "n": 14,
+          "label": "CTRL_PWR_BTN_MICO#",
+          "type": "Other",
+          "signal": "CTRL_PWR_BTN_MICO#",
+          "voltage": "1.8 V",
+          "contact": "X1.248"
+        },
+        {
+          "n": 15,
+          "label": "CTRL_RESET_MICO#",
+          "type": "Other",
+          "signal": "CTRL_RESET_MICO#",
+          "voltage": "1.8 V",
+          "contact": "X1.260 · MCU_PORz"
+        },
+        {
+          "n": 16,
+          "label": "CTRL_RECOVERY_MICO#",
+          "type": "Other",
+          "signal": "CTRL_RECOVERY_MICO#",
+          "voltage": "1.8 V",
+          "contact": "X1.246"
+        },
+        {
+          "n": 17,
+          "label": "CTRL_WAKE1_MICO#",
+          "type": "Other",
+          "signal": "CTRL_WAKE1_MICO#",
+          "voltage": "1.8 V",
+          "contact": "X1.252 · GPMC0_ADVn_ALE",
+          "ball": "L23",
+          "gpio": "GPIO0_32",
+          "alt": [
+            "GPMC0_ADVn_ALE",
+            "MCASP1_AXR2",
+            "PR0_PRU0_GPO9",
+            "PR0_PRU0_GPI9",
+            "TRC_DATA7"
+          ]
+        },
+        {
+          "n": 18,
+          "label": "SOM_PWR_DISABLE#",
+          "type": "Other",
+          "signal": "SOM_PWR_DISABLE#",
+          "voltage": null,
+          "note": "Grounding this contact disables the board power supplies."
+        },
+        {
+          "n": 19,
+          "label": "PWM1",
+          "type": "PWM",
+          "signal": "PWM1",
+          "voltage": "1.8 V",
+          "contact": "X1.15 · SPI0_CS0",
+          "ball": "A13",
+          "gpio": "GPIO1_15",
+          "alt": [
+            "SPI0_CS0",
+            "EHRPWM0_A",
+            "PR0_ECAP0_SYNC_IN"
+          ]
+        },
+        {
+          "n": 20,
+          "label": "PWM2",
+          "type": "PWM",
+          "signal": "PWM2",
+          "voltage": "1.8 V",
+          "contact": "X1.16 · SPI0_CS1",
+          "ball": "C13",
+          "gpio": "GPIO1_16",
+          "alt": [
+            "SPI0_CS1",
+            "CP_GEMAC_CPTS0_TS_COMP",
+            "EHRPWM0_B",
+            "ECAP0_IN_APWM_OUT",
+            "EHRPWM_TZn_IN5"
+          ]
+        },
+        {
+          "n": 21,
+          "label": "ADC1",
+          "type": "Analog",
+          "signal": "ADC1",
+          "voltage": "0–1.8 V",
+          "contact": "X1.2"
+        },
+        {
+          "n": 22,
+          "label": "ADC2",
+          "type": "Analog",
+          "signal": "ADC2",
+          "voltage": "0–1.8 V",
+          "contact": "X1.4"
+        },
+        {
+          "n": 23,
+          "label": "ADC3",
+          "type": "Analog",
+          "signal": "ADC3",
+          "voltage": "0–1.8 V",
+          "contact": "X1.6"
+        },
+        {
+          "n": 24,
+          "label": "ADC4",
+          "type": "Analog",
+          "signal": "ADC4",
+          "voltage": "0–1.8 V",
+          "contact": "X1.8"
+        },
+        {
+          "n": 25,
+          "label": "GPIO_EXT_1",
+          "type": "GPIO",
+          "signal": "GPIO_EXT_1",
+          "voltage": "1.8 V",
+          "contact": "X1.64 · OSPI0_CSn1",
+          "ball": "G21",
+          "gpio": "GPIO0_12",
+          "alt": [
+            "OSPI0_CSn1"
+          ]
+        },
+        {
+          "n": 26,
+          "label": "GPIO_EXT_2",
+          "type": "GPIO",
+          "signal": "GPIO_EXT_2",
+          "voltage": "1.8 V",
+          "contact": "X1.66 · QSPI_1_DQS",
+          "note": "QSPI_1_DQS is the family contact name. This function is unavailable on Verdin AM62.",
+          "ball": "B13",
+          "gpio": "GPIO1_18",
+          "alt": [
+            "CP_GEMAC_CPTS0_HW1TSPUSH",
+            "EHRPWM1_B"
+          ]
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. Pin 1 is beside the triangle near the PCB edge. J4A duplicates these signals.",
+      "index": true,
+      "view": {}
+    },
+    {
+      "id": "J20",
+      "name": "JTAG · 10 positions",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "JTAG_1_VREF",
+          "type": "Power",
+          "signal": "JTAG_1_VREF",
+          "voltage": "1.8 V",
+          "contact": "X1.7"
+        },
+        {
+          "n": 2,
+          "label": "JTAG_1_TMS",
+          "type": "JTAG",
+          "signal": "JTAG_1_TMS",
+          "voltage": "1.8 V",
+          "contact": "X1.13 · TMS",
+          "ball": "B11",
+          "alt": [
+            "TMS"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "JTAG_1_TCK",
+          "type": "JTAG",
+          "signal": "JTAG_1_TCK",
+          "voltage": "1.8 V",
+          "contact": "X1.9 · TCK",
+          "ball": "A10",
+          "alt": [
+            "TCK"
+          ]
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "JTAG_1_TDO",
+          "type": "JTAG",
+          "signal": "JTAG_1_TDO",
+          "voltage": "1.8 V",
+          "contact": "X1.5 · TDO",
+          "ball": "D12",
+          "alt": [
+            "TDO"
+          ]
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "JTAG_1_TDI",
+          "type": "JTAG",
+          "signal": "JTAG_1_TDI",
+          "voltage": "1.8 V",
+          "contact": "X1.1 · TDI",
+          "ball": "A11",
+          "alt": [
+            "TDI"
+          ]
+        },
+        {
+          "n": 9,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "JTAG_1_TRST#",
+          "type": "JTAG",
+          "signal": "JTAG_1_TRST#",
+          "voltage": "1.8 V",
+          "contact": "X1.3 · TRSTn",
+          "ball": "B10",
+          "alt": [
+            "TRSTn"
+          ]
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. 1.27 mm Cortex debug interface. Positions 7 and 9 have no signal listed.",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
+    }
+  ]
+}

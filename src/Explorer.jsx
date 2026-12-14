@@ -1,27 +1,30 @@
 import { useState } from 'react'
 import { BookOpen, ArrowUpRight, ChevronDown, ChevronLeft, ChevronRight, Check, ListTree } from 'lucide-react'
 import { boards, boardLink } from './model'
+import { variantName } from './partners'
 import { BoardView } from './BoardView'
 import { assetFor, assetURL, images, boardFaces } from './assets'
 import { BootModes } from './BootModes'
 import { Diagram } from './Diagram'
-import { Modal, CopyButton } from './ui'
-import { supports, modesFor, pinTypes } from './pins'
+import { Modal, CopyButton, SearchField } from './ui'
+import { supports, modesFor, pinTypes, filterBoards } from './pins'
 import { Mux } from './Mux'
 
 function Sources({ board, header }) {
   const asset = assetFor(board, header)
-  const links = [
-    { title: 'Printable header map (SVG)', url: assetURL(asset, true) },
-    ...board.sources,
-    { title: board.name + ' on Armbian', url: 'https://armbian.com/boards/' + board.id },
-    ...Object.entries(boardFaces(board.id)).map(([face, id]) => ({
-      title:
-        face +
-        (images[id].illustration || id === 'beaglebadge-rear' ? ' · PCB artwork' : ' · Board photograph'),
-      url: images[id].url,
-    })),
-  ]
+  const links = board.product
+    ? board.sources
+    : [
+        { title: 'Printable header map (SVG)', url: assetURL(asset, true) },
+        ...board.sources,
+        { title: board.name + ' on Armbian', url: 'https://armbian.com/boards/' + board.id },
+        ...Object.entries(boardFaces(board.id)).map(([face, id]) => ({
+          title:
+            face +
+            (images[id].illustration || id === 'beaglebadge-rear' ? ' · PCB artwork' : ' · Board photograph'),
+          url: images[id].url,
+        })),
+      ]
   return (
     <>
       <p>{board.description}</p>
@@ -33,7 +36,7 @@ function Sources({ board, header }) {
       </p>
       <div className="links">
         {links.map((link) => (
-          <a key={link.title} href={link.url} target="_blank" rel="noreferrer">
+          <a key={link.url + link.title} href={link.url} target="_blank" rel="noreferrer">
             {link.title} <ArrowUpRight />
           </a>
         ))}
@@ -61,7 +64,7 @@ function Inspector({ board, header, pin, step, open, filter, highlight }) {
   const details = [
     ['Signal', pin.label],
     ['Contact', pin.contact],
-    ['Header voltage', pin.voltage],
+    ['Header voltage', pin.voltage || (board.product && pin.type !== 'NC' && 'Not specified')],
     ['GPIO', pin.gpio !== pin.label && pin.gpio],
     ['SoC ball', pin.ball],
     [
@@ -160,9 +163,13 @@ export function Explorer({ board, header, pin, select }) {
   const [modal, open] = useState(() =>
     location.hash.split('/').length === 3 && window.matchMedia('(max-width: 820px)').matches ? 'details' : '',
   )
+  const [boardQuery, setBoardQuery] = useState('')
   const [filter, setFilter] = useState('All')
   const [boot, setBoot] = useState(null)
-  const close = () => open('')
+  const close = () => {
+    setBoardQuery('')
+    open('')
+  }
   const title = {
     boot: board.name + ' · Boot modes',
     board: 'Change board',
@@ -192,10 +199,15 @@ export function Explorer({ board, header, pin, select }) {
         header.pins.find((p) => supports(p, type)),
       )
   }
+  const boardMatches = modal === 'board' ? filterBoards(boards, '', boardQuery) : []
+  const product = board.product
   const inspector = <Inspector {...{ board, header, pin, step, open, filter, highlight }} />
   return (
     <main className="workspace">
-      <section className="board-side" aria-label="Board and pin information">
+      <section
+        className={product ? 'board-side partner-side' : 'board-side'}
+        aria-label="Board and pin information"
+      >
         <div className="board-head">
           <h1>
             <button onClick={() => open('board')} aria-label={'Change board, ' + board.name}>
@@ -206,11 +218,30 @@ export function Explorer({ board, header, pin, select }) {
             {board.vendor} <i>·</i> {board.soc}
           </p>
         </div>
+        {product && product.variants.length > 1 && (
+          <label className="variant-picker">
+            <span>Pinout</span>
+            <select
+              aria-label="Module or carrier"
+              value={board.id}
+              onChange={(e) => {
+                location.hash = e.target.value
+              }}
+            >
+              {product.variants.map((option) => (
+                <option key={option.id} value={option.id} disabled={!option.count}>
+                  {variantName(product, option)}
+                  {option.count ? '' : ' · Coming soon'}
+                </option>
+              ))}
+            </select>
+          </label>
+        )}
         <BoardView
           key={assetFor(board, header)}
           {...{ board, header }}
           onHeader={pick}
-          openBoot={() => open('boot')}
+          openBoot={!product || board.boot ? () => open('boot') : undefined}
         />
         {inspector}
       </section>
@@ -223,15 +254,24 @@ export function Explorer({ board, header, pin, select }) {
       {modal && (
         <Modal key={modal} title={title[modal]} close={close}>
           {modal === 'board' && (
-            <div className="pick-list">
-              {boards.map((b) => (
-                <a key={b.id} href={boardLink(b)} onClick={close}>
-                  <img src={'./catalog/' + b.id + '.webp'} alt="" />
-                  {b.name}
-                  <small>{b.soc}</small>
-                  {b === board && <Check />}
-                </a>
-              ))}
+            <div className="board-picker">
+              <SearchField label="Search boards or carriers" value={boardQuery} setValue={setBoardQuery} />
+              {!boardMatches.length && <p>No matching pinouts.</p>}
+              <div className="pick-list">
+                {boardMatches.map((b) => (
+                  <a key={b.id} href={boardLink(b)} onClick={close}>
+                    <img loading="lazy" src={'./catalog/' + (b.thumbnail || b.id) + '.webp'} alt="" />
+                    <span>
+                      {b.name}
+                      {b.product?.variants.length > 1 && (
+                        <span className="picker-caption">{variantName(b.product, b)}</span>
+                      )}
+                    </span>
+                    <small>{b.soc}</small>
+                    {b.id === board.id && <Check />}
+                  </a>
+                ))}
+              </div>
             </div>
           )}
           {modal === 'header' && (

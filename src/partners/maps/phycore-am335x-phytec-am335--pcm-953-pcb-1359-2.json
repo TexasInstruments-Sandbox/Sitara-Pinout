@@ -1,0 +1,617 @@
+{
+  "description": "Reference for carrier PCB 1359.2 only. Verify the revision before wiring.",
+  "sources": [
+    {
+      "title": "PHYTEC L-771e_1 · Carrier board",
+      "url": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf#page=106"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf#page=73"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X4",
+      "name": "Display and touch",
+      "pins": [
+        {
+          "n": 1,
+          "label": "SPI0_SCLK",
+          "type": "SPI",
+          "signal": "X_SPI0_SCLK",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "SPI0_D0",
+          "type": "SPI",
+          "signal": "X_SPI0_D0",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "SPI0_D1",
+          "type": "SPI",
+          "signal": "X_SPI0_D1",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "signal": "X_SPI0_CS0",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 5,
+          "label": "INTR1",
+          "type": "Other",
+          "signal": "X_INTR1",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 6,
+          "label": "VCC_3V3",
+          "type": "Power",
+          "signal": "VCC_3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 7,
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "X_I2C0_SCL",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 8,
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "X_I2C0_SDA",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 10,
+          "label": "ECAP0_IN_PWM0_OUT",
+          "type": "PWM",
+          "signal": "X_ECAP0_IN_PWM0_OUT",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 11,
+          "label": "VCC_3V3",
+          "type": "Power",
+          "signal": "VCC_3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 12,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "CHOOSE_LCD_OEn",
+          "type": "Other",
+          "signal": "CHOOSE_LCD_OEn",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 14,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 16,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 19,
+          "label": "LVDS_Y1M",
+          "type": "Other",
+          "signal": "LVDS_Y1M",
+          "voltage": "Differential"
+        },
+        {
+          "n": 20,
+          "label": "LVDS_Y1P",
+          "type": "Other",
+          "signal": "LVDS_Y1P",
+          "voltage": "Differential"
+        },
+        {
+          "n": 21,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 22,
+          "label": "LVDS_Y2M",
+          "type": "Other",
+          "signal": "LVDS_Y2M",
+          "voltage": "Differential"
+        },
+        {
+          "n": 23,
+          "label": "LVDS_Y2P",
+          "type": "Other",
+          "signal": "LVDS_Y2P",
+          "voltage": "Differential"
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "LVDS_Y3M",
+          "type": "Other",
+          "signal": "LVDS_Y3M",
+          "voltage": "Differential"
+        },
+        {
+          "n": 26,
+          "label": "LVDS_Y3P",
+          "type": "Other",
+          "signal": "LVDS_Y3P",
+          "voltage": "Differential"
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 28,
+          "label": "LVDS_Y4M",
+          "type": "Other",
+          "signal": "LVDS_Y4M",
+          "voltage": "Differential"
+        },
+        {
+          "n": 29,
+          "label": "LVDS_Y4P",
+          "type": "Other",
+          "signal": "LVDS_Y4P",
+          "voltage": "Differential"
+        },
+        {
+          "n": 30,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 31,
+          "label": "LVDS_CLKOUTM",
+          "type": "Other",
+          "signal": "LVDS_CLKOUTM",
+          "voltage": "Differential"
+        },
+        {
+          "n": 32,
+          "label": "LVDS_CLKOUTP",
+          "type": "Other",
+          "signal": "LVDS_CLKOUTP",
+          "voltage": "Differential"
+        },
+        {
+          "n": 33,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 34,
+          "label": "TOUCH_X+",
+          "type": "Analog",
+          "signal": "TOUCH_X+",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 35,
+          "label": "TOUCH_X-",
+          "type": "Analog",
+          "signal": "TOUCH_X-",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 36,
+          "label": "TOUCH_Y+",
+          "type": "Analog",
+          "signal": "TOUCH_Y+",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 37,
+          "label": "TOUCH_Y-",
+          "type": "Analog",
+          "signal": "TOUCH_Y-",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 38,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 39,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 40,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        }
+      ],
+      "note": "See PDF page 106 for the connector pin list. Verify the pin 1 mark.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "X31",
+      "name": "Display power",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "VCC_3V3",
+          "type": "Power",
+          "signal": "VCC_3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "VCC_5V",
+          "type": "Power",
+          "signal": "VCC_5V",
+          "voltage": "5.0 V"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "VCC_5V",
+          "type": "Power",
+          "signal": "VCC_5V",
+          "voltage": "5.0 V"
+        },
+        {
+          "n": 7,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 8,
+          "label": "VCC_5V",
+          "type": "Power",
+          "signal": "VCC_5V",
+          "voltage": "5.0 V"
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 10,
+          "label": "ECAP0_IN_PWM0_OUT",
+          "type": "PWM",
+          "signal": "X_ECAP0_IN_PWM0_OUT",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 11,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        }
+      ],
+      "note": "See PDF page 107 for the connector pin list. Verify the pin 1 mark.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "X40",
+      "name": "LCD",
+      "pins": [
+        {
+          "n": 1,
+          "label": "LCD_D22",
+          "type": "Other",
+          "signal": "LCD_D22",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "LCD_D15",
+          "type": "Other",
+          "signal": "LCD_D15",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "LCD_D21",
+          "type": "Other",
+          "signal": "X_LCD_D21",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "LCD_D2",
+          "type": "Other",
+          "signal": "LCD_D2",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "LCD_D20",
+          "type": "Other",
+          "signal": "X_LCD_D20",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "LCD_D0",
+          "type": "Other",
+          "signal": "LCD_D0",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "LCD_D19",
+          "type": "Other",
+          "signal": "X_LCD_D19",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "LCD_D1",
+          "type": "Other",
+          "signal": "LCD_D1",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "LCD_D18",
+          "type": "Other",
+          "signal": "X_LCD_D18",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "LCD_D3",
+          "type": "Other",
+          "signal": "LCD_D3",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "LCD_D17",
+          "type": "Other",
+          "signal": "X_LCD_D17",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "LCD_D4",
+          "type": "Other",
+          "signal": "LCD_D4",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "LCD_D23",
+          "type": "Other",
+          "signal": "X_LCD_D23",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "LCD_D5",
+          "type": "Other",
+          "signal": "LCD_D5",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "LCD_D10",
+          "type": "Other",
+          "signal": "LCD_D10",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "LCD_D6",
+          "type": "Other",
+          "signal": "X_LCD_D6",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "LCD_D11",
+          "type": "Other",
+          "signal": "LCD_D11",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "LCD_D7",
+          "type": "Other",
+          "signal": "X_LCD_D7",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "LCD_D12",
+          "type": "Other",
+          "signal": "LCD_D12",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "LCD_HSYNC",
+          "type": "Other",
+          "signal": "X_LCD_HSYNC",
+          "voltage": null
+        },
+        {
+          "n": 21,
+          "label": "LCD_D8",
+          "type": "Other",
+          "signal": "LCD_D8",
+          "voltage": null
+        },
+        {
+          "n": 22,
+          "label": "LCD_VSYNC",
+          "type": "Other",
+          "signal": "X_LCD_VSYNC",
+          "voltage": null
+        },
+        {
+          "n": 23,
+          "label": "LCD_D9",
+          "type": "Other",
+          "signal": "LCD_D9",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "LCD_AC_BIAS_EN",
+          "type": "Other",
+          "signal": "LCD_AC_BIAS_EN",
+          "voltage": null
+        },
+        {
+          "n": 25,
+          "label": "LCD_D13",
+          "type": "Other",
+          "signal": "LCD_D13",
+          "voltage": null
+        },
+        {
+          "n": 26,
+          "label": "LCD_D16",
+          "type": "Other",
+          "signal": "X_LCD_D16",
+          "voltage": null
+        },
+        {
+          "n": 27,
+          "label": "LCD_D14",
+          "type": "Other",
+          "signal": "LCD_D14",
+          "voltage": null
+        },
+        {
+          "n": 28,
+          "label": "LCD_PCLK",
+          "type": "Other",
+          "signal": "LCD_PCLK",
+          "voltage": null
+        },
+        {
+          "n": 29,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 30,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "See Table 60. Review the display routing settings before using X40.",
+      "layout": "odd-even"
+    }
+  ]
+}

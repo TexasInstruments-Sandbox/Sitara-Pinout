@@ -1,0 +1,4284 @@
+{
+  "description": "Contact names and levels follow the module manual. Verify switchable I/O supplies and variant-specific routing against the schematic.",
+  "sources": [
+    {
+      "title": "TQMa65xx user manual · Connector pin assignments",
+      "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa65xx/TQMa65xx.UM.0100.pdf#page=12"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa65xx.jpg"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X1",
+      "name": "Module connector",
+      "pins": [
+        {
+          "n": "A1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A2",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "B2",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "A3",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "B3",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "A4",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "B4",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "A5",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "B5",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "A6",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "B6",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "A7",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "B7",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "A8",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "B8",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "A9",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "B9",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "A10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B10",
+          "label": "VIN",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V"
+        },
+        {
+          "n": "A11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A12",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B12",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A13",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B13",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A14",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B14",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A17",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B17",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B18",
+          "label": "VDD_SD",
+          "type": "Power",
+          "signal": "VDD_SD",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B19",
+          "label": "V_BAT",
+          "type": "Power",
+          "signal": "V_BAT",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A20",
+          "label": "VCC1V8L1",
+          "type": "Power",
+          "signal": "VCC1V8L1",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "B20",
+          "label": "VCC3V3S",
+          "type": "Power",
+          "signal": "VCC3V3S",
+          "voltage": "1.8 / 3.3 V"
+        },
+        {
+          "n": "A21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A22",
+          "label": "VCC1V8",
+          "type": "Power",
+          "signal": "VCC1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "B22",
+          "label": "VCC3V3",
+          "type": "Power",
+          "signal": "VCC3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A23",
+          "label": "VCC1V8",
+          "type": "Power",
+          "signal": "VCC1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "B23",
+          "label": "VCC3V3",
+          "type": "Power",
+          "signal": "VCC3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A24",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B24",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A25",
+          "label": "nSRST_JTAG#",
+          "type": "JTAG",
+          "signal": "nSRST_JTAG#",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "B25",
+          "label": "IO1_RES",
+          "type": "Other",
+          "signal": "IO1_RES",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A26",
+          "label": "POR#_MB",
+          "type": "Other",
+          "signal": "POR#_MB",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": "B26",
+          "label": "IO2_RES",
+          "type": "Other",
+          "signal": "IO2_RES",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A27",
+          "label": "POR#_OUT",
+          "type": "Other",
+          "signal": "POR#_OUT",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "C19"
+        },
+        {
+          "n": "B27",
+          "label": "IO3_RES",
+          "type": "Other",
+          "signal": "IO3_RES",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A28",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B28",
+          "label": "RES_BC#",
+          "type": "Other",
+          "signal": "RES_BC#",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A29",
+          "label": "SERDES1_RXP",
+          "type": "Other",
+          "signal": "SERDES1_RXP",
+          "voltage": "1.8 V",
+          "ball": "AH10"
+        },
+        {
+          "n": "B29",
+          "label": "SWD_CLK",
+          "type": "Other",
+          "signal": "SWD_CLK",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A30",
+          "label": "SERDES1_RXN",
+          "type": "Other",
+          "signal": "SERDES1_RXN",
+          "voltage": "1.8 V",
+          "ball": "AG9"
+        },
+        {
+          "n": "B30",
+          "label": "SWD_DIO",
+          "type": "Other",
+          "signal": "SWD_DIO",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A31",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B31",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A32",
+          "label": "SERDES1_TXN_C",
+          "type": "Other",
+          "signal": "SERDES1_TXN_C",
+          "voltage": "1.8 V",
+          "ball": "AH9"
+        },
+        {
+          "n": "B32",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A33",
+          "label": "SERDES1_TXP_C",
+          "type": "Other",
+          "signal": "SERDES1_TXP_C",
+          "voltage": "1.8 V",
+          "ball": "AG8"
+        },
+        {
+          "n": "B33",
+          "label": "SERDES0_PCIe_REFCLK0P",
+          "type": "Other",
+          "signal": "SERDES0_PCIe_REFCLK0P",
+          "voltage": "1.8 V",
+          "ball": "AF10"
+        },
+        {
+          "n": "A34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B34",
+          "label": "SERDES0_PCIe_REFCLK0N",
+          "type": "Other",
+          "signal": "SERDES0_PCIe_REFCLK0N",
+          "voltage": "1.8 V",
+          "ball": "AF9"
+        },
+        {
+          "n": "A35",
+          "label": "SERDES1_PCIe_REFCLK1P",
+          "type": "Other",
+          "signal": "SERDES1_PCIe_REFCLK1P",
+          "voltage": "1.8 V",
+          "ball": "AE9"
+        },
+        {
+          "n": "B35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A36",
+          "label": "SERDES1_PCIe_REFCLK1N",
+          "type": "Other",
+          "signal": "SERDES1_PCIe_REFCLK1N",
+          "voltage": "1.8 V",
+          "ball": "AE8"
+        },
+        {
+          "n": "B36",
+          "label": "SERDES0_RXN",
+          "type": "Other",
+          "signal": "SERDES0_RXN",
+          "voltage": "1.8 V",
+          "ball": "AH3"
+        },
+        {
+          "n": "A37",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B37",
+          "label": "SERDES0_RXP",
+          "type": "Other",
+          "signal": "SERDES0_RXP",
+          "voltage": "1.8 V",
+          "ball": "AG2"
+        },
+        {
+          "n": "A38",
+          "label": "SERDES1_REFCLKP",
+          "type": "Other",
+          "signal": "SERDES1_REFCLKP",
+          "voltage": "1.8 V",
+          "ball": "AH7"
+        },
+        {
+          "n": "B38",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A39",
+          "label": "SERDES1_REFCLKN",
+          "type": "Other",
+          "signal": "SERDES1_REFCLKN",
+          "voltage": "1.8 V",
+          "ball": "AH6"
+        },
+        {
+          "n": "B39",
+          "label": "SERDES0_TXP_C",
+          "type": "Other",
+          "signal": "SERDES0_TXP_C",
+          "voltage": "1.8 V",
+          "ball": "AG3"
+        },
+        {
+          "n": "A40",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B40",
+          "label": "SERDES0_TXN_C",
+          "type": "Other",
+          "signal": "SERDES0_TXN_C",
+          "voltage": "1.8 V",
+          "ball": "AH4"
+        },
+        {
+          "n": "A41",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B41",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A42",
+          "label": "SPI0_D1",
+          "type": "SPI",
+          "signal": "SPI0_D1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD13"
+        },
+        {
+          "n": "B42",
+          "label": "SERDES0_REFCLKP",
+          "type": "Other",
+          "signal": "SERDES0_REFCLKP",
+          "voltage": "1.8 V",
+          "ball": "AG6"
+        },
+        {
+          "n": "A43",
+          "label": "SPI0_D0",
+          "type": "SPI",
+          "signal": "SPI0_D0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE13"
+        },
+        {
+          "n": "B43",
+          "label": "SERDES0_REFCLKN",
+          "type": "Other",
+          "signal": "SERDES0_REFCLKN",
+          "voltage": "1.8 V",
+          "ball": "AG5"
+        },
+        {
+          "n": "A44",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B44",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A45",
+          "label": "SPI1_CS1",
+          "type": "SPI",
+          "signal": "SPI1_CS1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG12"
+        },
+        {
+          "n": "B45",
+          "label": "UART0_CTS#",
+          "type": "UART",
+          "signal": "UART0_CTS#",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG11"
+        },
+        {
+          "n": "A46",
+          "label": "SPI1_CS0",
+          "type": "SPI",
+          "signal": "SPI1_CS0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD12"
+        },
+        {
+          "n": "B46",
+          "label": "UART0_RXD",
+          "type": "UART",
+          "signal": "UART0_RXD",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF11"
+        },
+        {
+          "n": "A47",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B47",
+          "label": "UART0_TXD",
+          "type": "UART",
+          "signal": "UART0_TXD",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE11"
+        },
+        {
+          "n": "A48",
+          "label": "SPI0_CLK",
+          "type": "SPI",
+          "signal": "SPI0_CLK",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH13"
+        },
+        {
+          "n": "B48",
+          "label": "UART0_RST#",
+          "type": "UART",
+          "signal": "UART0_RST#",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD11"
+        },
+        {
+          "n": "A49",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B49",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A50",
+          "label": "SPI1_CLK",
+          "type": "SPI",
+          "signal": "SPI1_CLK",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH12"
+        },
+        {
+          "n": "B50",
+          "label": "USB0_VBUS_R",
+          "type": "Other",
+          "signal": "USB0_VBUS_R",
+          "voltage": null,
+          "ball": "AE7"
+        },
+        {
+          "n": "A51",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B51",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A52",
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "signal": "SPI0_CS0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG13"
+        },
+        {
+          "n": "B52",
+          "label": "USB0_ID",
+          "type": "Other",
+          "signal": "USB0_ID",
+          "voltage": "3.3 V",
+          "ball": "AF1"
+        },
+        {
+          "n": "A53",
+          "label": "SPI0_CS1",
+          "type": "SPI",
+          "signal": "SPI0_CS1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF13"
+        },
+        {
+          "n": "B53",
+          "label": "USB0_DRVVBUS",
+          "type": "Other",
+          "signal": "USB0_DRVVBUS",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD9"
+        },
+        {
+          "n": "A54",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B54",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A55",
+          "label": "SPI1_D0",
+          "type": "SPI",
+          "signal": "SPI1_D0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE12"
+        },
+        {
+          "n": "B55",
+          "label": "USB0_DM",
+          "type": "Other",
+          "signal": "USB0_DM",
+          "voltage": "3.3 V",
+          "ball": "AE2"
+        },
+        {
+          "n": "A56",
+          "label": "SPI1_D1",
+          "type": "SPI",
+          "signal": "SPI1_D1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF12"
+        },
+        {
+          "n": "B56",
+          "label": "USB0_DP",
+          "type": "Other",
+          "signal": "USB0_DP",
+          "voltage": "3.3 V",
+          "ball": "AF1"
+        },
+        {
+          "n": "A57",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B57",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A58",
+          "label": "MCU_MCAN1_TX",
+          "type": "CAN",
+          "signal": "MCU_MCAN1_TX",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC3"
+        },
+        {
+          "n": "B58",
+          "label": "USB1_VBUS_R",
+          "type": "Other",
+          "signal": "USB1_VBUS_R",
+          "voltage": null,
+          "ball": "AF6"
+        },
+        {
+          "n": "A59",
+          "label": "MCU_MCAN1_RX",
+          "type": "CAN",
+          "signal": "MCU_MCAN1_RX",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD3"
+        },
+        {
+          "n": "B59",
+          "label": "USB1_ID",
+          "type": "Other",
+          "signal": "USB1_ID",
+          "voltage": "3.3 V",
+          "ball": "AF5"
+        },
+        {
+          "n": "A60",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B60",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A61",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B61",
+          "label": "USB1_DRVVBUS",
+          "type": "Other",
+          "signal": "USB1_DRVVBUS",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC8"
+        },
+        {
+          "n": "A62",
+          "label": "MCU_MCAN0_RX",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_RX",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "W2"
+        },
+        {
+          "n": "B62",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A63",
+          "label": "MCU_MCAN0_TX",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_TX",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "W1"
+        },
+        {
+          "n": "B63",
+          "label": "USB1_DP",
+          "type": "Other",
+          "signal": "USB1_DP",
+          "voltage": "3.3 V",
+          "ball": "AE1"
+        },
+        {
+          "n": "A64",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B64",
+          "label": "USB1_DM",
+          "type": "Other",
+          "signal": "USB1_DM",
+          "voltage": "3.3 V",
+          "ball": "AD2"
+        },
+        {
+          "n": "A65",
+          "label": "WKUP_I2C_SDA",
+          "type": "I2C",
+          "signal": "WKUP_I2C_SDA",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD6"
+        },
+        {
+          "n": "B65",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A66",
+          "label": "WKUP_I2C_SCL",
+          "type": "I2C",
+          "signal": "WKUP_I2C_SCL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC7"
+        },
+        {
+          "n": "B66",
+          "label": "WKUP_GPIO0_11",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_11",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB2"
+        },
+        {
+          "n": "A67",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B67",
+          "label": "WKUP_GPIO0_10",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_10",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB3"
+        },
+        {
+          "n": "A68",
+          "label": "MCU_I2C_SDA",
+          "type": "I2C",
+          "signal": "MCU_I2C_SDA",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD7"
+        },
+        {
+          "n": "B68",
+          "label": "WKUP_GPIO0_9",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_9",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB4"
+        },
+        {
+          "n": "A69",
+          "label": "MCU_I2C_SCL",
+          "type": "I2C",
+          "signal": "MCU_I2C_SCL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD8"
+        },
+        {
+          "n": "B69",
+          "label": "WKUP_GPIO0_8",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_8",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC5"
+        },
+        {
+          "n": "A70",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B70",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A71",
+          "label": "WKUP_UART0_RTSn",
+          "type": "UART",
+          "signal": "WKUP_UART0_RTSn",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC1"
+        },
+        {
+          "n": "B71",
+          "label": "WKUP_GPIO0_3",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD1"
+        },
+        {
+          "n": "A72",
+          "label": "WKUP_UART0_CTSn",
+          "type": "UART",
+          "signal": "WKUP_UART0_CTSn",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC2"
+        },
+        {
+          "n": "B72",
+          "label": "WKUP_GPIO0_2",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE3"
+        },
+        {
+          "n": "A73",
+          "label": "WKUP_UART0_TXD",
+          "type": "UART",
+          "signal": "WKUP_UART0_TXD",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB5"
+        },
+        {
+          "n": "B73",
+          "label": "WKUP_GPIO0_1",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF3"
+        },
+        {
+          "n": "A74",
+          "label": "WKUP_UART0_RXD",
+          "type": "UART",
+          "signal": "WKUP_UART0_RXD",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB1"
+        },
+        {
+          "n": "B74",
+          "label": "WKUP_GPIO0_0",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF4"
+        },
+        {
+          "n": "A75",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B75",
+          "label": "WKUP_GPIO0_33",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_33",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N3"
+        },
+        {
+          "n": "A76",
+          "label": "MCU_SPI0_D1",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "Y2"
+        },
+        {
+          "n": "B76",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A77",
+          "label": "MCU_SPI0_D0",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "Y3"
+        },
+        {
+          "n": "B77",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A78",
+          "label": "MCU_SPI0_CS0",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CS0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "Y4"
+        },
+        {
+          "n": "B78",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A79",
+          "label": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CLK",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "Y1"
+        },
+        {
+          "n": "B79",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A80",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B80",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A81",
+          "label": "WKUP_GPIO0_32",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_32",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N2"
+        },
+        {
+          "n": "B81",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A82",
+          "label": "WKUP_GPIO0_31",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_31",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P1"
+        },
+        {
+          "n": "B82",
+          "label": "MCU_POR#_OUT",
+          "type": "Other",
+          "signal": "MCU_POR#_OUT",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "V2"
+        },
+        {
+          "n": "A83",
+          "label": "WKUP_GPIO0_28",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_28",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P3"
+        },
+        {
+          "n": "B83",
+          "label": "MCU_WARM_RESET#_OUT",
+          "type": "Other",
+          "signal": "MCU_WARM_RESET#_OUT",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "V3"
+        },
+        {
+          "n": "A84",
+          "label": "WKUP_GPIO0_27",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_27",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P2"
+        },
+        {
+          "n": "B84",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A85",
+          "label": "WKUP_GPIO0_26",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_26",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R1"
+        },
+        {
+          "n": "B85",
+          "label": "MCU_RESET#_MB",
+          "type": "Other",
+          "signal": "MCU_RESET#_MB",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "W4"
+        },
+        {
+          "n": "A86",
+          "label": "WKUP_GPIO0_25",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_25",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T1"
+        },
+        {
+          "n": "B86",
+          "label": "MCU_SAFETY_ERROR#",
+          "type": "Other",
+          "signal": "MCU_SAFETY_ERROR#",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "W3"
+        },
+        {
+          "n": "A87",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B87",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A88",
+          "label": "WARM_RESET#_OUT",
+          "type": "Other",
+          "signal": "WARM_RESET#_OUT",
+          "voltage": "1.8 V",
+          "ball": "D19"
+        },
+        {
+          "n": "B88",
+          "label": "MCU_UART0_TXD",
+          "type": "UART",
+          "signal": "MCU_UART0_TXD",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P5"
+        },
+        {
+          "n": "A89",
+          "label": "WARM_RESET#_MB",
+          "type": "Other",
+          "signal": "WARM_RESET#_MB",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "F17"
+        },
+        {
+          "n": "B89",
+          "label": "MCU_UART0_RXD",
+          "type": "UART",
+          "signal": "MCU_UART0_RXD",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P4"
+        },
+        {
+          "n": "A90",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B90",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A91",
+          "label": "MCU_RGMII1_TXC",
+          "type": "Other",
+          "signal": "MCU_RGMII1_TXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N1"
+        },
+        {
+          "n": "B91",
+          "label": "MCU_RGMII1_RXC",
+          "type": "Other",
+          "signal": "MCU_RGMII1_RXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M1"
+        },
+        {
+          "n": "A92",
+          "label": "MCU_RGMII1_TX_CTL",
+          "type": "Other",
+          "signal": "MCU_RGMII1_TX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N4"
+        },
+        {
+          "n": "B92",
+          "label": "MCU_RGMII1_RX_CTL",
+          "type": "Other",
+          "signal": "MCU_RGMII1_RX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N5"
+        },
+        {
+          "n": "A93",
+          "label": "MCU_RGMII1_TD3",
+          "type": "Other",
+          "signal": "MCU_RGMII1_TD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M2"
+        },
+        {
+          "n": "B93",
+          "label": "MCU_RGMII1_RD0",
+          "type": "Other",
+          "signal": "MCU_RGMII1_RD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "L6"
+        },
+        {
+          "n": "A94",
+          "label": "MCU_RGMII1_TD2",
+          "type": "Other",
+          "signal": "MCU_RGMII1_TD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M3"
+        },
+        {
+          "n": "B94",
+          "label": "MCU_RGMII1_RD1",
+          "type": "Other",
+          "signal": "MCU_RGMII1_RD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M6"
+        },
+        {
+          "n": "A95",
+          "label": "MCU_RGMII1_TD1",
+          "type": "Other",
+          "signal": "MCU_RGMII1_TD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M4"
+        },
+        {
+          "n": "B95",
+          "label": "MCU_RGMII1_RD2",
+          "type": "Other",
+          "signal": "MCU_RGMII1_RD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "L5"
+        },
+        {
+          "n": "A96",
+          "label": "MCU_RGMII1_TD0",
+          "type": "Other",
+          "signal": "MCU_RGMII1_TD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M5"
+        },
+        {
+          "n": "B96",
+          "label": "MCU_RGMII1_RD3",
+          "type": "Other",
+          "signal": "MCU_RGMII1_RD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "L2"
+        },
+        {
+          "n": "A97",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B97",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A98",
+          "label": "MCU_RGMII1_MDC",
+          "type": "Other",
+          "signal": "MCU_RGMII1_MDC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "L1"
+        },
+        {
+          "n": "B98",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A99",
+          "label": "MCU_RGMII1_MDIO",
+          "type": "Other",
+          "signal": "MCU_RGMII1_MDIO",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "L4"
+        },
+        {
+          "n": "B99",
+          "label": "SOC_SAFETY_ERROR#",
+          "type": "Other",
+          "signal": "SOC_SAFETY_ERROR#",
+          "voltage": "1.8 V",
+          "ball": "E20"
+        },
+        {
+          "n": "A100",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B100",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A101",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B101",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A102",
+          "label": "MCU_ADC1_AIN7",
+          "type": "Analog",
+          "signal": "MCU_ADC1_AIN7",
+          "voltage": "1.8 V",
+          "ball": "H4"
+        },
+        {
+          "n": "B102",
+          "label": "MCU_ADC0_AIN7",
+          "type": "Analog",
+          "signal": "MCU_ADC0_AIN7",
+          "voltage": "1.8 V",
+          "ball": "J6"
+        },
+        {
+          "n": "A103",
+          "label": "MCU_ADC1_AIN6",
+          "type": "Analog",
+          "signal": "MCU_ADC1_AIN6",
+          "voltage": "1.8 V",
+          "ball": "G3"
+        },
+        {
+          "n": "B103",
+          "label": "MCU_ADC0_AIN6",
+          "type": "Analog",
+          "signal": "MCU_ADC0_AIN6",
+          "voltage": "1.8 V",
+          "ball": "J2"
+        },
+        {
+          "n": "A104",
+          "label": "MCU_ADC1_AIN5",
+          "type": "Analog",
+          "signal": "MCU_ADC1_AIN5",
+          "voltage": "1.8 V",
+          "ball": "G5"
+        },
+        {
+          "n": "B104",
+          "label": "MCU_ADC0_AIN5",
+          "type": "Analog",
+          "signal": "MCU_ADC0_AIN5",
+          "voltage": "1.8 V",
+          "ball": "J4"
+        },
+        {
+          "n": "A105",
+          "label": "MCU_ADC1_AIN4",
+          "type": "Analog",
+          "signal": "MCU_ADC1_AIN4",
+          "voltage": "1.8 V",
+          "ball": "F5"
+        },
+        {
+          "n": "B105",
+          "label": "MCU_ADC0_AIN4",
+          "type": "Analog",
+          "signal": "MCU_ADC0_AIN4",
+          "voltage": "1.8 V",
+          "ball": "K4"
+        },
+        {
+          "n": "A106",
+          "label": "MCU_ADC1_AIN3",
+          "type": "Analog",
+          "signal": "MCU_ADC1_AIN3",
+          "voltage": "1.8 V",
+          "ball": "H5"
+        },
+        {
+          "n": "B106",
+          "label": "MCU_ADC0_AIN3",
+          "type": "Analog",
+          "signal": "MCU_ADC0_AIN3",
+          "voltage": "1.8 V",
+          "ball": "J5"
+        },
+        {
+          "n": "A107",
+          "label": "MCU_ADC1_AIN2",
+          "type": "Analog",
+          "signal": "MCU_ADC1_AIN2",
+          "voltage": "1.8 V",
+          "ball": "G4"
+        },
+        {
+          "n": "B107",
+          "label": "MCU_ADC0_AIN2",
+          "type": "Analog",
+          "signal": "MCU_ADC0_AIN2",
+          "voltage": "1.8 V",
+          "ball": "J1"
+        },
+        {
+          "n": "A108",
+          "label": "MCU_ADC1_AIN1",
+          "type": "Analog",
+          "signal": "MCU_ADC1_AIN1",
+          "voltage": "1.8 V",
+          "ball": "G6"
+        },
+        {
+          "n": "B108",
+          "label": "MCU_ADC0_AIN1",
+          "type": "Analog",
+          "signal": "MCU_ADC0_AIN1",
+          "voltage": "1.8 V",
+          "ball": "J3"
+        },
+        {
+          "n": "A109",
+          "label": "MCU_ADC1_AIN0",
+          "type": "Analog",
+          "signal": "MCU_ADC1_AIN0",
+          "voltage": "1.8 V",
+          "ball": "F4"
+        },
+        {
+          "n": "B109",
+          "label": "MCU_ADC0_AIN0",
+          "type": "Analog",
+          "signal": "MCU_ADC0_AIN0",
+          "voltage": "1.8 V",
+          "ball": "K5"
+        },
+        {
+          "n": "A110",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B110",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Pin designations follow the TQ manual on PDF page 12. Align the connector markings before mating.",
+      "layout": "odd-even",
+      "index": true
+    },
+    {
+      "id": "X2",
+      "name": "Module connector",
+      "pins": [
+        {
+          "n": "A1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A2",
+          "label": "PRG2_RGMII1_TD3",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_TD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE16"
+        },
+        {
+          "n": "B2",
+          "label": "PRG2_RGMII2_TD3",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_TD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD14"
+        },
+        {
+          "n": "A3",
+          "label": "PRG2_RGMII1_TD2",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_TD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF16"
+        },
+        {
+          "n": "B3",
+          "label": "PRG2_RGMII2_TD2",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_TD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC15"
+        },
+        {
+          "n": "A4",
+          "label": "PRG2_RGMII1_TD1",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_TD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG16"
+        },
+        {
+          "n": "B4",
+          "label": "PRG2_RGMII2_TD1",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_TD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF14"
+        },
+        {
+          "n": "A5",
+          "label": "PRG2_RGMII1_TD0",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_TD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH16"
+        },
+        {
+          "n": "B5",
+          "label": "PRG2_RGMII2_TD0",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_TD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD15"
+        },
+        {
+          "n": "A6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A7",
+          "label": "PRG2_RGMII1_RD3",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_RD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG18"
+        },
+        {
+          "n": "B7",
+          "label": "PRG2_RGMII2_RD3",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_RD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH14"
+        },
+        {
+          "n": "A8",
+          "label": "PRG2_RGMII1_RD2",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_RD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH17"
+        },
+        {
+          "n": "B8",
+          "label": "PRG2_RGMII2_RD2",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_RD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD17"
+        },
+        {
+          "n": "A9",
+          "label": "PRG2_RGMII1_RD1",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_RD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE18"
+        },
+        {
+          "n": "B9",
+          "label": "PRG2_RGMII2_RD1",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_RD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC16"
+        },
+        {
+          "n": "A10",
+          "label": "PRG2_RGMII1_RD0",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_RD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF18"
+        },
+        {
+          "n": "B10",
+          "label": "PRG2_RGMII2_RD0",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_RD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH15"
+        },
+        {
+          "n": "A11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A12",
+          "label": "PRG2_RGMII1_RX_CTL",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_RX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG17"
+        },
+        {
+          "n": "B12",
+          "label": "PRG2_RGMII2_RX_CTL",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_RX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG14"
+        },
+        {
+          "n": "A13",
+          "label": "PRG2_RGMII1_RXC",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_RXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF17"
+        },
+        {
+          "n": "B13",
+          "label": "PRG2_RGMII2_RXC",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_RXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG15"
+        },
+        {
+          "n": "A14",
+          "label": "PRG2_RGMII1_TXC",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_TXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD16"
+        },
+        {
+          "n": "B14",
+          "label": "PRG2_RGMII2_TXC",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_TXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE14"
+        },
+        {
+          "n": "A15",
+          "label": "PRG2_RGMII1_TX_CTL",
+          "type": "Other",
+          "signal": "PRG2_RGMII1_TX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE17"
+        },
+        {
+          "n": "B15",
+          "label": "PRG2_RGMII2_TX_CTL",
+          "type": "Other",
+          "signal": "PRG2_RGMII2_TX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC17"
+        },
+        {
+          "n": "A16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A17",
+          "label": "PRG1_RGMII2_TD3",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_TD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG19"
+        },
+        {
+          "n": "B17",
+          "label": "PRG1_RGMII1_TD3",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_TD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD19"
+        },
+        {
+          "n": "A18",
+          "label": "PRG1_RGMII2_TD2",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_TD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH19"
+        },
+        {
+          "n": "B18",
+          "label": "PRG1_RGMII1_TD2",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_TD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG20"
+        },
+        {
+          "n": "A19",
+          "label": "PRG1_RGMII2_TD1",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_TD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF19"
+        },
+        {
+          "n": "B19",
+          "label": "PRG1_RGMII1_TD1",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_TD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH21"
+        },
+        {
+          "n": "A20",
+          "label": "PRG1_RGMII2_TD0",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_TD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE20"
+        },
+        {
+          "n": "B20",
+          "label": "PRG1_RGMII1_TD0",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_TD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH20"
+        },
+        {
+          "n": "A21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A22",
+          "label": "PRG1_RGMII2_RD3",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_RD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH22"
+        },
+        {
+          "n": "B22",
+          "label": "PRG1_RGMII1_RD3",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_RD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD21"
+        },
+        {
+          "n": "A23",
+          "label": "PRG1_RGMII2_RD2",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_RD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG21"
+        },
+        {
+          "n": "B23",
+          "label": "PRG1_RGMII1_RD2",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_RD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF23"
+        },
+        {
+          "n": "A24",
+          "label": "PRG1_RGMII2_RD1",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_RD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH23"
+        },
+        {
+          "n": "B24",
+          "label": "PRG1_RGMII1_RD1",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_RD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG24"
+        },
+        {
+          "n": "A25",
+          "label": "PRG1_RGMII2_RD0",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_RD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH24"
+        },
+        {
+          "n": "B25",
+          "label": "PRG1_RGMII1_RD0",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_RD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE22"
+        },
+        {
+          "n": "A26",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B26",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A27",
+          "label": "PRG1_RGMII2_RX_CTL",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_RX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE21"
+        },
+        {
+          "n": "B27",
+          "label": "PRG1_RGMII1_RX_CTL",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_RX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG23"
+        },
+        {
+          "n": "A28",
+          "label": "PRG1_RGMII2_RXC",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_RXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG22"
+        },
+        {
+          "n": "B28",
+          "label": "PRG1_RGMII1_RXC",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_RXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF22"
+        },
+        {
+          "n": "A29",
+          "label": "PRG1_RGMII2_TXC",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_TXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE19"
+        },
+        {
+          "n": "B29",
+          "label": "PRG1_RGMII1_TXC",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_TXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD20"
+        },
+        {
+          "n": "A30",
+          "label": "PRG1_RGMII2_TX_CTL",
+          "type": "Other",
+          "signal": "PRG1_RGMII2_TX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC20"
+        },
+        {
+          "n": "B30",
+          "label": "PRG1_RGMII1_TX_CTL",
+          "type": "Other",
+          "signal": "PRG1_RGMII1_TX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF21"
+        },
+        {
+          "n": "A31",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B31",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A32",
+          "label": "PRG0_RGMII2_TD3",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_TD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE27"
+        },
+        {
+          "n": "B32",
+          "label": "PRG0_RGMII1_TD3",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_TD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AA24"
+        },
+        {
+          "n": "A33",
+          "label": "PRG0_RGMII2_TD2",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_TD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD24"
+        },
+        {
+          "n": "B33",
+          "label": "PRG0_RGMII1_TD2",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_TD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD26"
+        },
+        {
+          "n": "A34",
+          "label": "PRG0_RGMII2_TD1",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_TD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD25"
+        },
+        {
+          "n": "B34",
+          "label": "PRG0_RGMII1_TD1",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_TD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC26"
+        },
+        {
+          "n": "A35",
+          "label": "PRG0_RGMII2_TD0",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_TD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC25"
+        },
+        {
+          "n": "B35",
+          "label": "PRG0_RGMII1_TD0",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_TD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD27"
+        },
+        {
+          "n": "A36",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B36",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A37",
+          "label": "PRG0_RGMII2_RD3",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_RD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB26"
+        },
+        {
+          "n": "B37",
+          "label": "PRG0_RGMII1_RD3",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_RD3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AA27"
+        },
+        {
+          "n": "A38",
+          "label": "PRG0_RGMII2_RD2",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_RD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC27"
+        },
+        {
+          "n": "B38",
+          "label": "PRG0_RGMII1_RD2",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_RD2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "W24"
+        },
+        {
+          "n": "A39",
+          "label": "PRG0_RGMII2_RD1",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_RD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC28"
+        },
+        {
+          "n": "B39",
+          "label": "PRG0_RGMII1_RD1",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_RD1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "W25"
+        },
+        {
+          "n": "A40",
+          "label": "PRG0_RGMII2_RD0",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_RD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB28"
+        },
+        {
+          "n": "B40",
+          "label": "PRG0_RGMII1_RD0",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_RD0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "V24"
+        },
+        {
+          "n": "A41",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B41",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A42",
+          "label": "PRG0_RGMII2_RX_CTL",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_RX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AA25"
+        },
+        {
+          "n": "B42",
+          "label": "PRG0_RGMII1_RX_CTL",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_RX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "Y24"
+        },
+        {
+          "n": "A43",
+          "label": "PRG0_RGMII2_RXC",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_RXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB27"
+        },
+        {
+          "n": "B43",
+          "label": "PRG0_RGMII1_RXC",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_RXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "Y25"
+        },
+        {
+          "n": "A44",
+          "label": "PRG0_RGMII2_TXC",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_TXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC24"
+        },
+        {
+          "n": "B44",
+          "label": "PRG0_RGMII1_TXC",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_TXC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD28"
+        },
+        {
+          "n": "A45",
+          "label": "PRG0_RGMII2_TX_CTL",
+          "type": "Other",
+          "signal": "PRG0_RGMII2_TX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB24"
+        },
+        {
+          "n": "B45",
+          "label": "PRG0_RGMII1_TX_CTL",
+          "type": "Other",
+          "signal": "PRG0_RGMII1_TX_CTL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AB25"
+        },
+        {
+          "n": "A46",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B46",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A47",
+          "label": "PRG1_MDIO0_MDC",
+          "type": "Other",
+          "signal": "PRG1_MDIO0_MDC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH18"
+        },
+        {
+          "n": "B47",
+          "label": "GPIO1_37",
+          "type": "GPIO",
+          "signal": "GPIO1_37",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "V27"
+        },
+        {
+          "n": "A48",
+          "label": "PRG1_MDIO0_MDIO",
+          "type": "Other",
+          "signal": "PRG1_MDIO0_MDIO",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD18"
+        },
+        {
+          "n": "B48",
+          "label": "PRG0_PRU0_GPO5",
+          "type": "GPIO",
+          "signal": "PRG0_PRU0_GPO5",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "V28"
+        },
+        {
+          "n": "A49",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B49",
+          "label": "VOUT_DE",
+          "type": "Other",
+          "signal": "VOUT_DE",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T23"
+        },
+        {
+          "n": "A50",
+          "label": "PRG2_MDIO0_MDC",
+          "type": "Other",
+          "signal": "PRG2_MDIO0_MDC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE15"
+        },
+        {
+          "n": "B50",
+          "label": "VOUT_PCLK",
+          "type": "Other",
+          "signal": "VOUT_PCLK",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R24"
+        },
+        {
+          "n": "A51",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B51",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A52",
+          "label": "PRG2_MDIO0_MDIO",
+          "type": "Other",
+          "signal": "PRG2_MDIO0_MDIO",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC19"
+        },
+        {
+          "n": "B52",
+          "label": "VOUT_HSYNC",
+          "type": "Other",
+          "signal": "VOUT_HSYNC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T24"
+        },
+        {
+          "n": "A53",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B53",
+          "label": "VOUT_VSYNC",
+          "type": "Other",
+          "signal": "VOUT_VSYNC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T25"
+        },
+        {
+          "n": "A54",
+          "label": "PRG0_MDIO0_MDC",
+          "type": "Other",
+          "signal": "PRG0_MDIO0_MDC",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE28"
+        },
+        {
+          "n": "B54",
+          "label": "VOUT_DATA23",
+          "type": "Other",
+          "signal": "VOUT_DATA23",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R23"
+        },
+        {
+          "n": "A55",
+          "label": "PRG0_MDIO0_MDIO",
+          "type": "Other",
+          "signal": "PRG0_MDIO0_MDIO",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE26"
+        },
+        {
+          "n": "B55",
+          "label": "VOUT_DATA22",
+          "type": "Other",
+          "signal": "VOUT_DATA22",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R26"
+        },
+        {
+          "n": "A56",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B56",
+          "label": "VOUT_DATA21",
+          "type": "Other",
+          "signal": "VOUT_DATA21",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P23"
+        },
+        {
+          "n": "A57",
+          "label": "PRG1_PRU0_GPO5",
+          "type": "GPIO",
+          "signal": "PRG1_PRU0_GPO5",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF27"
+        },
+        {
+          "n": "B57",
+          "label": "VOUT_DATA20",
+          "type": "Other",
+          "signal": "VOUT_DATA20",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T28"
+        },
+        {
+          "n": "A58",
+          "label": "GPIO0_64",
+          "type": "GPIO",
+          "signal": "GPIO0_64",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF28"
+        },
+        {
+          "n": "B58",
+          "label": "VOUT_DATA19",
+          "type": "Other",
+          "signal": "VOUT_DATA19",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U28"
+        },
+        {
+          "n": "A59",
+          "label": "GPIO0_74",
+          "type": "GPIO",
+          "signal": "GPIO0_74",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG25"
+        },
+        {
+          "n": "B59",
+          "label": "VOUT_DATA18",
+          "type": "Other",
+          "signal": "VOUT_DATA18",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P26"
+        },
+        {
+          "n": "A60",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B60",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A61",
+          "label": "GPIO0_73",
+          "type": "GPIO",
+          "signal": "GPIO0_73",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH26"
+        },
+        {
+          "n": "B61",
+          "label": "VOUT_DATA17",
+          "type": "Other",
+          "signal": "VOUT_DATA17",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P25"
+        },
+        {
+          "n": "A62",
+          "label": "GPIO0_66",
+          "type": "GPIO",
+          "signal": "GPIO0_66",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AH25"
+        },
+        {
+          "n": "B62",
+          "label": "VOUT_DATA16",
+          "type": "Other",
+          "signal": "VOUT_DATA16",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R28"
+        },
+        {
+          "n": "A63",
+          "label": "GPIO0_75",
+          "type": "GPIO",
+          "signal": "GPIO0_75",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG26"
+        },
+        {
+          "n": "B63",
+          "label": "VOUT_DATA15",
+          "type": "Other",
+          "signal": "VOUT_DATA15",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R27"
+        },
+        {
+          "n": "A64",
+          "label": "GPIO0_63",
+          "type": "GPIO",
+          "signal": "GPIO0_63",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AG27"
+        },
+        {
+          "n": "B64",
+          "label": "VOUT_DATA14",
+          "type": "Other",
+          "signal": "VOUT_DATA14",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P24"
+        },
+        {
+          "n": "A65",
+          "label": "GPIO0_85",
+          "type": "GPIO",
+          "signal": "GPIO0_85",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF25"
+        },
+        {
+          "n": "B65",
+          "label": "VOUT_DATA13",
+          "type": "Other",
+          "signal": "VOUT_DATA13",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N25"
+        },
+        {
+          "n": "A66",
+          "label": "GPIO0_65",
+          "type": "GPIO",
+          "signal": "GPIO0_65",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF26"
+        },
+        {
+          "n": "B66",
+          "label": "VOUT_DATA12",
+          "type": "Other",
+          "signal": "VOUT_DATA12",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N26"
+        },
+        {
+          "n": "A67",
+          "label": "GPIO0_86",
+          "type": "GPIO",
+          "signal": "GPIO0_86",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AF24"
+        },
+        {
+          "n": "B67",
+          "label": "VOUT_DATA11",
+          "type": "Other",
+          "signal": "VOUT_DATA11",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P27"
+        },
+        {
+          "n": "A68",
+          "label": "GPIO0_84",
+          "type": "GPIO",
+          "signal": "GPIO0_84",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE24"
+        },
+        {
+          "n": "B68",
+          "label": "VOUT_DATA10",
+          "type": "Other",
+          "signal": "VOUT_DATA10",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "P28"
+        },
+        {
+          "n": "A69",
+          "label": "GPIO0_93",
+          "type": "GPIO",
+          "signal": "GPIO0_93",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AE23"
+        },
+        {
+          "n": "B69",
+          "label": "VOUT_DATA9",
+          "type": "Other",
+          "signal": "VOUT_DATA9",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M26"
+        },
+        {
+          "n": "A70",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B70",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A71",
+          "label": "GPIO0_94",
+          "type": "GPIO",
+          "signal": "GPIO0_94",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD22"
+        },
+        {
+          "n": "B71",
+          "label": "VOUT_DATA8",
+          "type": "Other",
+          "signal": "VOUT_DATA8",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N23"
+        },
+        {
+          "n": "A72",
+          "label": "GPIO0_83",
+          "type": "GPIO",
+          "signal": "GPIO0_83",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AD23"
+        },
+        {
+          "n": "B72",
+          "label": "VOUT_DATA7",
+          "type": "Other",
+          "signal": "VOUT_DATA7",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M25"
+        },
+        {
+          "n": "A73",
+          "label": "GPIO0_95",
+          "type": "GPIO",
+          "signal": "GPIO0_95",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC21"
+        },
+        {
+          "n": "B73",
+          "label": "VOUT_DATA6",
+          "type": "Other",
+          "signal": "VOUT_DATA6",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N28"
+        },
+        {
+          "n": "A74",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B74",
+          "label": "VOUT_DATA5",
+          "type": "Other",
+          "signal": "VOUT_DATA5",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N27"
+        },
+        {
+          "n": "A75",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B75",
+          "label": "VOUT_DATA4",
+          "type": "Other",
+          "signal": "VOUT_DATA4",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "N24"
+        },
+        {
+          "n": "A76",
+          "label": "GPIO1_67",
+          "type": "GPIO",
+          "signal": "GPIO1_67",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "Y26"
+        },
+        {
+          "n": "B76",
+          "label": "VOUT_DATA3",
+          "type": "Other",
+          "signal": "VOUT_DATA3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M24"
+        },
+        {
+          "n": "A77",
+          "label": "GPIO1_59",
+          "type": "GPIO",
+          "signal": "GPIO1_59",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AA28"
+        },
+        {
+          "n": "B77",
+          "label": "VOUT_DATA2",
+          "type": "Other",
+          "signal": "VOUT_DATA2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M28"
+        },
+        {
+          "n": "A78",
+          "label": "GPIO1_66",
+          "type": "GPIO",
+          "signal": "GPIO1_66",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "Y27"
+        },
+        {
+          "n": "B78",
+          "label": "VOUT_DATA1",
+          "type": "Other",
+          "signal": "VOUT_DATA1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M23"
+        },
+        {
+          "n": "A79",
+          "label": "GPIO1_58",
+          "type": "GPIO",
+          "signal": "GPIO1_58",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "Y28"
+        },
+        {
+          "n": "B79",
+          "label": "VOUT_DATA0",
+          "type": "Other",
+          "signal": "VOUT_DATA0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "M27"
+        },
+        {
+          "n": "A80",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B80",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A81",
+          "label": "GPIO1_68",
+          "type": "GPIO",
+          "signal": "GPIO1_68",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "W26"
+        },
+        {
+          "n": "B81",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A82",
+          "label": "GPIO1_56",
+          "type": "GPIO",
+          "signal": "GPIO1_56",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "W28"
+        },
+        {
+          "n": "B82",
+          "label": "I2C2_SCL",
+          "type": "I2C",
+          "signal": "I2C2_SCL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T27"
+        },
+        {
+          "n": "A83",
+          "label": "GPIO1_57",
+          "type": "GPIO",
+          "signal": "GPIO1_57",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "W27"
+        },
+        {
+          "n": "B83",
+          "label": "I2C2_SDA",
+          "type": "I2C",
+          "signal": "I2C2_SDA",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R25"
+        },
+        {
+          "n": "A84",
+          "label": "GPIO1_38",
+          "type": "GPIO",
+          "signal": "GPIO1_38",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "V26"
+        },
+        {
+          "n": "B84",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A85",
+          "label": "GPIO1_36",
+          "type": "GPIO",
+          "signal": "GPIO1_36",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U27"
+        },
+        {
+          "n": "B85",
+          "label": "OLDI0_A0P",
+          "type": "Other",
+          "signal": "OLDI0_A0P",
+          "voltage": "1.8 V",
+          "ball": "K28"
+        },
+        {
+          "n": "A86",
+          "label": "GPIO1_47",
+          "type": "GPIO",
+          "signal": "GPIO1_47",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "V25"
+        },
+        {
+          "n": "B86",
+          "label": "OLDI0_A0N",
+          "type": "Other",
+          "signal": "OLDI0_A0N",
+          "voltage": "1.8 V",
+          "ball": "J28"
+        },
+        {
+          "n": "A87",
+          "label": "GPIO1_46",
+          "type": "GPIO",
+          "signal": "GPIO1_46",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U26"
+        },
+        {
+          "n": "B87",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A88",
+          "label": "GPIO1_39",
+          "type": "GPIO",
+          "signal": "GPIO1_39",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U25"
+        },
+        {
+          "n": "B88",
+          "label": "OLDI0_A1P",
+          "type": "Other",
+          "signal": "OLDI0_A1P",
+          "voltage": "1.8 V",
+          "ball": "K27"
+        },
+        {
+          "n": "A89",
+          "label": "GPIO1_48",
+          "type": "GPIO",
+          "signal": "GPIO1_48",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U24"
+        },
+        {
+          "n": "B89",
+          "label": "OLDI0_A1N",
+          "type": "Other",
+          "signal": "OLDI0_A1N",
+          "voltage": "1.8 V",
+          "ball": "L27"
+        },
+        {
+          "n": "A90",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B90",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A91",
+          "label": "PRG0_PRU1_GPO5",
+          "type": "GPIO",
+          "signal": "PRG0_PRU1_GPO5",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U23"
+        },
+        {
+          "n": "B91",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A92",
+          "label": "PRG1_PRU1_GPO5",
+          "type": "GPIO",
+          "signal": "PRG1_PRU1_GPO5",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AC22"
+        },
+        {
+          "n": "B92",
+          "label": "OLDI0_A2P",
+          "type": "Other",
+          "signal": "OLDI0_A2P",
+          "voltage": "1.8 V",
+          "ball": "J24"
+        },
+        {
+          "n": "A93",
+          "label": "GPIO1_13",
+          "type": "GPIO",
+          "signal": "GPIO1_13",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "A23"
+        },
+        {
+          "n": "B93",
+          "label": "OLDI0_A2N",
+          "type": "Other",
+          "signal": "OLDI0_A2N",
+          "voltage": "1.8 V",
+          "ball": "K24"
+        },
+        {
+          "n": "A94",
+          "label": "GPIO1_14",
+          "type": "GPIO",
+          "signal": "GPIO1_14",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "B23"
+        },
+        {
+          "n": "B94",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A95",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B95",
+          "label": "OLDI0_A3P",
+          "type": "Other",
+          "signal": "OLDI0_A3P",
+          "voltage": "1.8 V",
+          "ball": "K26"
+        },
+        {
+          "n": "A96",
+          "label": "SD_DAT0",
+          "type": "Other",
+          "signal": "SD_DAT0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "D28"
+        },
+        {
+          "n": "B96",
+          "label": "OLDI0_A3N",
+          "type": "Other",
+          "signal": "OLDI0_A3N",
+          "voltage": "1.8 V",
+          "ball": "J26"
+        },
+        {
+          "n": "A97",
+          "label": "SD_DAT1",
+          "type": "Other",
+          "signal": "SD_DAT1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "E27"
+        },
+        {
+          "n": "B97",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A98",
+          "label": "SD_DAT2",
+          "type": "Other",
+          "signal": "SD_DAT2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "D26"
+        },
+        {
+          "n": "B98",
+          "label": "OLDI0_CLKN",
+          "type": "Other",
+          "signal": "OLDI0_CLKN",
+          "voltage": "1.8 V",
+          "ball": "L25"
+        },
+        {
+          "n": "A99",
+          "label": "SD_DAT3",
+          "type": "Other",
+          "signal": "SD_DAT3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "D27"
+        },
+        {
+          "n": "B99",
+          "label": "OLDI0_CLKP",
+          "type": "Other",
+          "signal": "OLDI0_CLKP",
+          "voltage": "1.8 V",
+          "ball": "K25"
+        },
+        {
+          "n": "A100",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B100",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A101",
+          "label": "SD_CMD",
+          "type": "Other",
+          "signal": "SD_CMD",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "C28"
+        },
+        {
+          "n": "B101",
+          "label": "NMI#",
+          "type": "Other",
+          "signal": "NMI#",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "F18"
+        },
+        {
+          "n": "A102",
+          "label": "SD_SDWP",
+          "type": "Other",
+          "signal": "SD_SDWP",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "C24"
+        },
+        {
+          "n": "B102",
+          "label": "ECAP0_IN_APWM_OUT",
+          "type": "PWM",
+          "signal": "ECAP0_IN_APWM_OUT",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "D21"
+        },
+        {
+          "n": "A103",
+          "label": "SD_SDCD",
+          "type": "Other",
+          "signal": "SD_SDCD",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "B24"
+        },
+        {
+          "n": "B103",
+          "label": "TIMER_IO1",
+          "type": "Other",
+          "signal": "TIMER_IO1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "C23"
+        },
+        {
+          "n": "A104",
+          "label": "SD_CLK_R",
+          "type": "Other",
+          "signal": "SD_CLK_R",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "C27"
+        },
+        {
+          "n": "B104",
+          "label": "TIMER_IO0",
+          "type": "Other",
+          "signal": "TIMER_IO0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "B22"
+        },
+        {
+          "n": "A105",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B105",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A106",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B106",
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "I2C0_SDA",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "C21"
+        },
+        {
+          "n": "A107",
+          "label": "EXT_REFCLK1",
+          "type": "Other",
+          "signal": "EXT_REFCLK1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "A22"
+        },
+        {
+          "n": "B107",
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "I2C0_SCL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "D20"
+        },
+        {
+          "n": "A108",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B108",
+          "label": "I2C1_SDA",
+          "type": "I2C",
+          "signal": "I2C1_SDA",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "E21"
+        },
+        {
+          "n": "A109",
+          "label": "OSC1",
+          "type": "Other",
+          "signal": "OSC1",
+          "voltage": "1.8 V",
+          "ball": "AD15"
+        },
+        {
+          "n": "B109",
+          "label": "I2C1_SCL",
+          "type": "I2C",
+          "signal": "I2C1_SCL",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "B21"
+        },
+        {
+          "n": "A110",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B110",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Pin designations follow the TQ manual on PDF page 14. Align the connector markings before mating.",
+      "layout": "odd-even",
+      "index": true
+    },
+    {
+      "id": "X3",
+      "name": "Module connector",
+      "pins": [
+        {
+          "n": "A1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A2",
+          "label": "XSPI_CLK",
+          "type": "SPI",
+          "signal": "XSPI_CLK",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "V1"
+        },
+        {
+          "n": "B2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A4",
+          "label": "XSPI_CS0",
+          "type": "SPI",
+          "signal": "XSPI_CS0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R4"
+        },
+        {
+          "n": "B4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A5",
+          "label": "XSPI_DQS",
+          "type": "SPI",
+          "signal": "XSPI_DQS",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U2"
+        },
+        {
+          "n": "B5",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A7",
+          "label": "XSPI_DQ0",
+          "type": "SPI",
+          "signal": "XSPI_DQ0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U4"
+        },
+        {
+          "n": "B7",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A8",
+          "label": "XSPI_DQ1",
+          "type": "SPI",
+          "signal": "XSPI_DQ1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U5"
+        },
+        {
+          "n": "B8",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A9",
+          "label": "XSPI_DQ2",
+          "type": "SPI",
+          "signal": "XSPI_DQ2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T2"
+        },
+        {
+          "n": "B9",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A10",
+          "label": "XSPI_DQ3",
+          "type": "SPI",
+          "signal": "XSPI_DQ3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T3"
+        },
+        {
+          "n": "B10",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A11",
+          "label": "XSPI_DQ4",
+          "type": "SPI",
+          "signal": "XSPI_DQ4",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T4"
+        },
+        {
+          "n": "B11",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A12",
+          "label": "XSPI_DQ5",
+          "type": "SPI",
+          "signal": "XSPI_DQ5",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "T5"
+        },
+        {
+          "n": "B12",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A13",
+          "label": "XSPI_DQ6",
+          "type": "SPI",
+          "signal": "XSPI_DQ6",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R2"
+        },
+        {
+          "n": "B13",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A14",
+          "label": "XSPI_DQ7",
+          "type": "SPI",
+          "signal": "XSPI_DQ7",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R3"
+        },
+        {
+          "n": "B14",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A15",
+          "label": "XSPI_CS1",
+          "type": "SPI",
+          "signal": "XSPI_CS1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "R5"
+        },
+        {
+          "n": "B15",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A17",
+          "label": "XSPI_LBCLKO",
+          "type": "SPI",
+          "signal": "XSPI_LBCLKO",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "U1"
+        },
+        {
+          "n": "B17",
+          "label": "JTAG_EMU1",
+          "type": "JTAG",
+          "signal": "JTAG_EMU1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AA1"
+        },
+        {
+          "n": "A18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B18",
+          "label": "JTAG_EMU0",
+          "type": "JTAG",
+          "signal": "JTAG_EMU0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AA1"
+        },
+        {
+          "n": "A19",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B19",
+          "label": "JTAG_TRST#",
+          "type": "JTAG",
+          "signal": "JTAG_TRST#",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AA3"
+        },
+        {
+          "n": "A20",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A21",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B21",
+          "label": "JTAG_TCK",
+          "type": "JTAG",
+          "signal": "JTAG_TCK",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "AA4"
+        },
+        {
+          "n": "A22",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B22",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A23",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B23",
+          "label": "JTAG_TDO",
+          "type": "JTAG",
+          "signal": "JTAG_TDO",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "A20"
+        },
+        {
+          "n": "A24",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B24",
+          "label": "JTAG_TMS",
+          "type": "JTAG",
+          "signal": "JTAG_TMS",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "A21"
+        },
+        {
+          "n": "A25",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B25",
+          "label": "JTAG_TDI",
+          "type": "JTAG",
+          "signal": "JTAG_TDI",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "C20"
+        },
+        {
+          "n": "A26",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B26",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A27",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B27",
+          "label": "SE_ISO_7816_IO1",
+          "type": "Other",
+          "signal": "SE_ISO_7816_IO1",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A28",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B28",
+          "label": "SE_ISO_7816_IO2",
+          "type": "Other",
+          "signal": "SE_ISO_7816_IO2",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A29",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B29",
+          "label": "SE_ISO_14443_LA",
+          "type": "Other",
+          "signal": "SE_ISO_14443_LA",
+          "voltage": null
+        },
+        {
+          "n": "A30",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B30",
+          "label": "SE_ISO_14443_LB",
+          "type": "Other",
+          "signal": "SE_ISO_14443_LB",
+          "voltage": null
+        },
+        {
+          "n": "A31",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B31",
+          "label": "SE_ISO_7816_RST#",
+          "type": "Other",
+          "signal": "SE_ISO_7816_RST#",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A32",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B32",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A33",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B33",
+          "label": "SE_ISO_7816_CLK",
+          "type": "Other",
+          "signal": "SE_ISO_7816_CLK",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": "A34",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B34",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B35",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A36",
+          "label": "eMMC_CLK",
+          "type": "Other",
+          "signal": "eMMC_CLK",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "B25"
+        },
+        {
+          "n": "B36",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A37",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B37",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A38",
+          "label": "eMMC_CMD",
+          "type": "Other",
+          "signal": "eMMC_CMD",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "B27"
+        },
+        {
+          "n": "B38",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A39",
+          "label": "eMMC_DS",
+          "type": "Other",
+          "signal": "eMMC_DS",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "C25"
+        },
+        {
+          "n": "B39",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A40",
+          "label": "eMMC_DAT0",
+          "type": "Other",
+          "signal": "eMMC_DAT0",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "A26"
+        },
+        {
+          "n": "B40",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "A41",
+          "label": "eMMC_DAT1",
+          "type": "Other",
+          "signal": "eMMC_DAT1",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "E25"
+        },
+        {
+          "n": "B41",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A42",
+          "label": "eMMC_DAT2",
+          "type": "Other",
+          "signal": "eMMC_DAT2",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "C26"
+        },
+        {
+          "n": "B42",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A43",
+          "label": "eMMC_DAT3",
+          "type": "Other",
+          "signal": "eMMC_DAT3",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "A25"
+        },
+        {
+          "n": "B43",
+          "label": "CSI0_RXN4",
+          "type": "Other",
+          "signal": "CSI0_RXN4",
+          "voltage": "1.8 V",
+          "ball": "G24"
+        },
+        {
+          "n": "A44",
+          "label": "eMMC_DAT4",
+          "type": "Other",
+          "signal": "eMMC_DAT4",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "E24"
+        },
+        {
+          "n": "B44",
+          "label": "CSI0_RXP4",
+          "type": "Other",
+          "signal": "CSI0_RXP4",
+          "voltage": "1.8 V",
+          "ball": "F24"
+        },
+        {
+          "n": "A45",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B45",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A46",
+          "label": "eMMC_DAT5",
+          "type": "Other",
+          "signal": "eMMC_DAT5",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "B24"
+        },
+        {
+          "n": "B46",
+          "label": "CSI0_RXN3",
+          "type": "Other",
+          "signal": "CSI0_RXN3",
+          "voltage": "1.8 V",
+          "ball": "H25"
+        },
+        {
+          "n": "A47",
+          "label": "eMMC_DAT6",
+          "type": "Other",
+          "signal": "eMMC_DAT6",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "B26"
+        },
+        {
+          "n": "B47",
+          "label": "CSI0_RXP3",
+          "type": "Other",
+          "signal": "CSI0_RXP3",
+          "voltage": "1.8 V",
+          "ball": "G25"
+        },
+        {
+          "n": "A48",
+          "label": "eMMC_DAT7",
+          "type": "Other",
+          "signal": "eMMC_DAT7",
+          "voltage": "1.8 / 3.3 V",
+          "ball": "D25"
+        },
+        {
+          "n": "B48",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A49",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B49",
+          "label": "CSI0_RXN2",
+          "type": "Other",
+          "signal": "CSI0_RXN2",
+          "voltage": "1.8 V",
+          "ball": "F26"
+        },
+        {
+          "n": "A50",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B50",
+          "label": "CSI0_RXP2",
+          "type": "Other",
+          "signal": "CSI0_RXP2",
+          "voltage": "1.8 V",
+          "ball": "G26"
+        },
+        {
+          "n": "A51",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B51",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A52",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B52",
+          "label": "CSI0_RXN1",
+          "type": "Other",
+          "signal": "CSI0_RXN1",
+          "voltage": "1.8 V",
+          "ball": "H27"
+        },
+        {
+          "n": "A53",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B53",
+          "label": "CSI0_RXP1",
+          "type": "Other",
+          "signal": "CSI0_RXP1",
+          "voltage": "1.8 V",
+          "ball": "G27"
+        },
+        {
+          "n": "A54",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B54",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A55",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B55",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A56",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B56",
+          "label": "CSI0_RXN0",
+          "type": "Other",
+          "signal": "CSI0_RXN0",
+          "voltage": "1.8 V",
+          "ball": "G28"
+        },
+        {
+          "n": "A57",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B57",
+          "label": "CSI0_RXP0",
+          "type": "Other",
+          "signal": "CSI0_RXP0",
+          "voltage": "1.8 V",
+          "ball": "F28"
+        },
+        {
+          "n": "A58",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B58",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A59",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": "B59",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A60",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B60",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Pin designations follow the TQ manual on PDF page 16. Align the connector markings before mating.",
+      "layout": "odd-even",
+      "index": true
+    }
+  ]
+}

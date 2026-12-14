@@ -1,0 +1,1795 @@
+{
+  "description": "Pico-ITX board with an eight-pin 3.3 V expansion header, four industrial serial ports, CAN FD and two Mini Card sockets. Pin diagrams follow the AAEON connector drawings.",
+  "sources": [
+    {
+      "title": "AAEON PICO-AM62 · 2nd edition, connector positions",
+      "url": "https://newdata.aaeon.com.tw/download/MANUAL/PICO-AM62%20Manual%202nd%20Ed.pdf#page=21"
+    },
+    {
+      "title": "AAEON · header assignments, §§2.4.1–2.4.14",
+      "url": "https://newdata.aaeon.com.tw/download/MANUAL/PICO-AM62%20Manual%202nd%20Ed.pdf#page=26"
+    },
+    {
+      "title": "AAEON · SPI, I²C and GPIO examples",
+      "url": "https://newdata.aaeon.com.tw/download/MANUAL/PICO-AM62%20Manual%202nd%20Ed.pdf#page=56"
+    },
+    {
+      "title": "TI AM625 · ALW package pin attributes, table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am625.pdf#page=43"
+    },
+    {
+      "title": "TI · PICO-AM62 board views",
+      "url": "https://www.ti.com/tool/AAEON-3P-PICOAM62"
+    },
+    {
+      "title": "Product documentation",
+      "url": "https://www.aaeon.com/en/product/detail/gateway-boardexpansion-board-pico-am62/specification"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://dam.ti.com/transform/a7eda9ed-7d90-409e-a97f-c443c086f91f/AAEON-3P-PICOAM62-top"
+    },
+    {
+      "title": "Rear photograph",
+      "url": "https://dam.ti.com/transform/df5e0cd9-60b1-49ea-a5e2-3a2421772c25/AAEON-3P-PICOAM62-bottom"
+    }
+  ],
+  "headers": [
+    {
+      "id": "CN4",
+      "name": "SPI, I²C & GPIO",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      },
+      "note": "1.27 mm pitch. Pin 1 is at the lower left in the connector drawing. All eight contacts carry 3.3 V signals. Ground is available separately.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "SPI_CLK",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "signal": "SPI_CLK"
+        },
+        {
+          "n": 2,
+          "label": "SPI_CS1",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "signal": "SPI_CS1"
+        },
+        {
+          "n": 3,
+          "label": "SPI_D0",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "signal": "SPI_D0"
+        },
+        {
+          "n": 4,
+          "label": "I2C_SCL",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "signal": "I2C_SCL"
+        },
+        {
+          "n": 5,
+          "label": "SPI_D1",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "signal": "SPI_D1"
+        },
+        {
+          "n": 6,
+          "label": "I2C_SDA",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "signal": "I2C_SDA"
+        },
+        {
+          "n": 7,
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "signal": "SPI0_CS0"
+        },
+        {
+          "n": 8,
+          "label": "GPIO1_16",
+          "type": "GPIO",
+          "voltage": "3.3 V",
+          "signal": "GPIO_16",
+          "note": "AAEON identifies this line as GPIO1_16 in §3.2.7.4. The mux table describes processor ball C13. Check routing before selecting an alternate function.",
+          "ball": "C13",
+          "padVoltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "mux": {
+            "SPI0_CS1": 0,
+            "CP_GEMAC_CPTS0_TS_COMP": 1,
+            "EHRPWM0_B": 2,
+            "ECAP0_IN_APWM_OUT": 3,
+            "GPIO1_16": 7,
+            "EHRPWM_TZn_IN5": 9
+          },
+          "gpio": "GPIO1_16",
+          "alt": [
+            "SPI0_CS1",
+            "CP_GEMAC_CPTS0_TS_COMP",
+            "EHRPWM0_B",
+            "ECAP0_IN_APWM_OUT",
+            "EHRPWM_TZn_IN5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CN70",
+      "name": "COM1, COM2 & CAN FD",
+      "layout": "parallel",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      },
+      "note": "Mating face, pin 1 at lower left. COM1 uses pins 1–7 and COM2 uses 8–14. PSP5 and PSP6 select the serial levels. Keep TTL adapters off these lines.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TX1",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "TX1",
+          "alt": [
+            "RS422_RX+"
+          ],
+          "note": "Default RS-232 signal. The alternative names apply to the selected COM1 interface mode."
+        },
+        {
+          "n": 2,
+          "label": "RX1",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "RX1",
+          "alt": [
+            "RS422_TX+",
+            "RS485_D+"
+          ],
+          "note": "Default RS-232 signal. The alternative names apply to the selected COM1 interface mode."
+        },
+        {
+          "n": 3,
+          "label": "DCD1",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DCD1",
+          "alt": [
+            "RS422_TX-",
+            "RS485_D-"
+          ],
+          "note": "Default RS-232 signal. The alternative names apply to the selected COM1 interface mode."
+        },
+        {
+          "n": 4,
+          "label": "DTR1",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DTR1",
+          "alt": [
+            "RS422_RX-"
+          ],
+          "note": "Default RS-232 signal. The alternative names apply to the selected COM1 interface mode."
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 6,
+          "label": "CAN1_H",
+          "type": "CAN",
+          "voltage": "CAN differential",
+          "signal": "CAN1_H",
+          "alt": [
+            "RST1"
+          ],
+          "note": "CAN is fitted by default. A resistor option selects RST1 instead. See §2.4.11."
+        },
+        {
+          "n": 7,
+          "label": "CAN1_L",
+          "type": "CAN",
+          "voltage": "CAN differential",
+          "signal": "CAN1_L",
+          "alt": [
+            "CTS1"
+          ],
+          "note": "CAN is fitted by default. A resistor option selects CTS1 instead. See §2.4.11."
+        },
+        {
+          "n": 8,
+          "label": "TX2",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "TX2",
+          "alt": [
+            "RS422_RX+"
+          ],
+          "note": "Default RS-232 signal. The alternative names apply to the selected COM2 interface mode."
+        },
+        {
+          "n": 9,
+          "label": "RX2",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "RX2",
+          "alt": [
+            "RS422_TX+",
+            "RS485_D+"
+          ],
+          "note": "Default RS-232 signal. The alternative names apply to the selected COM2 interface mode."
+        },
+        {
+          "n": 10,
+          "label": "DCD2",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DCD2",
+          "alt": [
+            "RS422_TX-",
+            "RS485_D-"
+          ],
+          "note": "Default RS-232 signal. The alternative names apply to the selected COM2 interface mode."
+        },
+        {
+          "n": 11,
+          "label": "DTR2",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DTR2",
+          "alt": [
+            "RS422_RX-"
+          ],
+          "note": "Default RS-232 signal. The alternative names apply to the selected COM2 interface mode."
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 13,
+          "label": "CAN2_H",
+          "type": "CAN",
+          "voltage": "CAN differential",
+          "signal": "CAN2_H",
+          "alt": [
+            "RTS2"
+          ],
+          "note": "CAN is fitted by default. A resistor option selects RTS2 instead. See §2.4.11."
+        },
+        {
+          "n": 14,
+          "label": "CAN2_L",
+          "type": "CAN",
+          "voltage": "CAN differential",
+          "signal": "CAN2_L",
+          "alt": [
+            "CTS2"
+          ],
+          "note": "CAN is fitted by default. A resistor option selects CTS2 instead. See §2.4.11."
+        }
+      ]
+    },
+    {
+      "id": "CN71",
+      "name": "COM3",
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      },
+      "note": "Serial interface with RS-232, RS-422 and RS-485 modes. The table shows RS-232. Pin 1 is at the left in the connector drawing.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "DCD3",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DCD3"
+        },
+        {
+          "n": 2,
+          "label": "RX3",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "RX3"
+        },
+        {
+          "n": 3,
+          "label": "TX3",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "TX3"
+        },
+        {
+          "n": 4,
+          "label": "DTR3",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DTR3"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 6,
+          "label": "DSR3",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DSR3"
+        },
+        {
+          "n": 7,
+          "label": "RTS3",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "RTS3"
+        },
+        {
+          "n": 8,
+          "label": "CTS3",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "CTS3"
+        },
+        {
+          "n": 9,
+          "label": "RI3",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "RI3"
+        }
+      ]
+    },
+    {
+      "id": "CN72",
+      "name": "COM4",
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      },
+      "note": "Serial interface with RS-232, RS-422 and RS-485 modes. The table shows RS-232. Pin 1 is at the left in the connector drawing.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "DCD4",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DCD4"
+        },
+        {
+          "n": 2,
+          "label": "RX4",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "RX4"
+        },
+        {
+          "n": 3,
+          "label": "TX4",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "TX4"
+        },
+        {
+          "n": 4,
+          "label": "DTR4",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DTR4"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 6,
+          "label": "DSR4",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "DSR4"
+        },
+        {
+          "n": 7,
+          "label": "RTS4",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "RTS4"
+        },
+        {
+          "n": 8,
+          "label": "CTS4",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "CTS4"
+        },
+        {
+          "n": 9,
+          "label": "RI4",
+          "type": "UART",
+          "voltage": "±9 V / ±5 V",
+          "signal": "RI4"
+        }
+      ]
+    },
+    {
+      "id": "CN94",
+      "name": "Internal USB 2.0",
+      "layout": "single",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      },
+      "note": "Pin 1 is at the right in the connector drawing in §2.4.14. The USB3 net names identify the port number.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "+5VSB",
+          "type": "Power",
+          "voltage": "5 V",
+          "signal": "+5VSB",
+          "supply": "+5VSB"
+        },
+        {
+          "n": 2,
+          "label": "USB3_DN",
+          "type": "Other",
+          "voltage": "USB differential",
+          "signal": "USB3_DN"
+        },
+        {
+          "n": 3,
+          "label": "USB3_DP",
+          "type": "Other",
+          "voltage": "USB differential",
+          "signal": "USB3_DP"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        }
+      ]
+    },
+    {
+      "id": "CN30",
+      "name": "USB debug",
+      "layout": "single",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      },
+      "note": "Micro-USB mating face with pin 1 at the right. An XR21V1410 bridges USB to the debug UART.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "+5VSB",
+          "type": "Power",
+          "voltage": "5 V",
+          "signal": "+5VSB",
+          "supply": "+5VSB"
+        },
+        {
+          "n": 2,
+          "label": "USB0_DN",
+          "type": "Other",
+          "voltage": "USB differential",
+          "signal": "USB0_DN"
+        },
+        {
+          "n": 3,
+          "label": "USB0_DP",
+          "type": "Other",
+          "voltage": "USB differential",
+          "signal": "USB0_DP"
+        },
+        {
+          "n": 4,
+          "label": "USB0_ID",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "USB0_ID"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        }
+      ]
+    },
+    {
+      "id": "CN14",
+      "name": "RTC battery",
+      "layout": "single",
+      "view": {},
+      "note": "Pin 1 is the positive battery lead, shown at the top in §2.4.5.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "+3.3V",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3V",
+          "supply": "+3.3V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        }
+      ]
+    },
+    {
+      "id": "CN1",
+      "name": "DC input",
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      },
+      "note": "Read the input rating on your board before applying power. Pin 1 is the positive terminal, shown at the left in the mating-face drawing.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "DC_IN",
+          "type": "Power",
+          "voltage": "9–36 V or 12 V",
+          "signal": "DC_IN",
+          "supply": "DC_IN"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        }
+      ]
+    },
+    {
+      "id": "CN27",
+      "name": "Analog audio",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      },
+      "note": "Pin 1 is at the lower left in §2.4.9. The manual gives the 3.3 V circuit level. Use analog audio signals on line and microphone contacts.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "LINE_R_OUT",
+          "type": "Audio",
+          "voltage": "3.3 V",
+          "signal": "LINE_R_OUT"
+        },
+        {
+          "n": 2,
+          "label": "MIC_R",
+          "type": "Audio",
+          "voltage": "3.3 V",
+          "signal": "MIC_R"
+        },
+        {
+          "n": 3,
+          "label": "LINE_L_OUT",
+          "type": "Audio",
+          "voltage": "3.3 V",
+          "signal": "LINE_L_OUT"
+        },
+        {
+          "n": 4,
+          "label": "MIC_L",
+          "type": "Audio",
+          "voltage": "3.3 V",
+          "signal": "MIC_L"
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "GND_AUDIO",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND_AUDIO",
+          "supply": "GND_AUDIO"
+        },
+        {
+          "n": 8,
+          "label": "GND_AUDIO",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND_AUDIO",
+          "supply": "GND_AUDIO"
+        },
+        {
+          "n": 9,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "LINE_R_IN",
+          "type": "Audio",
+          "voltage": "3.3 V",
+          "signal": "LINE_R_IN"
+        },
+        {
+          "n": 11,
+          "label": "+VDD_AUDIO",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+VDD_AUDIO",
+          "supply": "+VDD_AUDIO"
+        },
+        {
+          "n": 12,
+          "label": "LINE_L_IN",
+          "type": "Audio",
+          "voltage": "3.3 V",
+          "signal": "LINE_L_IN"
+        }
+      ]
+    },
+    {
+      "id": "CN25",
+      "name": "Panel backlight",
+      "layout": "single",
+      "view": {
+        "reverse": true
+      },
+      "note": "Pin 1 is at the bottom. JP5 selects the backlight supply. Check the panel rating first.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "LVDS_BKL_ENABLE",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "LVDS_BKL_ENABLE"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 4,
+          "label": "LVDS_BKL_CONTROL",
+          "type": "Other",
+          "voltage": null,
+          "signal": "LVDS_BKL_CONTROL"
+        },
+        {
+          "n": 5,
+          "label": "LVDS_BLK_PWR",
+          "type": "Power",
+          "voltage": "5 V / 12 V",
+          "signal": "LVDS_BLK_PWR",
+          "supply": "LVDS_BLK_PWR"
+        }
+      ]
+    },
+    {
+      "id": "CN26",
+      "name": "Dual LVDS",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "reverse": true,
+        "swap": true
+      },
+      "note": "Pin 1 is at the lower right in the connector drawing in §2.4.8. JP5 selects the panel supply.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "LVDS_BLK_ENABLE",
+          "type": "Other",
+          "voltage": null,
+          "signal": "LVDS_BLK_ENABLE"
+        },
+        {
+          "n": 2,
+          "label": "LVDS_BKL_CONTROL",
+          "type": "Other",
+          "voltage": null,
+          "signal": "LVDS_BKL_CONTROL"
+        },
+        {
+          "n": 3,
+          "label": "LVDS_VDD",
+          "type": "Power",
+          "voltage": "3.3 V / 5 V",
+          "signal": "LVDS_VDD",
+          "supply": "LVDS_VDD"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 5,
+          "label": "LVDS_A_CLK-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_A_CLK-"
+        },
+        {
+          "n": 6,
+          "label": "LVDS_A_CLK+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_A_CLK+"
+        },
+        {
+          "n": 7,
+          "label": "LVDS_VDD",
+          "type": "Power",
+          "voltage": "3.3 V / 5 V",
+          "signal": "LVDS_VDD",
+          "supply": "LVDS_VDD"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 9,
+          "label": "LVDS_DA0-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DA0-"
+        },
+        {
+          "n": 10,
+          "label": "LVDS_DA0+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DA0+"
+        },
+        {
+          "n": 11,
+          "label": "LVDS_DA1-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DA1-"
+        },
+        {
+          "n": 12,
+          "label": "LVDS_DA1+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DA1+"
+        },
+        {
+          "n": 13,
+          "label": "LVDS_DA2-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DA2-"
+        },
+        {
+          "n": 14,
+          "label": "LVDS_DA2+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DA2+"
+        },
+        {
+          "n": 15,
+          "label": "LVDS_DA3-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DA3-"
+        },
+        {
+          "n": 16,
+          "label": "LVDS_DA3+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DA3+"
+        },
+        {
+          "n": 17,
+          "label": "DDC_DATA",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "signal": "DDC_DATA"
+        },
+        {
+          "n": 18,
+          "label": "DDC_CLK",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "signal": "DDC_CLK"
+        },
+        {
+          "n": 19,
+          "label": "LVDS_DB0-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DB0-"
+        },
+        {
+          "n": 20,
+          "label": "LVDS_DB0+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DB0+"
+        },
+        {
+          "n": 21,
+          "label": "LVDS_DB1-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DB1-"
+        },
+        {
+          "n": 22,
+          "label": "LVDS_DB1+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DB1+"
+        },
+        {
+          "n": 23,
+          "label": "LVDS_DB2-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DB2-"
+        },
+        {
+          "n": 24,
+          "label": "LVDS_DB2+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DB2+"
+        },
+        {
+          "n": 25,
+          "label": "LVDS_DB3-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DB3-"
+        },
+        {
+          "n": 26,
+          "label": "LVDS_DB3+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_DB3+"
+        },
+        {
+          "n": 27,
+          "label": "LVDS_VDD",
+          "type": "Power",
+          "voltage": "3.3 V / 5 V",
+          "signal": "LVDS_VDD",
+          "supply": "LVDS_VDD"
+        },
+        {
+          "n": 28,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 29,
+          "label": "LVDS_B_CLK-",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_B_CLK-"
+        },
+        {
+          "n": 30,
+          "label": "LVDS_B_CLK+",
+          "type": "Other",
+          "voltage": "LVDS differential",
+          "signal": "LVDS_B_CLK+"
+        }
+      ]
+    },
+    {
+      "id": "CN12",
+      "name": "4G Mini Card",
+      "layout": "odd-even",
+      "view": {},
+      "note": "Full-size 4G slot. The two columns list odd and even card contacts on opposite faces. Check the socket key before inserting a card.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        },
+        {
+          "n": 3,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 10,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 16,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "W_DISABLE1#",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "W_DISABLE1#",
+          "note": "Requires a fitted zero-ohm link. This function is disabled on the standard assembly."
+        },
+        {
+          "n": 21,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 22,
+          "label": "PERST1#",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "PERST1#"
+        },
+        {
+          "n": 23,
+          "label": "UART_TX",
+          "type": "UART",
+          "voltage": "3.3 V",
+          "signal": "UART_TX"
+        },
+        {
+          "n": 24,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        },
+        {
+          "n": 25,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 26,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 28,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 29,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 30,
+          "label": "SMB1_CLK",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "signal": "SMB1_CLK",
+          "note": "Requires a fitted zero-ohm link. This function is disabled on the standard assembly."
+        },
+        {
+          "n": 31,
+          "label": "UART_RX",
+          "type": "UART",
+          "voltage": "3.3 V",
+          "signal": "UART_RX"
+        },
+        {
+          "n": 32,
+          "label": "SMB1_DATA",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "signal": "SMB1_DATA",
+          "note": "Requires a fitted zero-ohm link. This function is disabled on the standard assembly."
+        },
+        {
+          "n": 33,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 35,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 36,
+          "label": "USB1_D-",
+          "type": "Other",
+          "voltage": "USB differential",
+          "signal": "USB1_D-"
+        },
+        {
+          "n": 37,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 38,
+          "label": "USB1_D+",
+          "type": "Other",
+          "voltage": "USB differential",
+          "signal": "USB1_D+"
+        },
+        {
+          "n": 39,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        },
+        {
+          "n": 40,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 41,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        },
+        {
+          "n": 42,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 43,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 44,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 45,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 46,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 47,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 48,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 49,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 50,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 51,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 52,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        }
+      ]
+    },
+    {
+      "id": "CN13",
+      "name": "Wi-Fi Mini Card",
+      "layout": "odd-even",
+      "view": {},
+      "note": "Half-size Wi-Fi and Bluetooth slot. The two columns list odd and even card contacts on opposite faces. Check the socket key before inserting a card.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        },
+        {
+          "n": 3,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 10,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 16,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "W_DISABLE2#",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "W_DISABLE2#",
+          "note": "Requires a fitted zero-ohm link. This function is disabled on the standard assembly."
+        },
+        {
+          "n": 21,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 22,
+          "label": "PERST2#",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "PERST2#"
+        },
+        {
+          "n": 23,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        },
+        {
+          "n": 25,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 26,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 28,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 29,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 30,
+          "label": "SMB2_CLK",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "signal": "SMB2_CLK",
+          "note": "Requires a fitted zero-ohm link. This function is disabled on the standard assembly."
+        },
+        {
+          "n": 31,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 32,
+          "label": "SMB2_DATA",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "signal": "SMB2_DATA",
+          "note": "Requires a fitted zero-ohm link. This function is disabled on the standard assembly."
+        },
+        {
+          "n": 33,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 35,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 36,
+          "label": "USB2_D-",
+          "type": "Other",
+          "voltage": "USB differential",
+          "signal": "USB2_D-"
+        },
+        {
+          "n": 37,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 38,
+          "label": "USB2_D+",
+          "type": "Other",
+          "voltage": "USB differential",
+          "signal": "USB2_D+"
+        },
+        {
+          "n": 39,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        },
+        {
+          "n": 40,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 41,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        },
+        {
+          "n": 42,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 43,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 44,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 45,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 46,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 47,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 48,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 49,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 50,
+          "label": "GND",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "GND",
+          "supply": "GND"
+        },
+        {
+          "n": 51,
+          "label": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 52,
+          "label": "+3.3VSB",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "+3.3VSB",
+          "supply": "+3.3VSB"
+        }
+      ]
+    },
+    {
+      "id": "CN16",
+      "name": "microSD",
+      "layout": "single",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      },
+      "note": "Rear microSD slot. Looking into the socket, pin 1 is at the right.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "SD_DAT2",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "SD_DAT2"
+        },
+        {
+          "n": 2,
+          "label": "SD_DAT3",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "SD_DAT3"
+        },
+        {
+          "n": 3,
+          "label": "SD_CMD",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "SD_CMD"
+        },
+        {
+          "n": 4,
+          "label": "SD_VDD",
+          "type": "Power",
+          "voltage": "3.3 V",
+          "signal": "SD_VDD",
+          "supply": "SD_VDD"
+        },
+        {
+          "n": 5,
+          "label": "SD_CLK",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "SD_CLK"
+        },
+        {
+          "n": 6,
+          "label": "SD_VSS",
+          "type": "Ground",
+          "voltage": "0 V",
+          "signal": "SD_VSS",
+          "supply": "SD_VSS"
+        },
+        {
+          "n": 7,
+          "label": "SD_DAT0",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "SD_DAT0"
+        },
+        {
+          "n": 8,
+          "label": "SD_DAT1",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "signal": "SD_DAT1"
+        }
+      ]
+    }
+  ],
+  "boot": {
+    "banks": [],
+    "button": "SW2",
+    "presets": [
+      {
+        "name": "Normal boot",
+        "primary": "eMMC"
+      },
+      {
+        "name": "Press SW2",
+        "primary": "microSD"
+      }
+    ],
+    "note": "With the standard configuration, press SW2 at power-up for microSD. On boards with the JP6 boot jumper, §2.3.3 shows pins 4–6 for eMMC and 2–4 for microSD.",
+    "sources": [
+      {
+        "name": "AAEON · boot button, §3.4.2",
+        "url": "https://newdata.aaeon.com.tw/download/MANUAL/PICO-AM62%20Manual%202nd%20Ed.pdf#page=71"
+      },
+      {
+        "name": "AAEON · JP6 boot selection, §2.3.3",
+        "url": "https://newdata.aaeon.com.tw/download/MANUAL/PICO-AM62%20Manual%202nd%20Ed.pdf#page=24"
+      }
+    ]
+  }
+}

@@ -1,0 +1,963 @@
+{
+  "carbonam62-ezurio-am62--generic-osm-evaluation-kit": {
+    "url": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png",
+    "width": 400,
+    "height": 400,
+    "sha256": "8d96154fcc016b835d840f1c88af10f1d1b6edfc761f5069df6a09f226398cb4",
+    "markers": {}
+  },
+  "carbonam67-ezurio-am67--generic-osm-evaluation-kit": {
+    "url": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png",
+    "width": 400,
+    "height": 400,
+    "sha256": "8d96154fcc016b835d840f1c88af10f1d1b6edfc761f5069df6a09f226398cb4",
+    "markers": {},
+    "file": "carbonam62-ezurio-am62--generic-osm-evaluation-kit"
+  },
+  "m62xx-t-zlg-am62": {
+    "url": "https://dam.ti.com/transform/3c6bf9a4-bee7-43fe-b0c2-b0d2526683f3/M62xx-EV-board-top",
+    "width": 640,
+    "height": 360,
+    "sha256": "eb7e49428e5f05499a687dcbfc74ec20c1843518031fcb5109ad900011de966d",
+    "markers": {}
+  },
+  "m62xx-t-zlg-am62--m62xx-ev-board": {
+    "url": "https://manual.zlg.cn/server/index.php?s=/api/attachment/visitFile/sign/d4e2f7db8de9c90f77c2fb3e00aa1b46",
+    "width": 907,
+    "height": 680,
+    "sha256": "82d939f8fdbe882e019315658e8bdbbd4cb63060369bb1a62519a9584a10ddab",
+    "markers": {}
+  },
+  "m64xx-zlg-am64": {
+    "url": "https://dam.ti.com/transform/d3d9f30a-0e9d-48d3-ba9a-9c9810bd5cc1/M6442-1GF4GLI-T-top",
+    "width": 640,
+    "height": 360,
+    "sha256": "e2e5ae967e194c9f7a2f9a4de690e1975a3dc2522090480de8e6a4ce19f4dcbc",
+    "markers": {}
+  },
+  "m64xx-zlg-am64--m6442-ev-board": {
+    "url": "https://manual.zlg.cn/server/index.php?s=/api/attachment/visitFile/sign/d4617951c1721c12003b0a5e24c85870",
+    "width": 1440,
+    "height": 903,
+    "sha256": "bb110fcf3bfd4e9a28d573802b04c568574b1ff05b130f06738920bf2bec9ff3",
+    "markers": {}
+  },
+  "m65xx-zlg-am65": {
+    "url": "https://www.zlg.cn/tpl/zlg/Public/images/ipc/M65xx/ct_1.png",
+    "width": 1050,
+    "height": 450,
+    "sha256": "a4e6443f4e52fec86a66d927993b54cadbec076a1eee34ff550ef145f7e64c33",
+    "markers": {}
+  },
+  "m65xx-zlg-am65--epcm5300a-li": {
+    "url": "https://manual.zlg.cn/Public/Uploads/2021-07-14/60eea128c9b7d.png",
+    "width": 1440,
+    "height": 340,
+    "sha256": "ffe58107369b1935fca0137dd22208711156793d281d6e215d7d11762417f299",
+    "markers": {}
+  },
+  "m335x-t-zlg-am335": {
+    "url": "https://www.zlg.cn/tpl/zlg/Public/images/buy/M335x-T.png",
+    "width": 500,
+    "height": 414,
+    "sha256": "39db59363982968825e2d907cb2f6296a23b8966f3deecf9b53ffd1a037b8cd7",
+    "markers": {}
+  },
+  "m335x-t-zlg-am335--m335x-ev-board": {
+    "url": "https://manual.zlg.cn/Public/Uploads/2021-03-25/605c42160a25d.png",
+    "width": 1226,
+    "height": 651,
+    "sha256": "e902cde7a6c67efaaa892b8fb8d05f1fb11138cad1f82951efc1907bb2fac30d",
+    "markers": {}
+  },
+  "wtc-am6254s-weathink-am62": {
+    "url": "https://www.weathink.cn/uploadfile/2023/0701/20230701054456445.png",
+    "width": 370,
+    "height": 370,
+    "sha256": "0a4769edc4b64300e9529fbe2fc311f4e3bb985ca879c3d332adabb8b53d0134",
+    "markers": {}
+  },
+  "var-som-am62-variscite-am62": {
+    "url": "https://variscite.com/wp-content/uploads/2025/08/new_VAR-SOM-AM62.webp",
+    "width": 303,
+    "height": 251,
+    "sha256": "da66aadf7e3bdd457ec10c4fa5518e6c89b7e9fa22233f8222e86bd7734801ed",
+    "markers": {}
+  },
+  "var-som-am62-variscite-am62--symphony-board-v2-1": {
+    "url": "https://variscite.com/wp-content/uploads/2019/07/new_Symphony-Board_v2.webp",
+    "width": 303,
+    "height": 251,
+    "sha256": "2f358764da62346bf3df4da49cfc2856989e031ff53d70fb93552c204628d1af",
+    "markers": {}
+  },
+  "var-som-am62-variscite-am62--symphony-board-v1-7": {
+    "url": "https://variscite.com/wp-content/uploads/2025/08/new_VAR-SOM-AM62.webp",
+    "width": 303,
+    "height": 251,
+    "sha256": "da66aadf7e3bdd457ec10c4fa5518e6c89b7e9fa22233f8222e86bd7734801ed",
+    "markers": {},
+    "file": "var-som-am62-variscite-am62"
+  },
+  "var-som-am62p-variscite-am62p": {
+    "url": "https://variscite.com/wp-content/uploads/2025/08/new_VAR-SOM-AM62P.webp",
+    "width": 303,
+    "height": 251,
+    "sha256": "cf6ac9ce4b03ea4a69437d9db171e6b83bf4d8d72a5e124eef4a85688d30c7d1",
+    "markers": {}
+  },
+  "var-som-am62p-variscite-am62p--symphony-board-v2-1": {
+    "url": "https://variscite.com/wp-content/uploads/2019/07/new_Symphony-Board_v2.webp",
+    "width": 303,
+    "height": 251,
+    "sha256": "2f358764da62346bf3df4da49cfc2856989e031ff53d70fb93552c204628d1af",
+    "markers": {},
+    "file": "var-som-am62-variscite-am62--symphony-board-v2-1"
+  },
+  "var-som-am62p-variscite-am62p--symphony-board-v1-7": {
+    "url": "https://variscite.com/wp-content/uploads/2025/08/new_VAR-SOM-AM62P.webp",
+    "width": 303,
+    "height": 251,
+    "sha256": "cf6ac9ce4b03ea4a69437d9db171e6b83bf4d8d72a5e124eef4a85688d30c7d1",
+    "markers": {},
+    "file": "var-som-am62p-variscite-am62p"
+  },
+  "tqma65xx-tq-am65--mba65xx": {
+    "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa65xx/MBa65xx.UM.0100.pdf",
+    "width": 1296,
+    "height": 1200,
+    "sha256": "62b4193df35f8e340583de443aa0325808929a681f1b96c63f773cb225c76a1c",
+    "markers": {}
+  },
+  "tqma65xx-tq-am65": {
+    "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa65xx.jpg",
+    "width": 700,
+    "height": 468,
+    "sha256": "512bfb432ba068689f0ab3b2d8f0f94d7335d7c9833942d8ff53f37034f3c83b",
+    "markers": {}
+  },
+  "tqma243xl-tq-am243--mbax4xxl": {
+    "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
+    "width": 1287,
+    "height": 1200,
+    "sha256": "650cf98909892ab183a0aa77bfa21c397430f6c1a436fb4775864c75869455e6",
+    "markers": {}
+  },
+  "tqma243xl-tq-am243": {
+    "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa243xL.jpg",
+    "width": 700,
+    "height": 468,
+    "sha256": "6ffc94105ab6b4ae69ec9da205f8b1b457cea31809b930e989c17b33954c85e3",
+    "markers": {}
+  },
+  "tqma62xx-tq-am62--mba62xx": {
+    "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf",
+    "width": 1303,
+    "height": 1200,
+    "sha256": "782185146d3bfdc83f2ee62ec6f6d737b3cce7934e96e8a7cd0096bebe4119ec",
+    "markers": {}
+  },
+  "tqma62xx-tq-am62": {
+    "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/TQMa62xx_schraeg_db_new.jpg",
+    "width": 700,
+    "height": 468,
+    "sha256": "8397282ad55479e688883b50d53fc5ffb3f295c0a37a4d31bc7364fd9d3a1bc1",
+    "markers": {}
+  },
+  "tqma64xxl-tq-am64--mbax4xxl": {
+    "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
+    "width": 1287,
+    "height": 1200,
+    "sha256": "650cf98909892ab183a0aa77bfa21c397430f6c1a436fb4775864c75869455e6",
+    "markers": {},
+    "file": "tqma243xl-tq-am243--mbax4xxl"
+  },
+  "tqma64xxl-tq-am64": {
+    "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa64xxL.jpg",
+    "width": 700,
+    "height": 468,
+    "sha256": "7bf1e08ffe3bb31809dc960378aa08f09ce2457155f1b81829256d2e732dc856",
+    "markers": {}
+  },
+  "tqma335x-tq-am335--mba335x": {
+    "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa335x/MBa335x.UM.0202.pdf",
+    "width": 1283,
+    "height": 1200,
+    "sha256": "5d9e2e6b9dd61dccc2331d6dc803b8e8abaefc9680ae4a4a4c05c14b072d2205",
+    "markers": {}
+  },
+  "tqma335x-tq-am335": {
+    "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa335x.jpg",
+    "width": 700,
+    "height": 468,
+    "sha256": "9d541f401231a61128fa200b89eb2a07698d6d5cf02988b0eec58d635da20f85",
+    "markers": {}
+  },
+  "tqma57xx-tq-am57--mba57xx": {
+    "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa57xx/MBa57xx.UM.0101.pdf",
+    "width": 1283,
+    "height": 1200,
+    "sha256": "d347e81e2c6dfb94fb0d4bce7b1d57f3190ae34ff02e5784fa50691df5acce35",
+    "markers": {}
+  },
+  "tqma57xx-tq-am57": {
+    "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa57xx_Produktbild_weiss.png",
+    "width": 700,
+    "height": 468,
+    "sha256": "8ee01c1b66ffd9bb6e47be345a81a9b88544adf5c05f7bc7fe7f9de5e186832c",
+    "markers": {}
+  },
+  "verdin-am62-toradex-am62": {
+    "url": "https://docs.toradex.com/112405-verdin-am62-v1.0a_som.jpg",
+    "width": 1440,
+    "height": 726,
+    "sha256": "8f1ec94c3cb9153b1df0a8d200e5bd403b8cd2ee5d6f6fef332e3eb6e9ed5e7d",
+    "markers": {}
+  },
+  "verdin-am62-toradex-am62--dahlia-carrier-board": {
+    "url": "https://docs.toradex.com/107218-dahlia-carrier-board.jpg",
+    "width": 900,
+    "height": 571,
+    "sha256": "d7a9e73c14c866c6b0ccf3227463d9ee2933895095750aec20716be509235611",
+    "markers": {}
+  },
+  "verdin-am62-toradex-am62--mallow-carrier-board": {
+    "url": "https://docs.toradex.com/112709-mallow-carrier-board.png",
+    "width": 1394,
+    "height": 1200,
+    "sha256": "cdaded88baf53b2b35dcda0935e90fdc458c053373484aab93405b6443c6519b",
+    "markers": {
+      "X10": [
+        0.416,
+        0.91247,
+        0.712,
+        0.97057
+      ],
+      "X19": [
+        0.09067,
+        0.91247,
+        0.38667,
+        0.97057
+      ],
+      "X16": [
+        0.036,
+        0.55151,
+        0.08533,
+        0.9024
+      ],
+      "X18": [
+        0.88667,
+        0.46011,
+        0.95733,
+        0.53912
+      ]
+    }
+  },
+  "verdin-am62-toradex-am62--yavia-carrier-board": {
+    "url": "https://docs.toradex.com/111723-yavia-v1.0a-with-verdin-imx8mp-som-front.png",
+    "width": 900,
+    "height": 900,
+    "sha256": "555b4e9d1554f3186afb0d010ebf5e6793d03ffd7990ef4f77178829c9339d42",
+    "markers": {
+      "J3": [
+        0.13111,
+        0.02667,
+        0.20222,
+        0.29444
+      ],
+      "J4": [
+        0.69556,
+        0.02667,
+        0.76556,
+        0.29444
+      ],
+      "J20": [
+        0.62444,
+        0.9,
+        0.67889,
+        0.95667
+      ]
+    }
+  },
+  "verdin-am62-toradex-am62--ivy-carrier-board": {
+    "url": "https://docs.toradex.com/115981-ivy-carrier-board.png",
+    "width": 900,
+    "height": 561,
+    "sha256": "f436c9929ebf4dac495da26c6120f29fe0ec2ac2ac1dbb22f07acd0c8ae1d563",
+    "markers": {
+      "J2": [
+        0.34556,
+        0.34938,
+        0.51778,
+        0.4795
+      ]
+    }
+  },
+  "verdin-am62-toradex-am62--zinnia-carrier-board": {
+    "url": "https://docs.toradex.com/118458-zinnia_front.jpg",
+    "width": 900,
+    "height": 797,
+    "sha256": "e7adc4479880d5f9c73887942a4aa06fb518489d696e719c22a223d7a07c4286",
+    "markers": {}
+  },
+  "verdin-am62-toradex-am62--verdin-development-board": {
+    "url": "https://docs.toradex.com/107195-verdin-developement-board-slanding.jpg",
+    "width": 900,
+    "height": 355,
+    "sha256": "d12d0333b5e597094d2f4851a05d9e59bb0e57bc106bd7cbb63c55daef0e9638",
+    "markers": {}
+  },
+  "verdin-am62p-toradex-am62p": {
+    "url": "https://docs.toradex.com/116529-verdin-am62p.png",
+    "width": 1440,
+    "height": 736,
+    "sha256": "3ada18cabc494848a9a7a304b0ba79842c679a9412185f8a64854c81141464ee",
+    "markers": {}
+  },
+  "verdin-am62p-toradex-am62p--dahlia-carrier-board": {
+    "url": "https://docs.toradex.com/107218-dahlia-carrier-board.jpg",
+    "width": 900,
+    "height": 571,
+    "sha256": "d7a9e73c14c866c6b0ccf3227463d9ee2933895095750aec20716be509235611",
+    "markers": {},
+    "file": "verdin-am62-toradex-am62--dahlia-carrier-board"
+  },
+  "verdin-am62p-toradex-am62p--mallow-carrier-board": {
+    "url": "https://docs.toradex.com/112709-mallow-carrier-board.png",
+    "width": 1394,
+    "height": 1200,
+    "sha256": "cdaded88baf53b2b35dcda0935e90fdc458c053373484aab93405b6443c6519b",
+    "markers": {
+      "X10": [
+        0.416,
+        0.91247,
+        0.712,
+        0.97057
+      ],
+      "X19": [
+        0.09067,
+        0.91247,
+        0.38667,
+        0.97057
+      ],
+      "X16": [
+        0.036,
+        0.55151,
+        0.08533,
+        0.9024
+      ],
+      "X18": [
+        0.88667,
+        0.46011,
+        0.95733,
+        0.53912
+      ]
+    },
+    "file": "verdin-am62-toradex-am62--mallow-carrier-board"
+  },
+  "verdin-am62p-toradex-am62p--yavia-carrier-board": {
+    "url": "https://docs.toradex.com/111723-yavia-v1.0a-with-verdin-imx8mp-som-front.png",
+    "width": 900,
+    "height": 900,
+    "sha256": "555b4e9d1554f3186afb0d010ebf5e6793d03ffd7990ef4f77178829c9339d42",
+    "markers": {
+      "J3": [
+        0.13111,
+        0.02667,
+        0.20222,
+        0.29444
+      ],
+      "J4": [
+        0.69556,
+        0.02667,
+        0.76556,
+        0.29444
+      ],
+      "J20": [
+        0.62444,
+        0.9,
+        0.67889,
+        0.95667
+      ]
+    },
+    "file": "verdin-am62-toradex-am62--yavia-carrier-board"
+  },
+  "verdin-am62p-toradex-am62p--ivy-carrier-board": {
+    "url": "https://docs.toradex.com/115981-ivy-carrier-board.png",
+    "width": 900,
+    "height": 561,
+    "sha256": "f436c9929ebf4dac495da26c6120f29fe0ec2ac2ac1dbb22f07acd0c8ae1d563",
+    "markers": {
+      "J2": [
+        0.34556,
+        0.34938,
+        0.51778,
+        0.4795
+      ]
+    },
+    "file": "verdin-am62-toradex-am62--ivy-carrier-board"
+  },
+  "verdin-am62p-toradex-am62p--zinnia-carrier-board": {
+    "url": "https://docs.toradex.com/118458-zinnia_front.jpg",
+    "width": 900,
+    "height": 797,
+    "sha256": "e7adc4479880d5f9c73887942a4aa06fb518489d696e719c22a223d7a07c4286",
+    "markers": {},
+    "file": "verdin-am62-toradex-am62--zinnia-carrier-board"
+  },
+  "verdin-am62p-toradex-am62p--verdin-development-board": {
+    "url": "https://docs.toradex.com/107195-verdin-developement-board-slanding.jpg",
+    "width": 900,
+    "height": 355,
+    "sha256": "d12d0333b5e597094d2f4851a05d9e59bb0e57bc106bd7cbb63c55daef0e9638",
+    "markers": {},
+    "file": "verdin-am62-toradex-am62--verdin-development-board"
+  },
+  "aquila-am69-toradex-am69": {
+    "url": "https://docs.toradex.com/115262-aquila-ti-am69-system-on-module.png",
+    "width": 900,
+    "height": 589,
+    "sha256": "07a47be0ac200a1af30b1d7c54556da6696641dc04add338d24e575af767a03e",
+    "markers": {}
+  },
+  "aquila-am69-toradex-am69--clover-carrier-board": {
+    "url": "https://docs.toradex.com/117194-clover-carrier-board.png",
+    "width": 1195,
+    "height": 1200,
+    "sha256": "a21725521d22a678d2a376fbec04d67eb71b6c14cff5815b77af40de28d3f27c",
+    "markers": {}
+  },
+  "aquila-am69-toradex-am69--aquila-development-board": {
+    "url": "https://docs.toradex.com/115452-aquila-development-board.png",
+    "width": 900,
+    "height": 645,
+    "sha256": "dc9a6bb51488bfe6d2b05bd435bc8679aa700efe382f8527a2775fe2c547666e",
+    "markers": {
+      "J9": [
+        0.56333,
+        0.56124,
+        0.66444,
+        0.64186
+      ],
+      "J8": [
+        0.20111,
+        0.48682,
+        0.25667,
+        0.67132
+      ],
+      "J1": [
+        0.70556,
+        0.24031,
+        0.76111,
+        0.36434
+      ],
+      "J2": [
+        0.70333,
+        0.12093,
+        0.75667,
+        0.24031
+      ],
+      "J7": [
+        0.70889,
+        0.36434,
+        0.76444,
+        0.49767
+      ]
+    }
+  },
+  "phycore-am62x-phytec-am62--phyboard-lyra-pba-c-24-a5": {
+    "url": "https://phytec.com/cdn/shop/files/phyBOARD_AM62x_front_new.png?v=1795225559&width=1200",
+    "width": 756,
+    "height": 399,
+    "sha256": "68527f347f089f2e0b7c6018556e9624219b26caa98f083efbe808f256b896d9",
+    "markers": {}
+  },
+  "phycore-am67x-phytec-am67--phyboard-rigel-pba-c-36-a2": {
+    "url": "https://phytec.com/cdn/shop/files/phyBOARD_AM67x_front_new.png?v=1795225559&width=1200",
+    "width": 880,
+    "height": 621,
+    "sha256": "506db9f66a0205fccdab6e5e5872d4a8f0622d8f053c66919ec3debe44bb0a6d",
+    "markers": {}
+  },
+  "phycore-am62a-phytec-am62a--phyboard-lyra-pba-c-24-a5": {
+    "url": "https://phytec.com/cdn/shop/files/phyBOARD_AM62A_front_new.png?v=1795225559&width=1200",
+    "width": 758,
+    "height": 394,
+    "sha256": "ad7a1d294d6a3d7c3e32f4820a00120690bd4ef13e5f2d7c510b45d3a4c2abae",
+    "markers": {}
+  },
+  "phycore-am64x-phytec-am64--phyboard-electra-pba-c-25-a2": {
+    "url": "https://phytec.com/cdn/shop/files/phyBOARD_AM64x_front_new.png?v=1795225559&width=1200",
+    "width": 746,
+    "height": 377,
+    "sha256": "391f17ff4876c6929ac10222f6bcdfe487ed5cbf7d9dd218e913e5e28b671620",
+    "markers": {}
+  },
+  "phycore-am57x-phytec-am57": {
+    "url": "https://phytec.com/cdn/shop/files/phyCORE-AM57_55x45_front_new.png?v=1793299127&width=900",
+    "width": 551,
+    "height": 450,
+    "sha256": "3dbfe454f51f26a53a56b66704249c1eff3d0eef9251cb8602a63a1a4c3ec260",
+    "markers": {}
+  },
+  "phycore-am57x-phytec-am57--pcm-948-pcb-1435-2": {
+    "url": "https://www.phytec.de/fileadmin/legacy/downloads/Manuals/L-815e_4.pdf#page=50",
+    "width": 917,
+    "height": 671,
+    "sha256": "f53f08c0913d9b3461d101c665fe08a322f51aaa908a02afca693bdb9929f99b",
+    "markers": {}
+  },
+  "phycore-am335x-phytec-am335": {
+    "url": "https://phytec.com/cdn/shop/files/phyCORE-AM335_50x40_front_new.png?v=1793299127&width=900",
+    "width": 401,
+    "height": 352,
+    "sha256": "75504d06646433e8bc10123a4dfc070d9309f8e955102b421d743d1e3e99dfa5",
+    "markers": {}
+  },
+  "phycore-am335x-phytec-am335--pcm-953-pcb-1359-2": {
+    "url": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf#page=73",
+    "width": 903,
+    "height": 1200,
+    "sha256": "0361c1b1853acbd2f414cc01a09e6537c4ccf7376b683f34fcdd1cecbff50e65",
+    "markers": {}
+  },
+  "be-am6254-bytesatwork-am62": {
+    "url": "https://dam.ti.com/transform/e8d5d8a5-7322-4bf3-9041-2abeb29b3909/BYTES-3P-BE-AM6254-angled",
+    "width": 640,
+    "height": 360,
+    "sha256": "7d2084356c7887bca4bb5283aa5bdda4324a262edbfc83730601007d819cfab2",
+    "markers": {}
+  },
+  "be-am6254-bytesatwork-am62--bytedevkit-am62xx": {
+    "url": "https://dam.ti.com/transform/e8d5d8a5-7322-4bf3-9041-2abeb29b3909/BYTES-3P-BE-AM6254-angled",
+    "width": 640,
+    "height": 360,
+    "sha256": "7d2084356c7887bca4bb5283aa5bdda4324a262edbfc83730601007d819cfab2",
+    "markers": {},
+    "file": "be-am6254-bytesatwork-am62"
+  },
+  "fet6254-c-forlinx-am62--ok6254-c": {
+    "url": "https://www.forlinx.com/file.php?f=product/product_13934.png&t=png&o=product&s=&v=1743573478",
+    "width": 800,
+    "height": 800,
+    "sha256": "40df08c873692739ad70b59c51a93f71e995a2046f64f1f8c6e6b2f1b6746327",
+    "markers": {
+      "P34": [
+        0.8825,
+        0.45625,
+        0.9075,
+        0.6125
+      ],
+      "P35": [
+        0.8825,
+        0.2775,
+        0.9075,
+        0.43375
+      ],
+      "P36": [
+        0.84,
+        0.2775,
+        0.86625,
+        0.43375
+      ],
+      "P12": [
+        0.8125,
+        0.21875,
+        0.8725,
+        0.25
+      ],
+      "P33": [
+        0.545,
+        0.2,
+        0.68125,
+        0.2425
+      ],
+      "P16": [
+        0.2025,
+        0.22375,
+        0.36875,
+        0.245
+      ],
+      "P15": [
+        0.3875,
+        0.2875,
+        0.47625,
+        0.3075
+      ]
+    }
+  },
+  "mitysom-am62-critical-link-am62": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "722f7dec9adfb97b9238028484710bab1d794b7edcac7d414a3e2fb4a3c26e48",
+    "markers": {}
+  },
+  "mitysom-am62-critical-link-am62--mitysom-am62-development-kit": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "58cbd4bc09283d2f23ae81c188628b005421b64c7ee1552bfa5a72845687a13a",
+    "markers": {}
+  },
+  "mitysom-am62a-critical-link-am62a": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62A-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "396582f4d2da3bdda6ea797f4a909aae56f0c7b30bbbeab61cd2c8ddf4c677a9",
+    "markers": {}
+  },
+  "mitysom-am62a-critical-link-am62a--mitysom-am62-development-kit": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "58cbd4bc09283d2f23ae81c188628b005421b64c7ee1552bfa5a72845687a13a",
+    "markers": {},
+    "file": "mitysom-am62-critical-link-am62--mitysom-am62-development-kit"
+  },
+  "mitysom-am62p-critical-link-am62p": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62P-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "7c9957de031e5eb3772a553b5d59979d65012ee143d937ac7cba110a13c8fd48",
+    "markers": {}
+  },
+  "mitysom-am62p-critical-link-am62p--mitysom-am62-development-kit": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "58cbd4bc09283d2f23ae81c188628b005421b64c7ee1552bfa5a72845687a13a",
+    "markers": {},
+    "file": "mitysom-am62-critical-link-am62--mitysom-am62-development-kit"
+  },
+  "mitysom-am57x-critical-link-am57": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "c8e3cf864e0b56b0ee173d9f048e1e4bfff08dca64fdb6488bd8cbb8f896c1d9",
+    "markers": {}
+  },
+  "mitysom-am57x-critical-link-am57--mitysom-am57-f-development-kit": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Development-Kit-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "ee40bf63097add3c951e767db8e308a0e17a727eef4b624ae003afef158f911f",
+    "markers": {}
+  },
+  "pico-am62-aaeon-am62": {
+    "url": "https://dam.ti.com/transform/a7eda9ed-7d90-409e-a97f-c443c086f91f/AAEON-3P-PICOAM62-top",
+    "width": 640,
+    "height": 360,
+    "sha256": "43aeffd9bc8554d2e0453c7367051aa210828e78a14aec98dce2f4c6845b7d26",
+    "markers": {
+      "CN4": [
+        0.371875,
+        0.138889,
+        0.40625,
+        0.211111
+      ],
+      "CN70": [
+        0.410938,
+        0.069444,
+        0.564063,
+        0.227777
+      ],
+      "CN71": [
+        0.56875,
+        0.133333,
+        0.634375,
+        0.180555
+      ],
+      "CN72": [
+        0.640625,
+        0.133333,
+        0.7125,
+        0.180555
+      ],
+      "CN94": [
+        0.204687,
+        0.680556,
+        0.2375,
+        0.805556
+      ],
+      "CN30": [
+        0.698438,
+        0.833333,
+        0.746876,
+        0.902777
+      ],
+      "CN14": [
+        0.20625,
+        0.636111,
+        0.235937,
+        0.677778
+      ],
+      "CN1": [
+        0.257812,
+        0.072222,
+        0.368749,
+        0.177778
+      ],
+      "CN27": [
+        0.740625,
+        0.713889,
+        0.790625,
+        0.783333
+      ],
+      "CN25": [
+        0.75625,
+        0.197222,
+        0.795312,
+        0.361111
+      ],
+      "CN26": [
+        0.745313,
+        0.361111,
+        0.789063,
+        0.625
+      ],
+      "CN12": [
+        0.20625,
+        0.3,
+        0.267187,
+        0.616667
+      ],
+      "CN13": [
+        0.68125,
+        0.3,
+        0.739063,
+        0.627778
+      ]
+    }
+  },
+  "pico-am62-aaeon-am62-rear": {
+    "url": "https://dam.ti.com/transform/df5e0cd9-60b1-49ea-a5e2-3a2421772c25/AAEON-3P-PICOAM62-bottom",
+    "width": 640,
+    "height": 360,
+    "sha256": "2f4da35a3234f60f01f215ebb5aba1b834ddb1f1f62752eff1f45175226d2578",
+    "markers": {
+      "CN16": [
+        0.232813,
+        0.083333,
+        0.339063,
+        0.252777
+      ]
+    }
+  },
+  "g405-vantron-am64": {
+    "url": "https://dam.ti.com/transform/418f96b9-ff40-4a8c-acd8-dbeebc4ee5b4/Vantron-3P-AM6411-angled",
+    "width": 640,
+    "height": 360,
+    "sha256": "46e17ceb4ef48dbb47b797be1dc9b44b2c12698e707753622196f847548777c5",
+    "markers": {}
+  },
+  "carbonam62l-ezurio-am62l--generic-osm-evaluation-kit": {
+    "url": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png",
+    "width": 400,
+    "height": 400,
+    "sha256": "8d96154fcc016b835d840f1c88af10f1d1b6edfc761f5069df6a09f226398cb4",
+    "markers": {},
+    "file": "carbonam62-ezurio-am62--generic-osm-evaluation-kit"
+  },
+  "myc-ym62x-myir-am62": {
+    "url": "https://dam.ti.com/transform/229a5529-7946-480c-808c-9a6886f48a6f/MYC-YM62X-SOM-1-top",
+    "width": 640,
+    "height": 360,
+    "sha256": "08acf22a9a8c2371528761f5254d13075ad9313b00bc0b7d466c5f1672d1f0fc",
+    "markers": {}
+  },
+  "tqma67xx-tq-am67--mba67xx": {
+    "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/MBa67xx.UM.0100.pdf",
+    "width": 1274,
+    "height": 1200,
+    "sha256": "c9e5ffb98739302ca58fb359704df87c435aa3e9e049e8dac85d9f69f5424ed6",
+    "markers": {}
+  },
+  "tqma67xx-tq-am67": {
+    "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/TQMa67xx_Webprodukt_new.jpg",
+    "width": 700,
+    "height": 468,
+    "sha256": "7abb3a8bb714a25924b2eddf2a5807c3826acbbe8dc17c2983341f01721c8430",
+    "markers": {}
+  },
+  "conga-stda4-congatec-tda4vm": {
+    "url": "https://dam.ti.com/transform/e3fba872-7a74-456b-aa4d-2c161406a36a/CONGA-STDA4-DRA829J-top",
+    "width": 640,
+    "height": 360,
+    "sha256": "1a3c8f47ce8abd3ff6eb9c6d91956f61faa60784732d747baeed4f1266110428",
+    "markers": {}
+  },
+  "vosm62l-vantron-am62l": {
+    "url": "https://vt-website-service.s3.us-west-1.amazonaws.com/62_L_ae9443bc07.jpg",
+    "width": 640,
+    "height": 527,
+    "sha256": "3495a24f50188395c51d1204d210045c35c9291dbd1fc5e5e6f3b2a10394f121",
+    "markers": {}
+  },
+  "phycore-am62p-phytec-am62p--phyboard-lynx-pba-c-37-a1": {
+    "url": "https://phytec.com/cdn/shop/files/phyBOARD_AM62P_front_new.png?v=1795225559&width=1200",
+    "width": 824,
+    "height": 656,
+    "sha256": "8707b346c25fe7ee4cf9ec98a276bcb93576874d53fa7b0a3b76e83707cc9e4e",
+    "markers": {}
+  },
+  "phyflex-am62p-phytec-am62p--phyflex-libra": {
+    "url": "https://phytec.com/cdn/shop/files/phyFLEX-AM62P_Libra-3_front_web.png?v=1792776654&width=1200",
+    "width": 800,
+    "height": 600,
+    "sha256": "11d7d78106427e1a48b94d24eff50bb39f105cd5ff65cc0b5a9a57d41e7c4dc4",
+    "markers": {}
+  },
+  "tqma62lxxoa-s-tq-am62l": {
+    "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/emb_tqma62Lxxoa-s_new_produktbild.jpg",
+    "width": 700,
+    "height": 468,
+    "sha256": "f7db87bd96acb350029076a563c615512dfc2f44d3dcc8d31a2822bef9a58569",
+    "markers": {}
+  },
+  "osm-s-am62l-kontron-am62l--dk-am62l-dc-osm-s": {
+    "url": "https://pim.kontron.com/products/boards-and-standard-form-factors/som/som-osm/som-osm-s-am62l/189468_images324955_kontronelectronics.png?t=1776859281",
+    "width": 1440,
+    "height": 810,
+    "sha256": "24126a3812456941b11b49819effee6c903fe4d6e9bb7e0cbe6313d481c6ae6b",
+    "markers": {}
+  },
+  "mitysom-335x-critical-link-am335": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "330cbd0975b8818a2b00266efdcd1e3519dcc3bfeb00eba4fce299de57228fd9",
+    "markers": {}
+  },
+  "mitysom-335x-critical-link-am335--mitysom-335x-development-kit": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x-Development-Kit-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "1ca3915f4ca87bd24e7a849f0062577adbcd3e9dedc4ac381badf7c59b588d9a",
+    "markers": {}
+  },
+  "mitysom-am57f-critical-link-am57": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "74e633ac89762d1cb7e9071432d4b087fee359e024cd1f581576fb25d0d8e3b6",
+    "markers": {}
+  },
+  "mitysom-am57f-critical-link-am57--mitysom-am57-f-development-kit": {
+    "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Development-Kit-900x600-1.png",
+    "width": 900,
+    "height": 600,
+    "sha256": "ee40bf63097add3c951e767db8e308a0e17a727eef4b624ae003afef158f911f",
+    "markers": {},
+    "file": "mitysom-am57x-critical-link-am57--mitysom-am57-f-development-kit"
+  },
+  "beaglebone-black": {
+    "url": "https://raw.githubusercontent.com/beagleboard/beaglebone-black/c7bbdb9676c0cacc8dd9a2f656ee2dab34d98fca/images/bbb/DSC00481.png",
+    "width": 1440,
+    "height": 937,
+    "sha256": "c32acfbe77d835ef94dbe16edb56df4d31ef9c714f99898fc274e7f54a3a67a5",
+    "markers": {
+      "P8": [
+        0.271903,
+        0.106101,
+        0.848942,
+        0.183687
+      ],
+      "P9": [
+        0.269745,
+        0.831565,
+        0.845921,
+        0.906499
+      ],
+      "J1": [
+        0.496331,
+        0.769894,
+        0.641346,
+        0.810345
+      ]
+    }
+  },
+  "beaglebone-black-rear": {
+    "url": "https://raw.githubusercontent.com/beagleboard/beaglebone-black/c7bbdb9676c0cacc8dd9a2f656ee2dab34d98fca/images/bbb/DSC00484.png",
+    "width": 1440,
+    "height": 923,
+    "sha256": "1306ae35817c4266e44e3fca1692f6e85f652e00d69c1be03268616fa72c8752",
+    "markers": {
+      "P2": [
+        0.397089,
+        0.201168,
+        0.475675,
+        0.386762
+      ]
+    }
+  },
+  "beaglebone-black-industrial": {
+    "url": "https://raw.githubusercontent.com/beagleboard/beaglebone-black/c7bbdb9676c0cacc8dd9a2f656ee2dab34d98fca/images/bbb-industrial/DSC00486.png",
+    "width": 1440,
+    "height": 993,
+    "sha256": "66ea8e4d9597424b222db1345c0b3d6f29a4672ebc852158cc4c563a1c561dbe",
+    "markers": {
+      "P8": [
+        0.26773,
+        0.113753,
+        0.861702,
+        0.187018
+      ],
+      "P9": [
+        0.268174,
+        0.818123,
+        0.859486,
+        0.890102
+      ],
+      "J1": [
+        0.498227,
+        0.758355,
+        0.647606,
+        0.797558
+      ]
+    }
+  },
+  "beaglebone-black-industrial-rear": {
+    "url": "https://raw.githubusercontent.com/beagleboard/beaglebone-black/c7bbdb9676c0cacc8dd9a2f656ee2dab34d98fca/images/bbb-industrial/DSC00490.png",
+    "width": 1440,
+    "height": 964,
+    "sha256": "b5a0f0da38977f9321dfa8536f5b78440f56cf63e69abb2a3be4ce2f659f15c7",
+    "markers": {
+      "P2": [
+        0.387318,
+        0.200896,
+        0.467438,
+        0.383238
+      ]
+    }
+  },
+  "mo-62a-inhand-am62a": {
+    "url": "https://dam.ti.com/transform/182b0d94-6dbf-4c07-af1f-f586bfd1cae0/INHAND-3P-MO62A-8G-angled",
+    "width": 640,
+    "height": 360,
+    "sha256": "41bb3363b7d7a59c0f6f026a14de016a1e6bf4f38118c0c311129016584feb77",
+    "markers": {}
+  },
+  "mo-68a-inhand-am68": {
+    "url": "https://dam.ti.com/transform/003cc64b-7906-416c-94e9-cc6ad992db2d/INHAND-3P-MO68A-4G-angled",
+    "width": 640,
+    "height": 360,
+    "sha256": "02b2e4cdedd78aae653f2c5ab9fbea2e808d0ddd98b6b65c08fb4c2999a854b7",
+    "markers": {}
+  },
+  "osd62x-pm-octavo-am62": {
+    "url": "https://octavosystems.com/wp-content/uploads/2025/05/OSD62x-PM.png",
+    "width": 348,
+    "height": 270,
+    "sha256": "6cf798d900cb545ef7cc697752132690ac33e951e0030f30128dcf7104211fac",
+    "markers": {}
+  },
+  "osd62x-pm-octavo-am62--osd62-pm-brk": {
+    "url": "https://octavosystems.com/wp-content/uploads/2025/05/OSD62x-PM.png",
+    "width": 348,
+    "height": 270,
+    "sha256": "6cf798d900cb545ef7cc697752132690ac33e951e0030f30128dcf7104211fac",
+    "markers": {},
+    "file": "osd62x-pm-octavo-am62"
+  }
+}

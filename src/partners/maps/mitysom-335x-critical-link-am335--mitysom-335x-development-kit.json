@@ -1,0 +1,731 @@
+{
+  "description": "MitySOM-335x with MitySOM-335x Development Kit. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "Carrier documentation",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-335X-Development-Kit.pdf"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x-Development-Kit-900x600-1.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J401",
+      "name": "Auxiliary / LCD",
+      "pins": [
+        {
+          "n": 1,
+          "label": "DVI R4",
+          "signal": "DVI R4",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 63"
+        },
+        {
+          "n": 2,
+          "label": "DVI R3",
+          "signal": "DVI R3",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 61"
+        },
+        {
+          "n": 3,
+          "label": "DVI R2",
+          "signal": "DVI R2",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 59"
+        },
+        {
+          "n": 4,
+          "label": "DVI R1",
+          "signal": "DVI R1",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 57"
+        },
+        {
+          "n": 5,
+          "label": "DVI R0",
+          "signal": "DVI R0",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 53"
+        },
+        {
+          "n": 6,
+          "label": "DVI G5",
+          "signal": "DVI G5",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 51"
+        },
+        {
+          "n": 7,
+          "label": "DVI G4",
+          "signal": "DVI G4",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 49"
+        },
+        {
+          "n": 8,
+          "label": "DVI G3",
+          "signal": "DVI G3",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 47"
+        },
+        {
+          "n": 9,
+          "label": "DVI G2",
+          "signal": "DVI G2",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 45"
+        },
+        {
+          "n": 10,
+          "label": "DVI G1",
+          "signal": "DVI G1",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 43"
+        },
+        {
+          "n": 11,
+          "label": "DVI G0",
+          "signal": "DVI G0",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 41"
+        },
+        {
+          "n": 12,
+          "label": "DVI B4",
+          "signal": "DVI B4",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 39"
+        },
+        {
+          "n": 13,
+          "label": "DVI B3",
+          "signal": "DVI B3",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 35"
+        },
+        {
+          "n": 14,
+          "label": "DVI B2",
+          "signal": "DVI B2",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 33"
+        },
+        {
+          "n": 15,
+          "label": "DVI B1",
+          "signal": "DVI B1",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 31"
+        },
+        {
+          "n": 16,
+          "label": "DVI B0",
+          "signal": "DVI B0",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 29"
+        },
+        {
+          "n": 17,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 18,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 19,
+          "label": "DVI CLK",
+          "signal": "DVI CLK",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 65"
+        },
+        {
+          "n": 20,
+          "label": "DVI DE",
+          "signal": "DVI DE",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 71"
+        },
+        {
+          "n": 21,
+          "label": "DVI HSYNC",
+          "signal": "DVI HSYNC",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 69"
+        },
+        {
+          "n": 22,
+          "label": "DVI VSYNC",
+          "signal": "DVI VSYNC",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 67"
+        },
+        {
+          "n": 23,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "+12V",
+          "signal": "+12V",
+          "type": "Power",
+          "voltage": "12 V"
+        },
+        {
+          "n": 26,
+          "label": "+5.0V",
+          "signal": "+5.0V",
+          "type": "Power",
+          "voltage": "5 V"
+        },
+        {
+          "n": 27,
+          "label": "+3.3V",
+          "signal": "+3.3V",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 28,
+          "label": "BACKLIGHT_PWM",
+          "signal": "BACKLIGHT_PWM",
+          "type": "PWM",
+          "voltage": "3.3 V",
+          "contact": "SoM 152"
+        },
+        {
+          "n": 29,
+          "label": "SPI0 D1/A2D 0",
+          "signal": "SPI0 D1/A2D 0",
+          "type": "SPI",
+          "voltage": null,
+          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+        },
+        {
+          "n": 30,
+          "label": "SPI0 D0/A2D 1",
+          "signal": "SPI0 D0/A2D 1",
+          "type": "SPI",
+          "voltage": null,
+          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+        },
+        {
+          "n": 31,
+          "label": "SPI0 SCLK/A2D 2",
+          "signal": "SPI0 SCLK/A2D 2",
+          "type": "SPI",
+          "voltage": null,
+          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+        },
+        {
+          "n": 32,
+          "label": "SPI0 CS0/A2D 3",
+          "signal": "SPI0 CS0/A2D 3",
+          "type": "SPI",
+          "voltage": null,
+          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+        },
+        {
+          "n": 33,
+          "label": "TS IRQ N/A2D 4",
+          "signal": "TS IRQ N/A2D 4",
+          "type": "Other",
+          "voltage": null,
+          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+        },
+        {
+          "n": 34,
+          "label": "TS BUSY",
+          "signal": "TS BUSY",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 203"
+        }
+      ],
+      "note": "Follow the J401 numbering in the kit datasheet.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "J700",
+      "name": "Expansion",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GPMC_AD15",
+          "signal": "GPMC_AD15",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 107"
+        },
+        {
+          "n": 2,
+          "label": "+3.3V",
+          "signal": "+3.3V",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "GPMC_AD14",
+          "signal": "GPMC_AD14",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 105"
+        },
+        {
+          "n": 4,
+          "label": "+3.3V",
+          "signal": "+3.3V",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 5,
+          "label": "GPMC_AD13",
+          "signal": "GPMC_AD13",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 103"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "GPMC_AD12",
+          "signal": "GPMC_AD12",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 101"
+        },
+        {
+          "n": 8,
+          "label": "GPMC_CS1_N",
+          "signal": "GPMC_CS1_N",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 113"
+        },
+        {
+          "n": 9,
+          "label": "GPMC_AD11",
+          "signal": "GPMC_AD11",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 99"
+        },
+        {
+          "n": 10,
+          "label": "GPMC_CS2_N",
+          "signal": "GPMC_CS2_N",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 111"
+        },
+        {
+          "n": 11,
+          "label": "GPMC_AD10",
+          "signal": "GPMC_AD10",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 97"
+        },
+        {
+          "n": 12,
+          "label": "GPMC_WP_N",
+          "signal": "GPMC_WP_N",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 104"
+        },
+        {
+          "n": 13,
+          "label": "GPMC_AD9",
+          "signal": "GPMC_AD9",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 95"
+        },
+        {
+          "n": 14,
+          "label": "GPMC_BEN1",
+          "signal": "GPMC_BEN1",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 102"
+        },
+        {
+          "n": 15,
+          "label": "GPMC_AD8",
+          "signal": "GPMC_AD8",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 93"
+        },
+        {
+          "n": 16,
+          "label": "GPMC_WAIT0",
+          "signal": "GPMC_WAIT0",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 100"
+        },
+        {
+          "n": 17,
+          "label": "GPMC_AD7",
+          "signal": "GPMC_AD7",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 89"
+        },
+        {
+          "n": 18,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 19,
+          "label": "GPMC_AD6",
+          "signal": "GPMC_AD6",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 87"
+        },
+        {
+          "n": 20,
+          "label": "GPMC_WE_N",
+          "signal": "GPMC_WE_N",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 98"
+        },
+        {
+          "n": 21,
+          "label": "GPMC_AD5",
+          "signal": "GPMC_AD5",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 85"
+        },
+        {
+          "n": 22,
+          "label": "GPMC_CS3_N",
+          "signal": "GPMC_CS3_N",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 94"
+        },
+        {
+          "n": 23,
+          "label": "GPMC_AD4",
+          "signal": "GPMC_AD4",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 83"
+        },
+        {
+          "n": 24,
+          "label": "GPMC_OEN_RE_N",
+          "signal": "GPMC_OEN_RE_N",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 90"
+        },
+        {
+          "n": 25,
+          "label": "GPMC_AD3",
+          "signal": "GPMC_AD3",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 81"
+        },
+        {
+          "n": 26,
+          "label": "GPMC_ADVN_ALE",
+          "signal": "GPMC_ADVN_ALE",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 88"
+        },
+        {
+          "n": 27,
+          "label": "GPMC_AD2",
+          "signal": "GPMC_AD2",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 79"
+        },
+        {
+          "n": 28,
+          "label": "GPMC_BEN0_CLE",
+          "signal": "GPMC_BEN0_CLE",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 86"
+        },
+        {
+          "n": 29,
+          "label": "GPMC_AD1",
+          "signal": "GPMC_AD1",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 77"
+        },
+        {
+          "n": 30,
+          "label": "GPMC_CLK",
+          "signal": "GPMC_CLK",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 84"
+        },
+        {
+          "n": 31,
+          "label": "GPMC_AD0",
+          "signal": "GPMC_AD0",
+          "type": "Other",
+          "voltage": "3.3 V",
+          "contact": "SoM 75"
+        },
+        {
+          "n": 32,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 33,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 34,
+          "label": "VIO_1P8",
+          "signal": "VIO_1P8",
+          "type": "Power",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 35,
+          "label": "Reserved",
+          "signal": "Reserved",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 36,
+          "label": "SPI1_D1_MISO",
+          "signal": "SPI1_D1_MISO",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "contact": "SoM 197"
+        },
+        {
+          "n": 37,
+          "label": "GPIO3_14",
+          "signal": "GPIO3_14",
+          "type": "GPIO",
+          "voltage": "3.3 V",
+          "contact": "SoM 122"
+        },
+        {
+          "n": 38,
+          "label": "SPI1_D0_MOSI",
+          "signal": "SPI1_D0_MOSI",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "contact": "SoM 195"
+        },
+        {
+          "n": 39,
+          "label": "I2C0_SDA",
+          "signal": "I2C0_SDA",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "contact": "SoM 177"
+        },
+        {
+          "n": 40,
+          "label": "SPI1_SCLK",
+          "signal": "SPI1_SCLK",
+          "type": "SPI",
+          "voltage": "3.3 V",
+          "contact": "SoM 193"
+        },
+        {
+          "n": 41,
+          "label": "I2C0_SCL",
+          "signal": "I2C0_SCL",
+          "type": "I2C",
+          "voltage": "3.3 V",
+          "contact": "SoM 179"
+        }
+      ],
+      "note": "Follow the J700 numbering in the kit datasheet. This connector is on the underside.",
+      "layout": "single",
+      "index": true
+    },
+    {
+      "id": "J101",
+      "name": "JTAG",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TMS",
+          "signal": "TMS",
+          "type": "JTAG",
+          "voltage": null,
+          "contact": "SoM 172"
+        },
+        {
+          "n": 2,
+          "label": "TRST_N",
+          "signal": "TRST_N",
+          "type": "JTAG",
+          "voltage": null,
+          "contact": "SoM 174"
+        },
+        {
+          "n": 3,
+          "label": "TDI",
+          "signal": "TDI",
+          "type": "JTAG",
+          "voltage": null,
+          "contact": "SoM 168"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "+3.3V",
+          "signal": "+3.3V",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 6,
+          "label": "Key",
+          "signal": "Key",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "TDO",
+          "signal": "TDO",
+          "type": "JTAG",
+          "voltage": null,
+          "contact": "SoM 170"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 9,
+          "label": "TCK_RET",
+          "signal": "TCK_RET",
+          "type": "JTAG",
+          "voltage": null,
+          "contact": "SoM 166"
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 11,
+          "label": "TCK",
+          "signal": "TCK",
+          "type": "JTAG",
+          "voltage": null,
+          "contact": "SoM 166"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "EMU0",
+          "signal": "EMU0",
+          "type": "JTAG",
+          "voltage": null,
+          "contact": "SoM 160"
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "signal": "EMU1",
+          "type": "JTAG",
+          "voltage": null,
+          "contact": "SoM 162"
+        }
+      ],
+      "note": "Follow the J101 numbering in the kit datasheet.",
+      "layout": "odd-even"
+    }
+  ]
+}

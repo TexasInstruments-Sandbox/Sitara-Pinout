@@ -1,0 +1,1876 @@
+[
+  {
+    "id": "carbonam62-ezurio-am62",
+    "name": "CarbonAM62",
+    "vendor": "Ezurio",
+    "soc": "AM62",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/EZURI-3P-CARBONAM62",
+    "thumbnail": "carbonam62-ezurio-am62",
+    "imageSource": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2024-10/C625_4_OSMM_SOM_REV00-front.377.png",
+    "variants": [
+      {
+        "id": "carbonam62-ezurio-am62--generic-osm-evaluation-kit",
+        "carrier": "Generic OSM Evaluation Kit",
+        "source": "https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit",
+        "thumbnail": "carbonam62-ezurio-am62--generic-osm-evaluation-kit",
+        "imageSource": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png",
+        "count": 14
+      },
+      {
+        "id": "carbonam62-ezurio-am62",
+        "carrier": "",
+        "source": "https://www.ezurio.com/system-on-module/osm-som/carbon-am62-osm-mf-som",
+        "reason": "Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts."
+      }
+    ]
+  },
+  {
+    "id": "carbonam67-ezurio-am67",
+    "name": "CarbonAM67",
+    "vendor": "Ezurio",
+    "soc": "AM67",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/EZURI-3P-CARBONAM67",
+    "thumbnail": "carbonam67-ezurio-am67",
+    "imageSource": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/CarbonAM67%20front.399%20-%20no%20wireless.png",
+    "variants": [
+      {
+        "id": "carbonam67-ezurio-am67--generic-osm-evaluation-kit",
+        "carrier": "Generic OSM Evaluation Kit",
+        "source": "https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit",
+        "thumbnail": "carbonam67-ezurio-am67--generic-osm-evaluation-kit",
+        "imageSource": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png",
+        "count": 14
+      },
+      {
+        "id": "carbonam67-ezurio-am67",
+        "carrier": "",
+        "source": "https://www.ezurio.com/system-on-module/osm-som/carbon-am67-som",
+        "reason": "Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts."
+      }
+    ]
+  },
+  {
+    "id": "ig-g69m-iwave-am62l",
+    "name": "iG-G69M",
+    "vendor": "iWave",
+    "soc": "AM62L",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/IWAVE-3P-OSM-LF-AM62LX",
+    "thumbnail": "ig-g69m-iwave-am62l",
+    "imageSource": "https://iwave-global.com/wp-content/uploads/2025/06/TI-AM62ALx-OSM_Brochure_R1.0.pdf#page=1",
+    "variants": [
+      {
+        "id": "ig-g69m-iwave-am62l",
+        "carrier": "",
+        "source": "https://iwave-global.com/product/ti-am62lx-size-sf-osm/"
+      },
+      {
+        "id": "ig-g69m-iwave-am62l--am62lx-sbc",
+        "carrier": "AM62Lx SBC",
+        "source": "https://iwave-global.com/wp-content/uploads/2025/06/TI-AM62ALx-SBC_Brochure_R1.0.pdf",
+        "thumbnail": "ig-g69m-iwave-am62l--am62lx-sbc",
+        "imageSource": "https://iwave-global.com/wp-content/uploads/2025/06/TI-AM62ALx-SBC_Brochure_R1.0.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "iw-rainbow-g55m-iwave-am62a",
+    "name": "iW-RainboW-G55M",
+    "vendor": "iWave",
+    "soc": "AM62A",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/IWAVE-3P-OSM-LF-AM62A",
+    "thumbnail": "iw-rainbow-g55m-iwave-am62a",
+    "imageSource": "https://www.iwavesystems.com/wp-content/uploads/2023/04/TI-Topview.png",
+    "variants": [
+      {
+        "id": "iw-rainbow-g55m-iwave-am62a",
+        "carrier": "",
+        "source": "https://www.iwavesystems.com/product/ti-am62ax-based-osm-lf-module/"
+      },
+      {
+        "id": "iw-rainbow-g55m-iwave-am62a--ti-am62ax-osm-development-kit",
+        "carrier": "TI AM62Ax OSM Development Kit",
+        "source": "https://www.iwavesystems.com/wp-content/uploads/2023/09/TI-AM62Ax-OSM-LF-Module_Brochure_R1.1.pdf"
+      }
+    ]
+  },
+  {
+    "id": "m62xx-t-zlg-am62",
+    "name": "M62xx-T",
+    "vendor": "ZLG",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/ZLG-3P-M62XX",
+    "thumbnail": "m62xx-t-zlg-am62",
+    "imageSource": "https://dam.ti.com/transform/3c6bf9a4-bee7-43fe-b0c2-b0d2526683f3/M62xx-EV-board-top",
+    "variants": [
+      {
+        "id": "m62xx-t-zlg-am62",
+        "carrier": "",
+        "source": "https://manual.zlg.cn/web/#/235/9168",
+        "count": 4
+      },
+      {
+        "id": "m62xx-t-zlg-am62--m62xx-ev-board",
+        "carrier": "M62xx-EV-Board",
+        "source": "https://manual.zlg.cn/web/#/235/9169",
+        "thumbnail": "m62xx-t-zlg-am62--m62xx-ev-board",
+        "imageSource": "https://manual.zlg.cn/server/index.php?s=/api/attachment/visitFile/sign/d4e2f7db8de9c90f77c2fb3e00aa1b46",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": "m64xx-zlg-am64",
+    "name": "M64xx",
+    "vendor": "ZLG",
+    "soc": "AM64",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/ZLG-3P-M6442",
+    "thumbnail": "m64xx-zlg-am64",
+    "imageSource": "https://dam.ti.com/transform/d3d9f30a-0e9d-48d3-ba9a-9c9810bd5cc1/M6442-1GF4GLI-T-top",
+    "variants": [
+      {
+        "id": "m64xx-zlg-am64",
+        "carrier": "",
+        "source": "https://manual.zlg.cn/web/#/230/8873",
+        "count": 4
+      },
+      {
+        "id": "m64xx-zlg-am64--m6442-ev-board",
+        "carrier": "M6442-EV-Board",
+        "source": "https://manual.zlg.cn/web/#/230/8874",
+        "thumbnail": "m64xx-zlg-am64--m6442-ev-board",
+        "imageSource": "https://manual.zlg.cn/server/index.php?s=/api/attachment/visitFile/sign/d4617951c1721c12003b0a5e24c85870",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "id": "m65xx-zlg-am65",
+    "name": "M65xx",
+    "vendor": "ZLG",
+    "soc": "AM65",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/ZLG-3P-M65XX",
+    "thumbnail": "m65xx-zlg-am65",
+    "imageSource": "https://www.zlg.cn/tpl/zlg/Public/images/ipc/M65xx/ct_1.png",
+    "variants": [
+      {
+        "id": "m65xx-zlg-am65",
+        "carrier": "",
+        "source": "https://www.zlg.cn/ipc/ipc/product/id/314.html",
+        "count": 5
+      },
+      {
+        "id": "m65xx-zlg-am65--epcm5300a-li",
+        "carrier": "EPCM5300A-LI",
+        "source": "https://www.zlg.cn/ipc/ipc/product/id/315.html",
+        "thumbnail": "m65xx-zlg-am65--epcm5300a-li",
+        "imageSource": "https://manual.zlg.cn/Public/Uploads/2021-07-14/60eea128c9b7d.png",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "m335x-t-zlg-am335",
+    "name": "M335x-T",
+    "vendor": "ZLG",
+    "soc": "AM335",
+    "tier": "Registered",
+    "url": "https://www.zlg.cn/data/upload/software/Public/Industrial_Internet.pdf",
+    "thumbnail": "m335x-t-zlg-am335",
+    "imageSource": "https://www.zlg.cn/tpl/zlg/Public/images/buy/M335x-T.png",
+    "variants": [
+      {
+        "id": "m335x-t-zlg-am335",
+        "carrier": "",
+        "source": "https://www.zlg.cn/ipc/ipc/product/id/87.html",
+        "count": 2
+      },
+      {
+        "id": "m335x-t-zlg-am335--m335x-ev-board",
+        "carrier": "M335x-EV-Board",
+        "source": "https://www.zlg.cn/data/upload/software/Public/Industrial_Internet.pdf",
+        "thumbnail": "m335x-t-zlg-am335--m335x-ev-board",
+        "imageSource": "https://manual.zlg.cn/Public/Uploads/2021-03-25/605c42160a25d.png",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "wtc-am6254s-weathink-am62",
+    "name": "WTC-AM6254S",
+    "vendor": "WEATHINK",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/WEATH-3P-WTC-AM6254S",
+    "thumbnail": "wtc-am6254s-weathink-am62",
+    "imageSource": "https://www.weathink.cn/uploadfile/2023/0701/20230701054456445.png",
+    "variants": [
+      {
+        "id": "wtc-am6254s-weathink-am62",
+        "carrier": "",
+        "source": "https://www.weathink.cn/uploadfile/2025/0802/1754104690197726.pdf#page=11",
+        "count": 1
+      },
+      {
+        "id": "wtc-am6254s-weathink-am62--am6254-industrial-evaluation-kit",
+        "carrier": "AM6254 Industrial Evaluation Kit",
+        "source": "https://www.weathink.cn/products/hexinban/11.html"
+      }
+    ]
+  },
+  {
+    "id": "var-som-am62-variscite-am62",
+    "name": "VAR-SOM-AM62",
+    "vendor": "Variscite",
+    "soc": "AM62",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/VAR-3P-SOM-AM62",
+    "thumbnail": "var-som-am62-variscite-am62",
+    "imageSource": "https://variscite.com/wp-content/uploads/2025/08/new_VAR-SOM-AM62.webp",
+    "variants": [
+      {
+        "id": "var-som-am62-variscite-am62",
+        "carrier": "",
+        "source": "https://variscite.com/system-on-module-som/ti-sitara-am62x/var-som-am62/",
+        "count": 2
+      },
+      {
+        "id": "var-som-am62-variscite-am62--symphony-board-v2-1",
+        "carrier": "Symphony-Board V2.1",
+        "source": "https://variscite.com/carrier-boards/symphony-board/",
+        "thumbnail": "var-som-am62-variscite-am62--symphony-board-v2-1",
+        "imageSource": "https://variscite.com/wp-content/uploads/2019/07/new_Symphony-Board_v2.webp",
+        "count": 2
+      },
+      {
+        "id": "var-som-am62-variscite-am62--symphony-board-v1-7",
+        "carrier": "Symphony-Board V1.7",
+        "source": "https://variscite.com/carrier-boards/symphony-board/",
+        "modulePhoto": true,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "var-som-am62p-variscite-am62p",
+    "name": "VAR-SOM-AM62P",
+    "vendor": "Variscite",
+    "soc": "AM62P",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/VAR-3P-SOM-AM62P",
+    "thumbnail": "var-som-am62p-variscite-am62p",
+    "imageSource": "https://variscite.com/wp-content/uploads/2025/08/new_VAR-SOM-AM62P.webp",
+    "variants": [
+      {
+        "id": "var-som-am62p-variscite-am62p",
+        "carrier": "",
+        "source": "https://variscite.com/system-on-module-som/ti-sitara-am62/ti-sitara-am62px/var-som-am62p/",
+        "count": 2
+      },
+      {
+        "id": "var-som-am62p-variscite-am62p--symphony-board-v2-1",
+        "carrier": "Symphony-Board V2.1",
+        "source": "https://variscite.com/carrier-boards/symphony-board/",
+        "thumbnail": "var-som-am62p-variscite-am62p--symphony-board-v2-1",
+        "imageSource": "https://variscite.com/wp-content/uploads/2019/07/new_Symphony-Board_v2.webp",
+        "count": 2
+      },
+      {
+        "id": "var-som-am62p-variscite-am62p--symphony-board-v1-7",
+        "carrier": "Symphony-Board V1.7",
+        "source": "https://variscite.com/carrier-boards/symphony-board/",
+        "modulePhoto": true,
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "vanws-vgateway-vanteon-am335",
+    "name": "VANWS-VGATEWAY",
+    "vendor": "Vanteon",
+    "soc": "AM335",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/VANWS-3P-VGATEWAY",
+    "variants": [
+      {
+        "id": "vanws-vgateway-vanteon-am335",
+        "carrier": "",
+        "source": "https://vanteon.com/vgateway/",
+        "reason": "Individual module contact assignments have not been verified."
+      }
+    ]
+  },
+  {
+    "id": "som-tl62x-tronlong-am62",
+    "name": "SOM-TL62X",
+    "vendor": "Tronlong",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/TRONL-3P-SOM-TL62",
+    "thumbnail": "som-tl62x-tronlong-am62",
+    "imageSource": "https://www.tronlong.com/upload/goods/2026-06/6a1d41cd044a7.png",
+    "variants": [
+      {
+        "id": "som-tl62x-tronlong-am62",
+        "carrier": "",
+        "source": "https://www.tronlong.com/index.php/productinfo174.html"
+      },
+      {
+        "id": "som-tl62x-tronlong-am62--tl62x-evm",
+        "carrier": "TL62x-EVM",
+        "source": "https://www.tronlong.com/upload/download/TL62x-EVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf",
+        "thumbnail": "som-tl62x-tronlong-am62--tl62x-evm",
+        "imageSource": "https://www.tronlong.com/upload/download/TL62x-EVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "som-tl64x-tronlong-am64",
+    "name": "SOM-TL64x",
+    "vendor": "Tronlong",
+    "soc": "AM64",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/TRONL-3P-SOM-TL64",
+    "thumbnail": "som-tl64x-tronlong-am64",
+    "imageSource": "https://www.tronlong.com/upload/goods/2026-06/6a1d41f20724c.png",
+    "variants": [
+      {
+        "id": "som-tl64x-tronlong-am64",
+        "carrier": "",
+        "source": "https://www.tronlong.com/productinfo182.html"
+      },
+      {
+        "id": "som-tl64x-tronlong-am64--tl64x-evm",
+        "carrier": "TL64x-EVM",
+        "source": "https://www.tronlong.com/upload/download/TL64x-EVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf",
+        "thumbnail": "som-tl64x-tronlong-am64--tl64x-evm",
+        "imageSource": "https://www.tronlong.com/upload/download/TL64x-EVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "som-am335-tronlong-am335",
+    "name": "SOM-AM335",
+    "vendor": "Tronlong",
+    "soc": "AM335",
+    "tier": "Registered",
+    "url": "https://www.tronlong.com/productinfo93.html",
+    "thumbnail": "som-am335-tronlong-am335",
+    "imageSource": "https://www.tronlong.com/upload/goods/2026-05/6a018cd559d68.png",
+    "variants": [
+      {
+        "id": "som-am335-tronlong-am335",
+        "carrier": "",
+        "source": "https://www.tronlong.com/productinfo123.html"
+      },
+      {
+        "id": "som-am335-tronlong-am335--tl335x-evm-s",
+        "carrier": "TL335x-EVM-S",
+        "source": "https://www.tronlong.com/productinfo124.html",
+        "thumbnail": "som-am335-tronlong-am335--tl335x-evm-s",
+        "imageSource": "https://www.tronlong.com/upload/goods/2026-05/6a018ca71abc3.png"
+      }
+    ]
+  },
+  {
+    "id": "som-am437-tronlong-am437",
+    "name": "SOM-AM437",
+    "vendor": "Tronlong",
+    "soc": "AM437",
+    "tier": "Registered",
+    "url": "https://www.tronlong.com/productinfo94.html",
+    "thumbnail": "som-am437-tronlong-am437",
+    "imageSource": "https://www.tronlong.com/upload/goods/2026-05/6a153c4e1300b.png",
+    "variants": [
+      {
+        "id": "som-am437-tronlong-am437",
+        "carrier": "",
+        "source": "https://www.tronlong.com/productinfo117.html"
+      },
+      {
+        "id": "som-am437-tronlong-am437--tl437x-evm",
+        "carrier": "TL437x-EVM",
+        "source": "https://www.tronlong.com/productinfo117.html"
+      }
+    ]
+  },
+  {
+    "id": "tqma65xx-tq-am65",
+    "name": "TQMA65XX",
+    "vendor": "TQ",
+    "soc": "AM65",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TQ-3P-SOM-TQMA65XX",
+    "thumbnail": "tqma65xx-tq-am65",
+    "imageSource": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa65xx.jpg",
+    "variants": [
+      {
+        "id": "tqma65xx-tq-am65--mba65xx",
+        "carrier": "MBa65xx",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa65xx/MBa65xx.UM.0100.pdf",
+        "thumbnail": "tqma65xx-tq-am65--mba65xx",
+        "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa65xx/MBa65xx.UM.0100.pdf",
+        "count": 13
+      },
+      {
+        "id": "tqma65xx-tq-am65",
+        "carrier": "",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa65xx/TQMa65xx.UM.0100.pdf#page=12",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "tqma243xl-tq-am243",
+    "name": "TQMA243XL",
+    "vendor": "TQ",
+    "soc": "AM243",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TQ-3P-SOM-TQMA243XL",
+    "thumbnail": "tqma243xl-tq-am243",
+    "imageSource": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa243xL.jpg",
+    "variants": [
+      {
+        "id": "tqma243xl-tq-am243--mbax4xxl",
+        "carrier": "MBaX4XxL",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
+        "thumbnail": "tqma243xl-tq-am243--mbax4xxl",
+        "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
+        "count": 8
+      },
+      {
+        "id": "tqma243xl-tq-am243",
+        "carrier": "",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-LGA/TQMaX4XxL/TQMaX4XxL.UM.0100.pdf#page=28",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "tqma62xx-tq-am62",
+    "name": "TQMA62XX",
+    "vendor": "TQ",
+    "soc": "AM62",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TQ-3P-SOM-TQMA62XX",
+    "thumbnail": "tqma62xx-tq-am62",
+    "imageSource": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/TQMa62xx_schraeg_db_new.jpg",
+    "variants": [
+      {
+        "id": "tqma62xx-tq-am62--mba62xx",
+        "carrier": "MBa62xx",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf",
+        "thumbnail": "tqma62xx-tq-am62--mba62xx",
+        "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf",
+        "count": 6
+      },
+      {
+        "id": "tqma62xx-tq-am62",
+        "carrier": "",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa62xx/TQMa62xx.UM.0102.pdf#page=24",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "tqma64xxl-tq-am64",
+    "name": "TQMA64XXL",
+    "vendor": "TQ",
+    "soc": "AM64",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TQ-3P-SOM-TQMA64XXL",
+    "thumbnail": "tqma64xxl-tq-am64",
+    "imageSource": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa64xxL.jpg",
+    "variants": [
+      {
+        "id": "tqma64xxl-tq-am64--mbax4xxl",
+        "carrier": "MBaX4XxL",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
+        "thumbnail": "tqma64xxl-tq-am64--mbax4xxl",
+        "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
+        "count": 8
+      },
+      {
+        "id": "tqma64xxl-tq-am64",
+        "carrier": "",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-LGA/TQMaX4XxL/TQMaX4XxL.UM.0100.pdf#page=28",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "tqma335x-tq-am335",
+    "name": "TQMA335X",
+    "vendor": "TQ",
+    "soc": "AM335",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TQ-3P-SITARASOMS",
+    "thumbnail": "tqma335x-tq-am335",
+    "imageSource": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa335x.jpg",
+    "variants": [
+      {
+        "id": "tqma335x-tq-am335--mba335x",
+        "carrier": "MBa335x",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa335x/MBa335x.UM.0202.pdf",
+        "thumbnail": "tqma335x-tq-am335--mba335x",
+        "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa335x/MBa335x.UM.0202.pdf",
+        "count": 6
+      },
+      {
+        "id": "tqma335x-tq-am335",
+        "carrier": "",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa335x/TQMa335x.UM.0106.pdf#page=34",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "tqma57xx-tq-am57",
+    "name": "TQMA57XX",
+    "vendor": "TQ",
+    "soc": "AM57",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TQ-3P-SITARASOMS",
+    "thumbnail": "tqma57xx-tq-am57",
+    "imageSource": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/EMB_TQMa57xx_Produktbild_weiss.png",
+    "variants": [
+      {
+        "id": "tqma57xx-tq-am57--mba57xx",
+        "carrier": "MBa57xx",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa57xx/MBa57xx.UM.0101.pdf",
+        "thumbnail": "tqma57xx-tq-am57--mba57xx",
+        "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa57xx/MBa57xx.UM.0101.pdf",
+        "count": 14
+      },
+      {
+        "id": "tqma57xx-tq-am57",
+        "carrier": "",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa57xx/TQMa57xx.UM.0105.pdf#page=12",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "verdin-am62-toradex-am62",
+    "name": "VERDIN-AM62",
+    "vendor": "Toradex",
+    "soc": "AM62",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TRDX-3P-VERDIN-AM62",
+    "thumbnail": "verdin-am62-toradex-am62",
+    "imageSource": "https://docs.toradex.com/112405-verdin-am62-v1.0a_som.jpg",
+    "variants": [
+      {
+        "id": "verdin-am62-toradex-am62",
+        "carrier": "",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/modules/verdin-am62/",
+        "count": 1
+      },
+      {
+        "id": "verdin-am62-toradex-am62--dahlia-carrier-board",
+        "carrier": "Dahlia Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/dahlia-carrier-board/",
+        "thumbnail": "verdin-am62-toradex-am62--dahlia-carrier-board",
+        "imageSource": "https://docs.toradex.com/107218-dahlia-carrier-board.jpg",
+        "count": 3
+      },
+      {
+        "id": "verdin-am62-toradex-am62--mallow-carrier-board",
+        "carrier": "Mallow Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/mallow-carrier-board/",
+        "thumbnail": "verdin-am62-toradex-am62--mallow-carrier-board",
+        "imageSource": "https://docs.toradex.com/112709-mallow-carrier-board.png",
+        "count": 4
+      },
+      {
+        "id": "verdin-am62-toradex-am62--yavia-carrier-board",
+        "carrier": "Yavia Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/yavia/",
+        "thumbnail": "verdin-am62-toradex-am62--yavia-carrier-board",
+        "imageSource": "https://docs.toradex.com/111723-yavia-v1.0a-with-verdin-imx8mp-som-front.png",
+        "count": 3
+      },
+      {
+        "id": "verdin-am62-toradex-am62--ivy-carrier-board",
+        "carrier": "Ivy Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/ivy-carrier-board/",
+        "thumbnail": "verdin-am62-toradex-am62--ivy-carrier-board",
+        "imageSource": "https://docs.toradex.com/115981-ivy-carrier-board.png",
+        "count": 3
+      },
+      {
+        "id": "verdin-am62-toradex-am62--zinnia-carrier-board",
+        "carrier": "Zinnia Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/zinnia-carrier-board/",
+        "thumbnail": "verdin-am62-toradex-am62--zinnia-carrier-board",
+        "imageSource": "https://docs.toradex.com/118458-zinnia_front.jpg",
+        "count": 1
+      },
+      {
+        "id": "verdin-am62-toradex-am62--verdin-development-board",
+        "carrier": "Verdin Development Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/verdin-development-board/",
+        "thumbnail": "verdin-am62-toradex-am62--verdin-development-board",
+        "imageSource": "https://docs.toradex.com/107195-verdin-developement-board-slanding.jpg",
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": "verdin-am62p-toradex-am62p",
+    "name": "VERDIN-AM62P",
+    "vendor": "Toradex",
+    "soc": "AM62P",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TRDX-3P-VERDIN-AM62P",
+    "thumbnail": "verdin-am62p-toradex-am62p",
+    "imageSource": "https://docs.toradex.com/116529-verdin-am62p.png",
+    "variants": [
+      {
+        "id": "verdin-am62p-toradex-am62p",
+        "carrier": "",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/modules/verdin-am62p/",
+        "count": 1
+      },
+      {
+        "id": "verdin-am62p-toradex-am62p--dahlia-carrier-board",
+        "carrier": "Dahlia Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/dahlia-carrier-board/",
+        "thumbnail": "verdin-am62p-toradex-am62p--dahlia-carrier-board",
+        "imageSource": "https://docs.toradex.com/107218-dahlia-carrier-board.jpg",
+        "count": 3
+      },
+      {
+        "id": "verdin-am62p-toradex-am62p--mallow-carrier-board",
+        "carrier": "Mallow Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/mallow-carrier-board/",
+        "thumbnail": "verdin-am62p-toradex-am62p--mallow-carrier-board",
+        "imageSource": "https://docs.toradex.com/112709-mallow-carrier-board.png",
+        "count": 4
+      },
+      {
+        "id": "verdin-am62p-toradex-am62p--yavia-carrier-board",
+        "carrier": "Yavia Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/yavia/",
+        "thumbnail": "verdin-am62p-toradex-am62p--yavia-carrier-board",
+        "imageSource": "https://docs.toradex.com/111723-yavia-v1.0a-with-verdin-imx8mp-som-front.png",
+        "count": 3
+      },
+      {
+        "id": "verdin-am62p-toradex-am62p--ivy-carrier-board",
+        "carrier": "Ivy Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/ivy-carrier-board/",
+        "thumbnail": "verdin-am62p-toradex-am62p--ivy-carrier-board",
+        "imageSource": "https://docs.toradex.com/115981-ivy-carrier-board.png",
+        "count": 3
+      },
+      {
+        "id": "verdin-am62p-toradex-am62p--zinnia-carrier-board",
+        "carrier": "Zinnia Carrier Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/zinnia-carrier-board/",
+        "thumbnail": "verdin-am62p-toradex-am62p--zinnia-carrier-board",
+        "imageSource": "https://docs.toradex.com/118458-zinnia_front.jpg",
+        "count": 1
+      },
+      {
+        "id": "verdin-am62p-toradex-am62p--verdin-development-board",
+        "carrier": "Verdin Development Board",
+        "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/verdin-development-board/",
+        "thumbnail": "verdin-am62p-toradex-am62p--verdin-development-board",
+        "imageSource": "https://docs.toradex.com/107195-verdin-developement-board-slanding.jpg",
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": "aquila-am69-toradex-am69",
+    "name": "AQUILA-AM69",
+    "vendor": "Toradex",
+    "soc": "AM69",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TRDX-3P-AQUILA-AM69",
+    "thumbnail": "aquila-am69-toradex-am69",
+    "imageSource": "https://docs.toradex.com/115262-aquila-ti-am69-system-on-module.png",
+    "variants": [
+      {
+        "id": "aquila-am69-toradex-am69",
+        "carrier": "",
+        "source": "https://developer.toradex.com/hardware/aquila-som-family/modules/aquila-am69/",
+        "count": 4
+      },
+      {
+        "id": "aquila-am69-toradex-am69--clover-carrier-board",
+        "carrier": "Clover Carrier Board",
+        "source": "https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/clover-carrier-board/",
+        "thumbnail": "aquila-am69-toradex-am69--clover-carrier-board",
+        "imageSource": "https://docs.toradex.com/117194-clover-carrier-board.png",
+        "count": 4
+      },
+      {
+        "id": "aquila-am69-toradex-am69--aquila-development-board",
+        "carrier": "Aquila Development Board",
+        "source": "https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/aquila-development-board/",
+        "thumbnail": "aquila-am69-toradex-am69--aquila-development-board",
+        "imageSource": "https://docs.toradex.com/115452-aquila-development-board.png",
+        "count": 14
+      },
+      {
+        "id": "aquila-am69-toradex-am69--lotus-carrier-board",
+        "carrier": "Lotus Carrier Board",
+        "source": "https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/lotus-carrier-board/",
+        "thumbnail": "aquila-am69-toradex-am69--lotus-carrier-board",
+        "imageSource": "https://docs.toradex.com/119449-lotus-carrier-board.png",
+        "reason": "Toradex identifies Lotus as an Aquila carrier. Its public block diagram does not assign individual header contacts."
+      }
+    ]
+  },
+  {
+    "id": "axon-am62x-technexion-am62",
+    "name": "AXON-AM62X",
+    "vendor": "Technexion",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/TECHN-3P-SOM-AXON-AM62",
+    "variants": [
+      {
+        "id": "axon-am62x-technexion-am62",
+        "carrier": "",
+        "source": "https://www.ti.com/tool/TECHN-3P-SOM-AXON-AM62"
+      }
+    ]
+  },
+  {
+    "id": "rovy-4vm-technexion-tda4vm",
+    "name": "ROVY-4VM",
+    "vendor": "Technexion",
+    "soc": "TDA4VM",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/TECHN-3P-SOM-ROVY-4VM",
+    "thumbnail": "rovy-4vm-technexion-tda4vm",
+    "imageSource": "https://www.ti.com/content/dam/videos/external-videos/en-us/10/3816841626001/build-cost-effective-robots-faster-rovy-4vm.mp4/subassets/build-cost-effective-robots-faster-rovy-4vm-presentation.pdf#page=14",
+    "variants": [
+      {
+        "id": "rovy-4vm-technexion-tda4vm",
+        "carrier": "",
+        "source": "https://www.ti.com/content/dam/videos/external-videos/en-us/10/3816841626001/build-cost-effective-robots-faster-rovy-4vm.mp4/subassets/build-cost-effective-robots-faster-rovy-4vm-presentation.pdf"
+      },
+      {
+        "id": "rovy-4vm-technexion-tda4vm--rovy-evm",
+        "carrier": "ROVY-EVM",
+        "source": "https://www.ti.com/content/dam/videos/external-videos/en-us/10/3816841626001/build-cost-effective-robots-faster-rovy-4vm.mp4/subassets/build-cost-effective-robots-faster-rovy-4vm-presentation.pdf",
+        "thumbnail": "rovy-4vm-technexion-tda4vm--rovy-evm",
+        "imageSource": "https://www.ti.com/content/dam/videos/external-videos/en-us/10/3816841626001/build-cost-effective-robots-faster-rovy-4vm.mp4/subassets/build-cost-effective-robots-faster-rovy-4vm-presentation.pdf#page=21"
+      }
+    ]
+  },
+  {
+    "id": "phycore-am62x-phytec-am62",
+    "name": "phyCORE-AM62x",
+    "vendor": "Phytec",
+    "soc": "AM62",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-KIT-AM62",
+    "thumbnail": "phycore-am62x-phytec-am62",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyCORE-AM62_43x32_front_new.png?v=1793299127&width=900",
+    "variants": [
+      {
+        "id": "phycore-am62x-phytec-am62--phyboard-lyra-pba-c-24-a5",
+        "carrier": "phyBOARD-Lyra (PBA-C-24.A5)",
+        "source": "https://phytec.com/products/phyboard-am62x-development-kit",
+        "thumbnail": "phycore-am62x-phytec-am62--phyboard-lyra-pba-c-24-a5",
+        "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM62x_front_new.png?v=1795225559&width=1200",
+        "count": 1
+      },
+      {
+        "id": "phycore-am62x-phytec-am62",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phycore-am62x/"
+      }
+    ]
+  },
+  {
+    "id": "phycore-am62x-dsc-phytec-am62",
+    "name": "phyCORE-AM62x-DSC",
+    "vendor": "Phytec",
+    "soc": "AM62",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-KIT-AM62",
+    "thumbnail": "phycore-am62x-dsc-phytec-am62",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyCORE-AM62DSC_40x40_front_new.png?v=1793299127&width=2400",
+    "variants": [
+      {
+        "id": "phycore-am62x-dsc-phytec-am62",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phycore-am62x/"
+      }
+    ]
+  },
+  {
+    "id": "phycore-am67x-phytec-am67",
+    "name": "phyCORE-AM67x",
+    "vendor": "Phytec",
+    "soc": "AM67",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-PHYCORE-AM67",
+    "thumbnail": "phycore-am67x-phytec-am67",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyCORE-AM67_39x55_front_new.png?v=1793299127&width=900",
+    "variants": [
+      {
+        "id": "phycore-am67x-phytec-am67--phyboard-rigel-pba-c-36-a2",
+        "carrier": "phyBOARD-Rigel (PBA-C-36.A2)",
+        "source": "https://phytec.com/products/phyboard-am67x-development-kit",
+        "thumbnail": "phycore-am67x-phytec-am67--phyboard-rigel-pba-c-36-a2",
+        "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM67x_front_new.png?v=1795225559&width=1200",
+        "count": 1,
+        "partial": true
+      },
+      {
+        "id": "phycore-am67x-phytec-am67",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phycore-am67x/"
+      }
+    ]
+  },
+  {
+    "id": "phycore-am62a-phytec-am62a",
+    "name": "phyCore-AM62A",
+    "vendor": "Phytec",
+    "soc": "AM62A",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-PHYCORE-AM62A",
+    "thumbnail": "phycore-am62a-phytec-am62a",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyCORE-AM62A_40x40_front_new.png?v=1793303792&width=900",
+    "variants": [
+      {
+        "id": "phycore-am62a-phytec-am62a--phyboard-lyra-pba-c-24-a5",
+        "carrier": "phyBOARD-Lyra (PBA-C-24.A5)",
+        "source": "https://phytec.com/products/phyboard-am62ax-development-kit",
+        "thumbnail": "phycore-am62a-phytec-am62a--phyboard-lyra-pba-c-24-a5",
+        "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM62A_front_new.png?v=1795225559&width=1200",
+        "count": 1,
+        "partial": true
+      },
+      {
+        "id": "phycore-am62a-phytec-am62a",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phycore-am62a/"
+      }
+    ]
+  },
+  {
+    "id": "phycore-am64x-phytec-am64",
+    "name": "phyCore-AM64x",
+    "vendor": "Phytec",
+    "soc": "AM64",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-KIT-AM64",
+    "thumbnail": "phycore-am64x-phytec-am64",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyCORE-AM64_50x37_front_new.png?v=1793299127&width=900",
+    "variants": [
+      {
+        "id": "phycore-am64x-phytec-am64--phyboard-electra-pba-c-25-a2",
+        "carrier": "phyBOARD-Electra (PBA-C-25.A2)",
+        "source": "https://phytec.com/products/phyboard-am64x-development-kit",
+        "thumbnail": "phycore-am64x-phytec-am64--phyboard-electra-pba-c-25-a2",
+        "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM64x_front_new.png?v=1795225559&width=1200",
+        "count": 2
+      },
+      {
+        "id": "phycore-am64x-phytec-am64",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phycore-am64x/"
+      }
+    ]
+  },
+  {
+    "id": "phycore-am57x-phytec-am57",
+    "name": "phyCore-AM57x",
+    "vendor": "Phytec",
+    "soc": "AM57",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-PHYCORE-AM57X",
+    "thumbnail": "phycore-am57x-phytec-am57",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyCORE-AM57_55x45_front_new.png?v=1793299127&width=900",
+    "variants": [
+      {
+        "id": "phycore-am57x-phytec-am57",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phycore-am57x/",
+        "count": 2
+      },
+      {
+        "id": "phycore-am57x-phytec-am57--pcm-948-pcb-1435-2",
+        "carrier": "PCM-948 (PCB 1435.2)",
+        "source": "https://www.phytec.de/fileadmin/legacy/downloads/Manuals/L-815e_4.pdf",
+        "thumbnail": "phycore-am57x-phytec-am57--pcm-948-pcb-1435-2",
+        "imageSource": "https://www.phytec.de/fileadmin/legacy/downloads/Manuals/L-815e_4.pdf#page=50",
+        "count": 6
+      },
+      {
+        "id": "phycore-am57x-phytec-am57--pcm-948-a6",
+        "carrier": "PCM-948.A6",
+        "source": "https://phytec.com/products/phycore-am57x-development-kit",
+        "thumbnail": "phycore-am57x-phytec-am57--pcm-948-a6",
+        "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM57x_front_new.png?v=1795462568&width=1200"
+      }
+    ]
+  },
+  {
+    "id": "phycore-am335x-phytec-am335",
+    "name": "phyCore-AM335x",
+    "vendor": "Phytec",
+    "soc": "AM335",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-PHYCORE-AM335X",
+    "thumbnail": "phycore-am335x-phytec-am335",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyCORE-AM335_50x40_front_new.png?v=1793299127&width=900",
+    "variants": [
+      {
+        "id": "phycore-am335x-phytec-am335",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phycore-am335x/",
+        "count": 2
+      },
+      {
+        "id": "phycore-am335x-phytec-am335--pcm-953-pcb-1359-2",
+        "carrier": "PCM-953 (PCB 1359.2)",
+        "source": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf",
+        "thumbnail": "phycore-am335x-phytec-am335--pcm-953-pcb-1359-2",
+        "imageSource": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf#page=73",
+        "count": 3
+      },
+      {
+        "id": "phycore-am335x-phytec-am335--pcm-953-a3",
+        "carrier": "PCM-953.A3",
+        "source": "https://phytec.com/products/phycore-am335x-development-kit",
+        "thumbnail": "phycore-am335x-phytec-am335--pcm-953-a3",
+        "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM335x_front_new.png?v=1795226904&width=1200"
+      }
+    ]
+  },
+  {
+    "id": "osd62x-octavo-am62",
+    "name": "OSD62X",
+    "vendor": "Octavo",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/OCTVO-3P-OSD62X",
+    "thumbnail": "osd62x-octavo-am62",
+    "imageSource": "https://dam.ti.com/transform/13cf43a7-5b94-4058-83b9-2cbb9262baa3/OCTVO-3P-OSD62X-angled",
+    "variants": [
+      {
+        "id": "osd62x-octavo-am62",
+        "carrier": "",
+        "source": "https://octavosystems.com/octavo_products/osd62x/"
+      }
+    ]
+  },
+  {
+    "id": "m2a-am62xx-tessolve-am62",
+    "name": "M2A-AM62XX",
+    "vendor": "Tessolve",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.tessolve.com/wp-content/uploads/2023/01/TI-Module-Datasheet.pdf",
+    "thumbnail": "m2a-am62xx-tessolve-am62",
+    "imageSource": "https://www.tessolve.com/wp-content/uploads/2023/01/TI-Module-Datasheet.pdf#page=1",
+    "variants": [
+      {
+        "id": "m2a-am62xx-tessolve-am62",
+        "carrier": "",
+        "source": "https://www.tessolve.com/wp-content/uploads/2023/01/TI-Module-Datasheet.pdf",
+        "reason": "SMARC 2.1 module. The product brief does not specify individual contacts."
+      },
+      {
+        "id": "m2a-am62xx-tessolve-am62--ti-am62x-application-board",
+        "carrier": "TI AM62x Application Board",
+        "source": "https://www.tessolve.com/wp-content/uploads/2023/01/TI-Module-Datasheet.pdf#page=3",
+        "thumbnail": "m2a-am62xx-tessolve-am62--ti-am62x-application-board",
+        "imageSource": "https://www.tessolve.com/wp-content/uploads/2023/01/TI-Module-Datasheet.pdf#page=3",
+        "reason": "Tessolve documents the carrier interfaces without individual pin assignments."
+      }
+    ]
+  },
+  {
+    "id": "be-am6254-bytesatwork-am62",
+    "name": "BE-AM6254",
+    "vendor": "BytesAtWork",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/BYTES-3P-BE-AM6254",
+    "thumbnail": "be-am6254-bytesatwork-am62",
+    "imageSource": "https://dam.ti.com/transform/e8d5d8a5-7322-4bf3-9041-2abeb29b3909/BYTES-3P-BE-AM6254-angled",
+    "variants": [
+      {
+        "id": "be-am6254-bytesatwork-am62",
+        "carrier": "",
+        "source": "https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteENGINE_AM62xx-3.pdf",
+        "count": 4
+      },
+      {
+        "id": "be-am6254-bytesatwork-am62--bytedevkit-am62xx",
+        "carrier": "byteDEVKIT AM62xx",
+        "source": "https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteDEVKIT_AM62xx.pdf",
+        "modulePhoto": true,
+        "count": 7
+      }
+    ]
+  },
+  {
+    "id": "fet6254-c-forlinx-am62",
+    "name": "FET6254-C",
+    "vendor": "Forlinx",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/FORLX-3P-FET6254-C",
+    "thumbnail": "fet6254-c-forlinx-am62",
+    "imageSource": "https://www.forlinx.com/file.php?f=product/product_13934.png&t=png&o=product&s=&v=1743573478",
+    "variants": [
+      {
+        "id": "fet6254-c-forlinx-am62--ok6254-c",
+        "carrier": "OK6254-C",
+        "source": "https://www.forlinx.net/single-board-computer/am6254-development-board-132.html",
+        "count": 7
+      },
+      {
+        "id": "fet6254-c-forlinx-am62",
+        "carrier": "",
+        "source": "https://www.forlinx.net/product/am625x-system-on-module-127.html"
+      }
+    ]
+  },
+  {
+    "id": "osm-lf-am62-iesy-am62",
+    "name": "OSM-LF-AM62",
+    "vendor": "Iesy",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/IESY-3P-OSM-LF-AM62",
+    "thumbnail": "osm-lf-am62-iesy-am62",
+    "imageSource": "https://dam.ti.com/transform/fd1b6a9c-b634-4113-ba5f-14acbb1b4776/IESY-OSM-LF-AM6234-top",
+    "variants": [
+      {
+        "id": "osm-lf-am62-iesy-am62",
+        "carrier": "",
+        "source": "https://www.ti.com/tool/IESY-3P-OSM-LF-AM62",
+        "reason": "Individual module contact assignments have not been verified."
+      }
+    ]
+  },
+  {
+    "id": "mitysom-am62-critical-link-am62",
+    "name": "MITYSOM-AM62",
+    "vendor": "Critical Link",
+    "soc": "AM62",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/CRLNK-3P-MITYSOM-AM62",
+    "thumbnail": "mitysom-am62-critical-link-am62",
+    "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-900x600-1.png",
+    "variants": [
+      {
+        "id": "mitysom-am62-critical-link-am62",
+        "carrier": "",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62_Datasheet.pdf",
+        "count": 1
+      },
+      {
+        "id": "mitysom-am62-critical-link-am62--mitysom-am62-development-kit",
+        "carrier": "MitySOM-AM62 Development Kit",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf",
+        "thumbnail": "mitysom-am62-critical-link-am62--mitysom-am62-development-kit",
+        "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "mitysom-am62a-critical-link-am62a",
+    "name": "MITYSOM-AM62A",
+    "vendor": "Critical Link",
+    "soc": "AM62A",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/CRLNK-3P-MITYSOM-AM62A",
+    "thumbnail": "mitysom-am62a-critical-link-am62a",
+    "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62A-900x600-1.png",
+    "variants": [
+      {
+        "id": "mitysom-am62a-critical-link-am62a",
+        "carrier": "",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62A_Datasheet.pdf",
+        "count": 1
+      },
+      {
+        "id": "mitysom-am62a-critical-link-am62a--mitysom-am62-development-kit",
+        "carrier": "MitySOM-AM62 Development Kit",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf",
+        "thumbnail": "mitysom-am62a-critical-link-am62a--mitysom-am62-development-kit",
+        "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "mitysom-am62p-critical-link-am62p",
+    "name": "MITYSOM-AM62P",
+    "vendor": "Critical Link",
+    "soc": "AM62P",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/CRLNK-3P-MITYSOM-AM62P",
+    "thumbnail": "mitysom-am62p-critical-link-am62p",
+    "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62P-900x600-1.png",
+    "variants": [
+      {
+        "id": "mitysom-am62p-critical-link-am62p",
+        "carrier": "",
+        "source": "https://www.criticallink.com/wp-content/uploads/60-000092_MitySOM-AM62P_Datasheet.pdf",
+        "count": 1
+      },
+      {
+        "id": "mitysom-am62p-critical-link-am62p--mitysom-am62-development-kit",
+        "carrier": "MitySOM-AM62 Development Kit",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf",
+        "thumbnail": "mitysom-am62p-critical-link-am62p--mitysom-am62-development-kit",
+        "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "mitysom-am57x-critical-link-am57",
+    "name": "MITYSOM-AM57X",
+    "vendor": "Critical Link",
+    "soc": "AM57",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/CRLNK-3P-SOMS",
+    "thumbnail": "mitysom-am57x-critical-link-am57",
+    "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57-900x600-1.png",
+    "variants": [
+      {
+        "id": "mitysom-am57x-critical-link-am57",
+        "carrier": "",
+        "source": "https://www.criticallink.com/wp-content/uploads/60-000055-MitySOM-AM57_datasheet.pdf",
+        "count": 3
+      },
+      {
+        "id": "mitysom-am57x-critical-link-am57--mitysom-am57-f-development-kit",
+        "carrier": "MitySOM-AM57(F) Development Kit",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-DevKit-datasheet.pdf",
+        "thumbnail": "mitysom-am57x-critical-link-am57--mitysom-am57-f-development-kit",
+        "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Development-Kit-900x600-1.png",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "beacon-am62l-beacon-embedded-am62l",
+    "name": "BEACON-AM62L",
+    "vendor": "Beacon Embedded",
+    "soc": "AM62L",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/BEACN-3P-AM62L-SOM",
+    "thumbnail": "beacon-am62l-beacon-embedded-am62l",
+    "imageSource": "https://dam.ti.com/transform/b32b1a26-6952-48a4-8bf8-d944e594fe55/BEACN-3P-AM62L-SDK-top",
+    "variants": [
+      {
+        "id": "beacon-am62l-beacon-embedded-am62l",
+        "carrier": "",
+        "source": "https://beaconembedded.com/project/am62l-som/",
+        "reason": "Individual module contact assignments have not been verified."
+      }
+    ]
+  },
+  {
+    "id": "i-core-am62x-engicam-am62",
+    "name": "i.Core-AM62x",
+    "vendor": "Engicam",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/ENGCM-3P-ICORE-AM62X",
+    "thumbnail": "i-core-am62x-engicam-am62",
+    "imageSource": "https://dam.ti.com/transform/ebb11047-4b69-4377-ad6a-427ec29208ed/ENGCM-3P-ICORE-AM62x-top",
+    "variants": [
+      {
+        "id": "i-core-am62x-engicam-am62--c-touch-3-0",
+        "carrier": "C.Touch 3.0",
+        "source": "https://www.engicam.com/vis-prod/102905/ctouch-carrier-board-30",
+        "thumbnail": "i-core-am62x-engicam-am62--c-touch-3-0",
+        "imageSource": "https://www.engicam.com/ridimensiona.html/rem/800/600/020/custom/files/114421/ct10000_id102905_t1/c.Touch_3.0_white1.png",
+        "reason": "The vendor lists this carrier for i.Core AM62x. Header contacts have not been verified."
+      },
+      {
+        "id": "i-core-am62x-engicam-am62--c-touch-3-1",
+        "carrier": "C.Touch 3.1",
+        "source": "https://www.engicam.com/vis-prod/103292/ctouch-31",
+        "thumbnail": "i-core-am62x-engicam-am62--c-touch-3-1",
+        "imageSource": "https://www.engicam.com/ridimensiona.html/rem/800/600/020/custom/files/114421/ct10000_id103292_t1/C_TOUCH3.1_001.png",
+        "reason": "The vendor lists this carrier for i.Core AM62x. Header contacts have not been verified."
+      },
+      {
+        "id": "i-core-am62x-engicam-am62--edimm-2-0-starter-kit",
+        "carrier": "EDIMM 2.0 Starter Kit",
+        "source": "https://www.engicam.com/vis-prod/101366/EDIMM-2-0-STARTER-KIT-EDIMM-2-0-Form-Factor-Capacitive-Evaluation-Board",
+        "thumbnail": "i-core-am62x-engicam-am62--edimm-2-0-starter-kit",
+        "imageSource": "https://www.engicam.com/ridimensiona.html/rem/800/600/020/custom/files/114421/ct10000_id101366_t1/EDIMM2.0.png",
+        "reason": "The vendor lists this carrier for i.Core AM62x. Header contacts have not been verified."
+      },
+      {
+        "id": "i-core-am62x-engicam-am62",
+        "carrier": "",
+        "source": "https://www.ti.com/tool/ENGCM-3P-ICORE-AM62X",
+        "reason": "Individual module contact assignments have not been verified."
+      }
+    ]
+  },
+  {
+    "id": "pico-am62-aaeon-am62",
+    "name": "Pico-AM62",
+    "vendor": "Aaeon",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/AAEON-3P-PICOAM62",
+    "thumbnail": "pico-am62-aaeon-am62",
+    "imageSource": "https://dam.ti.com/transform/a7eda9ed-7d90-409e-a97f-c443c086f91f/AAEON-3P-PICOAM62-top",
+    "variants": [
+      {
+        "id": "pico-am62-aaeon-am62",
+        "carrier": "",
+        "source": "https://www.aaeon.com/en/product/detail/gateway-boardexpansion-board-pico-am62/specification",
+        "count": 14
+      }
+    ]
+  },
+  {
+    "id": "g405-vantron-am64",
+    "name": "G405",
+    "vendor": "Vantron",
+    "soc": "AM64",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/VANTRON-3P-AM6411",
+    "thumbnail": "g405-vantron-am64",
+    "imageSource": "https://dam.ti.com/transform/418f96b9-ff40-4a8c-acd8-dbeebc4ee5b4/Vantron-3P-AM6411-angled",
+    "variants": [
+      {
+        "id": "g405-vantron-am64",
+        "carrier": "",
+        "source": "https://vt-website-service.s3.us-west-1.amazonaws.com/G405_Edge_Computing_Gateway_User_Manual_V1_4_64e0c7f657.pdf#page=19",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "beaglemod-am62-beagleboard-am62",
+    "name": "BeagleMod-AM62",
+    "vendor": "BeagleBoard",
+    "soc": "AM62",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/BEAGL-3P-BEAGLEMOD-AM62",
+    "thumbnail": "beaglemod-am62-beagleboard-am62",
+    "imageSource": "https://www.beagleboard.org/app/uploads/2024/10/bealgemod-am62-top-scaled-e1736303429885.webp",
+    "variants": [
+      {
+        "id": "beaglemod-am62",
+        "carrier": "",
+        "source": "https://www.beagleboard.org/boards/beaglemod-am62",
+        "reason": "The AM62-MQ4-16 is a solder-down OSM Size-M module. Connector assignments depend on the carrier board. No verified carrier pin map is available."
+      }
+    ]
+  },
+  {
+    "id": "smarc-sam67-kontron-am67",
+    "name": "SMARC-sAM67",
+    "vendor": "Kontron",
+    "soc": "AM67",
+    "tier": "Registered",
+    "url": "https://www.kontron.com/landingpages/cn/products/smarc-sam67/p186374",
+    "thumbnail": "smarc-sam67-kontron-am67",
+    "imageSource": "https://www.kontron.com/var/product-renderings/SMARC-sAM67/img/a_SMARC-sAM67_per.jpg",
+    "variants": [
+      {
+        "id": "smarc-sam67-kontron-am67",
+        "carrier": "",
+        "source": "https://www.kontron.com/landingpages/cn/products/smarc-sam67/p186374",
+        "reason": "SMARC contact functions have not been confirmed for this module."
+      }
+    ]
+  },
+  {
+    "id": "phyflex-am62l-phytec-am62l",
+    "name": "PHYFLEX-AM62L",
+    "vendor": "Phytec",
+    "soc": "AM62L",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-PHYFLEX-AM62L",
+    "thumbnail": "phyflex-am62l-phytec-am62l",
+    "imageSource": "https://www.phytec.eu/fileadmin/_processed_/f/8/csm_phyFLEX-AM62Lx-FPSC_1627-0-front@2x_6d76e6b840.jpg",
+    "variants": [
+      {
+        "id": "phyflex-am62l-phytec-am62l",
+        "carrier": "",
+        "source": "https://www.phytec.eu/en/produkte/system-on-modules/phyflex-am62lx-fpsc/"
+      },
+      {
+        "id": "phyflex-am62l-phytec-am62l--phyflex-libra",
+        "carrier": "phyFLEX-Libra",
+        "source": "https://www.phytec.de/produkte/development-kits/phyflex-am62l-fpsc-kit/",
+        "thumbnail": "phyflex-am62l-phytec-am62l--phyflex-libra",
+        "imageSource": "https://www.phytec.de/fileadmin/_processed_/8/b/csm_phyBOARD-Libra_1618.1_mSoM-AM62L-FPSC_1627-0_o@2x_089321569a.jpg"
+      }
+    ]
+  },
+  {
+    "id": "carbonam62l-ezurio-am62l",
+    "name": "CarbonAM62L",
+    "vendor": "Ezurio",
+    "soc": "AM62L",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/EZURI-3P-CARBONAM62L",
+    "thumbnail": "carbonam62l-ezurio-am62l",
+    "imageSource": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-02/Carbon-AM62L-nowireless-front.497.png",
+    "variants": [
+      {
+        "id": "carbonam62l-ezurio-am62l--generic-osm-evaluation-kit",
+        "carrier": "Generic OSM Evaluation Kit",
+        "source": "https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit",
+        "thumbnail": "carbonam62l-ezurio-am62l--generic-osm-evaluation-kit",
+        "imageSource": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png",
+        "count": 14
+      },
+      {
+        "id": "carbonam62l-ezurio-am62l",
+        "carrier": "",
+        "source": "https://www.ezurio.com/product/carbon-am62l-osm-sf-som",
+        "reason": "Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts."
+      }
+    ]
+  },
+  {
+    "id": "rchd-am62-conclusive-engineering-am62",
+    "name": "RCHD-AM62",
+    "vendor": "Conclusive Engineering",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/CONCL-3P-RCHD-AM62",
+    "thumbnail": "rchd-am62-conclusive-engineering-am62",
+    "imageSource": "https://dam.ti.com/transform/ece08bda-9a0c-43fa-a459-7f4fd09e933e/CONCL-RCHD-AM62-angled",
+    "variants": [
+      {
+        "id": "rchd-am62-conclusive-engineering-am62",
+        "carrier": "",
+        "source": "https://conclusive.atlassian.net/wiki/spaces/CW/pages/66879519/RCHD-AM62",
+        "reason": "Individual module contact assignments have not been verified."
+      }
+    ]
+  },
+  {
+    "id": "hz-core-am62x-hzhytech-am62",
+    "name": "HZ-CORE-AM62X",
+    "vendor": "HZHYTECH",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/HZHYT-3P-HZ-CORE-AM62X",
+    "thumbnail": "hz-core-am62x-hzhytech-am62",
+    "imageSource": "https://dam.ti.com/transform/e5fca4da-ac30-462b-b2bc-0af71532d0a1/HZHYT-3P-HZ-CORE-AM62X-angled",
+    "variants": [
+      {
+        "id": "hz-core-am62x-hzhytech-am62",
+        "carrier": "",
+        "source": "https://www.ti.com/tool/HZHYT-3P-HZ-CORE-AM62X"
+      },
+      {
+        "id": "hz-core-am62x-hzhytech-am62--hz-kit-am62x",
+        "carrier": "HZ-KIT-AM62X",
+        "source": "https://www.ti.com/tool/HZHYT-3P-HZ-CORE-AM62X"
+      }
+    ]
+  },
+  {
+    "id": "myc-ym62x-myir-am62",
+    "name": "MYC-YM62X",
+    "vendor": "MYIR",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/MYIR-3P-YM62X",
+    "thumbnail": "myc-ym62x-myir-am62",
+    "imageSource": "https://dam.ti.com/transform/229a5529-7946-480c-808c-9a6886f48a6f/MYC-YM62X-SOM-1-top",
+    "variants": [
+      {
+        "id": "myc-ym62x-myir-am62",
+        "carrier": "",
+        "source": "https://myirtech.com/down-load1.asp?id=1048",
+        "count": 2
+      },
+      {
+        "id": "myc-ym62x-myir-am62--myd-ym62x",
+        "carrier": "MYD-YM62X",
+        "source": "https://www.myirtech.com/list.asp?id=730",
+        "thumbnail": "myc-ym62x-myir-am62--myd-ym62x",
+        "imageSource": "https://www.myirtech.com/attached/image/20230808/mydym62xtop.jpg"
+      }
+    ]
+  },
+  {
+    "id": "tqma67xx-tq-am67",
+    "name": "TQMa67xx / TQMa67xxL",
+    "vendor": "TQ",
+    "soc": "AM67",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/TQ-3P-SOM-TQMA67XX",
+    "thumbnail": "tqma67xx-tq-am67",
+    "imageSource": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/TQMa67xx_Webprodukt_new.jpg",
+    "variants": [
+      {
+        "id": "tqma67xx-tq-am67--mba67xx",
+        "carrier": "MBa67xx",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/MBa67xx.UM.0100.pdf",
+        "thumbnail": "tqma67xx-tq-am67--mba67xx",
+        "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/MBa67xx.UM.0100.pdf",
+        "count": 5
+      },
+      {
+        "id": "tqma67xx-tq-am67",
+        "carrier": "",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/TQMa67xx.UM.0100.pdf#page=24",
+        "count": 2
+      }
+    ]
+  },
+  {
+    "id": "phycore-am68a-phytec-am68",
+    "name": "phyCORE-AM68A",
+    "vendor": "Phytec",
+    "soc": "AM68",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-PHYCORE-AM68",
+    "thumbnail": "phycore-am68a-phytec-am68",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyCORE-AM68A_57x54_front_new.png?v=1793299127&width=900",
+    "variants": [
+      {
+        "id": "phycore-am68a-phytec-am68",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phycore-am68a/"
+      },
+      {
+        "id": "phycore-am68a-phytec-am68--phyboard-am68ax-pba-c-27-001-a1",
+        "carrier": "phyBOARD-AM68Ax (PBA-C-27-001.A1)",
+        "source": "https://phytec.com/products/phyboard-am68ax-development-kit",
+        "thumbnail": "phycore-am68a-phytec-am68--phyboard-am68ax-pba-c-27-001-a1",
+        "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM68Ax_front_new.png?v=1795225558&width=1200"
+      }
+    ]
+  },
+  {
+    "id": "conga-stda4-congatec-tda4vm",
+    "name": "conga-STDA4",
+    "vendor": "congatec",
+    "soc": "TDA4VM",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/CONGA-3P-STDA4",
+    "thumbnail": "conga-stda4-congatec-tda4vm",
+    "imageSource": "https://dam.ti.com/transform/e3fba872-7a74-456b-aa4d-2c161406a36a/CONGA-STDA4-DRA829J-top",
+    "variants": [
+      {
+        "id": "conga-stda4-congatec-tda4vm",
+        "carrier": "",
+        "source": "https://www.congatec.com/fileadmin/user_upload/Documents/Manual/conga-STDA4.pdf",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "byteengine-am62l-osm-bytesatwork-am62l",
+    "name": "byteENGINE AM62L OSM",
+    "vendor": "BytesAtWork",
+    "soc": "AM62L",
+    "tier": "Registered",
+    "url": "https://bytesatwork.io/en/shop/produkte/925048-byteENGINE-AM62L-OSM.php",
+    "variants": [
+      {
+        "id": "byteengine-am62l-osm-bytesatwork-am62l",
+        "carrier": "",
+        "source": "https://bytewiki.readthedocs.io/en/latest/som/am62l_osm.html",
+        "reason": "The module pinout workbook requires vendor access."
+      },
+      {
+        "id": "byteengine-am62l-osm-bytesatwork-am62l--bytedevkit-osm-am62l",
+        "carrier": "byteDEVKIT OSM AM62L",
+        "source": "https://bytewiki.readthedocs.io/en/latest/devkit/bytedevkit_osm_am62l.html",
+        "reason": "The AM62L OSM-S module is soldered to this board. Confirm header assignments in the carrier documentation."
+      }
+    ]
+  },
+  {
+    "id": "byteengine-am62p54-bytesatwork-am62p",
+    "name": "byteENGINE AM62P54",
+    "vendor": "BytesAtWork",
+    "soc": "AM62P",
+    "tier": "Registered",
+    "url": "https://bytesatwork.io/en/shop/produkte/700719-byteENGINE-AM62P54.php",
+    "variants": [
+      {
+        "id": "byteengine-am62p54-bytesatwork-am62p",
+        "carrier": "",
+        "source": "https://bytesatwork.io/en/shop/produkte/700719-byteENGINE-AM62P54.php",
+        "reason": "Individual module contact assignments have not been verified."
+      }
+    ]
+  },
+  {
+    "id": "som-tl62lx-tronlong-am62l",
+    "name": "SOM-TL62Lx",
+    "vendor": "Tronlong",
+    "soc": "AM62L",
+    "tier": "Registered",
+    "url": "https://www.tronlong.com/productinfo267.html",
+    "thumbnail": "som-tl62lx-tronlong-am62l",
+    "imageSource": "https://www.tronlong.com/upload/goods/2026-05/6a153830f2524.png",
+    "variants": [
+      {
+        "id": "som-tl62lx-tronlong-am62l",
+        "carrier": "",
+        "source": "https://www.tronlong.com/productinfo267.html"
+      },
+      {
+        "id": "som-tl62lx-tronlong-am62l--tl62lx-minievm",
+        "carrier": "TL62Lx-MiniEVM",
+        "source": "https://www.tronlong.com/upload/download/TL62Lx-MiniEVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf",
+        "thumbnail": "som-tl62lx-tronlong-am62l--tl62lx-minievm",
+        "imageSource": "https://www.tronlong.com/upload/download/TL62Lx-MiniEVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf#page=4"
+      }
+    ]
+  },
+  {
+    "id": "myc-ym62lx-myir-am62l",
+    "name": "MYC-YM62LX",
+    "vendor": "MYIR",
+    "soc": "AM62L",
+    "tier": "Registered",
+    "url": "https://www.myirtech.com/list.asp?id=844",
+    "thumbnail": "myc-ym62lx-myir-am62l",
+    "imageSource": "https://www.myirtech.com/attached/image/20260223/mycym62lxtop300.jpg",
+    "variants": [
+      {
+        "id": "myc-ym62lx-myir-am62l",
+        "carrier": "",
+        "source": "https://www.myirtech.com/list.asp?id=844"
+      },
+      {
+        "id": "myc-ym62lx-myir-am62l--myd-ym62lx",
+        "carrier": "MYD-YM62LX",
+        "source": "https://www.myirtech.com/list.asp?id=844",
+        "thumbnail": "myc-ym62lx-myir-am62l--myd-ym62lx",
+        "imageSource": "https://www.myirtech.com/attached/image/20260223/mydym62lxtop.jpg"
+      }
+    ]
+  },
+  {
+    "id": "vosm62l-vantron-am62l",
+    "name": "VOSM62L",
+    "vendor": "Vantron",
+    "soc": "AM62L",
+    "tier": "Registered",
+    "url": "https://vantrontech.us/product/3375-VOSM62LTIAM62L32Module",
+    "thumbnail": "vosm62l-vantron-am62l",
+    "imageSource": "https://vt-website-service.s3.us-west-1.amazonaws.com/62_L_ae9443bc07.jpg",
+    "variants": [
+      {
+        "id": "vosm62l-vantron-am62l",
+        "carrier": "",
+        "source": "https://vt-website-service.s3.us-west-1.amazonaws.com/VOSM_62_L_System_on_Module_Datasheet_V1_5_2e1e788ffc.pdf#page=4",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "phycore-am62p-phytec-am62p",
+    "name": "phyCORE-AM62P",
+    "vendor": "Phytec",
+    "soc": "AM62P",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-PHYCORE-AM62P",
+    "thumbnail": "phycore-am62p-phytec-am62p",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyCORE-AM62P_35x50_front_new.png?v=1793299127&width=900",
+    "variants": [
+      {
+        "id": "phycore-am62p-phytec-am62p--phyboard-lynx-pba-c-37-a1",
+        "carrier": "phyBOARD-Lynx (PBA-C-37.A1)",
+        "source": "https://phytec.com/products/phyboard-am62px-development-kit",
+        "thumbnail": "phycore-am62p-phytec-am62p--phyboard-lynx-pba-c-37-a1",
+        "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM62P_front_new.png?v=1795225559&width=1200",
+        "count": 1
+      },
+      {
+        "id": "phycore-am62p-phytec-am62p",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phycore-am62px/"
+      }
+    ]
+  },
+  {
+    "id": "phyflex-am62p-phytec-am62p",
+    "name": "phyFLEX-AM62P",
+    "vendor": "Phytec",
+    "soc": "AM62P",
+    "tier": "Premium",
+    "url": "https://www.ti.com/tool/PHYTC-3P-PHYFLEX-AM62P",
+    "thumbnail": "phyflex-am62p-phytec-am62p",
+    "imageSource": "https://phytec.com/cdn/shop/files/phyFLEX-AM62P_37x40_front_new.png?v=1793299127&width=900",
+    "variants": [
+      {
+        "id": "phyflex-am62p-phytec-am62p--phyflex-libra",
+        "carrier": "phyFLEX-Libra",
+        "source": "https://phytec.com/products/phyflex%C2%AE-am62p-fpsc%C2%AE-development-kit",
+        "thumbnail": "phyflex-am62p-phytec-am62p--phyflex-libra",
+        "imageSource": "https://phytec.com/cdn/shop/files/phyFLEX-AM62P_Libra-3_front_web.png?v=1792776654&width=1200",
+        "count": 1
+      },
+      {
+        "id": "phyflex-am62p-phytec-am62p",
+        "carrier": "",
+        "source": "https://www.phytec.com/product/phyflex-am62px/"
+      }
+    ]
+  },
+  {
+    "id": "tqma62lxxoa-s-tq-am62l",
+    "name": "TQMa62LxxOA-S",
+    "vendor": "TQ",
+    "soc": "AM62L",
+    "tier": "Premium",
+    "url": "https://www.tq-group.com/en/products/tq-embedded/cpu-families/arm-architecture/tqma62lxxoa-s/",
+    "thumbnail": "tqma62lxxoa-s-tq-am62l",
+    "imageSource": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/emb_tqma62Lxxoa-s_new_produktbild.jpg",
+    "variants": [
+      {
+        "id": "tqma62lxxoa-s-tq-am62l",
+        "carrier": "",
+        "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/OSM/TQMa62LxxOA-S/TQMa62LxxOA-S.UM.0001.pdf#page=21",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "osm-s-am62l-kontron-am62l",
+    "name": "OSM-S AM62L",
+    "vendor": "Kontron",
+    "soc": "AM62L",
+    "tier": "Registered",
+    "url": "https://www.kontron.com/en/products/som-osm-s-am62l/p189468",
+    "thumbnail": "osm-s-am62l-kontron-am62l",
+    "imageSource": "https://pim.kontron.com/products/boards-and-standard-form-factors/som/som-osm/som-osm-s-am62l/189468_images324955_kontronelectronics.png?t=1776859281",
+    "variants": [
+      {
+        "id": "osm-s-am62l-kontron-am62l--dk-am62l-dc-osm-s",
+        "carrier": "DK AM62L DC OSM-S",
+        "source": "https://docs.kontron-electronics.de/sw/ked/docs/docs/hw/am62l.html",
+        "modulePhoto": true,
+        "count": 3
+      },
+      {
+        "id": "osm-s-am62l-kontron-am62l",
+        "carrier": "",
+        "source": "https://www.kontron.com/en/products/som-osm-s-am62l/p189468",
+        "reason": "Individual module contact assignments have not been verified."
+      }
+    ]
+  },
+  {
+    "id": "mitysom-335x-critical-link-am335",
+    "name": "MitySOM-335x",
+    "vendor": "Critical Link",
+    "soc": "AM335",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/CRLNK-3P-SOMS",
+    "thumbnail": "mitysom-335x-critical-link-am335",
+    "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x-900x600-1.png",
+    "variants": [
+      {
+        "id": "mitysom-335x-critical-link-am335",
+        "carrier": "",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x_Datasheet.pdf",
+        "count": 1
+      },
+      {
+        "id": "mitysom-335x-critical-link-am335--mitysom-335x-development-kit",
+        "carrier": "MitySOM-335x Development Kit",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-335X-Development-Kit.pdf",
+        "thumbnail": "mitysom-335x-critical-link-am335--mitysom-335x-development-kit",
+        "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x-Development-Kit-900x600-1.png",
+        "count": 3
+      }
+    ]
+  },
+  {
+    "id": "mitysom-am57f-critical-link-am57",
+    "name": "MitySOM-AM57F",
+    "vendor": "Critical Link",
+    "soc": "AM57",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/CRLNK-3P-SOMS",
+    "thumbnail": "mitysom-am57f-critical-link-am57",
+    "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-900x600-1.png",
+    "variants": [
+      {
+        "id": "mitysom-am57f-critical-link-am57",
+        "carrier": "",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Data-Sheet.pdf",
+        "count": 3
+      },
+      {
+        "id": "mitysom-am57f-critical-link-am57--mitysom-am57-f-development-kit",
+        "carrier": "MitySOM-AM57(F) Development Kit",
+        "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-DevKit-datasheet.pdf",
+        "thumbnail": "mitysom-am57f-critical-link-am57--mitysom-am57-f-development-kit",
+        "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Development-Kit-900x600-1.png",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "beaglebadge-beagleboard-am62l",
+    "name": "BeagleBadge",
+    "vendor": "BeagleBoard",
+    "soc": "AM62L",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/BEAGLE-BADGE",
+    "boardId": "beaglebadge"
+  },
+  {
+    "id": "pocketbeagle-2-beagleboard-am62",
+    "name": "PocketBeagle 2",
+    "vendor": "BeagleBoard",
+    "soc": "AM62",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/BEAGL-POCKETBEAGLE-2",
+    "boardId": "pocketbeagle2"
+  },
+  {
+    "id": "beagley-ai-beagleboard-am67",
+    "name": "BeagleY-AI",
+    "vendor": "BeagleBoard",
+    "soc": "AM67",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/BEAGLEY-AI",
+    "boardId": "beagley-ai"
+  },
+  {
+    "id": "beagleplay-beagleboard-am62",
+    "name": "BeaglePlay",
+    "vendor": "BeagleBoard",
+    "soc": "AM62",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/BEAGL-PLAY-SBC",
+    "boardId": "beagleplay"
+  },
+  {
+    "id": "beaglebone-black-beagleboard-am335",
+    "name": "BeagleBone Black",
+    "vendor": "BeagleBoard",
+    "soc": "AM335",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/BEAGL-BONE-BLACK",
+    "thumbnail": "beaglebone-black-beagleboard-am335",
+    "imageSource": "https://raw.githubusercontent.com/beagleboard/beaglebone-black/c7bbdb9676c0cacc8dd9a2f656ee2dab34d98fca/images/bbb/DSC00481.png",
+    "variants": [
+      {
+        "id": "beaglebone-black",
+        "carrier": "",
+        "source": "https://www.beagleboard.org/boards/beaglebone-black",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "beaglebone-black-industrial-beagleboard-am335",
+    "name": "BeagleBone Black Industrial",
+    "vendor": "BeagleBoard",
+    "soc": "AM335",
+    "tier": "Preferred",
+    "url": "https://www.beagleboard.org/boards/beaglebone-black-industrial",
+    "thumbnail": "beaglebone-black-industrial-beagleboard-am335",
+    "imageSource": "https://raw.githubusercontent.com/beagleboard/beaglebone-black/c7bbdb9676c0cacc8dd9a2f656ee2dab34d98fca/images/bbb-industrial/DSC00486.png",
+    "variants": [
+      {
+        "id": "beaglebone-black-industrial",
+        "carrier": "",
+        "source": "https://www.beagleboard.org/boards/beaglebone-black-industrial",
+        "count": 4
+      }
+    ]
+  },
+  {
+    "id": "beaglebone-ai-64-beagleboard-tda4vm",
+    "name": "BeagleBone AI-64",
+    "vendor": "BeagleBoard",
+    "soc": "TDA4VM",
+    "tier": "Preferred",
+    "url": "https://www.ti.com/tool/BEAGL-BONE-AI-64",
+    "boardId": "beaglebone-ai64"
+  },
+  {
+    "id": "mo-62a-inhand-am62a",
+    "name": "Mo 62A",
+    "vendor": "InHand",
+    "soc": "AM62A",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/INHAND-3P-MO62A",
+    "thumbnail": "mo-62a-inhand-am62a",
+    "imageSource": "https://dam.ti.com/transform/182b0d94-6dbf-4c07-af1f-f586bfd1cae0/INHAND-3P-MO62A-8G-angled",
+    "variants": [
+      {
+        "id": "mo-62a-inhand-am62a",
+        "carrier": "",
+        "source": "https://developer.inhand.com/docs/downloads/hardware/mo62a/Mo62A_pinout_V1.1-20261028.pdf",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "mo-68a-inhand-am68",
+    "name": "Mo 68A",
+    "vendor": "InHand",
+    "soc": "AM68",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/INHAND-3P-MO68A",
+    "thumbnail": "mo-68a-inhand-am68",
+    "imageSource": "https://dam.ti.com/transform/003cc64b-7906-416c-94e9-cc6ad992db2d/INHAND-3P-MO68A-4G-angled",
+    "variants": [
+      {
+        "id": "mo-68a-inhand-am68",
+        "carrier": "",
+        "source": "https://developer.inhand.com/docs/downloads/hardware/mo68a/Mo68A_pinout_V1.0-20261028.pdf",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "id": "osd62x-pm-octavo-am62",
+    "name": "OSD62x-PM",
+    "vendor": "Octavo",
+    "soc": "AM62",
+    "tier": "Registered",
+    "url": "https://www.ti.com/tool/OCTVO-3P-OSD62X",
+    "thumbnail": "osd62x-pm-octavo-am62",
+    "imageSource": "https://octavosystems.com/wp-content/uploads/2025/05/OSD62x-PM.png",
+    "variants": [
+      {
+        "id": "osd62x-pm-octavo-am62",
+        "carrier": "",
+        "source": "https://octavosystems.com/wp-content/uploads/2025/07/OSD62x-PM-Pin-Mapping-V1.0.xlsx",
+        "count": 1
+      },
+      {
+        "id": "osd62x-pm-octavo-am62--osd62-pm-brk",
+        "carrier": "OSD62-PM-BRK",
+        "source": "https://octavosystems.com/wp-content/uploads/2025/08/OSD62-PM-BRK-100mil-Expansion-Header-Info.xlsx",
+        "modulePhoto": true,
+        "count": 4
+      }
+    ]
+  }
+]

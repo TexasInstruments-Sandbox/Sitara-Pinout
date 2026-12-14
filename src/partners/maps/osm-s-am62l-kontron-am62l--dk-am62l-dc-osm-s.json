@@ -1,0 +1,225 @@
+{
+  "description": "Demo kit 50099106, board 40099 339. These are field interfaces. The front edge has triangular pin 1 marks.",
+  "sources": [
+    {
+      "title": "Kontron DK AM62L · layout, GPIO and serial devices",
+      "url": "https://docs.kontron-electronics.de/sw/ked/docs/docs/hw/am62l.html"
+    },
+    {
+      "title": "Board 40099 339 · field connector diagram",
+      "url": "https://docs.kontron-electronics.de/sw/ked/docs/docs/hw/images/BL-Connectors-Pinout_AM62L.png"
+    },
+    {
+      "title": "Top-side connector positions",
+      "url": "https://docs.kontron-electronics.de/sw/ked/docs/docs/hw/images/BL-ti-am62l-Connectors-Layout.png"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://pim.kontron.com/products/boards-and-standard-form-factors/som/som-osm/som-osm-s-am62l/189468_images324955_kontronelectronics.png?t=1776859281"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X1501",
+      "name": "Digital field I/O",
+      "pins": [
+        {
+          "n": 1,
+          "label": "DIO1",
+          "signal": "DIO1",
+          "type": "GPIO",
+          "voltage": "24 V",
+          "gpio": "DIO1_OUT / DIO1_IN",
+          "note": "I²C GPIO expander. Driver offset 0, readback offset 1 on gpiochip2 in the documented Linux image."
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "DIO2",
+          "signal": "DIO2",
+          "type": "GPIO",
+          "voltage": "24 V",
+          "gpio": "DIO2_OUT / DIO2_IN",
+          "note": "I²C GPIO expander. Driver offset 2, readback offset 3 on gpiochip2 in the documented Linux image."
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "DIO3",
+          "signal": "DIO3",
+          "type": "GPIO",
+          "voltage": "24 V",
+          "gpio": "DIO3_OUT / DIO3_IN",
+          "note": "I²C GPIO expander. Driver offset 4, readback offset 5 on gpiochip2 in the documented Linux image."
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "DIO4",
+          "signal": "DIO4",
+          "type": "GPIO",
+          "voltage": "24 V",
+          "gpio": "DIO4_OUT / DIO4_IN",
+          "note": "I²C GPIO expander. Driver offset 6, readback offset 7 on gpiochip2 in the documented Linux image."
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Four 24 V field outputs with separate readback. These lines are not processor logic pins."
+    },
+    {
+      "id": "X1401",
+      "name": "RS-232",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VIN_CON",
+          "signal": "VIN_CON",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "RS232_TD",
+          "signal": "RS232_TD",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "RS232_RD",
+          "signal": "RS232_RD",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "RS232_RTS",
+          "signal": "RS232_RTS",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "RS232_CTS",
+          "signal": "RS232_CTS",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "+5V_IO",
+          "signal": "+5V_IO",
+          "type": "Power",
+          "voltage": "5 V"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. UART_A through an RS-232 transceiver. The documented Linux device is /dev/ttyS3."
+    },
+    {
+      "id": "X1402",
+      "name": "RS-485 and CAN",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VIN_CON",
+          "signal": "VIN_CON",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "RS485_A_CON",
+          "signal": "RS485_A_CON",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "Unspecified",
+          "signal": "Unspecified",
+          "type": "Other",
+          "voltage": null,
+          "note": "No net label at this position in the published figure. The CAN pair polarity is unverified."
+        },
+        {
+          "n": 5,
+          "label": "RS485_B_CON",
+          "signal": "RS485_B_CON",
+          "type": "UART",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "Unspecified",
+          "signal": "Unspecified",
+          "type": "Other",
+          "voltage": null,
+          "note": "No net label at this position in the published figure. The CAN pair polarity is unverified."
+        },
+        {
+          "n": 7,
+          "label": "+5V_IO",
+          "signal": "+5V_IO",
+          "type": "Power",
+          "voltage": "5 V"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. UART_B via an RS-485 transceiver and MCAN0. The connector figure omits the CAN net names. Verify the differential pair before use."
+    }
+  ]
+}

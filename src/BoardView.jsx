@@ -7,6 +7,7 @@ import { Modal } from './ui'
 const initial = { z: 1, x: 0, y: 0 }
 function Stage({ board, header, onHeader, expand, asset, face, showFace, connectorFace, openBoot }) {
   const { width, height, markers = {}, turn: angle = 0, illustration } = images[asset]
+  const bothSides = !!boardFaces(board.id).Back
   const located = !!markers[header.id]
   const area = useRef(null)
   const drag = useRef(null)
@@ -69,19 +70,26 @@ function Stage({ board, header, onHeader, expand, asset, face, showFace, connect
   return (
     <>
       <div className="board-tools">
-        <div className="faces" role="group" aria-label="Board side">
-          {['Front', 'Back'].map((side) => (
-            <button key={side} aria-pressed={face === side} onClick={() => showFace(side)}>
-              {side}
-            </button>
-          ))}
-        </div>
+        {bothSides && (
+          <div className="faces" role="group" aria-label="Board side">
+            {['Front', 'Back'].map((side) => (
+              <button key={side} aria-pressed={face === side} onClick={() => showFace(side)}>
+                {side}
+              </button>
+            ))}
+          </div>
+        )}
+        {!bothSides && (
+          <span className={board.modulePhoto ? 'photo-caption module-info' : 'photo-caption'}>
+            {board.modulePhoto ? 'Module shown' : board.carrier || 'Reference photo'}
+          </span>
+        )}
         {openBoot && (
           <button className="boot-button" onClick={openBoot}>
             <SlidersHorizontal /> Boot modes
           </button>
         )}
-        {!openBoot && !located && (
+        {bothSides && !openBoot && !located && (
           <button className="text-link" onClick={() => showFace(connectorFace)}>
             <LocateFixed /> Show {header.id}
           </button>
@@ -142,7 +150,7 @@ function Stage({ board, header, onHeader, expand, asset, face, showFace, connect
           )}
         </div>
       </div>
-      {!located && expand && (
+      {bothSides && !located && expand && (
         <button className="locate-side text-link" onClick={() => showFace(connectorFace)}>
           <LocateFixed /> Show {header.id} on the {connectorFace.toLowerCase()}
         </button>

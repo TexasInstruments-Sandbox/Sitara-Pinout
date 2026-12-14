@@ -1,0 +1,168 @@
+{
+  "description": "phyFLEX-AM62P with phyFLEX-Libra. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "PHYTEC development kit",
+      "url": "https://phytec.com/products/phyflex%C2%AE-am62p-fpsc%C2%AE-development-kit"
+    },
+    {
+      "title": "PHYTEC X10 pin mapping",
+      "url": "https://docs.phytec.com/projects/yocto-phyflex-am62px/en/latest/interfaceguides/jtag.html"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://phytec.com/cdn/shop/files/phyFLEX-AM62P_Libra-3_front_web.png?v=1792776654&width=1200"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X10",
+      "name": "JTAG",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VDD_1V8",
+          "type": "Power",
+          "signal": "VDD_1V8",
+          "voltage": "1.8 V",
+          "note": "Reference through 100 Ω."
+        },
+        {
+          "n": 2,
+          "label": "VDD_1V8",
+          "type": "Power",
+          "signal": "VDD_1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 3,
+          "label": "TRST",
+          "type": "JTAG",
+          "signal": "TRST",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "TDI",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "TMS",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 9,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "TCK",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 11,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "TDO",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 14,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 15,
+          "label": "nRESET_IN",
+          "type": "JTAG",
+          "signal": "nRESET_IN",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "External 1.8 V JTAG. Locate pin 1 on the carrier before connecting a probe.",
+      "layout": "odd-even"
+    }
+  ]
+}

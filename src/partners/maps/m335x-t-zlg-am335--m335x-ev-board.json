@@ -1,0 +1,867 @@
+{
+  "description": "M335x-T with M335x-EV-Board. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "ZLG hardware manual · Pin assignments",
+      "url": "https://manual.zlg.cn/web/#/21/330"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://www.zlg.cn/data/upload/software/Public/Industrial_Internet.pdf"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://manual.zlg.cn/Public/Uploads/2021-03-25/605c42160a25d.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J6",
+      "name": "IDC-A1 expansion",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GPIO0_23",
+          "type": "GPIO",
+          "signal": "0.23",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_23"
+        },
+        {
+          "n": 2,
+          "label": "GPIO0_27",
+          "type": "GPIO",
+          "signal": "0.27",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_27"
+        },
+        {
+          "n": 3,
+          "label": "GPIO0_22",
+          "type": "GPIO",
+          "signal": "0.22",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_22"
+        },
+        {
+          "n": 4,
+          "label": "GPIO0_26",
+          "type": "GPIO",
+          "signal": "0.26",
+          "voltage": "3.3 V",
+          "gpio": "GPIO0_26"
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "RUN",
+          "type": "Other",
+          "signal": "RUN",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "CAN1_TX",
+          "type": "CAN",
+          "signal": "CT1",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 8,
+          "label": "CAN1_RX",
+          "type": "CAN",
+          "signal": "CR1",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 9,
+          "label": "CAN0_TX",
+          "type": "CAN",
+          "signal": "CT0",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 10,
+          "label": "CAN0_RX",
+          "type": "CAN",
+          "signal": "CR0",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 11,
+          "label": "UART5_TX",
+          "type": "UART",
+          "signal": "TX5",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 12,
+          "label": "UART5_RX",
+          "type": "UART",
+          "signal": "RX5",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 13,
+          "label": "UART4_TX",
+          "type": "UART",
+          "signal": "TX4",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 14,
+          "label": "UART4_RX",
+          "type": "UART",
+          "signal": "RX4",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 15,
+          "label": "UART3_TX",
+          "type": "UART",
+          "signal": "TX3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 16,
+          "label": "UART3_RX",
+          "type": "UART",
+          "signal": "RX3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 17,
+          "label": "UART2_TX",
+          "type": "UART",
+          "signal": "TX2",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 18,
+          "label": "UART2_RX",
+          "type": "UART",
+          "signal": "RX2",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 19,
+          "label": "UART1_TX",
+          "type": "UART",
+          "signal": "TX1",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 20,
+          "label": "UART1_RX",
+          "type": "UART",
+          "signal": "RX1",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 21,
+          "label": "UART0_TX",
+          "type": "UART",
+          "signal": "TX0",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 22,
+          "label": "UART0_RX",
+          "type": "UART",
+          "signal": "RX0",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 23,
+          "label": "3.3V",
+          "type": "Power",
+          "signal": "3.3V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": 26,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "See Figure 3 for orientation. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "J8",
+      "name": "IDC-A2 expansion",
+      "pins": [
+        {
+          "n": 1,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": 2,
+          "label": "3.3V",
+          "type": "Power",
+          "signal": "3.3V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "AXR0",
+          "type": "Audio",
+          "signal": "AXR0",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "AXR1",
+          "type": "Audio",
+          "signal": "AXR1",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "ACX",
+          "type": "Audio",
+          "signal": "ACX",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "ACR",
+          "type": "Audio",
+          "signal": "ACR",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "FSX",
+          "type": "Audio",
+          "signal": "FSX",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "FSR",
+          "type": "Audio",
+          "signal": "FSR",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "SCL2",
+          "type": "I2C",
+          "signal": "SCL2",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 11,
+          "label": "SDA2",
+          "type": "I2C",
+          "signal": "SDA2",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 12,
+          "label": "GPIO1_31",
+          "type": "GPIO",
+          "signal": "P1.31",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_31"
+        },
+        {
+          "n": 13,
+          "label": "GPIO1_30",
+          "type": "GPIO",
+          "signal": "P1.30",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_30"
+        }
+      ],
+      "note": "See Figure 3 for orientation. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
+      "layout": "single"
+    },
+    {
+      "id": "J7",
+      "name": "IDC-B expansion",
+      "pins": [
+        {
+          "n": 1,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "GPIO1_12",
+          "type": "GPIO",
+          "signal": "P1.12",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_12"
+        },
+        {
+          "n": 12,
+          "label": "GPIO1_15",
+          "type": "GPIO",
+          "signal": "P1.15",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_15"
+        },
+        {
+          "n": 13,
+          "label": "GPIO1_14",
+          "type": "GPIO",
+          "signal": "P1.14",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_14"
+        },
+        {
+          "n": 14,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "GPIO1_13",
+          "type": "GPIO",
+          "signal": "P1.13",
+          "voltage": "3.3 V",
+          "gpio": "GPIO1_13"
+        },
+        {
+          "n": 16,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "ADC6",
+          "type": "Analog",
+          "signal": "AI6",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "ADC7",
+          "type": "Analog",
+          "signal": "AI7",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "ADC4",
+          "type": "Analog",
+          "signal": "AI4",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "ADC5",
+          "type": "Analog",
+          "signal": "AI5",
+          "voltage": null
+        },
+        {
+          "n": 21,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 22,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 23,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 25,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 26,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V"
+        }
+      ],
+      "note": "See Figure 3 for orientation. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
+      "layout": "odd-even"
+    },
+    {
+      "id": "J5",
+      "name": "LCD and touch",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VDD_5.0",
+          "type": "Power",
+          "signal": "VDD_5.0",
+          "voltage": "5 V"
+        },
+        {
+          "n": 2,
+          "label": "VDD_5.0",
+          "type": "Power",
+          "signal": "VDD_5.0",
+          "voltage": "5 V"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "VDD_LCD",
+          "type": "Power",
+          "signal": "VDD_LCD",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "VDD_LCD",
+          "type": "Power",
+          "signal": "VDD_LCD",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "TS_XM",
+          "type": "Other",
+          "signal": "TS_XM",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "TS_XP",
+          "type": "Other",
+          "signal": "TS_XP",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "TS_YM",
+          "type": "Other",
+          "signal": "TS_YM",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "TS_YP",
+          "type": "Other",
+          "signal": "TS_YP",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "TFT_PWM",
+          "type": "PWM",
+          "signal": "TFT_PWM",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "TFT_RST",
+          "type": "Other",
+          "signal": "TFT_RST",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "TFT_VCLK",
+          "type": "Other",
+          "signal": "TFT_VCLK",
+          "voltage": null
+        },
+        {
+          "n": 21,
+          "label": "TFT_VDEN",
+          "type": "Other",
+          "signal": "TFT_VDEN",
+          "voltage": null
+        },
+        {
+          "n": 22,
+          "label": "TFT_HSYNC",
+          "type": "Other",
+          "signal": "TFT_HSYNC",
+          "voltage": null
+        },
+        {
+          "n": 23,
+          "label": "TFT_VSYNC",
+          "type": "Other",
+          "signal": "TFT_VSYNC",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 25,
+          "label": "TFT_B7",
+          "type": "Other",
+          "signal": "TFT_B7",
+          "voltage": null
+        },
+        {
+          "n": 26,
+          "label": "TFT_B6",
+          "type": "Other",
+          "signal": "TFT_B6",
+          "voltage": null
+        },
+        {
+          "n": 27,
+          "label": "TFT_B5",
+          "type": "Other",
+          "signal": "TFT_B5",
+          "voltage": null
+        },
+        {
+          "n": 28,
+          "label": "TFT_B4",
+          "type": "Other",
+          "signal": "TFT_B4",
+          "voltage": null
+        },
+        {
+          "n": 29,
+          "label": "TFT_B3",
+          "type": "Other",
+          "signal": "TFT_B3",
+          "voltage": null
+        },
+        {
+          "n": 30,
+          "label": "TFT_B2",
+          "type": "Other",
+          "signal": "TFT_B2",
+          "voltage": null
+        },
+        {
+          "n": 31,
+          "label": "TFT_B1",
+          "type": "Other",
+          "signal": "TFT_B1",
+          "voltage": null
+        },
+        {
+          "n": 32,
+          "label": "TFT_B0",
+          "type": "Other",
+          "signal": "TFT_B0",
+          "voltage": null
+        },
+        {
+          "n": 33,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 34,
+          "label": "TFT_G7",
+          "type": "Other",
+          "signal": "TFT_G7",
+          "voltage": null
+        },
+        {
+          "n": 35,
+          "label": "TFT_G6",
+          "type": "Other",
+          "signal": "TFT_G6",
+          "voltage": null
+        },
+        {
+          "n": 36,
+          "label": "TFT_G5",
+          "type": "Other",
+          "signal": "TFT_G5",
+          "voltage": null
+        },
+        {
+          "n": 37,
+          "label": "TFT_G4",
+          "type": "Other",
+          "signal": "TFT_G4",
+          "voltage": null
+        },
+        {
+          "n": 38,
+          "label": "TFT_G3",
+          "type": "Other",
+          "signal": "TFT_G3",
+          "voltage": null
+        },
+        {
+          "n": 39,
+          "label": "TFT_G2",
+          "type": "Other",
+          "signal": "TFT_G2",
+          "voltage": null
+        },
+        {
+          "n": 40,
+          "label": "TFT_G1",
+          "type": "Other",
+          "signal": "TFT_G1",
+          "voltage": null
+        },
+        {
+          "n": 41,
+          "label": "TFT_G0",
+          "type": "Other",
+          "signal": "TFT_G0",
+          "voltage": null
+        },
+        {
+          "n": 42,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 43,
+          "label": "TFT_R7",
+          "type": "Other",
+          "signal": "TFT_R7",
+          "voltage": null
+        },
+        {
+          "n": 44,
+          "label": "TFT_R6",
+          "type": "Other",
+          "signal": "TFT_R6",
+          "voltage": null
+        },
+        {
+          "n": 45,
+          "label": "TFT_R5",
+          "type": "Other",
+          "signal": "TFT_R5",
+          "voltage": null
+        },
+        {
+          "n": 46,
+          "label": "TFT_R4",
+          "type": "Other",
+          "signal": "TFT_R4",
+          "voltage": null
+        },
+        {
+          "n": 47,
+          "label": "TFT_R3",
+          "type": "Other",
+          "signal": "TFT_R3",
+          "voltage": null
+        },
+        {
+          "n": 48,
+          "label": "TFT_R2",
+          "type": "Other",
+          "signal": "TFT_R2",
+          "voltage": null
+        },
+        {
+          "n": 49,
+          "label": "TFT_R1",
+          "type": "Other",
+          "signal": "TFT_R1",
+          "voltage": null
+        },
+        {
+          "n": 50,
+          "label": "TFT_R0",
+          "type": "Other",
+          "signal": "TFT_R0",
+          "voltage": null
+        }
+      ],
+      "note": "Check the orientation against the connector drawing.",
+      "layout": "single",
+      "index": true
+    }
+  ]
+}

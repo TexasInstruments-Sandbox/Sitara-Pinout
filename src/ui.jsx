@@ -103,8 +103,15 @@ export function Masthead({ shareURL }) {
       <a className="brand" href="#" aria-label="Sitara Pinout explorer home">
         <img src="./chip.svg" alt="" />
         <strong>Sitara</strong>
-        <span>Pinout explorer</span>
       </a>
+      <div className="app-switch" role="navigation" aria-label="Sitara tools">
+        <a href="#" aria-current="page" aria-label="Pinout Explorer">
+          Pinout<span className="full"> Explorer</span>
+        </a>
+        <a href="https://sitarasom.com/" aria-label="SOM Explorer">
+          SOM<span className="full"> Explorer</span>
+        </a>
+      </div>
       <nav aria-label="Page actions">
         {shareURL ? (
           <a href="#" aria-label="Boards">
@@ -142,13 +149,20 @@ export function Masthead({ shareURL }) {
         <Modal title="How to use" close={() => setHelp(false)}>
           <h3>Choose a board and header</h3>
           <p>
-            Search by board name or processor. Open a board, then choose a header by its printed identifier.
-            The red outline locates the connector. The diagram matches the top-down view. For angled photos,
-            use the pin 1 note below the diagram. Zoom in to see the markings.
+            Search by board, processor or carrier. Available shows products with at least one pinout. Choose a
+            module or a carrier from the card menu, then open the board and choose a header. Coming soon marks
+            combinations that still need a verified pin map. Where available, a red outline locates the
+            connector. The diagram matches the top-down view. For angled photos, use the pin 1 note below the
+            diagram. Zoom in to see the markings.
           </p>
           <p>
-            Front and Back switch the board view. The diagram follows the side with the connector. Use the
-            locator link to return to that side.
+            On boards with both photographs, Front and Back switch the view. The diagram follows the side with
+            the connector. Use the locator link to return to that side.
+          </p>
+          <p>
+            Some manufacturers publish contact numbers without a physical diagram. Use the contact list with
+            the connector drawing linked under Board documentation. An empty voltage means the level needs
+            verification for the exact module and carrier.
           </p>
           <h3>Check boot modes</h3>
           <p>
@@ -186,7 +200,7 @@ export function Masthead({ shareURL }) {
           <h3>Share or print</h3>
           <p>
             Share copies a link to the selected pin. Print generates a reference for the current header. Board
-            documentation includes the sources and a printable header map.
+            documentation includes sources and a printable map when available.
           </p>
           <div className="links">
             <a href="https://armbian.com/vendors/ti" target="_blank" rel="noreferrer">

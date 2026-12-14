@@ -1,0 +1,103 @@
+{
+  "description": "G405 is an assembled gateway. This index covers the two selectable serial terminal groups.",
+  "sources": [
+    {
+      "title": "G405 user manual · Section 1.8.2",
+      "url": "https://vt-website-service.s3.us-west-1.amazonaws.com/G405_Edge_Computing_Gateway_User_Manual_V1_4_64e0c7f657.pdf#page=19"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://dam.ti.com/transform/418f96b9-ff40-4a8c-acd8-dbeebc4ee5b4/Vantron-3P-AM6411-angled"
+    }
+  ],
+  "headers": [
+    {
+      "id": "COM1",
+      "name": "Upper RS-232 / RS-485",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "A2",
+          "type": "UART",
+          "signal": "A2",
+          "voltage": "RS-485"
+        },
+        {
+          "n": 3,
+          "label": "B2/TX2",
+          "type": "UART",
+          "signal": "B2/TX2",
+          "voltage": "RS-485 / RS-232"
+        },
+        {
+          "n": 4,
+          "label": "RX2",
+          "type": "UART",
+          "signal": "RX2",
+          "voltage": "RS-232"
+        },
+        {
+          "n": 5,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V",
+          "note": "5 V output, 100 mA maximum."
+        }
+      ],
+      "note": "Count left to right facing the five positions marked RS232/RS485. Serial mode is software-selectable.",
+      "layout": "single"
+    },
+    {
+      "id": "COM2",
+      "name": "Lower RS-232 / RS-485",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "A3",
+          "type": "UART",
+          "signal": "A3",
+          "voltage": "RS-485"
+        },
+        {
+          "n": 3,
+          "label": "B3/TX3",
+          "type": "UART",
+          "signal": "B3/TX3",
+          "voltage": "RS-485 / RS-232"
+        },
+        {
+          "n": 4,
+          "label": "RX3",
+          "type": "UART",
+          "signal": "RX3",
+          "voltage": "RS-232"
+        },
+        {
+          "n": 5,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V",
+          "note": "5 V output, 100 mA maximum."
+        }
+      ],
+      "note": "Count left to right facing the five positions marked RS232/RS485. Serial mode is software-selectable.",
+      "layout": "single"
+    }
+  ]
+}

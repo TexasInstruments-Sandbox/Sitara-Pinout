@@ -1,0 +1,3892 @@
+{
+  "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "Octavo Systems · ball mapping spreadsheet",
+      "url": "https://octavosystems.com/wp-content/uploads/2025/07/OSD62x-PM-Pin-Mapping-V1.0.xlsx"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://octavosystems.com/wp-content/uploads/2025/05/OSD62x-PM.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "BGA",
+      "name": "SiP package",
+      "pins": [
+        {
+          "n": "A2",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A3",
+          "label": "MCU_UART0_RTSN",
+          "signal": "MCU_UART0_RTSN",
+          "type": "UART",
+          "voltage": null,
+          "ball": "D7"
+        },
+        {
+          "n": "A4",
+          "label": "MCU_SPI0_CLK",
+          "signal": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "B7"
+        },
+        {
+          "n": "A5",
+          "label": "MCU_SPI0_D1",
+          "signal": "MCU_SPI0_D1",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "D8"
+        },
+        {
+          "n": "A6",
+          "label": "MCU_SPI0_CS1",
+          "signal": "MCU_SPI0_CS1",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "C8"
+        },
+        {
+          "n": "A7",
+          "label": "MCU_I2C0_SCL",
+          "signal": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "ball": "B9"
+        },
+        {
+          "n": "A8",
+          "label": "WKUP_I2C0_SCL",
+          "signal": "WKUP_I2C0_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "ball": "E9"
+        },
+        {
+          "n": "A9",
+          "label": "UART0_CTSN",
+          "signal": "UART0_CTSN",
+          "type": "UART",
+          "voltage": null,
+          "ball": "B14"
+        },
+        {
+          "n": "A10",
+          "label": "UART0_RXD",
+          "signal": "UART0_RXD",
+          "type": "UART",
+          "voltage": null,
+          "ball": "A13"
+        },
+        {
+          "n": "A11",
+          "label": "MCAN0_RX",
+          "signal": "MCAN0_RX",
+          "type": "CAN",
+          "voltage": null,
+          "ball": "A15"
+        },
+        {
+          "n": "A12",
+          "label": "I2C0_SCL",
+          "signal": "I2C0_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "ball": "E12"
+        },
+        {
+          "n": "A13",
+          "label": "I2C1_SCL",
+          "signal": "I2C1_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "ball": "A17"
+        },
+        {
+          "n": "A14",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "A15",
+          "label": "VMON_VSYS",
+          "signal": "VMON_VSYS",
+          "type": "Other",
+          "voltage": null,
+          "ball": "F6"
+        },
+        {
+          "n": "A16",
+          "label": "MCASP0_AXR3",
+          "signal": "MCASP0_AXR3",
+          "type": "Audio",
+          "voltage": null,
+          "ball": "B18"
+        },
+        {
+          "n": "A17",
+          "label": "MCASP0_AXR1",
+          "signal": "MCASP0_AXR1",
+          "type": "Audio",
+          "voltage": null,
+          "ball": "A18"
+        },
+        {
+          "n": "A18",
+          "label": "MCASP0_ACLKX",
+          "signal": "MCASP0_ACLKX",
+          "type": "Audio",
+          "voltage": null,
+          "ball": "C17"
+        },
+        {
+          "n": "A19",
+          "label": "MCASP0_AFSR",
+          "signal": "MCASP0_AFSR",
+          "type": "Audio",
+          "voltage": null,
+          "ball": "D15"
+        },
+        {
+          "n": "A20",
+          "label": "MMC1_DAT2",
+          "signal": "MMC1_DAT2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "B20"
+        },
+        {
+          "n": "A21",
+          "label": "MMC1_CMD",
+          "signal": "MMC1_CMD",
+          "type": "Other",
+          "voltage": null,
+          "ball": "C18"
+        },
+        {
+          "n": "A22",
+          "label": "MMC1_DAT0",
+          "signal": "MMC1_DAT0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "A19"
+        },
+        {
+          "n": "A23",
+          "label": "MMC1_SDCD",
+          "signal": "MMC1_SDCD",
+          "type": "Other",
+          "voltage": null,
+          "ball": "C15"
+        },
+        {
+          "n": "A24",
+          "label": "OSPI0_CLK",
+          "signal": "OSPI0_CLK",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "G19"
+        },
+        {
+          "n": "A25",
+          "label": "OSPI0_D1",
+          "signal": "OSPI0_D1",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "G17"
+        },
+        {
+          "n": "A26",
+          "label": "OSPI0_D3",
+          "signal": "OSPI0_D3",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "F20"
+        },
+        {
+          "n": "A27",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B1",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B2",
+          "label": "MCU_UART0_RXD",
+          "signal": "MCU_UART0_RXD",
+          "type": "UART",
+          "voltage": null,
+          "ball": "A8"
+        },
+        {
+          "n": "B3",
+          "label": "MCU_UART0_TXD",
+          "signal": "MCU_UART0_TXD",
+          "type": "UART",
+          "voltage": null,
+          "ball": "B6"
+        },
+        {
+          "n": "B4",
+          "label": "MCU_UART0_CTSN",
+          "signal": "MCU_UART0_CTSN",
+          "type": "UART",
+          "voltage": null,
+          "ball": "B8"
+        },
+        {
+          "n": "B5",
+          "label": "MCU_SPI0_D0",
+          "signal": "MCU_SPI0_D0",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "E8"
+        },
+        {
+          "n": "B6",
+          "label": "MCU_SPI0_CS0",
+          "signal": "MCU_SPI0_CS0",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "E7"
+        },
+        {
+          "n": "B7",
+          "label": "MCU_I2C0_SDA",
+          "signal": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "ball": "A10"
+        },
+        {
+          "n": "B8",
+          "label": "WKUP_I2C0_SDA",
+          "signal": "WKUP_I2C0_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "ball": "A9"
+        },
+        {
+          "n": "B9",
+          "label": "UART0_RTSN",
+          "signal": "UART0_RTSN",
+          "type": "UART",
+          "voltage": null,
+          "ball": "C13"
+        },
+        {
+          "n": "B10",
+          "label": "UART0_TXD",
+          "signal": "UART0_TXD",
+          "type": "UART",
+          "voltage": null,
+          "ball": "E11"
+        },
+        {
+          "n": "B11",
+          "label": "MCAN0_TX",
+          "signal": "MCAN0_TX",
+          "type": "CAN",
+          "voltage": null,
+          "ball": "B13"
+        },
+        {
+          "n": "B12",
+          "label": "I2C0_SDA",
+          "signal": "I2C0_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "ball": "D14"
+        },
+        {
+          "n": "B13",
+          "label": "I2C1_SDA",
+          "signal": "I2C1_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "ball": "A16"
+        },
+        {
+          "n": "B14",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "B15",
+          "label": "VMON_3P3_SOC",
+          "signal": "VMON_3P3_SOC",
+          "type": "Other",
+          "voltage": null,
+          "ball": "K11"
+        },
+        {
+          "n": "B16",
+          "label": "MCASP0_AXR2",
+          "signal": "MCASP0_AXR2",
+          "type": "Audio",
+          "voltage": null,
+          "ball": "B17"
+        },
+        {
+          "n": "B17",
+          "label": "MCASP0_AXR0",
+          "signal": "MCASP0_AXR0",
+          "type": "Audio",
+          "voltage": null,
+          "ball": "D18"
+        },
+        {
+          "n": "B18",
+          "label": "MCASP0_AFSX",
+          "signal": "MCASP0_AFSX",
+          "type": "Audio",
+          "voltage": null,
+          "ball": "C16"
+        },
+        {
+          "n": "B19",
+          "label": "MCASP0_ACLKR",
+          "signal": "MCASP0_ACLKR",
+          "type": "Audio",
+          "voltage": null,
+          "ball": "D16"
+        },
+        {
+          "n": "B20",
+          "label": "MMC1_DAT3",
+          "signal": "MMC1_DAT3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "C19"
+        },
+        {
+          "n": "B21",
+          "label": "MMC1_CLK",
+          "signal": "MMC1_CLK",
+          "type": "Other",
+          "voltage": null,
+          "ball": "A20"
+        },
+        {
+          "n": "B22",
+          "label": "MMC1_DAT1",
+          "signal": "MMC1_DAT1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "B19"
+        },
+        {
+          "n": "B23",
+          "label": "MMC1_SDWP",
+          "signal": "MMC1_SDWP",
+          "type": "Other",
+          "voltage": null,
+          "ball": "B15"
+        },
+        {
+          "n": "B24",
+          "label": "OSPI0_D0",
+          "signal": "OSPI0_D0",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "F18"
+        },
+        {
+          "n": "B25",
+          "label": "OSPI0_D2",
+          "signal": "OSPI0_D2",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "F21"
+        },
+        {
+          "n": "B26",
+          "label": "OSPI0_D4",
+          "signal": "OSPI0_D4",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "G21"
+        },
+        {
+          "n": "B27",
+          "label": "OSPI0_D5",
+          "signal": "OSPI0_D5",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "H21"
+        },
+        {
+          "n": "B28",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "C1",
+          "label": "WKUP_UART0_TXD",
+          "signal": "WKUP_UART0_TXD",
+          "type": "UART",
+          "voltage": null,
+          "ball": "C6"
+        },
+        {
+          "n": "C2",
+          "label": "WKUP_UART0_RXD",
+          "signal": "WKUP_UART0_RXD",
+          "type": "UART",
+          "voltage": null,
+          "ball": "B5"
+        },
+        {
+          "n": "C3",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "C4",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "C5",
+          "label": "MCU_RESETZ",
+          "signal": "MCU_RESETZ",
+          "type": "Other",
+          "voltage": null,
+          "ball": "C9"
+        },
+        {
+          "n": "C6",
+          "label": "MCU_RESETSTATZ",
+          "signal": "MCU_RESETSTATZ",
+          "type": "Other",
+          "voltage": null,
+          "ball": "A12"
+        },
+        {
+          "n": "C7",
+          "label": "WKUP_CLKOUT0",
+          "signal": "WKUP_CLKOUT0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "B12"
+        },
+        {
+          "n": "C8",
+          "label": "EMU1",
+          "signal": "EMU1",
+          "type": "JTAG",
+          "voltage": null,
+          "ball": "B10"
+        },
+        {
+          "n": "C9",
+          "label": "TRSTN",
+          "signal": "TRSTN",
+          "type": "JTAG",
+          "voltage": null,
+          "ball": "A11",
+          "alt": [
+            "TRSTN"
+          ]
+        },
+        {
+          "n": "C10",
+          "label": "TMS",
+          "signal": "TMS",
+          "type": "JTAG",
+          "voltage": null,
+          "ball": "B11"
+        },
+        {
+          "n": "C11",
+          "label": "SPI0_CLK",
+          "signal": "SPI0_CLK",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "D12"
+        },
+        {
+          "n": "C12",
+          "label": "SPI0_D1",
+          "signal": "SPI0_D1",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "A14"
+        },
+        {
+          "n": "C13",
+          "label": "SPI0_CS1",
+          "signal": "SPI0_CS1",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "D13"
+        },
+        {
+          "n": "C14",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "C15",
+          "label": "VMON_1P8_SOC",
+          "signal": "VMON_1P8_SOC",
+          "type": "Other",
+          "voltage": null,
+          "ball": "H9"
+        },
+        {
+          "n": "C16",
+          "label": "VPP",
+          "signal": "VPP",
+          "type": "Power",
+          "voltage": null,
+          "ball": "F7"
+        },
+        {
+          "n": "C17",
+          "label": "EXTINTN",
+          "signal": "EXTINTN",
+          "type": "Other",
+          "voltage": null,
+          "ball": "B16"
+        },
+        {
+          "n": "C18",
+          "label": "RESETSTATZ",
+          "signal": "RESETSTATZ",
+          "type": "Other",
+          "voltage": null,
+          "ball": "E14"
+        },
+        {
+          "n": "C19",
+          "label": "USB0_DRVVBUS",
+          "signal": "USB0_DRVVBUS",
+          "type": "Other",
+          "voltage": null,
+          "ball": "D17"
+        },
+        {
+          "n": "C20",
+          "label": "MMC2_SDWP",
+          "signal": "MMC2_SDWP",
+          "type": "Other",
+          "voltage": null,
+          "ball": "C20"
+        },
+        {
+          "n": "C21",
+          "label": "MMC2_DAT3",
+          "signal": "MMC2_DAT3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "E20"
+        },
+        {
+          "n": "C22",
+          "label": "MMC2_DAT1",
+          "signal": "MMC2_DAT1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "D21"
+        },
+        {
+          "n": "C23",
+          "label": "MMC2_CMD",
+          "signal": "MMC2_CMD",
+          "type": "Other",
+          "voltage": null,
+          "ball": "C21"
+        },
+        {
+          "n": "C24",
+          "label": "OSPI0_CSN3",
+          "signal": "OSPI0_CSN3",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "E18"
+        },
+        {
+          "n": "C25",
+          "label": "OSPI0_CSN1",
+          "signal": "OSPI0_CSN1",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "F17"
+        },
+        {
+          "n": "C26",
+          "label": "OSPI0_LBCLKO",
+          "signal": "OSPI0_LBCLKO",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "G18"
+        },
+        {
+          "n": "C27",
+          "label": "OSPI0_D6",
+          "signal": "OSPI0_D6",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "G20"
+        },
+        {
+          "n": "C28",
+          "label": "OSPI0_D7",
+          "signal": "OSPI0_D7",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "J21"
+        },
+        {
+          "n": "D1",
+          "label": "WKUP_UART0_CTSN",
+          "signal": "WKUP_UART0_CTSN",
+          "type": "UART",
+          "voltage": null,
+          "ball": "A7"
+        },
+        {
+          "n": "D2",
+          "label": "WKUP_UART0_RTSN",
+          "signal": "WKUP_UART0_RTSN",
+          "type": "UART",
+          "voltage": null,
+          "ball": "B4"
+        },
+        {
+          "n": "D3",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "D4",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "D5",
+          "label": "PMIC_LPM_EN0",
+          "signal": "PMIC_LPM_EN0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "C7"
+        },
+        {
+          "n": "D6",
+          "label": "MCU_PORZ",
+          "signal": "MCU_PORZ",
+          "type": "Other",
+          "voltage": null,
+          "ball": "B2"
+        },
+        {
+          "n": "D7",
+          "label": "MCU_ERRORN",
+          "signal": "MCU_ERRORN",
+          "type": "Other",
+          "voltage": null,
+          "ball": "B1"
+        },
+        {
+          "n": "D8",
+          "label": "EMU0",
+          "signal": "EMU0",
+          "type": "JTAG",
+          "voltage": null,
+          "ball": "D9"
+        },
+        {
+          "n": "D9",
+          "label": "TCK",
+          "signal": "TCK",
+          "type": "JTAG",
+          "voltage": null,
+          "ball": "C10"
+        },
+        {
+          "n": "D10",
+          "label": "TDI",
+          "signal": "TDI",
+          "type": "JTAG",
+          "voltage": null,
+          "ball": "D10"
+        },
+        {
+          "n": "D11",
+          "label": "TDO",
+          "signal": "TDO",
+          "type": "JTAG",
+          "voltage": null,
+          "ball": "E10"
+        },
+        {
+          "n": "D12",
+          "label": "SPI0_D0",
+          "signal": "SPI0_D0",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "C12"
+        },
+        {
+          "n": "D13",
+          "label": "SPI0_CS0",
+          "signal": "SPI0_CS0",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "C11"
+        },
+        {
+          "n": "D14",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "D15",
+          "label": "VDDS_OSC0",
+          "signal": "VDDS_OSC0",
+          "type": "Power",
+          "voltage": null,
+          "ball": "J7"
+        },
+        {
+          "n": "D16",
+          "label": "EXT_REFCLK1",
+          "signal": "EXT_REFCLK1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "C14"
+        },
+        {
+          "n": "D17",
+          "label": "RESET_REQZ",
+          "signal": "RESET_REQZ",
+          "type": "Other",
+          "voltage": null,
+          "ball": "E15"
+        },
+        {
+          "n": "D18",
+          "label": "PORZ_OUT",
+          "signal": "PORZ_OUT",
+          "type": "Other",
+          "voltage": null,
+          "ball": "E13"
+        },
+        {
+          "n": "D19",
+          "label": "USB1_DRVVBUS",
+          "signal": "USB1_DRVVBUS",
+          "type": "Other",
+          "voltage": null,
+          "ball": "E16"
+        },
+        {
+          "n": "D20",
+          "label": "MMC2_SDCD",
+          "signal": "MMC2_SDCD",
+          "type": "Other",
+          "voltage": null,
+          "ball": "D20"
+        },
+        {
+          "n": "D21",
+          "label": "MMC2_DAT2",
+          "signal": "MMC2_DAT2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "E19"
+        },
+        {
+          "n": "D22",
+          "label": "MMC2_DAT0",
+          "signal": "MMC2_DAT0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "B21"
+        },
+        {
+          "n": "D23",
+          "label": "MMC2_CLK",
+          "signal": "MMC2_CLK",
+          "type": "Other",
+          "voltage": null,
+          "ball": "E21"
+        },
+        {
+          "n": "D24",
+          "label": "OSPI0_CSN2",
+          "signal": "OSPI0_CSN2",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "E17"
+        },
+        {
+          "n": "D25",
+          "label": "OSPI0_CSN0",
+          "signal": "OSPI0_CSN0",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "F19"
+        },
+        {
+          "n": "D26",
+          "label": "OSPI0_DQS",
+          "signal": "OSPI0_DQS",
+          "type": "SPI",
+          "voltage": null,
+          "ball": "H20"
+        },
+        {
+          "n": "D27",
+          "label": "GPMC0_AD7",
+          "signal": "GPMC0_AD7",
+          "type": "Other",
+          "voltage": null,
+          "ball": "M20"
+        },
+        {
+          "n": "D28",
+          "label": "GPMC0_AD6",
+          "signal": "GPMC0_AD6",
+          "type": "Other",
+          "voltage": null,
+          "ball": "L18"
+        },
+        {
+          "n": "E1",
+          "label": "MCU_MCAN0_RX",
+          "signal": "MCU_MCAN0_RX",
+          "type": "CAN",
+          "voltage": null,
+          "ball": "C4"
+        },
+        {
+          "n": "E2",
+          "label": "MCU_MCAN0_TX",
+          "signal": "MCU_MCAN0_TX",
+          "type": "CAN",
+          "voltage": null,
+          "ball": "C5"
+        },
+        {
+          "n": "E3",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E4",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E5",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E6",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E7",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E8",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E9",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E10",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E11",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E12",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E13",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E14",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "E15",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "E16",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E17",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E18",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E21",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E22",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E23",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "E25",
+          "label": "GPMC0_CSN3",
+          "signal": "GPMC0_CSN3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "H19"
+        },
+        {
+          "n": "E26",
+          "label": "GPMC0_CSN2",
+          "signal": "GPMC0_CSN2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "H18"
+        },
+        {
+          "n": "E27",
+          "label": "GPMC0_AD5",
+          "signal": "GPMC0_AD5",
+          "type": "Other",
+          "voltage": null,
+          "ball": "L17"
+        },
+        {
+          "n": "E28",
+          "label": "GPMC0_AD4",
+          "signal": "GPMC0_AD4",
+          "type": "Other",
+          "voltage": null,
+          "ball": "M21"
+        },
+        {
+          "n": "F1",
+          "label": "MCU_MCAN1_RX",
+          "signal": "MCU_MCAN1_RX",
+          "type": "CAN",
+          "voltage": null,
+          "ball": "D6"
+        },
+        {
+          "n": "F2",
+          "label": "MCU_MCAN1_TX",
+          "signal": "MCU_MCAN1_TX",
+          "type": "CAN",
+          "voltage": null,
+          "ball": "D5"
+        },
+        {
+          "n": "F3",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "F4",
+          "label": "AM62X_RSVD1",
+          "signal": "AM62X_RSVD1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "C3",
+          "alt": [
+            "RSVD1"
+          ]
+        },
+        {
+          "n": "F5",
+          "label": "AM62X_RSVD0",
+          "signal": "AM62X_RSVD0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "B3",
+          "alt": [
+            "RSVD0"
+          ]
+        },
+        {
+          "n": "F6",
+          "label": "AM62X_RSVD2",
+          "signal": "AM62X_RSVD2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "E6",
+          "alt": [
+            "RSVD2"
+          ]
+        },
+        {
+          "n": "F7",
+          "label": "AM62X_RSVD8",
+          "signal": "AM62X_RSVD8",
+          "type": "Other",
+          "voltage": null,
+          "ball": "M5",
+          "alt": [
+            "RSVD8"
+          ]
+        },
+        {
+          "n": "F8",
+          "label": "AM62X_RSVD4",
+          "signal": "AM62X_RSVD4",
+          "type": "Other",
+          "voltage": null,
+          "ball": "R6",
+          "alt": [
+            "RSVD4"
+          ]
+        },
+        {
+          "n": "F9",
+          "label": "AM62X_RSVD5",
+          "signal": "AM62X_RSVD5",
+          "type": "Other",
+          "voltage": null,
+          "ball": "T13",
+          "alt": [
+            "RSVD5"
+          ]
+        },
+        {
+          "n": "F10",
+          "label": "DDR_RSVD0",
+          "signal": "DDR_RSVD0",
+          "type": "Other",
+          "voltage": null,
+          "alt": [
+            "NA"
+          ]
+        },
+        {
+          "n": "F11",
+          "label": "VDDSHV_CANUART",
+          "signal": "VDDSHV_CANUART",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "F12",
+          "label": "VDDSHV_MCU",
+          "signal": "VDDSHV_MCU",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "F13",
+          "label": "VDDA_MCU",
+          "signal": "VDDA_MCU",
+          "type": "Power",
+          "voltage": null,
+          "ball": "H10"
+        },
+        {
+          "n": "F14",
+          "label": "VDDA_PLL2",
+          "signal": "VDDA_PLL2",
+          "type": "Power",
+          "voltage": null,
+          "ball": "K12"
+        },
+        {
+          "n": "F15",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "F16",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "F17",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "F18",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "F19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F21",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F22",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F23",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "F25",
+          "label": "GPMC0_CSN1",
+          "signal": "GPMC0_CSN1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "H17"
+        },
+        {
+          "n": "F26",
+          "label": "GPMC0_CSN0",
+          "signal": "GPMC0_CSN0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "J18"
+        },
+        {
+          "n": "F27",
+          "label": "GPMC0_AD3",
+          "signal": "GPMC0_AD3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "L21"
+        },
+        {
+          "n": "F28",
+          "label": "GPMC0_AD2",
+          "signal": "GPMC0_AD2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "L20"
+        },
+        {
+          "n": "G1",
+          "label": "MCU_OSC0_XI",
+          "signal": "MCU_OSC0_XI",
+          "type": "Other",
+          "voltage": null,
+          "ball": "A5"
+        },
+        {
+          "n": "G2",
+          "label": "MCU_OSC0_XO",
+          "signal": "MCU_OSC0_XO",
+          "type": "Other",
+          "voltage": null,
+          "ball": "A6"
+        },
+        {
+          "n": "G3",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "G4",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "G5",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "G6",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "G7",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "G8",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "G9",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "G10",
+          "label": "VDDSHV_CANUART",
+          "signal": "VDDSHV_CANUART",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "G11",
+          "label": "VDDSHV_MCU",
+          "signal": "VDDSHV_MCU",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "G12",
+          "label": "VDD_CANUART",
+          "signal": "VDD_CANUART",
+          "type": "Power",
+          "voltage": null,
+          "ball": "H8"
+        },
+        {
+          "n": "G13",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "G14",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "G15",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "G16",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "G17",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "G18",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "G19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "G20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "G21",
+          "label": "VDDSHV5",
+          "signal": "VDDSHV5",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "G22",
+          "label": "VDDSHV5",
+          "signal": "VDDSHV5",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "G23",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "G24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "G25",
+          "label": "GPMC0_DIR",
+          "signal": "GPMC0_DIR",
+          "type": "Other",
+          "voltage": null,
+          "ball": "J19"
+        },
+        {
+          "n": "G26",
+          "label": "GPMC0_WPN",
+          "signal": "GPMC0_WPN",
+          "type": "Other",
+          "voltage": null,
+          "ball": "J20"
+        },
+        {
+          "n": "G27",
+          "label": "GPMC0_AD1",
+          "signal": "GPMC0_AD1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "L19"
+        },
+        {
+          "n": "G28",
+          "label": "GPMC0_AD0",
+          "signal": "GPMC0_AD0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "K19"
+        },
+        {
+          "n": "H1",
+          "label": "WKUP_LFOSC0_XI",
+          "signal": "WKUP_LFOSC0_XI",
+          "type": "Other",
+          "voltage": null,
+          "ball": "A2"
+        },
+        {
+          "n": "H2",
+          "label": "WKUP_LFOSC0_XO",
+          "signal": "WKUP_LFOSC0_XO",
+          "type": "Other",
+          "voltage": null,
+          "ball": "A3"
+        },
+        {
+          "n": "H3",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H4",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H5",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H6",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H7",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H8",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H9",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H10",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H11",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H12",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "H13",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "H14",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "H15",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "H16",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "H17",
+          "label": "VDDR_CORE",
+          "signal": "VDDR_CORE",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "H18",
+          "label": "VDDR_CORE",
+          "signal": "VDDR_CORE",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "H19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "H20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "H21",
+          "label": "VDDSHV6",
+          "signal": "VDDSHV6",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "H22",
+          "label": "VDDSHV6",
+          "signal": "VDDSHV6",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "H23",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "H24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "H25",
+          "label": "GPMC0_ADVN_ALE",
+          "signal": "GPMC0_ADVN_ALE",
+          "type": "Other",
+          "voltage": null,
+          "ball": "K20"
+        },
+        {
+          "n": "H26",
+          "label": "GPMC0_OEN_REN",
+          "signal": "GPMC0_OEN_REN",
+          "type": "Other",
+          "voltage": null,
+          "ball": "K21"
+        },
+        {
+          "n": "H27",
+          "label": "GPMC0_AD15",
+          "signal": "GPMC0_AD15",
+          "type": "Other",
+          "voltage": null,
+          "ball": "P20"
+        },
+        {
+          "n": "H28",
+          "label": "GPMC0_AD14",
+          "signal": "GPMC0_AD14",
+          "type": "Other",
+          "voltage": null,
+          "ball": "P19"
+        },
+        {
+          "n": "J1",
+          "label": "MMC0_CLK",
+          "signal": "MMC0_CLK",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y1"
+        },
+        {
+          "n": "J2",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J3",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J4",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J5",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J6",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J7",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J8",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J9",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J10",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J11",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J12",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "J13",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "J14",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "J15",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "J16",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "J17",
+          "label": "VDDR_CORE",
+          "signal": "VDDR_CORE",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "J18",
+          "label": "VDDR_CORE",
+          "signal": "VDDR_CORE",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "J19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "J20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "J21",
+          "label": "VDDSHV0",
+          "signal": "VDDSHV0",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "J22",
+          "label": "VDDSHV0",
+          "signal": "VDDSHV0",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "J23",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "J24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "J25",
+          "label": "GPMC0_WEN",
+          "signal": "GPMC0_WEN",
+          "type": "Other",
+          "voltage": null,
+          "ball": "J17"
+        },
+        {
+          "n": "J26",
+          "label": "GPMC0_BE0N_CLE",
+          "signal": "GPMC0_BE0N_CLE",
+          "type": "Other",
+          "voltage": null,
+          "ball": "K17"
+        },
+        {
+          "n": "J27",
+          "label": "GPMC0_AD13",
+          "signal": "GPMC0_AD13",
+          "type": "Other",
+          "voltage": null,
+          "ball": "N19"
+        },
+        {
+          "n": "J28",
+          "label": "GPMC0_AD12",
+          "signal": "GPMC0_AD12",
+          "type": "Other",
+          "voltage": null,
+          "ball": "N17"
+        },
+        {
+          "n": "K1",
+          "label": "MMC0_CMD",
+          "signal": "MMC0_CMD",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V3"
+        },
+        {
+          "n": "K2",
+          "label": "MMC0_DAT0",
+          "signal": "MMC0_DAT0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V2"
+        },
+        {
+          "n": "K3",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "K4",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "K5",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "K6",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K7",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K8",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K9",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K10",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "K11",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "K12",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "K13",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "K14",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K15",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K16",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "K17",
+          "label": "VDDR_CORE",
+          "signal": "VDDR_CORE",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "K18",
+          "label": "VDDR_CORE",
+          "signal": "VDDR_CORE",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "K19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K21",
+          "label": "VDDSHV1",
+          "signal": "VDDSHV1",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "K22",
+          "label": "VDDSHV1",
+          "signal": "VDDSHV1",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "K23",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "K24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "K25",
+          "label": "GPMC0_BE1N",
+          "signal": "GPMC0_BE1N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "K18"
+        },
+        {
+          "n": "K26",
+          "label": "GPMC0_CLK",
+          "signal": "GPMC0_CLK",
+          "type": "Other",
+          "voltage": null,
+          "ball": "M19"
+        },
+        {
+          "n": "K27",
+          "label": "GPMC0_AD10",
+          "signal": "GPMC0_AD10",
+          "type": "Other",
+          "voltage": null,
+          "ball": "M17"
+        },
+        {
+          "n": "K28",
+          "label": "GPMC0_AD11",
+          "signal": "GPMC0_AD11",
+          "type": "Other",
+          "voltage": null,
+          "ball": "N18"
+        },
+        {
+          "n": "L1",
+          "label": "MMC0_DAT1",
+          "signal": "MMC0_DAT1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V1"
+        },
+        {
+          "n": "L2",
+          "label": "MMC0_DAT2",
+          "signal": "MMC0_DAT2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W2"
+        },
+        {
+          "n": "L3",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "L4",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "L5",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L6",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L7",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L8",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L9",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "L10",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "L11",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "L12",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "L13",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "L14",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "L15",
+          "label": "VDD_CORE",
+          "signal": "VDD_CORE",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDD_CORE / VDDA_DDR_PLL0"
+          ]
+        },
+        {
+          "n": "L16",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "L17",
+          "label": "VDDR_CORE",
+          "signal": "VDDR_CORE",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "L18",
+          "label": "VDDR_CORE",
+          "signal": "VDDR_CORE",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "L19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L21",
+          "label": "VDDSHV3",
+          "signal": "VDDSHV3",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "L22",
+          "label": "VDDSHV3",
+          "signal": "VDDSHV3",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "L23",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "L24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "L25",
+          "label": "GPMC0_WAIT0",
+          "signal": "GPMC0_WAIT0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "P21"
+        },
+        {
+          "n": "L26",
+          "label": "GPMC0_WAIT1",
+          "signal": "GPMC0_WAIT1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "P17"
+        },
+        {
+          "n": "L27",
+          "label": "GPMC0_AD8",
+          "signal": "GPMC0_AD8",
+          "type": "Other",
+          "voltage": null,
+          "ball": "N20"
+        },
+        {
+          "n": "L28",
+          "label": "GPMC0_AD9",
+          "signal": "GPMC0_AD9",
+          "type": "Other",
+          "voltage": null,
+          "ball": "N21"
+        },
+        {
+          "n": "M1",
+          "label": "MMC0_DAT3",
+          "signal": "MMC0_DAT3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W1"
+        },
+        {
+          "n": "M2",
+          "label": "MMC0_DAT4",
+          "signal": "MMC0_DAT4",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y2"
+        },
+        {
+          "n": "M3",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "M4",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "M5",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "M6",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "M7",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "M8",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "M9",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "M10",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "M11",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "M12",
+          "label": "VDDA_CORE_USB",
+          "signal": "VDDA_CORE_USB",
+          "type": "Power",
+          "voltage": null,
+          "ball": "P11"
+        },
+        {
+          "n": "M13",
+          "label": "VDDA_CORE_CSIRX0",
+          "signal": "VDDA_CORE_CSIRX0",
+          "type": "Power",
+          "voltage": null,
+          "ball": "P12"
+        },
+        {
+          "n": "M14",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "M15",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "M16",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "M17",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "M18",
+          "label": "AM62X_RSVD6",
+          "signal": "AM62X_RSVD6",
+          "type": "Other",
+          "voltage": null,
+          "ball": "T14",
+          "alt": [
+            "RSVD6"
+          ]
+        },
+        {
+          "n": "M19",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "M20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "M21",
+          "label": "VDDSHV2",
+          "signal": "VDDSHV2",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "M22",
+          "label": "VDDSHV2",
+          "signal": "VDDSHV2",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "M23",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "M24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "M25",
+          "label": "VOUT0_DATA3",
+          "signal": "VOUT0_DATA3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "R19"
+        },
+        {
+          "n": "M26",
+          "label": "VOUT0_DATA4",
+          "signal": "VOUT0_DATA4",
+          "type": "Other",
+          "voltage": null,
+          "ball": "R20"
+        },
+        {
+          "n": "M27",
+          "label": "VOUT0_DATA14",
+          "signal": "VOUT0_DATA14",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U18"
+        },
+        {
+          "n": "M28",
+          "label": "VOUT0_DATA15",
+          "signal": "VOUT0_DATA15",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V20"
+        },
+        {
+          "n": "N1",
+          "label": "MMC0_DAT5",
+          "signal": "MMC0_DAT5",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W3"
+        },
+        {
+          "n": "N2",
+          "label": "MMC0_DAT6",
+          "signal": "MMC0_DAT6",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W4"
+        },
+        {
+          "n": "N3",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N4",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N5",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N6",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N7",
+          "label": "VDDA_3P3_USB",
+          "signal": "VDDA_3P3_USB",
+          "type": "Power",
+          "voltage": null,
+          "ball": "R10"
+        },
+        {
+          "n": "N8",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "N9",
+          "label": "VDDS_DDR",
+          "signal": "VDDS_DDR",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDS_DDR / VDDS_DDR_C"
+          ]
+        },
+        {
+          "n": "N10",
+          "label": "DDR_VPP",
+          "signal": "DDR_VPP",
+          "type": "Other",
+          "voltage": null,
+          "alt": [
+            "NA"
+          ]
+        },
+        {
+          "n": "N11",
+          "label": "VDDSHV4",
+          "signal": "VDDSHV4",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "N12",
+          "label": "VDDA_TEMP",
+          "signal": "VDDA_TEMP",
+          "type": "Power",
+          "voltage": null,
+          "alt": [
+            "VDDA_TEMP0 / VDDA_TEMP1"
+          ]
+        },
+        {
+          "n": "N13",
+          "label": "VDDA_PLL0",
+          "signal": "VDDA_PLL0",
+          "type": "Power",
+          "voltage": null,
+          "ball": "N10"
+        },
+        {
+          "n": "N14",
+          "label": "VDDA_PLL1",
+          "signal": "VDDA_PLL1",
+          "type": "Power",
+          "voltage": null,
+          "ball": "P14"
+        },
+        {
+          "n": "N15",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "N16",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "N17",
+          "label": "AM62X_RSVD3",
+          "signal": "AM62X_RSVD3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "F8",
+          "alt": [
+            "RSVD3"
+          ]
+        },
+        {
+          "n": "N18",
+          "label": "AM62X_RSVD7",
+          "signal": "AM62X_RSVD7",
+          "type": "Other",
+          "voltage": null,
+          "ball": "M4",
+          "alt": [
+            "RSVD7"
+          ]
+        },
+        {
+          "n": "N19",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "N20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N21",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N22",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N23",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "N25",
+          "label": "VOUT0_DATA1",
+          "signal": "VOUT0_DATA1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "P18"
+        },
+        {
+          "n": "N26",
+          "label": "VOUT0_DATA2",
+          "signal": "VOUT0_DATA2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "R18"
+        },
+        {
+          "n": "N27",
+          "label": "VOUT0_DATA12",
+          "signal": "VOUT0_DATA12",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U19"
+        },
+        {
+          "n": "N28",
+          "label": "VOUT0_DATA13",
+          "signal": "VOUT0_DATA13",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V21"
+        },
+        {
+          "n": "P1",
+          "label": "MMC0_DAT7",
+          "signal": "MMC0_DAT7",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V4"
+        },
+        {
+          "n": "P2",
+          "label": "OLDI0_A0N",
+          "signal": "OLDI0_A0N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA2"
+        },
+        {
+          "n": "P3",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P4",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P5",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P6",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "P7",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "P8",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "P9",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "P10",
+          "label": "VDDSHV4",
+          "signal": "VDDSHV4",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "P11",
+          "label": "VDDA_1P8_OLDI0",
+          "signal": "VDDA_1P8_OLDI0",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": "P12",
+          "label": "VDDA_1P8_USB",
+          "signal": "VDDA_1P8_USB",
+          "type": "Power",
+          "voltage": null,
+          "ball": "R11"
+        },
+        {
+          "n": "P13",
+          "label": "VDDA_1P8_CSIRX0",
+          "signal": "VDDA_1P8_CSIRX0",
+          "type": "Power",
+          "voltage": null,
+          "ball": "R12"
+        },
+        {
+          "n": "P14",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "P15",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "P16",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P17",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P18",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P20",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P21",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P22",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P23",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P24",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "P25",
+          "label": "VOUT0_HSYNC",
+          "signal": "VOUT0_HSYNC",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W21"
+        },
+        {
+          "n": "P26",
+          "label": "VOUT0_DATA0",
+          "signal": "VOUT0_DATA0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "R21"
+        },
+        {
+          "n": "P27",
+          "label": "VOUT0_DATA10",
+          "signal": "VOUT0_DATA10",
+          "type": "Other",
+          "voltage": null,
+          "ball": "T18"
+        },
+        {
+          "n": "P28",
+          "label": "VOUT0_DATA11",
+          "signal": "VOUT0_DATA11",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U20"
+        },
+        {
+          "n": "R1",
+          "label": "OLDI0_A0P",
+          "signal": "OLDI0_A0P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA3"
+        },
+        {
+          "n": "R2",
+          "label": "OLDI0_A1N",
+          "signal": "OLDI0_A1N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V5"
+        },
+        {
+          "n": "R3",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "R4",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "R5",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R6",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R7",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R8",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R9",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R10",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R11",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R12",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R13",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R14",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R15",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R16",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R17",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R18",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "R19",
+          "label": "RGMII2_TXC",
+          "signal": "RGMII2_TXC",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y18"
+        },
+        {
+          "n": "R20",
+          "label": "RGMII2_TD3",
+          "signal": "RGMII2_TD3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V16"
+        },
+        {
+          "n": "R21",
+          "label": "RGMII2_TD1",
+          "signal": "RGMII2_TD1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U15"
+        },
+        {
+          "n": "R22",
+          "label": "RGMII2_RXC",
+          "signal": "RGMII2_RXC",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V18"
+        },
+        {
+          "n": "R23",
+          "label": "RGMII2_RD3",
+          "signal": "RGMII2_RD3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W20"
+        },
+        {
+          "n": "R24",
+          "label": "RGMII2_RD1",
+          "signal": "RGMII2_RD1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y20"
+        },
+        {
+          "n": "R25",
+          "label": "VOUT0_DE",
+          "signal": "VOUT0_DE",
+          "type": "Other",
+          "voltage": null,
+          "ball": "T17"
+        },
+        {
+          "n": "R26",
+          "label": "VOUT0_VSYNC",
+          "signal": "VOUT0_VSYNC",
+          "type": "Other",
+          "voltage": null,
+          "ball": "T16"
+        },
+        {
+          "n": "R27",
+          "label": "VOUT0_DATA8",
+          "signal": "VOUT0_DATA8",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U21"
+        },
+        {
+          "n": "R28",
+          "label": "VOUT0_DATA9",
+          "signal": "VOUT0_DATA9",
+          "type": "Other",
+          "voltage": null,
+          "ball": "R17"
+        },
+        {
+          "n": "T1",
+          "label": "OLDI0_A1P",
+          "signal": "OLDI0_A1P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V6"
+        },
+        {
+          "n": "T2",
+          "label": "OLDI0_A2N",
+          "signal": "OLDI0_A2N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U7"
+        },
+        {
+          "n": "T3",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "T4",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T5",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T6",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T7",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T8",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T9",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T10",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T11",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T12",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T13",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T14",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T15",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T16",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T17",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T18",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "T19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "T20",
+          "label": "RGMII2_TX_CTL",
+          "signal": "RGMII2_TX_CTL",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y21"
+        },
+        {
+          "n": "T21",
+          "label": "RGMII2_TD2",
+          "signal": "RGMII2_TD2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W17"
+        },
+        {
+          "n": "T22",
+          "label": "RGMII2_TD0",
+          "signal": "RGMII2_TD0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA20"
+        },
+        {
+          "n": "T23",
+          "label": "RGMII2_RX_CTL",
+          "signal": "RGMII2_RX_CTL",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W19"
+        },
+        {
+          "n": "T24",
+          "label": "RGMII2_RD2",
+          "signal": "RGMII2_RD2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y19"
+        },
+        {
+          "n": "T25",
+          "label": "RGMII2_RD0",
+          "signal": "RGMII2_RD0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W18"
+        },
+        {
+          "n": "T26",
+          "label": "VOUT0_PCLK",
+          "signal": "VOUT0_PCLK",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U17"
+        },
+        {
+          "n": "T27",
+          "label": "VOUT0_DATA6",
+          "signal": "VOUT0_DATA6",
+          "type": "Other",
+          "voltage": null,
+          "ball": "T21"
+        },
+        {
+          "n": "T28",
+          "label": "VOUT0_DATA7",
+          "signal": "VOUT0_DATA7",
+          "type": "Other",
+          "voltage": null,
+          "ball": "T19"
+        },
+        {
+          "n": "U1",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "U2",
+          "label": "OLDI0_A2P",
+          "signal": "OLDI0_A2P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U6"
+        },
+        {
+          "n": "U3",
+          "label": "OLDI0_A3N",
+          "signal": "OLDI0_A3N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W6"
+        },
+        {
+          "n": "U4",
+          "label": "OLDI0_A4N",
+          "signal": "OLDI0_A4N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA4"
+        },
+        {
+          "n": "U5",
+          "label": "OLDI0_A5N",
+          "signal": "OLDI0_A5N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA6"
+        },
+        {
+          "n": "U6",
+          "label": "OLDI0_A6N",
+          "signal": "OLDI0_A6N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA10"
+        },
+        {
+          "n": "U7",
+          "label": "OLDI0_A7N",
+          "signal": "OLDI0_A7N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA8"
+        },
+        {
+          "n": "U8",
+          "label": "OLDI0_CLK0N",
+          "signal": "OLDI0_CLK0N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V7"
+        },
+        {
+          "n": "U9",
+          "label": "OLDI0_CLK1N",
+          "signal": "OLDI0_CLK1N",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y7"
+        },
+        {
+          "n": "U10",
+          "label": "USB1_DM",
+          "signal": "USB1_DM",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W8"
+        },
+        {
+          "n": "U11",
+          "label": "USB1_VBUS",
+          "signal": "USB1_VBUS",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U9"
+        },
+        {
+          "n": "U12",
+          "label": "USB0_DM",
+          "signal": "USB0_DM",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA11"
+        },
+        {
+          "n": "U13",
+          "label": "CSI0_RXN3",
+          "signal": "CSI0_RXN3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W12"
+        },
+        {
+          "n": "U14",
+          "label": "CSI0_RXN2",
+          "signal": "CSI0_RXN2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U12"
+        },
+        {
+          "n": "U15",
+          "label": "CSI0_RXP1",
+          "signal": "CSI0_RXP1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V12"
+        },
+        {
+          "n": "U16",
+          "label": "CSI0_RXP0",
+          "signal": "CSI0_RXP0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y12"
+        },
+        {
+          "n": "U17",
+          "label": "CSI0_RXCLKP",
+          "signal": "CSI0_RXCLKP",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA13"
+        },
+        {
+          "n": "U18",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "U19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "U20",
+          "label": "RGMII1_RXC",
+          "signal": "RGMII1_RXC",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA16"
+        },
+        {
+          "n": "U21",
+          "label": "RGMII1_RD2",
+          "signal": "RGMII1_RD2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA17"
+        },
+        {
+          "n": "U22",
+          "label": "RGMII1_RD0",
+          "signal": "RGMII1_RD0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W15"
+        },
+        {
+          "n": "U23",
+          "label": "RGMII1_TXC",
+          "signal": "RGMII1_TXC",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W16"
+        },
+        {
+          "n": "U24",
+          "label": "RGMII1_TD2",
+          "signal": "RGMII1_TD2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y17"
+        },
+        {
+          "n": "U25",
+          "label": "RGMII1_TD0",
+          "signal": "RGMII1_TD0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U14"
+        },
+        {
+          "n": "U26",
+          "label": "MDIO0_MDIO",
+          "signal": "MDIO0_MDIO",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U16"
+        },
+        {
+          "n": "U27",
+          "label": "VOUT0_DATA5",
+          "signal": "VOUT0_DATA5",
+          "type": "Other",
+          "voltage": null,
+          "ball": "T20"
+        },
+        {
+          "n": "U28",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "V2",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "V3",
+          "label": "OLDI0_A3P",
+          "signal": "OLDI0_A3P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W5"
+        },
+        {
+          "n": "V4",
+          "label": "OLDI0_A4P",
+          "signal": "OLDI0_A4P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y5"
+        },
+        {
+          "n": "V5",
+          "label": "OLDI0_A5P",
+          "signal": "OLDI0_A5P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA5"
+        },
+        {
+          "n": "V6",
+          "label": "OLDI0_A6P",
+          "signal": "OLDI0_A6P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y9"
+        },
+        {
+          "n": "V7",
+          "label": "OLDI0_A7P",
+          "signal": "OLDI0_A7P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y8"
+        },
+        {
+          "n": "V8",
+          "label": "OLDI0_CLK0P",
+          "signal": "OLDI0_CLK0P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V8"
+        },
+        {
+          "n": "V9",
+          "label": "OLDI0_CLK1P",
+          "signal": "OLDI0_CLK1P",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA7"
+        },
+        {
+          "n": "V10",
+          "label": "USB1_DP",
+          "signal": "USB1_DP",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W9"
+        },
+        {
+          "n": "V11",
+          "label": "USB0_VBUS",
+          "signal": "USB0_VBUS",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V10"
+        },
+        {
+          "n": "V12",
+          "label": "USB0_DP",
+          "signal": "USB0_DP",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y10"
+        },
+        {
+          "n": "V13",
+          "label": "CSI0_RXP3",
+          "signal": "CSI0_RXP3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W11"
+        },
+        {
+          "n": "V14",
+          "label": "CSI0_RXP2",
+          "signal": "CSI0_RXP2",
+          "type": "Other",
+          "voltage": null,
+          "ball": "U11"
+        },
+        {
+          "n": "V15",
+          "label": "CSI0_RXN1",
+          "signal": "CSI0_RXN1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V13"
+        },
+        {
+          "n": "V16",
+          "label": "CSI0_RXN0",
+          "signal": "CSI0_RXN0",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y13"
+        },
+        {
+          "n": "V17",
+          "label": "CSI0_RXCLKN",
+          "signal": "CSI0_RXCLKN",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA14"
+        },
+        {
+          "n": "V18",
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": "V19",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": "V20",
+          "label": "RGMII1_RX_CTL",
+          "signal": "RGMII1_RX_CTL",
+          "type": "Other",
+          "voltage": null,
+          "ball": "W14"
+        },
+        {
+          "n": "V21",
+          "label": "RGMII1_RD3",
+          "signal": "RGMII1_RD3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y15"
+        },
+        {
+          "n": "V22",
+          "label": "RGMII1_RD1",
+          "signal": "RGMII1_RD1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "Y16"
+        },
+        {
+          "n": "V23",
+          "label": "RGMII1_TX_CTL",
+          "signal": "RGMII1_TX_CTL",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V15"
+        },
+        {
+          "n": "V24",
+          "label": "RGMII1_TD3",
+          "signal": "RGMII1_TD3",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA18"
+        },
+        {
+          "n": "V25",
+          "label": "RGMII1_TD1",
+          "signal": "RGMII1_TD1",
+          "type": "Other",
+          "voltage": null,
+          "ball": "AA19"
+        },
+        {
+          "n": "V26",
+          "label": "MDIO0_MDC",
+          "signal": "MDIO0_MDC",
+          "type": "Other",
+          "voltage": null,
+          "ball": "V17"
+        },
+        {
+          "n": "V27",
+          "label": "VSS",
+          "signal": "VSS",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "note": "Contact IDs are OSD62x-PM ball coordinates. SoC ball identifies the separate AM6254 AMC package equivalent when a unique match is published.",
+      "layout": "single",
+      "index": true
+    }
+  ]
+}

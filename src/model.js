@@ -1,3 +1,6 @@
+import modules from './partners/catalog.json'
+import { listProducts, vendorOrder } from './partners'
+const maps = import.meta.glob('./partners/maps/*.json', { import: 'default' })
 const files = import.meta.glob('./data/*.json', { eager: true, import: 'default' })
 const ids = [
   'sk-am62b',
@@ -16,12 +19,42 @@ const ids = [
   'beaglebadge',
   'pocketbeagle2',
 ]
-export const boards = ids.map((id) => files['./data/' + id + '.json'])
+const base = ids.map((id) => files['./data/' + id + '.json'])
+
+export const products = listProducts(base, modules)
+export const vendors = vendorOrder(products)
+export const boards = vendors.flatMap((vendor) =>
+  products
+    .filter((p) => p.vendor === vendor)
+    .flatMap((p) =>
+      p.headers
+        ? [p]
+        : p.variants
+            .filter((v) => v.count)
+            .map((v) => ({
+              ...v,
+              name: p.name,
+              vendor,
+              soc: p.soc,
+              thumbnail: v.thumbnail || p.thumbnail,
+              product: p,
+            })),
+    ),
+)
+
+// Fetch only the selected manufacturer's map. Large packages can have
+// hundreds of contacts with many alternate signals each.
+const loaded = new Map()
+export async function loadMap(id) {
+  const data = await maps['./partners/maps/' + id + '.json']()
+  loaded.set(id, { ...boards.find((b) => b.id === id), ...data })
+}
 
 export function route() {
   const [id, ref, position] = location.hash.slice(1).split('/')
-  const board = boards.find((b) => b.id === id)
+  const board = loaded.get(id) || boards.find((b) => b.id === id)
   if (!board) return {}
+  if (!board.headers) return { pending: id }
   const header =
     board.headers.find((h) => h.id === ref || h.pins.some((p) => p.contact?.startsWith(ref + '.'))) ||
     board.headers[0]

@@ -1,0 +1,2833 @@
+{
+  "description": "Pad index from PDF pages 21–29. Check the package drawing for orientation and the processor variant for signal availability.",
+  "sources": [
+    {
+      "title": "TQMa62LxxOA-S user manual · Module pad assignments",
+      "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/OSM/TQMa62LxxOA-S/TQMa62LxxOA-S.UM.0001.pdf#page=21"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://www.tq-group.com/fileadmin/assets/products/embedded/Arm/emb_tqma62Lxxoa-s_new_produktbild.jpg"
+    }
+  ],
+  "headers": [
+    {
+      "id": "LGA",
+      "name": "OSM-S pads",
+      "pins": [
+        {
+          "n": "A2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_DATA1_N."
+        },
+        {
+          "n": "A3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_DATA1_P."
+        },
+        {
+          "n": "A4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "A5",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_DATA2_N."
+        },
+        {
+          "n": "A6",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_DATA2_P."
+        },
+        {
+          "n": "A7",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "A8",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_SSTX_P."
+        },
+        {
+          "n": "A9",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_SSTX_N."
+        },
+        {
+          "n": "A10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "A14",
+          "label": "WKUP_UART0_RXD",
+          "type": "UART",
+          "signal": "WKUP_UART0_RXD",
+          "voltage": "1.8 V",
+          "ball": "Y22",
+          "note": "OSM contact UART_A_RX."
+        },
+        {
+          "n": "A15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_01."
+        },
+        {
+          "n": "A16",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact COM_AREA_02."
+        },
+        {
+          "n": "A17",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_03."
+        },
+        {
+          "n": "A18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_04."
+        },
+        {
+          "n": "A19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_05."
+        },
+        {
+          "n": "A20",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact COM_AREA_06."
+        },
+        {
+          "n": "A21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_07."
+        },
+        {
+          "n": "A22",
+          "label": "OSPI0_D6",
+          "type": "SPI",
+          "signal": "OSPI0_D6",
+          "voltage": "1.8 V",
+          "ball": "G20",
+          "note": "OSM contact UART_C_RX."
+        },
+        {
+          "n": "B1",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_DATA0_P."
+        },
+        {
+          "n": "B2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "B3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_CLOCK_N."
+        },
+        {
+          "n": "B4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_CLOCK_P."
+        },
+        {
+          "n": "B5",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "B6",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_DATA3_N."
+        },
+        {
+          "n": "B7",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_DATA3_P."
+        },
+        {
+          "n": "B8",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "B9",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "B10",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_SSRX_P."
+        },
+        {
+          "n": "B11",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_SSRX_N."
+        },
+        {
+          "n": "B13",
+          "label": "WKUP_UART0_TXD",
+          "type": "UART",
+          "signal": "WKUP_UART0_TXD",
+          "voltage": "1.8 V",
+          "ball": "AA23",
+          "note": "OSM contact UART_A_TX."
+        },
+        {
+          "n": "B15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_08."
+        },
+        {
+          "n": "B16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_09."
+        },
+        {
+          "n": "B17",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_10."
+        },
+        {
+          "n": "B18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_11."
+        },
+        {
+          "n": "B19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_12."
+        },
+        {
+          "n": "B20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_13."
+        },
+        {
+          "n": "B21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact COM_AREA_14."
+        },
+        {
+          "n": "B22",
+          "label": "V_VPP",
+          "type": "Power",
+          "signal": "V_VPP",
+          "voltage": null,
+          "ball": "N18",
+          "note": "OTP programming supply. Leave open in normal operation."
+        },
+        {
+          "n": "B23",
+          "label": "OSPI0_D7",
+          "type": "SPI",
+          "signal": "OSPI0_D7",
+          "voltage": "1.8 V",
+          "ball": "F20",
+          "note": "OSM contact UART_C_TX."
+        },
+        {
+          "n": "C1",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CSI_A_DATA0_N."
+        },
+        {
+          "n": "C2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CAM_MCK."
+        },
+        {
+          "n": "C3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CAM_A_SDA/CSI_A_TX_N."
+        },
+        {
+          "n": "C4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CAM_A_SCL/CSI_A_TX_P."
+        },
+        {
+          "n": "C5",
+          "label": "V_VDD_RTC",
+          "type": "Power",
+          "signal": "V_VDD_RTC",
+          "voltage": null,
+          "note": "OSM contact VCC_6_TEST. Factory test only."
+        },
+        {
+          "n": "C6",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_B_MDC."
+        },
+        {
+          "n": "C7",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_B_MDIO."
+        },
+        {
+          "n": "C8",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_OC#."
+        },
+        {
+          "n": "C9",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_VBUS."
+        },
+        {
+          "n": "C10",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_EN."
+        },
+        {
+          "n": "C11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "C13",
+          "label": "WKUP_UART0_RTS#",
+          "type": "UART",
+          "signal": "WKUP_UART0_RTS#",
+          "voltage": "1.8 V",
+          "ball": "W22",
+          "note": "OSM contact UART_A_RTS."
+        },
+        {
+          "n": "C14",
+          "label": "WKUP_UART0_CTS#",
+          "type": "UART",
+          "signal": "WKUP_UART0_CTS#",
+          "voltage": "1.8 V",
+          "ball": "W23",
+          "note": "OSM contact UART_A_CTS."
+        },
+        {
+          "n": "C15",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact COM_AREA_15."
+        },
+        {
+          "n": "C16",
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "EMU0",
+          "voltage": null,
+          "ball": "Y16",
+          "note": "OSM contact Vendor Defined."
+        },
+        {
+          "n": "C17",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact COM_AREA_16."
+        },
+        {
+          "n": "C18",
+          "label": "TQ_EEPROM_WC#",
+          "type": "Other",
+          "signal": "TQ_EEPROM_WC#",
+          "voltage": "1.8 V",
+          "note": "OSM contact TEST_GENERIC."
+        },
+        {
+          "n": "C19",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact COM_AREA_17."
+        },
+        {
+          "n": "C20",
+          "label": "V_VDDSHV_MMC",
+          "type": "Power",
+          "signal": "V_VDDSHV_MMC",
+          "voltage": null,
+          "ball": "T16",
+          "note": "OSM contact SDIO_A_IOPWR."
+        },
+        {
+          "n": "C21",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact COM_AREA_18."
+        },
+        {
+          "n": "C22",
+          "label": "OSPI0_D4",
+          "type": "SPI",
+          "signal": "OSPI0_D4",
+          "voltage": "1.8 V",
+          "ball": "F21",
+          "note": "OSM contact UART_D_RX."
+        },
+        {
+          "n": "C23",
+          "label": "OSPI0_D5",
+          "type": "SPI",
+          "signal": "OSPI0_D5",
+          "voltage": "1.8 V",
+          "ball": "F19",
+          "note": "OSM contact UART_D_TX."
+        },
+        {
+          "n": "D1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "D2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_B_(R)(G)MII_CRS."
+        },
+        {
+          "n": "D3",
+          "label": "GPMC0_AD14",
+          "type": "Other",
+          "signal": "GPMC0_AD14",
+          "voltage": "1.8 V",
+          "ball": "F22",
+          "note": "OSM contact GPIO_C_0."
+        },
+        {
+          "n": "D4",
+          "label": "GPMC0_AD15",
+          "type": "Other",
+          "signal": "GPMC0_AD15",
+          "voltage": "1.8 V",
+          "ball": "F23",
+          "note": "OSM contact GPIO_C_1."
+        },
+        {
+          "n": "D5",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "D6",
+          "label": "EXT_WAKEUP0",
+          "type": "Other",
+          "signal": "EXT_WAKEUP0",
+          "voltage": null,
+          "ball": "AB19",
+          "note": "OSM contact Vendor Defined."
+        },
+        {
+          "n": "D7",
+          "label": "EXT_WAKEUP1",
+          "type": "Other",
+          "signal": "EXT_WAKEUP1",
+          "voltage": null,
+          "ball": "AB20",
+          "note": "OSM contact Vendor Defined."
+        },
+        {
+          "n": "D8",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "D9",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_ID."
+        },
+        {
+          "n": "D10",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_D_P."
+        },
+        {
+          "n": "D11",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact USB_C_D_N."
+        },
+        {
+          "n": "D13",
+          "label": "OSPI0_CS3#",
+          "type": "SPI",
+          "signal": "OSPI0_CS3#",
+          "voltage": "1.8 V",
+          "ball": "C23",
+          "note": "OSM contact UART_B_TX."
+        },
+        {
+          "n": "D14",
+          "label": "OSPI0_CS2#",
+          "type": "SPI",
+          "signal": "OSPI0_CS2#",
+          "voltage": "1.8 V",
+          "ball": "D18",
+          "note": "OSM contact UART_B_RX."
+        },
+        {
+          "n": "D15",
+          "label": "OSPI0_LBCLKO",
+          "type": "SPI",
+          "signal": "OSPI0_LBCLKO",
+          "voltage": "1.8 V",
+          "ball": "E18",
+          "note": "OSM contact UART_B_RTS."
+        },
+        {
+          "n": "D16",
+          "label": "OSPI0_DQS",
+          "type": "SPI",
+          "signal": "OSPI0_DQS",
+          "voltage": "1.8 V",
+          "ball": "E22",
+          "note": "OSM contact UART_B_CTS."
+        },
+        {
+          "n": "D17",
+          "label": "GPMC0_AD0",
+          "type": "Other",
+          "signal": "GPMC0_AD0",
+          "voltage": "1.8 V",
+          "ball": "L22",
+          "note": "OSM contact GPIO_A_0."
+        },
+        {
+          "n": "D18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "D19",
+          "label": "GPMC0_AD6",
+          "type": "Other",
+          "signal": "GPMC0_AD6",
+          "voltage": "1.8 V",
+          "ball": "H23",
+          "note": "OSM contact GPIO_B_0."
+        },
+        {
+          "n": "D20",
+          "label": "MMC1_SDWP",
+          "type": "Other",
+          "signal": "MMC1_SDWP",
+          "voltage": "1.8 V",
+          "ball": "D6",
+          "note": "OSM contact SDIO_A_WP."
+        },
+        {
+          "n": "D21",
+          "label": "EXT_REFCLK1",
+          "type": "Other",
+          "signal": "EXT_REFCLK1",
+          "voltage": "1.8 V",
+          "ball": "D16",
+          "note": "OSM contact SDIO_A_PWR_EN."
+        },
+        {
+          "n": "D22",
+          "label": "UART0_RXD",
+          "type": "UART",
+          "signal": "UART0_RXD",
+          "voltage": "1.8 V",
+          "ball": "D13",
+          "note": "OSM contact UART_CON_RX."
+        },
+        {
+          "n": "D23",
+          "label": "UART0_TXD",
+          "type": "UART",
+          "signal": "UART0_TXD",
+          "voltage": "1.8 V",
+          "ball": "C13",
+          "note": "OSM contact UART_CON_TX."
+        },
+        {
+          "n": "E1",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_B_(R)(G)MII_COL."
+        },
+        {
+          "n": "E2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "E3",
+          "label": "GPMC0_CS0#",
+          "type": "Other",
+          "signal": "GPMC0_CS0#",
+          "voltage": "1.8 V",
+          "ball": "L20",
+          "note": "OSM contact GPIO_C_2."
+        },
+        {
+          "n": "E4",
+          "label": "GPMC0_BE1#",
+          "type": "Other",
+          "signal": "GPMC0_BE1#",
+          "voltage": "1.8 V",
+          "ball": "P22",
+          "note": "OSM contact GPIO_C_3."
+        },
+        {
+          "n": "E15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "E16",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_A_(R)(G)MII_CRS."
+        },
+        {
+          "n": "E17",
+          "label": "GPMC0_AD1",
+          "type": "Other",
+          "signal": "GPMC0_AD1",
+          "voltage": "1.8 V",
+          "ball": "L23",
+          "note": "OSM contact GPIO_A_1."
+        },
+        {
+          "n": "E18",
+          "label": "MCASP0_AFSR",
+          "type": "Audio",
+          "signal": "MCASP0_AFSR",
+          "voltage": "1.8 V",
+          "ball": "C11",
+          "note": "OSM contact PWM_0."
+        },
+        {
+          "n": "E19",
+          "label": "GPMC0_AD7",
+          "type": "Other",
+          "signal": "GPMC0_AD7",
+          "voltage": "1.8 V",
+          "ball": "J22",
+          "note": "OSM contact GPIO_B_1."
+        },
+        {
+          "n": "E20",
+          "label": "MMC1_CMD",
+          "type": "Other",
+          "signal": "MMC1_CMD",
+          "voltage": null,
+          "ball": "Y3",
+          "note": "OSM contact SDIO_A_CMD."
+        },
+        {
+          "n": "E21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "F1",
+          "label": "RGMII2_TD1",
+          "type": "Other",
+          "signal": "RGMII2_TD1",
+          "voltage": "1.8 V",
+          "ball": "AB13",
+          "note": "OSM contact ETH_B_(S)(R)(G)MII_TXD1."
+        },
+        {
+          "n": "F2",
+          "label": "RGMII2_TD3",
+          "type": "Other",
+          "signal": "RGMII2_TD3",
+          "voltage": "1.8 V",
+          "ball": "AA13",
+          "note": "OSM contact ETH_B_(S)(R)(G)MII_TXD3."
+        },
+        {
+          "n": "F3",
+          "label": "GPMC0_CS2#",
+          "type": "Other",
+          "signal": "GPMC0_CS2#",
+          "voltage": "1.8 V",
+          "ball": "M23",
+          "note": "OSM contact GPIO_C_4."
+        },
+        {
+          "n": "F4",
+          "label": "GPMC0_CS3#",
+          "type": "Other",
+          "signal": "GPMC0_CS3#",
+          "voltage": "1.8 V",
+          "ball": "M22",
+          "note": "OSM contact GPIO_C_5."
+        },
+        {
+          "n": "F15",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_A_(R)(G)MII_COL."
+        },
+        {
+          "n": "F16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "F17",
+          "label": "GPMC0_AD2",
+          "type": "Other",
+          "signal": "GPMC0_AD2",
+          "voltage": "1.8 V",
+          "ball": "K22",
+          "note": "OSM contact GPIO_A_2."
+        },
+        {
+          "n": "F18",
+          "label": "MCASP0_ACLKR",
+          "type": "Audio",
+          "signal": "MCASP0_ACLKR",
+          "voltage": "1.8 V",
+          "ball": "A12",
+          "note": "OSM contact PWM_1."
+        },
+        {
+          "n": "F19",
+          "label": "GPMC0_AD8",
+          "type": "Other",
+          "signal": "GPMC0_AD8",
+          "voltage": "1.8 V",
+          "ball": "H19",
+          "note": "OSM contact GPIO_B_2."
+        },
+        {
+          "n": "F20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "F21",
+          "label": "MMC1_CLK",
+          "type": "Other",
+          "signal": "MMC1_CLK",
+          "voltage": null,
+          "ball": "Y2",
+          "note": "OSM contact SDIO_A_CLK."
+        },
+        {
+          "n": "G1",
+          "label": "RGMII2_TD0",
+          "type": "Other",
+          "signal": "RGMII2_TD0",
+          "voltage": "1.8 V",
+          "ball": "AC12",
+          "note": "OSM contact ETH_B_(S)(R)(G)MII_TXD0."
+        },
+        {
+          "n": "G2",
+          "label": "RGMII2_TD2",
+          "type": "Other",
+          "signal": "RGMII2_TD2",
+          "voltage": "1.8 V",
+          "ball": "AA12",
+          "note": "OSM contact ETH_B_(S)(R)(G)MII_TXD2."
+        },
+        {
+          "n": "G3",
+          "label": "GPMC0_DIR",
+          "type": "Other",
+          "signal": "GPMC0_DIR",
+          "voltage": "1.8 V",
+          "ball": "M21",
+          "note": "OSM contact GPIO_C_6."
+        },
+        {
+          "n": "G4",
+          "label": "GPMC0_WAIT1",
+          "type": "Other",
+          "signal": "GPMC0_WAIT1",
+          "voltage": "1.8 V",
+          "ball": "N22",
+          "note": "OSM contact GPIO_C_7."
+        },
+        {
+          "n": "G15",
+          "label": "RGMII1_TD1",
+          "type": "Other",
+          "signal": "RGMII1_TD1",
+          "voltage": "1.8 V",
+          "ball": "W13",
+          "note": "OSM contact ETH_A_(S)(R)(G)MII_TXD1."
+        },
+        {
+          "n": "G16",
+          "label": "RGMII1_TD3",
+          "type": "Other",
+          "signal": "RGMII1_TD3",
+          "voltage": "1.8 V",
+          "ball": "AA11",
+          "note": "OSM contact ETH_A_(S)(R)(G)MII_TXD3."
+        },
+        {
+          "n": "G17",
+          "label": "GPMC0_AD3",
+          "type": "Other",
+          "signal": "GPMC0_AD3",
+          "voltage": "1.8 V",
+          "ball": "J23",
+          "note": "OSM contact GPIO_A_3."
+        },
+        {
+          "n": "G18",
+          "label": "I2C1_SCL",
+          "type": "I2C",
+          "signal": "I2C1_SCL",
+          "voltage": "1.8 V",
+          "ball": "D7",
+          "note": "OSM contact PWM_2."
+        },
+        {
+          "n": "G19",
+          "label": "GPMC0_AD9",
+          "type": "Other",
+          "signal": "GPMC0_AD9",
+          "voltage": "1.8 V",
+          "ball": "H20",
+          "note": "OSM contact GPIO_B_3."
+        },
+        {
+          "n": "G20",
+          "label": "MMC1_DAT0",
+          "type": "Other",
+          "signal": "MMC1_DAT0",
+          "voltage": null,
+          "ball": "AA1",
+          "note": "OSM contact SDIO_A_D0."
+        },
+        {
+          "n": "G21",
+          "label": "MMC1_DAT1",
+          "type": "Other",
+          "signal": "MMC1_DAT1",
+          "voltage": null,
+          "ball": "Y4",
+          "note": "OSM contact SDIO_A_D1."
+        },
+        {
+          "n": "H1",
+          "label": "RGMII2_TXC",
+          "type": "Other",
+          "signal": "RGMII2_TXC",
+          "voltage": "1.8 V",
+          "ball": "Y13",
+          "note": "OSM contact ETH_B_(R)(G)MII_TX_CLK."
+        },
+        {
+          "n": "H2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "H3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_CS#."
+        },
+        {
+          "n": "H4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "H15",
+          "label": "RGMII1_TD0",
+          "type": "Other",
+          "signal": "RGMII1_TD0",
+          "voltage": "1.8 V",
+          "ball": "AC10",
+          "note": "OSM contact ETH_A_(S)(R)(G)MII_TXD0."
+        },
+        {
+          "n": "H16",
+          "label": "RGMII1_TD2",
+          "type": "Other",
+          "signal": "RGMII1_TD2",
+          "voltage": "1.8 V",
+          "ball": "Y11",
+          "note": "OSM contact ETH_A_(S)(R)(G)MII_TXD2."
+        },
+        {
+          "n": "H17",
+          "label": "GPMC0_AD4",
+          "type": "Other",
+          "signal": "GPMC0_AD4",
+          "voltage": "1.8 V",
+          "ball": "K23",
+          "note": "OSM contact GPIO_A_4."
+        },
+        {
+          "n": "H18",
+          "label": "GPMC0_CLK",
+          "type": "Other",
+          "signal": "GPMC0_CLK",
+          "voltage": "1.8 V",
+          "ball": "L21",
+          "note": "OSM contact PWM_3."
+        },
+        {
+          "n": "H19",
+          "label": "GPMC0_AD10",
+          "type": "Other",
+          "signal": "GPMC0_AD10",
+          "voltage": "1.8 V",
+          "ball": "H21",
+          "note": "OSM contact GPIO_B_4."
+        },
+        {
+          "n": "H20",
+          "label": "MMC1_DAT2",
+          "type": "Other",
+          "signal": "MMC1_DAT2",
+          "voltage": null,
+          "ball": "AA2",
+          "note": "OSM contact SDIO_A_D2."
+        },
+        {
+          "n": "H21",
+          "label": "MMC1_DAT3",
+          "type": "Other",
+          "signal": "MMC1_DAT3",
+          "voltage": null,
+          "ball": "AB2",
+          "note": "OSM contact SDIO_A_D3."
+        },
+        {
+          "n": "J1",
+          "label": "RGMII2_RD0",
+          "type": "Other",
+          "signal": "RGMII2_RD0",
+          "voltage": "1.8 V",
+          "ball": "AB9",
+          "note": "OSM contact ETH_B_(S)(R)(G)MII_RXD0."
+        },
+        {
+          "n": "J2",
+          "label": "RGMII2_TX_CTL",
+          "type": "Other",
+          "signal": "RGMII2_TX_CTL",
+          "voltage": "1.8 V",
+          "ball": "AB12",
+          "note": "OSM contact ETH_B_(R)(G)MII_TX_EN(_ER)."
+        },
+        {
+          "n": "J3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_RESET#."
+        },
+        {
+          "n": "J4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_DE."
+        },
+        {
+          "n": "J15",
+          "label": "RGMII1_TXC",
+          "type": "Other",
+          "signal": "RGMII1_TXC",
+          "voltage": "1.8 V",
+          "ball": "W11",
+          "note": "OSM contact ETH_A_(R)(G)MII_TX_CLK."
+        },
+        {
+          "n": "J16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "J17",
+          "label": "GPMC0_AD5",
+          "type": "Other",
+          "signal": "GPMC0_AD5",
+          "voltage": "1.8 V",
+          "ball": "H22",
+          "note": "OSM contact GPIO_A_5."
+        },
+        {
+          "n": "J18",
+          "label": "SPI0_CS1",
+          "type": "SPI",
+          "signal": "SPI0_CS1",
+          "voltage": "1.8 V",
+          "ball": "D11",
+          "note": "OSM contact PWM_4."
+        },
+        {
+          "n": "J19",
+          "label": "GPMC0_AD11",
+          "type": "Other",
+          "signal": "GPMC0_AD11",
+          "voltage": "1.8 V",
+          "ball": "H18",
+          "note": "OSM contact GPIO_B_5."
+        },
+        {
+          "n": "J20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "J21",
+          "label": "MMC1_SDCD",
+          "type": "Other",
+          "signal": "MMC1_SDCD",
+          "voltage": "1.8 V",
+          "ball": "B6",
+          "note": "OSM contact SDIO_A_CD#."
+        },
+        {
+          "n": "K1",
+          "label": "RGMII2_RD1",
+          "type": "Other",
+          "signal": "RGMII2_RD1",
+          "voltage": "1.8 V",
+          "ball": "AC9",
+          "note": "OSM contact ETH_B_(S)(R)(G)MII_RXD1."
+        },
+        {
+          "n": "K2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_B_(R)(G)MII_RX_ER."
+        },
+        {
+          "n": "K3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_HSYNC."
+        },
+        {
+          "n": "K4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_DISP."
+        },
+        {
+          "n": "K15",
+          "label": "RGMII1_RD0",
+          "type": "Other",
+          "signal": "RGMII1_RD0",
+          "voltage": "1.8 V",
+          "ball": "Y8",
+          "note": "OSM contact ETH_A_(S)(R)(G)MII_RXD0."
+        },
+        {
+          "n": "K16",
+          "label": "RGMII1_TX_CTL",
+          "type": "Other",
+          "signal": "RGMII1_TX_CTL",
+          "voltage": "1.8 V",
+          "ball": "AB11",
+          "note": "OSM contact ETH_A_(R)(G)MII_TX_EN(_ER)."
+        },
+        {
+          "n": "K17",
+          "label": "GPMC0_ADV#_ALE",
+          "type": "Other",
+          "signal": "GPMC0_ADV#_ALE",
+          "voltage": "1.8 V",
+          "ball": "N19",
+          "note": "OSM contact GPIO_A_6."
+        },
+        {
+          "n": "K18",
+          "label": "ADC0_AIN3",
+          "type": "Analog",
+          "signal": "ADC0_AIN3",
+          "voltage": "1.8 V",
+          "ball": "V21",
+          "note": "OSM contact PWM_5."
+        },
+        {
+          "n": "K19",
+          "label": "GPMC0_AD12",
+          "type": "Other",
+          "signal": "GPMC0_AD12",
+          "voltage": "1.8 V",
+          "ball": "G23",
+          "note": "OSM contact GPIO_B_6."
+        },
+        {
+          "n": "K20",
+          "label": "MMC2_CLK",
+          "type": "Other",
+          "signal": "MMC2_CLK",
+          "voltage": "1.8 V",
+          "ball": "R23",
+          "note": "OSM contact SDIO_B_CLK."
+        },
+        {
+          "n": "K21",
+          "label": "MMC2_CMD",
+          "type": "Other",
+          "signal": "MMC2_CMD",
+          "voltage": "1.8 V",
+          "ball": "U23",
+          "note": "OSM contact SDIO_B_CMD."
+        },
+        {
+          "n": "L1",
+          "label": "RGMII2_RX_CTL",
+          "type": "Other",
+          "signal": "RGMII2_RX_CTL",
+          "voltage": "1.8 V",
+          "ball": "AC8",
+          "note": "OSM contact ETH_B_(R)(G)MII_RX_DV(_ER)."
+        },
+        {
+          "n": "L2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "L3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_VSYNC."
+        },
+        {
+          "n": "L4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "L15",
+          "label": "RGMII1_RD1",
+          "type": "Other",
+          "signal": "RGMII1_RD1",
+          "voltage": "1.8 V",
+          "ball": "AA6",
+          "note": "OSM contact ETH_A_(S)(R)(G)MII_RXD1."
+        },
+        {
+          "n": "L16",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_A_(R)(G)MII_RX_ER."
+        },
+        {
+          "n": "L17",
+          "label": "GPMC0_WP#",
+          "type": "Other",
+          "signal": "GPMC0_WP#",
+          "voltage": "1.8 V",
+          "ball": "N21",
+          "note": "OSM contact GPIO_A_7."
+        },
+        {
+          "n": "L18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "L19",
+          "label": "GPMC0_AD13",
+          "type": "Other",
+          "signal": "GPMC0_AD13",
+          "voltage": "1.8 V",
+          "ball": "G22",
+          "note": "OSM contact GPIO_B_7."
+        },
+        {
+          "n": "L20",
+          "label": "MMC2_DAT0",
+          "type": "Other",
+          "signal": "MMC2_DAT0",
+          "voltage": "1.8 V",
+          "ball": "U22",
+          "note": "OSM contact SDIO_B_D0."
+        },
+        {
+          "n": "L21",
+          "label": "MMC2_DAT1",
+          "type": "Other",
+          "signal": "MMC2_DAT1",
+          "voltage": "1.8 V",
+          "ball": "T22",
+          "note": "OSM contact SDIO_B_D1."
+        },
+        {
+          "n": "M1",
+          "label": "RGMII2_RD2",
+          "type": "Other",
+          "signal": "RGMII2_RD2",
+          "voltage": "1.8 V",
+          "ball": "AB10",
+          "note": "OSM contact ETH_B_(R)(G)MII_RXD2."
+        },
+        {
+          "n": "M2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_B_SDP."
+        },
+        {
+          "n": "M3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_B5."
+        },
+        {
+          "n": "M4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_(PIXEL)CLK."
+        },
+        {
+          "n": "M15",
+          "label": "RGMII1_RX_CTL",
+          "type": "Other",
+          "signal": "RGMII1_RX_CTL",
+          "voltage": "1.8 V",
+          "ball": "Y6",
+          "note": "OSM contact ETH_A_(R)(G)MII_RX_DV(_ER)."
+        },
+        {
+          "n": "M16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "M17",
+          "label": "V_1V8",
+          "type": "Power",
+          "signal": "V_1V8",
+          "voltage": "1.8 V",
+          "note": "OSM contact ETH_IOPWR."
+        },
+        {
+          "n": "M18",
+          "label": "ADC0_AIN0",
+          "type": "Analog",
+          "signal": "ADC0_AIN0",
+          "voltage": "0 V…1.8 V",
+          "ball": "V20",
+          "note": "OSM contact ADC_0."
+        },
+        {
+          "n": "M19",
+          "label": "V_3V3",
+          "type": "Power",
+          "signal": "V_3V3",
+          "voltage": "3.3 V",
+          "note": "OSM contact VCC_2_TEST. Factory test only."
+        },
+        {
+          "n": "M20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "M21",
+          "label": "MMC2_DAT2",
+          "type": "Other",
+          "signal": "MMC2_DAT2",
+          "voltage": "1.8 V",
+          "ball": "T23",
+          "note": "OSM contact SDIO_B_D2."
+        },
+        {
+          "n": "N1",
+          "label": "RGMII2_RD3",
+          "type": "Other",
+          "signal": "RGMII2_RD3",
+          "voltage": "1.8 V",
+          "ball": "AB8",
+          "note": "OSM contact ETH_B_(R)(G)MII_RXD3."
+        },
+        {
+          "n": "N2",
+          "label": "ADC0_AIN2",
+          "type": "Analog",
+          "signal": "ADC0_AIN2",
+          "voltage": null,
+          "ball": "V23",
+          "note": "OSM contact RESERVED."
+        },
+        {
+          "n": "N3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_B3."
+        },
+        {
+          "n": "N4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_B4."
+        },
+        {
+          "n": "N15",
+          "label": "RGMII1_RD2",
+          "type": "Other",
+          "signal": "RGMII1_RD2",
+          "voltage": "1.8 V",
+          "ball": "AA8",
+          "note": "OSM contact ETH_A_(R)(G)MII_RXD2."
+        },
+        {
+          "n": "N16",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact ETH_A_SDP."
+        },
+        {
+          "n": "N17",
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "TCK",
+          "voltage": "1.8 V",
+          "ball": "AB14",
+          "note": "OSM contact JTAG_TCK(SWCLK)."
+        },
+        {
+          "n": "N18",
+          "label": "ADC0_AIN1",
+          "type": "Analog",
+          "signal": "ADC0_AIN1",
+          "voltage": "0 V…1.8 V",
+          "ball": "V22",
+          "note": "OSM contact ADC_1."
+        },
+        {
+          "n": "N19",
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "TMS",
+          "voltage": "1.8 V",
+          "ball": "Y17",
+          "note": "OSM contact JTAG_TMS(SWDIO)."
+        },
+        {
+          "n": "N20",
+          "label": "MMC2_DAT3",
+          "type": "Other",
+          "signal": "MMC2_DAT3",
+          "voltage": "1.8 V",
+          "ball": "R22",
+          "note": "OSM contact SDIO_B_D3."
+        },
+        {
+          "n": "N21",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact SDIO_B_D4."
+        },
+        {
+          "n": "P1",
+          "label": "RGMII2_RXC",
+          "type": "Other",
+          "signal": "RGMII2_RXC",
+          "voltage": "1.8 V",
+          "ball": "AC7",
+          "note": "OSM contact ETH_B_(R)(G)MII_RX_CLK."
+        },
+        {
+          "n": "P2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "P3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_B2."
+        },
+        {
+          "n": "P4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "P15",
+          "label": "RGMII1_RD3",
+          "type": "Other",
+          "signal": "RGMII1_RD3",
+          "voltage": "1.8 V",
+          "ball": "W8",
+          "note": "OSM contact ETH_A_(R)(G)MII_RXD3."
+        },
+        {
+          "n": "P16",
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "EMU1",
+          "voltage": null,
+          "ball": "AA16",
+          "note": "OSM contact Vendor Defined."
+        },
+        {
+          "n": "P17",
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "TDI",
+          "voltage": "1.8 V",
+          "ball": "AC16",
+          "note": "OSM contact JTAG_TDI."
+        },
+        {
+          "n": "P18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "P19",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact JTAG_RTCK."
+        },
+        {
+          "n": "P20",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact SDIO_B_D5."
+        },
+        {
+          "n": "P21",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact SDIO_B_D6."
+        },
+        {
+          "n": "R1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "R2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_SM_ALERT#."
+        },
+        {
+          "n": "R3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_B1."
+        },
+        {
+          "n": "R4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_B0."
+        },
+        {
+          "n": "R15",
+          "label": "RGMII1_RXC",
+          "type": "Other",
+          "signal": "RGMII1_RXC",
+          "voltage": "1.8 V",
+          "ball": "Y7",
+          "note": "OSM contact ETH_A_(R)(G)MII_RX_CLK."
+        },
+        {
+          "n": "R16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "R17",
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "TDO",
+          "voltage": "1.8 V",
+          "ball": "AB15",
+          "note": "OSM contact JTAG_TDO(SWO)."
+        },
+        {
+          "n": "R18",
+          "label": "BOOT_SEL1#",
+          "type": "Other",
+          "signal": "BOOT_SEL1#",
+          "voltage": "1.8 V",
+          "note": "OSM contact BOOT_SEL1#."
+        },
+        {
+          "n": "R19",
+          "label": "TRST#",
+          "type": "JTAG",
+          "signal": "TRST#",
+          "voltage": "1.8 V",
+          "ball": "AB16",
+          "note": "OSM contact JTAG_nTRST."
+        },
+        {
+          "n": "R20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "R21",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact SDIO_B_D7."
+        },
+        {
+          "n": "T1",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_SMCLK."
+        },
+        {
+          "n": "T2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_WAKE#."
+        },
+        {
+          "n": "T3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_G4."
+        },
+        {
+          "n": "T4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_G5."
+        },
+        {
+          "n": "T15",
+          "label": "MDIO0_MDIO",
+          "type": "Other",
+          "signal": "MDIO0_MDIO",
+          "voltage": "1.8 V",
+          "ball": "AC13",
+          "note": "OSM contact ETH_MDIO."
+        },
+        {
+          "n": "T16",
+          "label": "MDIO0_MDC",
+          "type": "Other",
+          "signal": "MDIO0_MDC",
+          "voltage": "1.8 V",
+          "ball": "AC15",
+          "note": "OSM contact ETH_MDC."
+        },
+        {
+          "n": "T17",
+          "label": "FORCE_RECOVERY#",
+          "type": "Other",
+          "signal": "FORCE_RECOVERY#",
+          "voltage": "1.8 V",
+          "note": "OSM contact FORCE_RECOVERY#."
+        },
+        {
+          "n": "T18",
+          "label": "GPMC0_WAIT0",
+          "type": "Other",
+          "signal": "GPMC0_WAIT0",
+          "voltage": "1.8 V",
+          "ball": "N23",
+          "note": "OSM contact I2S_B_LRCLK."
+        },
+        {
+          "n": "T19",
+          "label": "GPMC0_BE0#_CLE",
+          "type": "Other",
+          "signal": "GPMC0_BE0#_CLE",
+          "voltage": "1.8 V",
+          "ball": "P23",
+          "note": "OSM contact I2S_B_BITCLK."
+        },
+        {
+          "n": "T20",
+          "label": "V_1V8",
+          "type": "Power",
+          "signal": "V_1V8",
+          "voltage": "1.8 V",
+          "note": "OSM contact SDIO_B_IOPWR."
+        },
+        {
+          "n": "T21",
+          "label": "MMC2_SDCD",
+          "type": "Other",
+          "signal": "MMC2_SDCD",
+          "voltage": "1.8 V",
+          "ball": "T20",
+          "note": "OSM contact SDIO_B_CD#."
+        },
+        {
+          "n": "U1",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_SMDAT."
+        },
+        {
+          "n": "U2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "U3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_G3."
+        },
+        {
+          "n": "U4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "U15",
+          "label": "OSPI0_D1",
+          "type": "SPI",
+          "signal": "OSPI0_D1",
+          "voltage": "1.8 V",
+          "ball": "D21",
+          "note": "OSM contact SPI_A_SDI_(IO1)."
+        },
+        {
+          "n": "U16",
+          "label": "OSPI0_CLK",
+          "type": "SPI",
+          "signal": "OSPI0_CLK",
+          "voltage": "1.8 V",
+          "ball": "D22",
+          "note": "OSM contact SPI_A_SCK."
+        },
+        {
+          "n": "U17",
+          "label": "RESET_IN",
+          "type": "Other",
+          "signal": "RESET_IN",
+          "voltage": "1.8 V",
+          "ball": "AB18",
+          "note": "OSM contact RESET_IN#."
+        },
+        {
+          "n": "U18",
+          "label": "V_1V8",
+          "type": "Power",
+          "signal": "V_1V8",
+          "voltage": "1.8 V",
+          "note": "OSM contact VCC_OUT_IO."
+        },
+        {
+          "n": "U19",
+          "label": "BOOT_SEL0#",
+          "type": "Other",
+          "signal": "BOOT_SEL0#",
+          "voltage": "1.8 V",
+          "note": "OSM contact BOOT_SEL0#."
+        },
+        {
+          "n": "U20",
+          "label": "MMC2_SDWP",
+          "type": "Other",
+          "signal": "MMC2_SDWP",
+          "voltage": "1.8 V",
+          "ball": "T21",
+          "note": "OSM contact SDIO_B_WP."
+        },
+        {
+          "n": "U21",
+          "label": "WKUP_CLKOUT0",
+          "type": "Other",
+          "signal": "WKUP_CLKOUT0",
+          "voltage": "1.8 V",
+          "ball": "Y23",
+          "note": "OSM contact SDIO_B_PWR_EN."
+        },
+        {
+          "n": "V1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "V2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_A_PERST#."
+        },
+        {
+          "n": "V3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_G1."
+        },
+        {
+          "n": "V4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_G2."
+        },
+        {
+          "n": "V15",
+          "label": "OSPI0_D0",
+          "type": "SPI",
+          "signal": "OSPI0_D0",
+          "voltage": "1.8 V",
+          "ball": "C22",
+          "note": "OSM contact SPI_A_SDO_(IO0)."
+        },
+        {
+          "n": "V16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "V17",
+          "label": "TQMa62LxxL_PGOOD",
+          "type": "Other",
+          "signal": "TQMa62LxxL_PGOOD",
+          "voltage": "1.8 V",
+          "note": "OSM contact CARRIER_PWR_EN."
+        },
+        {
+          "n": "V18",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact I2S_MCLK."
+        },
+        {
+          "n": "V19",
+          "label": "GPMC0_WE#",
+          "type": "Other",
+          "signal": "GPMC0_WE#",
+          "voltage": "1.8 V",
+          "ball": "M19",
+          "note": "OSM contact I2S_B_DATA_IN."
+        },
+        {
+          "n": "V20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "V21",
+          "label": "MCASP0_AXR0",
+          "type": "Audio",
+          "signal": "MCASP0_AXR0",
+          "voltage": "1.8 V",
+          "ball": "B9",
+          "note": "OSM contact I2S_A_DATA_IN."
+        },
+        {
+          "n": "W1",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_REFCLK_P."
+        },
+        {
+          "n": "W2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_CLKREQ#."
+        },
+        {
+          "n": "W3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "W4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_G0."
+        },
+        {
+          "n": "W15",
+          "label": "OSPI0_D3",
+          "type": "SPI",
+          "signal": "OSPI0_D3",
+          "voltage": "1.8 V",
+          "ball": "D23",
+          "note": "OSM contact SPI_A_HOLD_(IO3)."
+        },
+        {
+          "n": "W16",
+          "label": "OSPI0_D2",
+          "type": "SPI",
+          "signal": "OSPI0_D2",
+          "voltage": "1.8 V",
+          "ball": "E23",
+          "note": "OSM contact SPI_A_WP_(IO2)."
+        },
+        {
+          "n": "W17",
+          "label": "V_RTC_IN",
+          "type": "Power",
+          "signal": "V_RTC_IN",
+          "voltage": "2.0 V…5.5 V",
+          "note": "OSM contact RTC_PWR."
+        },
+        {
+          "n": "W18",
+          "label": "MCASP0_AFSX",
+          "type": "Audio",
+          "signal": "MCASP0_AFSX",
+          "voltage": "1.8 V",
+          "ball": "B11",
+          "note": "OSM contact I2S_A_LRCLK."
+        },
+        {
+          "n": "W19",
+          "label": "GPMC0_OE#_RE#",
+          "type": "Other",
+          "signal": "GPMC0_OE#_RE#",
+          "voltage": "1.8 V",
+          "ball": "N20",
+          "note": "OSM contact I2S_B_DATA_OUT."
+        },
+        {
+          "n": "W20",
+          "label": "MCASP0_ACLKX",
+          "type": "Audio",
+          "signal": "MCASP0_ACLKX",
+          "voltage": "1.8 V",
+          "ball": "A11",
+          "note": "OSM contact I2S_A_BITCLK."
+        },
+        {
+          "n": "W21",
+          "label": "MCASP0_AXR1",
+          "type": "Audio",
+          "signal": "MCASP0_AXR1",
+          "voltage": "1.8 V",
+          "ball": "A9",
+          "note": "OSM contact I2S_A_DATA_OUT."
+        },
+        {
+          "n": "Y1",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_REFCLK_N."
+        },
+        {
+          "n": "Y2",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "Y3",
+          "label": "V_1V8A",
+          "type": "Power",
+          "signal": "V_1V8A",
+          "voltage": "1.8 V",
+          "note": "OSM contact VCC_5_TEST. Factory test only."
+        },
+        {
+          "n": "Y4",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_R5."
+        },
+        {
+          "n": "Y5",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_R4."
+        },
+        {
+          "n": "Y6",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_R2."
+        },
+        {
+          "n": "Y7",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_R0."
+        },
+        {
+          "n": "Y8",
+          "label": "V_5V_IN",
+          "type": "Power",
+          "signal": "V_5V_IN",
+          "voltage": "5 V",
+          "note": "OSM contact VCC_IN_5V."
+        },
+        {
+          "n": "Y9",
+          "label": "V_5V_IN",
+          "type": "Power",
+          "signal": "V_5V_IN",
+          "voltage": "5 V",
+          "note": "OSM contact VCC_IN_5V."
+        },
+        {
+          "n": "Y10",
+          "label": "V_5V_IN",
+          "type": "Power",
+          "signal": "V_5V_IN",
+          "voltage": "5 V",
+          "note": "OSM contact VCC_IN_5V."
+        },
+        {
+          "n": "Y11",
+          "label": "V_5V_IN",
+          "type": "Power",
+          "signal": "V_5V_IN",
+          "voltage": "5 V",
+          "note": "OSM contact VCC_IN_5V."
+        },
+        {
+          "n": "Y13",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact CARRIER_STBY#."
+        },
+        {
+          "n": "Y14",
+          "label": "RESETSTATz_OUT",
+          "type": "Other",
+          "signal": "RESETSTATz_OUT",
+          "voltage": "1.8 V",
+          "ball": "C16",
+          "note": "OSM contact RESET_OUT#."
+        },
+        {
+          "n": "Y15",
+          "label": "OSPI0_CS0#",
+          "type": "SPI",
+          "signal": "OSPI0_CS0#",
+          "voltage": "1.8 V",
+          "ball": "C20",
+          "note": "OSM contact SPI_A_CS0#."
+        },
+        {
+          "n": "Y16",
+          "label": "V_VDD_CORE",
+          "type": "Power",
+          "signal": "V_VDD_CORE",
+          "voltage": null,
+          "note": "OSM contact VCC_3_TEST. Factory test only."
+        },
+        {
+          "n": "Y17",
+          "label": "V_5V_IN",
+          "type": "Power",
+          "signal": "V_5V_IN",
+          "voltage": "5 V",
+          "note": "OSM contact VCC_IN_5V."
+        },
+        {
+          "n": "Y18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "Y19",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact VCC_IN_3V3."
+        },
+        {
+          "n": "Y20",
+          "label": "V_1V1",
+          "type": "Power",
+          "signal": "V_1V1",
+          "voltage": "1.1 V",
+          "note": "OSM contact VCC_4_TEST. Factory test only."
+        },
+        {
+          "n": "Y21",
+          "label": "SPI0_CLK",
+          "type": "SPI",
+          "signal": "SPI0_CLK",
+          "voltage": "1.8 V",
+          "ball": "E13",
+          "note": "OSM contact SPI_B_SCK."
+        },
+        {
+          "n": "Y22",
+          "label": "SPI0_D1",
+          "type": "SPI",
+          "signal": "SPI0_D1",
+          "voltage": "1.8 V",
+          "ball": "B12",
+          "note": "OSM contact SPI_B_SDI."
+        },
+        {
+          "n": "Y23",
+          "label": "SPI0_D0",
+          "type": "SPI",
+          "signal": "SPI0_D0",
+          "voltage": "1.8 V",
+          "ball": "E12",
+          "note": "OSM contact SPI_B_SDO."
+        },
+        {
+          "n": "AA1",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA2",
+          "label": "RTC_INT#",
+          "type": "Other",
+          "signal": "RTC_INT#",
+          "voltage": null,
+          "note": "OSM contact RESERVED."
+        },
+        {
+          "n": "AA3",
+          "label": "OSPI0_CS1#",
+          "type": "SPI",
+          "signal": "OSPI0_CS1#",
+          "voltage": "1.8 V",
+          "ball": "D20",
+          "note": "OSM contact DSI_TE."
+        },
+        {
+          "n": "AA4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA5",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_R3."
+        },
+        {
+          "n": "AA6",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact RGB_R1."
+        },
+        {
+          "n": "AA7",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA8",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA9",
+          "label": "TQM_HARD_RST#",
+          "type": "Other",
+          "signal": "TQM_HARD_RST#",
+          "voltage": "1.8 V…5 V",
+          "note": "OSM contact PWR_BTN#."
+        },
+        {
+          "n": "AA10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA11",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA13",
+          "label": "TEMP_ALERT",
+          "type": "Other",
+          "signal": "TEMP_ALERT",
+          "voltage": null,
+          "note": "OSM contact RESERVED."
+        },
+        {
+          "n": "AA14",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA15",
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "I2C0_SCL",
+          "voltage": "1.8 V",
+          "ball": "B7",
+          "note": "OSM contact I2C_A_SCL."
+        },
+        {
+          "n": "AA16",
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "I2C0_SDA",
+          "voltage": "1.8 V",
+          "ball": "A7",
+          "note": "OSM contact I2C_A_SDA."
+        },
+        {
+          "n": "AA17",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA18",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact V_BAT."
+        },
+        {
+          "n": "AA19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA20",
+          "label": "I2C2_SCL",
+          "type": "I2C",
+          "signal": "I2C2_SCL",
+          "voltage": "1.8 V",
+          "ball": "B8",
+          "note": "OSM contact I2C_B_SCL."
+        },
+        {
+          "n": "AA21",
+          "label": "I2C2_SDA",
+          "type": "I2C",
+          "signal": "I2C2_SDA",
+          "voltage": "1.8 V",
+          "ball": "D8",
+          "note": "OSM contact I2C_B_SDA."
+        },
+        {
+          "n": "AA22",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AA23",
+          "label": "SPI0_CS0#",
+          "type": "SPI",
+          "signal": "SPI0_CS0#",
+          "voltage": "1.8 V",
+          "ball": "E11",
+          "note": "OSM contact SPI_B_CS0#."
+        },
+        {
+          "n": "AB1",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_A_HSI0_P."
+        },
+        {
+          "n": "AB2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_A_HSI0_N."
+        },
+        {
+          "n": "AB3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AB4",
+          "label": "DSI0_TXP3",
+          "type": "Other",
+          "signal": "DSI0_TXP3",
+          "voltage": null,
+          "ball": "B21",
+          "note": "OSM contact DSI_DATA3_P/LVDS_A_LANE3_P."
+        },
+        {
+          "n": "AB5",
+          "label": "DSI0_TXN3",
+          "type": "Other",
+          "signal": "DSI0_TXN3",
+          "voltage": null,
+          "ball": "B22",
+          "note": "OSM contact DSI_DATA3_N/LVDS_A_LANE3_N."
+        },
+        {
+          "n": "AB6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AB7",
+          "label": "DSI0_TXCLKP",
+          "type": "Other",
+          "signal": "DSI0_TXCLKP",
+          "voltage": null,
+          "ball": "A14",
+          "note": "OSM contact DSI_CLOCK_P/LVDS_A_CLK_P."
+        },
+        {
+          "n": "AB8",
+          "label": "DSI0_TXCLKN",
+          "type": "Other",
+          "signal": "DSI0_TXCLKN",
+          "voltage": null,
+          "ball": "A15",
+          "note": "OSM contact DSI_CLOCK_N/LVDS_A_CLK_N."
+        },
+        {
+          "n": "AB9",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AB10",
+          "label": "DSI0_TXP0",
+          "type": "Other",
+          "signal": "DSI0_TXP0",
+          "voltage": null,
+          "ball": "B18",
+          "note": "OSM contact DSI_DATA0_P/LVDS_A_LANE0_P."
+        },
+        {
+          "n": "AB11",
+          "label": "DSI0_TXN0",
+          "type": "Other",
+          "signal": "DSI0_TXN0",
+          "voltage": null,
+          "ball": "B19",
+          "note": "OSM contact DSI_DATA0_N/LVDS_A_LANE0_N."
+        },
+        {
+          "n": "AB13",
+          "label": "USB0_DM",
+          "type": "Other",
+          "signal": "USB0_DM",
+          "voltage": null,
+          "ball": "AC4",
+          "note": "OSM contact USB_A_D_N."
+        },
+        {
+          "n": "AB14",
+          "label": "MCASP0_AXR2",
+          "type": "Audio",
+          "signal": "MCASP0_AXR2",
+          "voltage": "1.8 V",
+          "ball": "B10",
+          "note": "OSM contact USB_A_ID."
+        },
+        {
+          "n": "AB15",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AB16",
+          "label": "USB0_VBUS",
+          "type": "Other",
+          "signal": "USB0_VBUS",
+          "voltage": null,
+          "ball": "AC3",
+          "note": "OSM contact USB_A_VBUS."
+        },
+        {
+          "n": "AB17",
+          "label": "MCAN0_RX",
+          "type": "CAN",
+          "signal": "MCAN0_RX",
+          "voltage": "1.8 V",
+          "ball": "B15",
+          "note": "OSM contact CAN_A_RX."
+        },
+        {
+          "n": "AB18",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact V_BAT."
+        },
+        {
+          "n": "AB19",
+          "label": "UART0_CTS#",
+          "type": "UART",
+          "signal": "UART0_CTS#",
+          "voltage": "1.8 V",
+          "ball": "B14",
+          "note": "OSM contact CAN_B_RX."
+        },
+        {
+          "n": "AB20",
+          "label": "USB1_VBUS",
+          "type": "Other",
+          "signal": "USB1_VBUS",
+          "voltage": null,
+          "ball": "AB6",
+          "note": "OSM contact USB_B_VBUS."
+        },
+        {
+          "n": "AB21",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AB22",
+          "label": "GPMC0_CS1#",
+          "type": "Other",
+          "signal": "GPMC0_CS1#",
+          "voltage": "1.8 V",
+          "ball": "L19",
+          "note": "OSM contact USB_B_ID."
+        },
+        {
+          "n": "AB23",
+          "label": "USB1_DM",
+          "type": "Other",
+          "signal": "USB1_DM",
+          "voltage": null,
+          "ball": "AC5",
+          "note": "OSM contact USB_B_D_N."
+        },
+        {
+          "n": "AC2",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_A_HSO0_P."
+        },
+        {
+          "n": "AC3",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact PCIe_A_HSO0_N."
+        },
+        {
+          "n": "AC4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AC5",
+          "label": "DSI0_TXP2",
+          "type": "Other",
+          "signal": "DSI0_TXP2",
+          "voltage": null,
+          "ball": "A21",
+          "note": "OSM contact DSI_DATA2_P/LVDS_A_LANE2_P."
+        },
+        {
+          "n": "AC6",
+          "label": "DSI0_TXN2",
+          "type": "Other",
+          "signal": "DSI0_TXN2",
+          "voltage": null,
+          "ball": "A20",
+          "note": "OSM contact DSI_DATA2_N/LVDS_A_LANE2_N."
+        },
+        {
+          "n": "AC7",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AC8",
+          "label": "DSI0_TXP1",
+          "type": "Other",
+          "signal": "DSI0_TXP1",
+          "voltage": null,
+          "ball": "A17",
+          "note": "OSM contact DSI_DATA1_P/LVDS_A_LANE1_P."
+        },
+        {
+          "n": "AC9",
+          "label": "DSI0_TXN1",
+          "type": "Other",
+          "signal": "DSI0_TXN1",
+          "voltage": null,
+          "ball": "A18",
+          "note": "OSM contact DSI_DATA1_N/LVDS_A_LANE1_N."
+        },
+        {
+          "n": "AC10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "note": "OSM contact GND."
+        },
+        {
+          "n": "AC14",
+          "label": "USB0_DP",
+          "type": "Other",
+          "signal": "USB0_DP",
+          "voltage": null,
+          "ball": "AB4",
+          "note": "OSM contact USB_A_D_P."
+        },
+        {
+          "n": "AC15",
+          "label": "MCASP0_AXR3",
+          "type": "Audio",
+          "signal": "MCASP0_AXR3",
+          "voltage": "1.8 V",
+          "ball": "A8",
+          "note": "OSM contact USB_A_OC#."
+        },
+        {
+          "n": "AC16",
+          "label": "USB0_DRVVBUS",
+          "type": "Other",
+          "signal": "USB0_DRVVBUS",
+          "voltage": "1.8 V",
+          "ball": "C6",
+          "note": "OSM contact USB_A_EN."
+        },
+        {
+          "n": "AC17",
+          "label": "MCAN0_TX",
+          "type": "CAN",
+          "signal": "MCAN0_TX",
+          "voltage": "1.8 V",
+          "ball": "B16",
+          "note": "OSM contact CAN_A_TX."
+        },
+        {
+          "n": "AC18",
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null,
+          "note": "OSM contact DEBUG_EN."
+        },
+        {
+          "n": "AC19",
+          "label": "UART0_RTS#",
+          "type": "UART",
+          "signal": "UART0_RTS#",
+          "voltage": "1.8 V",
+          "ball": "B13",
+          "note": "OSM contact CAN_B_TX."
+        },
+        {
+          "n": "AC20",
+          "label": "USB1_DRVVBUS",
+          "type": "Other",
+          "signal": "USB1_DRVVBUS",
+          "voltage": "1.8 V",
+          "ball": "A5",
+          "note": "OSM contact USB_B_EN."
+        },
+        {
+          "n": "AC21",
+          "label": "I2C1_SDA",
+          "type": "I2C",
+          "signal": "I2C1_SDA",
+          "voltage": "1.8 V",
+          "ball": "A6",
+          "note": "OSM contact USB_B_OC#."
+        },
+        {
+          "n": "AC22",
+          "label": "USB1_DP",
+          "type": "Other",
+          "signal": "USB1_DP",
+          "voltage": null,
+          "ball": "AB5",
+          "note": "OSM contact USB_B_D_P."
+        }
+      ],
+      "note": "Pad index from PDF pages 21–29. Check the package drawing for orientation and the processor variant for signal availability.",
+      "layout": "single",
+      "index": true
+    }
+  ]
+}

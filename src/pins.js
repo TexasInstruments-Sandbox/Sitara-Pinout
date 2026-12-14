@@ -20,6 +20,8 @@ export function rows({ layout, pins }) {
     // Samtec rows in the source run A1..A30, B1..B30, etc.
     return Array.from({ length: 30 }, (_, i) => pins.filter((p) => Number(p.n.slice(1)) === i + 1))
   }
+  if (layout === 'parallel')
+    return pins.slice(0, pins.length / 2).map((p, i) => [p, pins[i + pins.length / 2]])
   if (layout === 'sequential') return pins.slice(0, pins.length / 2).map((p, i) => [p, pins.at(-1 - i)])
   return Array.from({ length: pins.length / 2 }, (_, i) => pins.slice(i * 2, i * 2 + 2))
 }
@@ -55,14 +57,21 @@ export function matchedField(pin, header, query) {
   )
 }
 
-export function filterBoards(boards, vendor, query) {
+export function filterBoards(boards, vendor, query, available = false) {
   const search = normalize(query)
   return boards.filter(
     (b) =>
       (!vendor || b.vendor === vendor) &&
-      [b.name, b.id, b.vendor, b.soc, b.vendor === 'Texas Instruments' ? 'TI Sitara' : ''].some((field) =>
-        normalize(field).includes(search),
-      ),
+      (!available || b.variants.some((v) => v.count)) &&
+      [
+        b.name,
+        b.id,
+        b.vendor,
+        b.soc,
+        b.carrier || '',
+        ...(b.variants || []).filter((v) => !available || v.count).map((v) => v.carrier || ''),
+        b.vendor === 'Texas Instruments' ? 'TI Sitara' : '',
+      ].some((field) => normalize(field).includes(search)),
   )
 }
 
@@ -73,10 +82,10 @@ const families = {
   I2C: /(?:^|_)I2C\d*_/,
   SPI: /(?:^|_)(?:O|Q)?SPI\d*_/,
   UART: /(?:^|_)UART\d*_/,
-  PWM: /(?:^|_)(?:EHR|A)?PWM\d*(?:_|$)/,
+  PWM: /(?:^|_)(?:EHR|A)?PWM\d*[AB]?(?:_|$)/,
   Audio: /(?:^|_)(?:MCASP|AUDIO|I2S)\d*_/,
   Analog: /(?:^|_)AIN\d+$|^ADC102S051 IN/,
-  CAN: /(?:^|_)M?CAN\d*_/,
+  CAN: /(?:^|_)[MD]?CAN\d*_/,
   JTAG: /(?:^|_)JTAG(?:_|$)/,
 }
 
@@ -91,7 +100,7 @@ export function modesFor(pin, type) {
     ...(pin.gpio?.split(' / ') || []),
     ...(pin.alt || []),
   ])
-  return [...names].filter((name) => pattern.test(name))
+  return [...names].filter((name) => pattern.test(name.toUpperCase()))
 }
 
 export const supports = (pin, type) => type === 'All' || pin.type === type || modesFor(pin, type).length > 0

@@ -1,0 +1,71 @@
+{
+  "description": "Partial pinout. Unlisted contacts have no verified assignment. Check I/O levels before connecting peripherals.",
+  "sources": [
+    {
+      "title": "PHYTEC development kit",
+      "url": "https://phytec.com/products/phyboard-am67x-development-kit"
+    },
+    {
+      "title": "PHYTEC SPI loopback",
+      "url": "https://docs.phytec.com/projects/yocto-phycore-am67x/en/latest/interfaceguides/spi.html"
+    },
+    {
+      "title": "PHYTEC UART cable wiring",
+      "url": "https://docs.phytec.com/projects/yocto-phycore-am67x/en/latest/interfaceguides/uart.html"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://phytec.com/cdn/shop/files/phyBOARD_AM67x_front_new.png?v=1795225559&width=1200"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X37",
+      "name": "Expansion · documented pins",
+      "pins": [
+        {
+          "n": "7",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": "13",
+          "label": "Cable RXD",
+          "type": "UART",
+          "signal": "Cable RXD",
+          "voltage": null,
+          "note": "PHYTEC identifies this contact by the USB-to-TTL cable’s RXD lead. Direction is relative to the cable."
+        },
+        {
+          "n": "15",
+          "label": "Cable TXD",
+          "type": "UART",
+          "signal": "Cable TXD",
+          "voltage": null,
+          "note": "PHYTEC identifies this contact by the USB-to-TTL cable’s TXD lead. Direction is relative to the cable."
+        },
+        {
+          "n": "34",
+          "label": "SPI0 data",
+          "type": "SPI",
+          "signal": "SPI0 data",
+          "voltage": null,
+          "note": "PHYTEC uses pins 34 and 36 as the MISO/MOSI loopback pair. Verify data direction in the carrier schematic."
+        },
+        {
+          "n": "36",
+          "label": "SPI0 data",
+          "type": "SPI",
+          "signal": "SPI0 data",
+          "voltage": null,
+          "note": "PHYTEC uses pins 34 and 36 as the MISO/MOSI loopback pair. Verify data direction in the carrier schematic."
+        }
+      ],
+      "note": "Partial contact list from PHYTEC interface guides. Match the connector number and board revision before wiring. UART lead names use the cable viewpoint.",
+      "layout": "single",
+      "index": true
+    }
+  ]
+}

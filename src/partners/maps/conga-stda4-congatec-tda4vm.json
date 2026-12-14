@@ -1,0 +1,69 @@
+{
+  "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "sources": [
+    {
+      "title": "conga-STDA4 · table 16",
+      "url": "https://www.congatec.com/fileadmin/user_upload/Documents/Manual/conga-STDA4.pdf#page=38"
+    },
+    {
+      "title": "Product documentation",
+      "url": "https://www.congatec.com/fileadmin/user_upload/Documents/Manual/conga-STDA4.pdf"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://dam.ti.com/transform/e3fba872-7a74-456b-aa4d-2c161406a36a/CONGA-STDA4-DRA829J-top"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X1",
+      "name": "Serial console",
+      "pins": [
+        {
+          "n": 1,
+          "label": "COM1 TX",
+          "signal": "COM1 TX",
+          "type": "UART",
+          "voltage": "RS-232"
+        },
+        {
+          "n": 2,
+          "label": "+VIN",
+          "signal": "+VIN",
+          "type": "Power",
+          "voltage": "5 V"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "COM2 TX",
+          "signal": "COM2 TX",
+          "type": "UART",
+          "voltage": "RS-232"
+        },
+        {
+          "n": 5,
+          "label": "COM2 RX",
+          "signal": "COM2 RX",
+          "type": "UART",
+          "voltage": "RS-232"
+        },
+        {
+          "n": 6,
+          "label": "COM1 RX",
+          "signal": "COM1 RX",
+          "type": "UART",
+          "voltage": "RS-232"
+        }
+      ],
+      "note": "6-pin PicoBlade, 1.25 mm pitch. COM1 is the auxiliary MCU debug port and COM2 is the console. These ports use RS-232 levels.",
+      "layout": "single"
+    }
+  ]
+}

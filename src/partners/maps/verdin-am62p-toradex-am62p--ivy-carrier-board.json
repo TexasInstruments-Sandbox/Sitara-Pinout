@@ -1,0 +1,485 @@
+{
+  "description": "The J2 footprint provides 1.8 V expansion signals when fitted.",
+  "sources": [
+    {
+      "title": "Ivy V1.1 standard schematic · sheets 15 and 17",
+      "url": "https://docs.toradex.com/117255-ivy-v1.1-standard-pdf-schematics.zip"
+    },
+    {
+      "title": "Ivy V1.1 · table 12",
+      "url": "https://docs.toradex.com/116799-ivy_carrier_board_datasheet.pdf#page=19"
+    },
+    {
+      "title": "Verdin AM62P · X1 pin assignment",
+      "url": "https://docs.toradex.com/117145-verdin_am62p_datasheet.pdf#page=20"
+    },
+    {
+      "title": "Verdin AM62P · alternate functions, table 10",
+      "url": "https://docs.toradex.com/117145-verdin_am62p_datasheet.pdf#page=35"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/ivy-carrier-board/"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://docs.toradex.com/115981-ivy-carrier-board.png"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J2",
+      "name": "Optional extension",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "3V3",
+          "type": "Power",
+          "signal": "3V3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "5V",
+          "type": "Power",
+          "signal": "5V",
+          "voltage": "5 V"
+        },
+        {
+          "n": 5,
+          "label": "PWR_EN",
+          "type": "Other",
+          "signal": "PWR_EN",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 6,
+          "label": "1V8",
+          "type": "Power",
+          "signal": "1V8",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 7,
+          "label": "SPI_CLK",
+          "type": "SPI",
+          "signal": "SPI_CLK",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 8,
+          "label": "GPIO2",
+          "type": "GPIO",
+          "signal": "GPIO2",
+          "voltage": "1.8 V",
+          "contact": "X1.208 · MCU_SPI0_CLK",
+          "ball": "C10",
+          "gpio": "MCU_GPIO0_2",
+          "alt": [
+            "MCU_SPI0_CLK"
+          ]
+        },
+        {
+          "n": 9,
+          "label": "SPI_MOSI",
+          "type": "SPI",
+          "signal": "SPI_MOSI",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 10,
+          "label": "GPIO1",
+          "type": "GPIO",
+          "signal": "GPIO1",
+          "voltage": "1.8 V",
+          "contact": "X1.206 · MCU_SPI0_CS1",
+          "ball": "E10",
+          "gpio": "MCU_GPIO0_1",
+          "alt": [
+            "MCU_SPI0_CS1",
+            "MCU_OBSCLK0",
+            "MCU_SYSCLKOUT0",
+            "MCU_EXT_REFCLK0",
+            "MCU_TIMER_IO1"
+          ]
+        },
+        {
+          "n": 11,
+          "label": "SPI_MISO",
+          "type": "SPI",
+          "signal": "SPI_MISO",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 12,
+          "label": "SPI_CS",
+          "type": "SPI",
+          "signal": "SPI_CS",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 13,
+          "label": "I2C1_SCL",
+          "type": "I2C",
+          "signal": "I2C1_SCL",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 14,
+          "label": "I2C4_SCL",
+          "type": "I2C",
+          "signal": "I2C4_SCL",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 15,
+          "label": "I2C1_SDA",
+          "type": "I2C",
+          "signal": "I2C1_SDA",
+          "voltage": "1.8 V"
+        },
+        {
+          "n": 16,
+          "label": "I2C4_SDA",
+          "type": "I2C",
+          "signal": "I2C4_SDA",
+          "voltage": "1.8 V"
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. Not populated by default.",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      }
+    },
+    {
+      "id": "J5",
+      "name": "Analog inputs and relays",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "AIN1-",
+          "type": "Analog",
+          "signal": "AIN1-",
+          "voltage": "0–32 V / 0–20 mA",
+          "note": "Select voltage or current measurement with the input mode control."
+        },
+        {
+          "n": 2,
+          "label": "AIN1+",
+          "type": "Analog",
+          "signal": "AIN1+",
+          "voltage": "0–32 V / 0–20 mA",
+          "note": "Select voltage or current measurement with the input mode control."
+        },
+        {
+          "n": 3,
+          "label": "PR_OUT1A",
+          "type": "Other",
+          "signal": "PR_OUT1A",
+          "voltage": null,
+          "note": "Photo relay contact. See current limits in section 2.8."
+        },
+        {
+          "n": 4,
+          "label": "PR_OUT1B",
+          "type": "Other",
+          "signal": "PR_OUT1B",
+          "voltage": null,
+          "note": "Photo relay contact. See current limits in section 2.8."
+        },
+        {
+          "n": 5,
+          "label": "PR_OUT2A",
+          "type": "Other",
+          "signal": "PR_OUT2A",
+          "voltage": null,
+          "note": "Photo relay contact. See current limits in section 2.8."
+        },
+        {
+          "n": 6,
+          "label": "PR_OUT2B",
+          "type": "Other",
+          "signal": "PR_OUT2B",
+          "voltage": null,
+          "note": "Photo relay contact. See current limits in section 2.8."
+        },
+        {
+          "n": 7,
+          "label": "PR_OUT3A",
+          "type": "Other",
+          "signal": "PR_OUT3A",
+          "voltage": null,
+          "note": "Photo relay contact. See current limits in section 2.8."
+        },
+        {
+          "n": 8,
+          "label": "PR_OUT3B",
+          "type": "Other",
+          "signal": "PR_OUT3B",
+          "voltage": null,
+          "note": "Photo relay contact. See current limits in section 2.8."
+        },
+        {
+          "n": 9,
+          "label": "PR_OUT4A",
+          "type": "Other",
+          "signal": "PR_OUT4A",
+          "voltage": null,
+          "note": "Photo relay contact. See current limits in section 2.8."
+        },
+        {
+          "n": 10,
+          "label": "PR_OUT4B",
+          "type": "Other",
+          "signal": "PR_OUT4B",
+          "voltage": null,
+          "note": "Photo relay contact. See current limits in section 2.8."
+        },
+        {
+          "n": 11,
+          "label": "DIO1-",
+          "type": "Other",
+          "signal": "DIO1-",
+          "voltage": null,
+          "note": "Isolated input, active at 5 V."
+        },
+        {
+          "n": 12,
+          "label": "DIO1+",
+          "type": "Other",
+          "signal": "DIO1+",
+          "voltage": null,
+          "note": "Isolated input, active at 5 V."
+        },
+        {
+          "n": 13,
+          "label": "DIO2-",
+          "type": "Other",
+          "signal": "DIO2-",
+          "voltage": null,
+          "note": "Isolated input, active at 5 V."
+        },
+        {
+          "n": 14,
+          "label": "DIO2+",
+          "type": "Other",
+          "signal": "DIO2+",
+          "voltage": null,
+          "note": "Isolated input, active at 5 V."
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "PWR1",
+          "type": "Power",
+          "signal": "PWR1",
+          "voltage": null,
+          "note": "Fused VIN. Verify carrier version and power input."
+        },
+        {
+          "n": 18,
+          "label": "PWR2",
+          "type": "Power",
+          "signal": "PWR2",
+          "voltage": null,
+          "note": "Fused VIN. Verify carrier version and power input."
+        },
+        {
+          "n": 19,
+          "label": "AIN2-",
+          "type": "Analog",
+          "signal": "AIN2-",
+          "voltage": "0–32 V / 0–20 mA",
+          "note": "Select voltage or current measurement with the input mode control."
+        },
+        {
+          "n": 20,
+          "label": "AIN2+",
+          "type": "Analog",
+          "signal": "AIN2+",
+          "voltage": "0–32 V / 0–20 mA",
+          "note": "Select voltage or current measurement with the input mode control."
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. J5 uses field signals. Check input mode and isolation. PWR1 and PWR2 connect to fused VIN."
+    },
+    {
+      "id": "J6",
+      "name": "Isolated serial and CAN",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND_CAN1",
+          "type": "Ground",
+          "signal": "GND_CAN1",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "CAN1_H",
+          "type": "CAN",
+          "signal": "CAN1_H",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "GND_CAN1",
+          "type": "Ground",
+          "signal": "GND_CAN1",
+          "voltage": "0 V"
+        },
+        {
+          "n": 4,
+          "label": "CAN1_L",
+          "type": "CAN",
+          "signal": "CAN1_L",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "GND_CAN2",
+          "type": "Ground",
+          "signal": "GND_CAN2",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "CAN2_H",
+          "type": "CAN",
+          "signal": "CAN2_H",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "GND_CAN2",
+          "type": "Ground",
+          "signal": "GND_CAN2",
+          "voltage": "0 V"
+        },
+        {
+          "n": 8,
+          "label": "CAN2_L",
+          "type": "CAN",
+          "signal": "CAN2_L",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "GND_485",
+          "type": "Ground",
+          "signal": "GND_485",
+          "voltage": "0 V"
+        },
+        {
+          "n": 10,
+          "label": "RS485_P",
+          "type": "UART",
+          "signal": "RS485_P",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "GND_485",
+          "type": "Ground",
+          "signal": "GND_485",
+          "voltage": "0 V"
+        },
+        {
+          "n": 12,
+          "label": "RS485_N",
+          "type": "UART",
+          "signal": "RS485_N",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "GND_232",
+          "type": "Ground",
+          "signal": "GND_232",
+          "voltage": "0 V"
+        },
+        {
+          "n": 14,
+          "label": "GND_232",
+          "type": "Ground",
+          "signal": "GND_232",
+          "voltage": "0 V"
+        },
+        {
+          "n": 15,
+          "label": "RS232_TX",
+          "type": "UART",
+          "signal": "RS232_TX",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "RS232_RX",
+          "type": "UART",
+          "signal": "RS232_RX",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "RS232_RTS",
+          "type": "UART",
+          "signal": "RS232_RTS",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "RS232_CTS",
+          "type": "UART",
+          "signal": "RS232_CTS",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        },
+        {
+          "n": 20,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": null
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. Field signals use isolated bus references. Do not connect directly to logic-level ports."
+    }
+  ]
+}

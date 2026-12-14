@@ -1,0 +1,256 @@
+{
+  "description": "Carrier net names. Availability and pin multiplexing depend on the module assembly. Confirm shared signals before use.",
+  "sources": [
+    {
+      "title": "Symphony-Board V2.1 · tables 2-24 and 2-25",
+      "url": "https://variscite.com/wp-content/uploads/2026/02/Symphony-Board_V2_Datasheet.pdf#page=42"
+    },
+    {
+      "title": "Variscite · supported carrier revisions",
+      "url": "https://dev.variscite.com/var-som-am62p/"
+    },
+    {
+      "title": "Module connector · table 2",
+      "url": "https://variscite.com/wp-content/uploads/2025/03/VAR-SOM-AM62P_Datasheet.pdf#page=26"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://variscite.com/carrier-boards/symphony-board/"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://variscite.com/wp-content/uploads/2019/07/new_Symphony-Board_v2.webp"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J16",
+      "name": "Audio, SPI, I²C and CAN",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "SAI#A_RXFS",
+          "type": "Audio",
+          "signal": "SAI#A_RXFS",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "SPI#A_SCK",
+          "type": "SPI",
+          "signal": "SPI#A_SCK",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "SAI#A_TXC",
+          "type": "Audio",
+          "signal": "SAI#A_TXC",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "SPI#A_CS0",
+          "type": "SPI",
+          "signal": "SPI#A_CS0",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "SAI#A_RXD",
+          "type": "Audio",
+          "signal": "SAI#A_RXD",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "SPI#A_SDI",
+          "type": "SPI",
+          "signal": "SPI#A_SDI",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "SAI#A_TXD",
+          "type": "Audio",
+          "signal": "SAI#A_TXD",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "SPI#A_SDO",
+          "type": "SPI",
+          "signal": "SPI#A_SDO",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "SAI#A_TXFS",
+          "type": "Audio",
+          "signal": "SAI#A_TXFS",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "I2C#B_SCL",
+          "type": "I2C",
+          "signal": "I2C#B_SCL",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "SAI#A_RXC_USDHC1_RESET_B",
+          "type": "Audio",
+          "signal": "SAI#A_RXC_USDHC1_RESET_B",
+          "voltage": null,
+          "note": "Also used for SD card power control."
+        },
+        {
+          "n": 12,
+          "label": "I2C#B_SDA",
+          "type": "I2C",
+          "signal": "I2C#B_SDA",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "I2C#C_SCL",
+          "type": "I2C",
+          "signal": "I2C#C_SCL",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "I2C#A_SCL",
+          "type": "I2C",
+          "signal": "I2C#A_SCL",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "I2C#C_SDA",
+          "type": "I2C",
+          "signal": "I2C#C_SDA",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "I2C#A_SDA",
+          "type": "I2C",
+          "signal": "I2C#A_SDA",
+          "voltage": null
+        },
+        {
+          "n": 17,
+          "label": "J1.72-USB3_INTB",
+          "type": "GPIO",
+          "signal": "J1.72-USB3_INTB",
+          "voltage": null,
+          "note": "Shared with a USB interrupt function."
+        },
+        {
+          "n": 18,
+          "label": "CANL0",
+          "type": "CAN",
+          "signal": "CANL0",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "CANH0",
+          "type": "CAN",
+          "signal": "CANH0",
+          "voltage": null
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. CAN lines are differential bus signals. Check shared SD power and interrupt functions.",
+      "index": true
+    },
+    {
+      "id": "J18",
+      "name": "PWM and UART",
+      "layout": "odd-even",
+      "pins": [
+        {
+          "n": 1,
+          "label": "PWM#B_CPT_INT",
+          "type": "PWM",
+          "signal": "PWM#B_CPT_INT",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "PWM#C",
+          "type": "PWM",
+          "signal": "PWM#C",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "UART#A_TX",
+          "type": "UART",
+          "signal": "UART#A_TX",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "UART#BT_TX",
+          "type": "UART",
+          "signal": "UART#BT_TX",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "UART#A_RX",
+          "type": "UART",
+          "signal": "UART#A_RX",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "UART#BT_RX",
+          "type": "UART",
+          "signal": "UART#BT_RX",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "UART#B_TX",
+          "type": "UART",
+          "signal": "UART#B_TX",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "UART#BT_CTS_B",
+          "type": "UART",
+          "signal": "UART#BT_CTS_B",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "UART#B_RX",
+          "type": "UART",
+          "signal": "UART#B_RX",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "UART#BT_RTS_B",
+          "type": "UART",
+          "signal": "UART#BT_RTS_B",
+          "voltage": null
+        }
+      ],
+      "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. PWM#B is shared with touch interrupt. Bluetooth routing depends on module options."
+    }
+  ]
+}

@@ -1,0 +1,2021 @@
+{
+  "description": "The two 60-pin extension headers use carrier numbering. Display and camera sockets are shown in numerical contact order.",
+  "sources": [
+    {
+      "title": "byteDEVKIT AM62xx · sections 4.1–4.7",
+      "url": "https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteDEVKIT_AM62xx.pdf#page=10"
+    },
+    {
+      "title": "byteENGINE AM62xx V1.0 · section 4, pinout",
+      "url": "https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteENGINE_AM62xx-3.pdf#page=12"
+    },
+    {
+      "title": "TI AM625 · processor pad functions, table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am625.pdf"
+    },
+    {
+      "title": "Carrier documentation",
+      "url": "https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteDEVKIT_AM62xx.pdf"
+    },
+    {
+      "title": "Reference image",
+      "url": "https://dam.ti.com/transform/e8d5d8a5-7322-4bf3-9041-2abeb29b3909/BYTES-3P-BE-AM6254-angled"
+    }
+  ],
+  "headers": [
+    {
+      "id": "X15",
+      "name": "LCD, OSPI, MMC, SPI and CAN",
+      "pins": [
+        {
+          "n": 1,
+          "label": "5V",
+          "signal": "5V",
+          "type": "Power",
+          "voltage": "5 V"
+        },
+        {
+          "n": 2,
+          "label": "3V3",
+          "signal": "3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "VPP",
+          "signal": "VPP",
+          "type": "Power",
+          "voltage": null,
+          "note": "Programming supply. Leave unused during normal operation."
+        },
+        {
+          "n": 4,
+          "label": "VOUT0_DATA0",
+          "signal": "VOUT0_DATA0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_45"
+        },
+        {
+          "n": 5,
+          "label": "VDD_3V3",
+          "signal": "VDD_3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 6,
+          "label": "VOUT0_DATA1",
+          "signal": "VOUT0_DATA1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_46"
+        },
+        {
+          "n": 7,
+          "label": "VDD_IO",
+          "signal": "VDD_IO",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "VOUT0_DATA2",
+          "signal": "VOUT0_DATA2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_47"
+        },
+        {
+          "n": 9,
+          "label": "OSPI0_CLK",
+          "signal": "OSPI0_CLK",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_0"
+        },
+        {
+          "n": 10,
+          "label": "VOUT0_DATA3",
+          "signal": "VOUT0_DATA3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_48"
+        },
+        {
+          "n": 11,
+          "label": "OSPI0_IO0",
+          "signal": "OSPI0_IO0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_3"
+        },
+        {
+          "n": 12,
+          "label": "VOUT0_DATA4",
+          "signal": "VOUT0_DATA4",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_49"
+        },
+        {
+          "n": 13,
+          "label": "OSPI0_IO1",
+          "signal": "OSPI0_IO1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_4"
+        },
+        {
+          "n": 14,
+          "label": "VOUT0_DATA5",
+          "signal": "VOUT0_DATA5",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_50"
+        },
+        {
+          "n": 15,
+          "label": "OSPI0_IO2",
+          "signal": "OSPI0_IO2",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_5"
+        },
+        {
+          "n": 16,
+          "label": "VOUT0_DATA6",
+          "signal": "VOUT0_DATA6",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_51"
+        },
+        {
+          "n": 17,
+          "label": "OSPI0_IO3",
+          "signal": "OSPI0_IO3",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_6"
+        },
+        {
+          "n": 18,
+          "label": "VOUT0_DATA7",
+          "signal": "VOUT0_DATA7",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_52"
+        },
+        {
+          "n": 19,
+          "label": "OSPI0_IO4",
+          "signal": "OSPI0_IO4",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_7"
+        },
+        {
+          "n": 20,
+          "label": "VOUT0_DATA8",
+          "signal": "VOUT0_DATA8",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_53"
+        },
+        {
+          "n": 21,
+          "label": "OSPI0_IO5",
+          "signal": "OSPI0_IO5",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_8"
+        },
+        {
+          "n": 22,
+          "label": "VOUT0_DATA9",
+          "signal": "VOUT0_DATA9",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_54"
+        },
+        {
+          "n": 23,
+          "label": "OSPI0_IO6",
+          "signal": "OSPI0_IO6",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_9"
+        },
+        {
+          "n": 24,
+          "label": "VOUT0_DATA10",
+          "signal": "VOUT0_DATA10",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_55"
+        },
+        {
+          "n": 25,
+          "label": "OSPI0_IO7",
+          "signal": "OSPI0_IO7",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_10"
+        },
+        {
+          "n": 26,
+          "label": "VOUT0_DATA11",
+          "signal": "VOUT0_DATA11",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_56"
+        },
+        {
+          "n": 27,
+          "label": "OSPI0_CS1",
+          "signal": "OSPI0_CS1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_12"
+        },
+        {
+          "n": 28,
+          "label": "VOUT0_DATA12",
+          "signal": "VOUT0_DATA12",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_57"
+        },
+        {
+          "n": 29,
+          "label": "OSPI0_CS2",
+          "signal": "OSPI0_CS2",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_13"
+        },
+        {
+          "n": 30,
+          "label": "VOUT0_DATA13",
+          "signal": "VOUT0_DATA13",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_58"
+        },
+        {
+          "n": 31,
+          "label": "OSPI0_DQS",
+          "signal": "OSPI0_DQS",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_2"
+        },
+        {
+          "n": 32,
+          "label": "VOUT0_DATA14",
+          "signal": "VOUT0_DATA14",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_59"
+        },
+        {
+          "n": 33,
+          "label": "OSPI0_LBCLKO",
+          "signal": "OSPI0_LBCLKO",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO0_1"
+        },
+        {
+          "n": 34,
+          "label": "VOUT0_DATA15",
+          "signal": "VOUT0_DATA15",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_60"
+        },
+        {
+          "n": 35,
+          "label": "MMC2_CLK",
+          "signal": "MMC2_CLK",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_69"
+        },
+        {
+          "n": 36,
+          "label": "VOUT0_PCLK",
+          "signal": "VOUT0_PCLK",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_64"
+        },
+        {
+          "n": 37,
+          "label": "MMC2_CMD",
+          "signal": "MMC2_CMD",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_70"
+        },
+        {
+          "n": 38,
+          "label": "VOUT0_DE",
+          "signal": "VOUT0_DE",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_62"
+        },
+        {
+          "n": 39,
+          "label": "MMC2_DATA0",
+          "signal": "MMC2_DATA0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_68"
+        },
+        {
+          "n": 40,
+          "label": "VOUT0_VSYNC",
+          "signal": "VOUT0_VSYNC",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_63"
+        },
+        {
+          "n": 41,
+          "label": "MMC2_DATA1",
+          "signal": "MMC2_DATA1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_67"
+        },
+        {
+          "n": 42,
+          "label": "VOUT0_HSYNC",
+          "signal": "VOUT0_HSYNC",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_61"
+        },
+        {
+          "n": 43,
+          "label": "MMC2_DATA2",
+          "signal": "MMC2_DATA2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_66"
+        },
+        {
+          "n": 44,
+          "label": "MCAN0_RX",
+          "signal": "MCAN0_RX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "GPIO1_25"
+        },
+        {
+          "n": 45,
+          "label": "MMC2_DATA3",
+          "signal": "MMC2_DATA3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_65"
+        },
+        {
+          "n": 46,
+          "label": "MCAN0_TX",
+          "signal": "MCAN0_TX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "GPIO1_24"
+        },
+        {
+          "n": 47,
+          "label": "MMC2_WP",
+          "signal": "MMC2_WP",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 48,
+          "label": "EMU0",
+          "signal": "EMU0",
+          "type": "JTAG",
+          "voltage": null
+        },
+        {
+          "n": 49,
+          "label": "MMC2_CD",
+          "signal": "MMC2_CD",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 50,
+          "label": "EMU1",
+          "signal": "EMU1",
+          "type": "JTAG",
+          "voltage": null
+        },
+        {
+          "n": 51,
+          "label": "SPI0_CS1",
+          "signal": "SPI0_CS1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_16",
+          "alt": [
+            "CP_GEMAC_CPTS0_TS_COMP",
+            "EHRPWM0_B",
+            "ECAP0_IN_APWM_OUT",
+            "EHRPWM_TZn_IN5"
+          ]
+        },
+        {
+          "n": 52,
+          "label": "MCASP0_AXR0",
+          "signal": "MCASP0_AXR0",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_10",
+          "alt": [
+            "PR0_ECAP0_IN_APWM_OUT",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_UART0_TXD",
+            "EHRPWM1_B",
+            "EQEP0_I"
+          ]
+        },
+        {
+          "n": 53,
+          "label": "SPI0_CS0",
+          "signal": "SPI0_CS0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_15",
+          "alt": [
+            "EHRPWM0_A",
+            "PR0_ECAP0_SYNC_IN"
+          ]
+        },
+        {
+          "n": 54,
+          "label": "MCASP0_ACLKX",
+          "signal": "MCASP0_ACLKX",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_11",
+          "alt": [
+            "SPI2_CS1",
+            "ECAP2_IN_APWM_OUT",
+            "EQEP1_A"
+          ]
+        },
+        {
+          "n": 55,
+          "label": "SPI0_D0",
+          "signal": "SPI0_D0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_18",
+          "alt": [
+            "CP_GEMAC_CPTS0_HW1TSPUSH",
+            "EHRPWM1_B"
+          ]
+        },
+        {
+          "n": 56,
+          "label": "MCASP0_ACLKR",
+          "signal": "MCASP0_ACLKR",
+          "type": "Audio",
+          "voltage": null,
+          "gpio": "GPIO1_14",
+          "alt": [
+            "SPI2_CLK",
+            "UART1_TXD",
+            "EHRPWM0_B",
+            "EQEP1_I"
+          ]
+        },
+        {
+          "n": 57,
+          "label": "SPI0_D1",
+          "signal": "SPI0_D1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_19",
+          "alt": [
+            "CP_GEMAC_CPTS0_HW2TSPUSH",
+            "EHRPWM_TZn_IN0"
+          ]
+        },
+        {
+          "n": 58,
+          "label": "VSELECT",
+          "signal": "VSELECT",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 59,
+          "label": "SPI0_CLK",
+          "signal": "SPI0_CLK",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "GPIO1_17",
+          "alt": [
+            "CP_GEMAC_CPTS0_TS_SYNC",
+            "EHRPWM1_A"
+          ]
+        },
+        {
+          "n": 60,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Follow the board connector marks. Some signals are shared with other peripherals. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use.",
+      "index": true
+    },
+    {
+      "id": "X16",
+      "name": "GPMC and MCU interfaces",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GPMC0_CLK",
+          "signal": "GPMC0_CLK",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_31",
+          "alt": [
+            "MCASP1_AXR3",
+            "GPMC0_FCLK_MUX",
+            "PR0_PRU0_GPO8",
+            "PR0_PRU0_GPI8",
+            "TRC_DATA6"
+          ]
+        },
+        {
+          "n": 2,
+          "label": "3V3",
+          "signal": "3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "GPMC0_AD0",
+          "signal": "GPMC0_AD0",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_15"
+        },
+        {
+          "n": 4,
+          "label": "I2C1_SCL",
+          "signal": "I2C1_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "GPIO1_28"
+        },
+        {
+          "n": 5,
+          "label": "GPMC0_AD1",
+          "signal": "GPMC0_AD1",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_16"
+        },
+        {
+          "n": 6,
+          "label": "I2C1_SDA",
+          "signal": "I2C1_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "GPIO1_29"
+        },
+        {
+          "n": 7,
+          "label": "GPMC0_AD2",
+          "signal": "GPMC0_AD2",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_17"
+        },
+        {
+          "n": 8,
+          "label": "MCU_I2C0_SCL",
+          "signal": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_17"
+        },
+        {
+          "n": 9,
+          "label": "GPMC0_AD3",
+          "signal": "GPMC0_AD3",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_18"
+        },
+        {
+          "n": 10,
+          "label": "MCU_I2C0_SDA",
+          "signal": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_18"
+        },
+        {
+          "n": 11,
+          "label": "GPMC0_AD4",
+          "signal": "GPMC0_AD4",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_19"
+        },
+        {
+          "n": 12,
+          "label": "MCU_SPI0_CS1",
+          "signal": "MCU_SPI0_CS1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_1",
+          "alt": [
+            "MCU_OBSCLK0",
+            "MCU_SYSCLKOUT0",
+            "MCU_EXT_REFCLK0",
+            "MCU_TIMER_IO1"
+          ]
+        },
+        {
+          "n": 13,
+          "label": "GPMC0_AD5",
+          "signal": "GPMC0_AD5",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_20"
+        },
+        {
+          "n": 14,
+          "label": "MCU_SPI0_CS0",
+          "signal": "MCU_SPI0_CS0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_0",
+          "alt": [
+            "WKUP_TIMER_IO1"
+          ]
+        },
+        {
+          "n": 15,
+          "label": "GPMC0_AD6",
+          "signal": "GPMC0_AD6",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_21"
+        },
+        {
+          "n": 16,
+          "label": "MCU_SPI0_D1",
+          "signal": "MCU_SPI0_D1",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_4"
+        },
+        {
+          "n": 17,
+          "label": "GPMC0_AD7",
+          "signal": "GPMC0_AD7",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_22"
+        },
+        {
+          "n": 18,
+          "label": "MCU_SPI0_D0",
+          "signal": "MCU_SPI0_D0",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_3"
+        },
+        {
+          "n": 19,
+          "label": "GPMC0_AD8",
+          "signal": "GPMC0_AD8",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_23"
+        },
+        {
+          "n": 20,
+          "label": "MCU_SPI0_CLK",
+          "signal": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_2"
+        },
+        {
+          "n": 21,
+          "label": "GPMC0_AD9",
+          "signal": "GPMC0_AD9",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_24"
+        },
+        {
+          "n": 22,
+          "label": "MCU_UART0_RXD",
+          "signal": "MCU_UART0_RXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_5"
+        },
+        {
+          "n": 23,
+          "label": "GPMC0_AD10",
+          "signal": "GPMC0_AD10",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_25"
+        },
+        {
+          "n": 24,
+          "label": "MCU_UART0_TXD",
+          "signal": "MCU_UART0_TXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_6"
+        },
+        {
+          "n": 25,
+          "label": "GPMC0_AD11",
+          "signal": "GPMC0_AD11",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_26"
+        },
+        {
+          "n": 26,
+          "label": "MCU_UART0_CTSN",
+          "signal": "MCU_UART0_CTSN",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_7",
+          "alt": [
+            "MCU_TIMER_IO0",
+            "MCU_SPI1_D0"
+          ]
+        },
+        {
+          "n": 27,
+          "label": "GPMC0_AD12",
+          "signal": "GPMC0_AD12",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_27"
+        },
+        {
+          "n": 28,
+          "label": "MCU_UART0_RTSN",
+          "signal": "MCU_UART0_RTSN",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_8",
+          "alt": [
+            "MCU_TIMER_IO1",
+            "MCU_SPI1_D1"
+          ]
+        },
+        {
+          "n": 29,
+          "label": "GPMC0_AD13",
+          "signal": "GPMC0_AD13",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_28"
+        },
+        {
+          "n": 30,
+          "label": "MCU_MCAN0RX",
+          "signal": "MCU_MCAN0RX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_14",
+          "alt": [
+            "MCU_TIMER_IO0",
+            "MCU_SPI1_CS3"
+          ]
+        },
+        {
+          "n": 31,
+          "label": "GPMC0_AD14",
+          "signal": "GPMC0_AD14",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_29"
+        },
+        {
+          "n": 32,
+          "label": "MCU_MCAN0TX",
+          "signal": "MCU_MCAN0TX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_13",
+          "alt": [
+            "WKUP_TIMER_IO0",
+            "MCU_SPI0_CS3"
+          ]
+        },
+        {
+          "n": 33,
+          "label": "GPMC0_AD15",
+          "signal": "GPMC0_AD15",
+          "type": "Other",
+          "voltage": null,
+          "note": "Processor boot strap. Verify the boot configuration before driving.",
+          "gpio": "GPIO0_30"
+        },
+        {
+          "n": 34,
+          "label": "MCU_MCAN1_RX",
+          "signal": "MCU_MCAN1_RX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_16",
+          "alt": [
+            "MCU_TIMER_IO3",
+            "MCU_SPI0_CS2",
+            "MCU_SPI1_CS2",
+            "MCU_SPI1_CLK"
+          ]
+        },
+        {
+          "n": 35,
+          "label": "GPMC0_CSN0",
+          "signal": "GPMC0_CSN0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_41",
+          "alt": [
+            "MCASP2_AXR14",
+            "PR0_PRU0_GPO17",
+            "PR0_PRU0_GPI17",
+            "TRC_DATA15"
+          ]
+        },
+        {
+          "n": 36,
+          "label": "MCU_MCAN1_TX",
+          "signal": "MCU_MCAN1_TX",
+          "type": "CAN",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_15",
+          "alt": [
+            "MCU_TIMER_IO2",
+            "MCU_SPI1_CS1",
+            "MCU_EXT_REFCLK0"
+          ]
+        },
+        {
+          "n": 37,
+          "label": "GPMC0_CSN1",
+          "signal": "GPMC0_CSN1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_42",
+          "alt": [
+            "PR0_PRU1_GPO16",
+            "PR0_PRU1_GPI16",
+            "MCASP2_AXR15",
+            "PR0_PRU0_GPO18",
+            "PR0_PRU0_GPI18",
+            "TRC_DATA16"
+          ]
+        },
+        {
+          "n": 38,
+          "label": "WKUP_I2C0_SCL",
+          "signal": "WKUP_I2C0_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_19"
+        },
+        {
+          "n": 39,
+          "label": "GPMC0_CSN2",
+          "signal": "GPMC0_CSN2",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_43",
+          "alt": [
+            "I2C2_SCL",
+            "MCASP1_AXR4",
+            "UART4_RXD",
+            "PR0_PRU0_GPO19",
+            "PR0_PRU0_GPI19",
+            "TRC_DATA17",
+            "MCASP1_AFSR"
+          ]
+        },
+        {
+          "n": 40,
+          "label": "WKUP_I2C0_SDA",
+          "signal": "WKUP_I2C0_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_20"
+        },
+        {
+          "n": 41,
+          "label": "GPMC0_CSN3",
+          "signal": "GPMC0_CSN3",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_44",
+          "alt": [
+            "I2C2_SDA",
+            "GPMC0_A20",
+            "UART4_TXD",
+            "MCASP1_AXR5",
+            "TRC_DATA18",
+            "MCASP1_ACLKR"
+          ]
+        },
+        {
+          "n": 42,
+          "label": "WKUP_UART0_RXD",
+          "signal": "WKUP_UART0_RXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_9",
+          "alt": [
+            "MCU_SPI0_CS2"
+          ]
+        },
+        {
+          "n": 43,
+          "label": "GPMC0_ADV_ALE",
+          "signal": "GPMC0_ADV_ALE",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 44,
+          "label": "WKUP_UART0_TXD",
+          "signal": "WKUP_UART0_TXD",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_10",
+          "alt": [
+            "MCU_SPI1_CS2"
+          ]
+        },
+        {
+          "n": 45,
+          "label": "GPMC0_BE0N_CLE",
+          "signal": "GPMC0_BE0N_CLE",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_35",
+          "alt": [
+            "MCASP1_ACLKX",
+            "PR0_PRU0_GPO12",
+            "PR0_PRU0_GPI12",
+            "TRC_DATA10"
+          ]
+        },
+        {
+          "n": 46,
+          "label": "WKUP_UART0_RTSN",
+          "signal": "WKUP_UART0_RTSN",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_12",
+          "alt": [
+            "WKUP_TIMER_IO1",
+            "MCU_SPI1_CLK"
+          ]
+        },
+        {
+          "n": 47,
+          "label": "GPMC0_BE1N",
+          "signal": "GPMC0_BE1N",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_36",
+          "alt": [
+            "MCASP2_AXR12",
+            "PR0_PRU0_GPO13",
+            "PR0_PRU0_GPI13",
+            "TRC_DATA11"
+          ]
+        },
+        {
+          "n": 48,
+          "label": "WKUP_UART0_CTSN",
+          "signal": "WKUP_UART0_CTSN",
+          "type": "UART",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_11",
+          "alt": [
+            "WKUP_TIMER_IO0",
+            "MCU_SPI1_CS0"
+          ]
+        },
+        {
+          "n": 49,
+          "label": "GPMC0_DIR",
+          "signal": "GPMC0_DIR",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_40",
+          "alt": [
+            "PR0_ECAP0_IN_APWM_OUT",
+            "MCASP2_AXR13",
+            "PR0_PRU0_GPO16",
+            "PR0_PRU0_GPI16",
+            "TRC_DATA14",
+            "EQEP2_S"
+          ]
+        },
+        {
+          "n": 50,
+          "label": "Nmcu_safety_error",
+          "signal": "Nmcu_safety_error",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 51,
+          "label": "GPMC0_WAIT0",
+          "signal": "GPMC0_WAIT0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_37",
+          "alt": [
+            "MCASP1_AFSX",
+            "PR0_PRU0_GPO14",
+            "PR0_PRU0_GPI14",
+            "TRC_DATA12"
+          ]
+        },
+        {
+          "n": 52,
+          "label": "PORZ_OUT",
+          "signal": "PORZ_OUT",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 53,
+          "label": "GPMC0_WAIT1",
+          "signal": "GPMC0_WAIT1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_38",
+          "alt": [
+            "VOUT0_EXTPCLKIN",
+            "GPMC0_A21",
+            "UART6_RXD",
+            "EQEP2_I"
+          ]
+        },
+        {
+          "n": 54,
+          "label": "WKUP_CLKOUT0",
+          "signal": "WKUP_CLKOUT0",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_23"
+        },
+        {
+          "n": 55,
+          "label": "GPMC0_WPN",
+          "signal": "GPMC0_WPN",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_39",
+          "alt": [
+            "AUDIO_EXT_REFCLK1",
+            "GPMC0_A22",
+            "UART6_TXD",
+            "PR0_PRU0_GPO15",
+            "PR0_PRU0_GPI15",
+            "TRC_DATA13"
+          ]
+        },
+        {
+          "n": 56,
+          "label": "MCU_RESETSTATZ",
+          "signal": "MCU_RESETSTATZ",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "MCU_GPIO0_21"
+        },
+        {
+          "n": 57,
+          "label": "GPMC0_OEN_REN",
+          "signal": "GPMC0_OEN_REN",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_33",
+          "alt": [
+            "MCASP1_AXR1",
+            "PR0_PRU0_GPO10",
+            "PR0_PRU0_GPI10",
+            "TRC_DATA8"
+          ]
+        },
+        {
+          "n": 58,
+          "label": "EXT_REFCLK1",
+          "signal": "EXT_REFCLK1",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO1_30"
+        },
+        {
+          "n": 59,
+          "label": "GPMC0_WEN",
+          "signal": "GPMC0_WEN",
+          "type": "Other",
+          "voltage": null,
+          "gpio": "GPIO0_34",
+          "alt": [
+            "MCASP1_AXR0",
+            "PR0_PRU0_GPO11",
+            "PR0_PRU0_GPI11",
+            "TRC_DATA9"
+          ]
+        },
+        {
+          "n": 60,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "layout": "odd-even",
+      "note": "Read from the pin 1 end, with odd and even contacts in opposite rows. Follow the board connector marks. Some signals are shared with other peripherals. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use.",
+      "index": true
+    },
+    {
+      "id": "X10",
+      "name": "Secondary LVDS display",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 3,
+          "label": "OLDI0_A5N",
+          "signal": "OLDI0_A5N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "OLDI0_A4N",
+          "signal": "OLDI0_A4N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 5,
+          "label": "OLDI0_A5P",
+          "signal": "OLDI0_A5P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "OLDI0_A4P",
+          "signal": "OLDI0_A4P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 9,
+          "label": "OLDI0_A6N",
+          "signal": "OLDI0_A6N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "OLDI0_A6P",
+          "signal": "OLDI0_A6P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 14,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "OLDI0_CLK1P",
+          "signal": "OLDI0_CLK1P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "OLDI0_CLK1N",
+          "signal": "OLDI0_CLK1N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "SEL6/8",
+          "signal": "SEL6/8",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 21,
+          "label": "OLDI0_A7P",
+          "signal": "OLDI0_A7P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 22,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 23,
+          "label": "OLDI0_A7N",
+          "signal": "OLDI0_A7N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "Reserve",
+          "signal": "Reserve",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 25,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 26,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 28,
+          "label": "3V3",
+          "signal": "3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 29,
+          "label": "3V3",
+          "signal": "3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 30,
+          "label": "3V3",
+          "signal": "3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. Follow the board connector marks. Some signals are shared with other peripherals. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use.",
+      "index": true
+    },
+    {
+      "id": "X11",
+      "name": "Touch",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "VDDIO",
+          "signal": "VDDIO",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "VDD",
+          "signal": "VDD",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "I2C1_SCL",
+          "signal": "I2C1_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "GPIO1_28"
+        },
+        {
+          "n": 5,
+          "label": "I2C1_SDA",
+          "signal": "I2C1_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "GPIO1_29"
+        },
+        {
+          "n": 6,
+          "label": "TOUCH_INT",
+          "signal": "TOUCH_INT",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "TOUCH_RESET",
+          "signal": "TOUCH_RESET",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. Follow the board connector marks. Some signals are shared with other peripherals. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use."
+    },
+    {
+      "id": "X12",
+      "name": "5-inch display",
+      "pins": [
+        {
+          "n": 1,
+          "label": "LEDA",
+          "signal": "LEDA",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 2,
+          "label": "LEDA",
+          "signal": "LEDA",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null,
+          "note": "Display option marked NC."
+        },
+        {
+          "n": 4,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null,
+          "note": "Display option marked NC."
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null,
+          "note": "Display option marked NC."
+        },
+        {
+          "n": 6,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null,
+          "note": "Display option marked NC."
+        },
+        {
+          "n": 7,
+          "label": "U/D/HDIR",
+          "signal": "U/D/HDIR",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 8,
+          "label": "L/R/VDIR",
+          "signal": "L/R/VDIR",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "LED-",
+          "signal": "LED-",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "LED-",
+          "signal": "LED-",
+          "type": "Power",
+          "voltage": null
+        },
+        {
+          "n": 11,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 12,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 14,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "OLDI0_A3P",
+          "signal": "OLDI0_A3P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 21,
+          "label": "OLDI0_A3N",
+          "signal": "OLDI0_A3N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 22,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 23,
+          "label": "OLDI0_CLK0P",
+          "signal": "OLDI0_CLK0P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "OLDI0_CLK0N",
+          "signal": "OLDI0_CLK0N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 25,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 26,
+          "label": "OLDI0_A2N",
+          "signal": "OLDI0_A2N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 27,
+          "label": "OLDI0_A2P",
+          "signal": "OLDI0_A2P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 28,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 29,
+          "label": "OLDI0_A1N",
+          "signal": "OLDI0_A1N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 30,
+          "label": "OLDI0_A1P",
+          "signal": "OLDI0_A1P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 31,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 32,
+          "label": "OLDI0_A0N",
+          "signal": "OLDI0_A0N",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 33,
+          "label": "OLDI0_A0P",
+          "signal": "OLDI0_A0P",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 35,
+          "label": "DISPLAY1_ENABLE",
+          "signal": "DISPLAY1_ENABLE",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 36,
+          "label": "DISPLAY1_RESET",
+          "signal": "DISPLAY1_RESET",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 37,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 38,
+          "label": "3V3",
+          "signal": "3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 39,
+          "label": "3V3",
+          "signal": "3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 40,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. Follow the board connector marks. Some signals are shared with other peripherals. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use.",
+      "index": true
+    },
+    {
+      "id": "X13",
+      "name": "Backlight",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VIN_12V",
+          "signal": "VIN_12V",
+          "type": "Power",
+          "voltage": "12 V"
+        },
+        {
+          "n": 2,
+          "label": "VIN_12V",
+          "signal": "VIN_12V",
+          "type": "Power",
+          "voltage": "12 V"
+        },
+        {
+          "n": 3,
+          "label": "VIN_12V",
+          "signal": "VIN_12V",
+          "type": "Power",
+          "voltage": "12 V"
+        },
+        {
+          "n": 4,
+          "label": "VIN_12V",
+          "signal": "VIN_12V",
+          "type": "Power",
+          "voltage": "12 V"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 7,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 9,
+          "label": "DISPLAY2_ENABLE",
+          "signal": "DISPLAY2_ENABLE",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "DISPLAY2_PWM",
+          "signal": "DISPLAY2_PWM",
+          "type": "PWM",
+          "voltage": null
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. Follow the board connector marks. Some signals are shared with other peripherals. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use."
+    },
+    {
+      "id": "X14",
+      "name": "Camera",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 2,
+          "label": "CSI0_RXN0",
+          "signal": "CSI0_RXN0",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 3,
+          "label": "CSI0_RXP0",
+          "signal": "CSI0_RXP0",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "CSI0_RXCLKN",
+          "signal": "CSI0_RXCLKN",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 6,
+          "label": "CSI0_RXCLKP",
+          "signal": "CSI0_RXCLKP",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 7,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 8,
+          "label": "CSI0_RXN1",
+          "signal": "CSI0_RXN1",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 9,
+          "label": "CSI0_RXP1",
+          "signal": "CSI0_RXP1",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 11,
+          "label": "CSI0_RXN2",
+          "signal": "CSI0_RXN2",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 12,
+          "label": "CSI0_RXP2",
+          "signal": "CSI0_RXP2",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 13,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 14,
+          "label": "CSI0_RXN3",
+          "signal": "CSI0_RXN3",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 15,
+          "label": "CSI0_RXP3",
+          "signal": "CSI0_RXP3",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "CAMERA_nPWDN",
+          "signal": "CAMERA_nPWDN",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 19,
+          "label": "GND",
+          "signal": "GND",
+          "type": "Ground",
+          "voltage": "0 V"
+        },
+        {
+          "n": 20,
+          "label": "I2C1_SCL",
+          "signal": "I2C1_SCL",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "GPIO1_28"
+        },
+        {
+          "n": 21,
+          "label": "I2C1_SDA",
+          "signal": "I2C1_SDA",
+          "type": "I2C",
+          "voltage": null,
+          "gpio": "GPIO1_29"
+        },
+        {
+          "n": 22,
+          "label": "NC",
+          "signal": "NC",
+          "type": "NC",
+          "voltage": null
+        },
+        {
+          "n": 23,
+          "label": "CAMERA_RESET",
+          "signal": "CAMERA_RESET",
+          "type": "Other",
+          "voltage": null
+        },
+        {
+          "n": 24,
+          "label": "3V3",
+          "signal": "3V3",
+          "type": "Power",
+          "voltage": "3.3 V"
+        }
+      ],
+      "layout": "single",
+      "note": "Read by contact number from the pin 1 mark. Follow the board connector marks. Some signals are shared with other peripherals. Alternate functions describe the AM625 pad. Carrier routing and interface sharing may limit use.",
+      "index": true
+    }
+  ]
+}
