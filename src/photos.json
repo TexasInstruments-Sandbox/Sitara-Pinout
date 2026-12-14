@@ -201,7 +201,8 @@
         0.8401,
         0.9383
       ]
-    }
+    },
+    "turn": 90
   },
   "tmds64evm": {
     "url": "https://dam.ti.com/transform/18d3847f-5cce-41e6-a6b9-84b86c2526c3/tmds64evm-top-png",
@@ -262,7 +263,8 @@
         0.1157,
         0.0597
       ]
-    }
+    },
+    "turn": 90
   },
   "beagley-ai": {
     "url": "https://raw.githubusercontent.com/beagleboard/beagley-ai/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/images/beagley-ai-board-front.png",
@@ -293,7 +295,8 @@
         0.2904,
         0.9879
       ]
-    }
+    },
+    "turn": -90
   },
   "tmds62levm": {
     "url": "https://dam.ti.com/transform/e6d86f14-3a70-4db3-b1c6-157a132aa19c/TMDS62LEVM",
@@ -342,7 +345,8 @@
         0.9414,
         0.8403
       ]
-    }
+    },
+    "turn": -90
   },
   "beaglebone-ai64": {
     "url": "https://raw.githubusercontent.com/beagleboard/beaglebone-ai-64/7313ca3cca8a7035bd077dc51d4a9b3a40e4c1a3/doc/SRM/images/front.png",
@@ -385,7 +389,8 @@
         0.0365,
         0.7744
       ]
-    }
+    },
+    "turn": 90
   },
   "pocketbeagle2": {
     "url": "https://raw.githubusercontent.com/beagleboard/pocketbeagle-2/be5f0a4a84b8279968722a813887cf7cae3e22ff/images/pocketbeagle2-back.jpg",
@@ -416,7 +421,8 @@
         0.0877,
         0.4357
       ]
-    }
+    },
+    "turn": -90
   },
   "beagleplay": {
     "url": "https://www.beagleboard.org/app/uploads/2023/03/font.png-1.webp",
@@ -453,7 +459,8 @@
         0.2059,
         0.9385
       ]
-    }
+    },
+    "turn": 90
   },
   "beaglebadge": {
     "url": "https://www.beagleboard.org/app/uploads/2026/05/BeagleBadge-on-lanyard-no-background.png",

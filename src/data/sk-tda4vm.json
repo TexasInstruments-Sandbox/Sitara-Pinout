@@ -24,9 +24,6 @@
       "name": "Expansion header",
       "layout": "odd-even",
       "note": "Pin 1 is at the upper left. Odd pins run down the left column. Signal pins use 3.3 V logic. PRG modes are omitted because TI excludes PRU_ICSSG on TDA4VM. See datasheet §5.2.",
-      "view": {
-        "turn": 90
-      },
       "pins": [
         {
           "n": 1,
@@ -882,9 +879,9 @@
       "id": "J1",
       "name": "MCU_CAN0 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet at the bottom, J1 is the upper right CAN header. Pin 1 is at the top.",
+      "note": "With Ethernet at the top, J1 is the lower left CAN header. Pin 1 is at the bottom.",
       "view": {
-        "turn": -90
+        "reverse": true
       },
       "pins": [
         {
@@ -918,9 +915,9 @@
       "id": "J2",
       "name": "CAN9 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet at the bottom, J2 is the lower right CAN header. Pin 1 is at the top.",
+      "note": "With Ethernet at the top, J2 is the upper left CAN header. Pin 1 is at the bottom.",
       "view": {
-        "turn": -90
+        "reverse": true
       },
       "pins": [
         {
@@ -954,9 +951,9 @@
       "id": "J5",
       "name": "CAN0 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet at the bottom, J5 is the upper left CAN header. Pin 1 is at the top.",
+      "note": "With Ethernet at the top, J5 is the lower right CAN header. Pin 1 is at the bottom.",
       "view": {
-        "turn": -90
+        "reverse": true
       },
       "pins": [
         {
@@ -990,9 +987,9 @@
       "id": "J6",
       "name": "CAN5 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet at the bottom, J6 is the lower left CAN header. Pin 1 is at the top.",
+      "note": "With Ethernet at the top, J6 is the upper right CAN header. Pin 1 is at the bottom.",
       "view": {
-        "turn": -90
+        "reverse": true
       },
       "pins": [
         {

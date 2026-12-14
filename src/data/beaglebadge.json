@@ -655,10 +655,11 @@
       "id": "J20-J21",
       "name": "mikroBUS",
       "layout": "sequential",
-      "note": "Rear view. J20 starts at AN on the upper left. J21 starts at PWM on the upper right. Numbers follow the mikroBUS convention.",
+      "note": "Rear view. J20 starts at AN on the upper right. J21 starts at PWM on the lower right. Numbers follow the mikroBUS convention.",
       "view": {
-        "turn": -90,
-        "style": "mikro"
+        "style": "mikro",
+        "horizontal": true,
+        "reverse": true
       },
       "pins": [
         {
@@ -1042,10 +1043,10 @@
       "id": "J6",
       "name": "Qwiic 1",
       "layout": "single",
-      "note": "1 mm Qwiic · Pin 1 is at the top. The mikroBUS socket and Qwiic 1 share I2C1.",
+      "note": "1 mm Qwiic · Pin 1 is at the left. The mikroBUS socket and Qwiic 1 share I2C1.",
       "view": {
-        "turn": 90,
-        "style": "qwiic"
+        "style": "qwiic",
+        "horizontal": true
       },
       "pins": [
         {
@@ -1128,10 +1129,10 @@
       "id": "J7",
       "name": "Qwiic 2",
       "layout": "single",
-      "note": "1 mm Qwiic · Pin 1 is at the top. Qwiic 2 uses a separate I2C2 bus.",
+      "note": "1 mm Qwiic · Pin 1 is at the left. Qwiic 2 uses a separate I2C2 bus.",
       "view": {
-        "turn": 90,
-        "style": "qwiic"
+        "style": "qwiic",
+        "horizontal": true
       },
       "pins": [
         {

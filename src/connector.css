@@ -22,73 +22,34 @@
   padding: calc(1.1 * var(--pitch)) 0 calc(var(--pitch) * 1.2);
   margin-top: max(0px, calc(47cqh - var(--pitch) * 5.15));
 }
-.mikro .connector {
+.mikro .sequential .connector {
   left: 50%;
   transform: translateX(-50%);
   top: calc(var(--pitch) * 1.1);
   width: calc(10 * var(--pitch));
 }
-.mikro .connector.footprint {
-  top: calc(0.79 * var(--pitch));
-  width: calc(11.26 * var(--pitch));
-}
-.footprint::after,
-.footprint::before {
-  content: '';
-  position: absolute;
-  top: 4%;
-  bottom: 4%;
-  background: #0d1013;
-  width: 9.6%;
-  left: 5.2%;
-  box-shadow: inset 0 0 0 2px #424449;
-  z-index: 1;
-}
-.footprint::after {
-  left: auto;
-  right: 5.2%;
-}
-.mikro .contact.left {
+.mikro .sequential .contact.left {
   padding-right: calc(var(--pitch) * 4.06);
 }
-.mikro .contact.right {
+.mikro .sequential .contact.right {
   padding-left: calc(var(--pitch) * 4.06);
 }
-.mikro .contact .net {
+.mikro .sequential .contact .net {
   width: calc(100% - var(--pitch) - var(--reach) - 1cqw);
   font-size: min(1em, calc(34cqw / var(--length)));
 }
-.mikro .pin-row {
+.mikro .sequential .pin-row {
   pointer-events: none;
 }
-.mikro .contact {
+.mikro .sequential .contact {
   pointer-events: auto;
   clip-path: inset(-6px calc(4 * var(--pitch)) -6px -6px);
 }
-.mikro .contact.right {
+.mikro .sequential .contact.right {
   clip-path: inset(-6px -6px -6px calc(4 * var(--pitch)));
 }
-.mikro .diagram .contact .terminal {
+.mikro .sequential .contact .terminal {
   font-size: min(0.93em, calc(var(--pitch) * 0.57));
-}
-.shuttle .diagram.odd-even {
-  --pitch: min(5cqw, 6.5cqh, 40px);
-  --rail: calc(2 * var(--pitch));
-  --reach: 12cqw;
-  padding: calc(2.34 * var(--pitch)) 0 calc(3 * var(--pitch));
-  margin-top: max(0px, calc(47cqh - var(--pitch) * 6.7));
-}
-.shuttle .connector {
-  left: calc(50% - var(--pitch) * 1.65);
-  height: calc(13.22 * var(--pitch));
-  top: 0;
-}
-.shuttle .diagram.odd-even .net {
-  width: min(32cqw, calc(100% - var(--reach) - var(--pitch) - 1cqw));
-  font-size: min(1em, calc(44cqw / var(--length)));
-}
-.shuttle .diagram.odd-even .level {
-  display: none;
 }
 /* Scale the housings by the spacing of their visible solder tails. */
 :where(.diagram-space:has(.connector)) .diagram.single {
@@ -105,21 +66,9 @@
   --housing: 5.82;
   --offset: 2.91;
 }
-.debug .diagram.single {
-  --housing: 5.55;
-  --offset: 2.78;
-}
 .uart .diagram.single {
   --housing: 6.95;
   --offset: 3.5;
-}
-.console .diagram.single {
-  --housing: 5.7;
-  --offset: 2.94;
-}
-.fan .diagram.single {
-  --housing: 8.1;
-  --offset: 4.1;
 }
 .lock .diagram.single {
   --housing: 5;
@@ -155,16 +104,9 @@
     --pitch: 5.3cqw;
     --reach: 1.6cqw;
   }
-  .mikro .contact .net {
+  .mikro .sequential .contact .net {
     font-size: min(1em, calc(30cqw / var(--length)));
     padding: 0 3px;
-  }
-  .shuttle .diagram.odd-even {
-    --pitch: 6.6cqw;
-    --reach: 10cqw;
-  }
-  .shuttle .diagram .terminal {
-    font-size: min(3.8cqw, 15px);
   }
   .single:has(.connector) .contact .terminal {
     font-size: min(4.4cqw, 16px);
@@ -277,4 +219,145 @@
   .bank {
     scrollbar-width: auto;
   }
+}
+
+/* A side-entry socket can have its solder tails on the left. */
+.single.leads-left .connector {
+  left: calc(100% - var(--edge));
+  right: auto;
+}
+.single.leads-left .contact.left {
+  width: 100%;
+  padding-right: calc(var(--edge) - 0.27 * var(--pitch));
+}
+.single.leads-left .net {
+  justify-content: flex-end;
+}
+
+/* Horizontal headers on the same fixed board view. Pitch is the distance
+   between neighboring contacts in the close-up. */
+.diagram.across {
+  --pitch: min(10cqw, 8cqh, 48px);
+  --lead-length: min(7cqh, 38px);
+  --bar: clamp(96px, 23cqh, 160px);
+  --separation: 0px;
+  --row-height: calc(var(--bar) + var(--lead-length) + var(--pitch));
+  padding: 0;
+  width: 100%;
+  margin: max(14px, calc(46cqh - (var(--rows) * var(--row-height) + var(--separation)) * 0.5)) auto 0;
+}
+.diagram.across:not(.matrix)::before {
+  top: calc(var(--row-height) - 1.3 * var(--pitch));
+  width: calc((var(--columns) + 0.45) * var(--pitch));
+  height: calc((var(--rows) + 0.6) * var(--pitch));
+  bottom: auto;
+  background: linear-gradient(#4c4d51, #1d1d20 12%, #27282c 50%, #1c1d21 88%, #4c4d51);
+}
+.across .pin-row {
+  height: var(--row-height);
+  justify-content: center;
+}
+.across .pin-row + .pin-row {
+  margin-top: var(--separation);
+}
+.across .pin-row .contact {
+  flex: none;
+  width: var(--pitch);
+  height: 100%;
+  padding: 0;
+  flex-direction: column-reverse;
+}
+.across .pin-row + .pin-row .contact {
+  flex-direction: column;
+}
+.across .contact .terminal {
+  height: calc(var(--pitch) * 0.88);
+  width: calc(var(--pitch) * 0.88);
+  margin-block: calc(var(--pitch) * 0.06);
+}
+.across .lead {
+  width: 2px;
+  height: var(--lead-length);
+}
+.across .contact .net {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  justify-content: center;
+  width: calc(var(--pitch) * 0.84);
+  height: var(--bar);
+  font-size: min(1em, calc((var(--bar) - 14px) * 1.54 / var(--length)));
+  padding: 4px 0;
+  flex: none;
+}
+.across .net small {
+  margin: 0.25em 0 0;
+}
+.across .connector {
+  left: 50%;
+  transform: translateX(-50%);
+  height: auto;
+}
+/* One-row keyed housings have labels above the visible contacts. */
+.diagram.across:has(.connector) {
+  --pitch: min(10cqw, 8cqh, 46px);
+}
+.across:has(.connector) .connector {
+  top: calc(var(--row-height) - var(--pitch) * 0.3);
+  width: calc(var(--pitch) * var(--housing));
+}
+.console .diagram.across,
+.debug .diagram.across,
+.fan .diagram.across,
+.qwiic .diagram.across {
+  --housing: 6.7;
+  --depth: 4.7;
+  padding-bottom: calc(var(--pitch) * var(--depth));
+  margin-top: max(14px, calc(46cqh - (var(--row-height) + var(--pitch) * var(--depth)) * 0.5));
+}
+.console .diagram.across {
+  --housing: 5.6;
+  --depth: 3;
+}
+.debug .diagram.across {
+  --housing: 5.5;
+  --depth: 4.3;
+}
+.fan .diagram.across {
+  --housing: 8.1;
+  --depth: 4.6;
+}
+.shuttle .diagram.across:has(.connector) {
+  --pitch: min(7cqw, 6.5cqh, 42px);
+  --lead-length: calc(var(--pitch) * 2.3);
+}
+.shuttle .across .connector {
+  width: calc(13.22 * var(--pitch));
+  top: calc(50% - var(--pitch) * 3.35);
+  left: calc(50% - var(--pitch) * 0.18);
+}
+.mikro .diagram.across:has(.connector) {
+  --pitch: min(8.45cqw, 4.7cqh, 38px);
+  --bar: clamp(75px, 16cqh, 132px);
+  --lead-length: min(3.1cqh, 26px);
+  --separation: calc(var(--pitch) * 8);
+}
+.across .connector.footprint {
+  width: calc(8.45 * var(--pitch));
+  top: calc(50% - var(--pitch) * 5.63);
+}
+.footprint::before,
+.footprint::after {
+  content: '';
+  position: absolute;
+  background: #101014;
+  box-shadow: inset 0 0 0 2px #47484c;
+  z-index: 1;
+  height: 9.6%;
+  left: 2%;
+  right: 2%;
+  top: 5.2%;
+}
+.footprint::after {
+  top: auto;
+  bottom: 5.2%;
 }

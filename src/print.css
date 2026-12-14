@@ -129,15 +129,8 @@
   .diagram.odd-even .contact .net {
     width: min(32cqw, calc(100% - var(--pitch) - var(--reach)));
   }
-  .mikro .diagram.sequential,
-  .shuttle .diagram.odd-even {
+  .mikro .diagram.sequential {
     margin-top: 5mm;
-  }
-  .shuttle .diagram.odd-even {
-    --pitch: 8mm;
-  }
-  .shuttle .diagram.odd-even .contact .net {
-    width: 30cqw;
   }
   .mikro .diagram.sequential .contact .net {
     font-size: min(9pt, calc(41mm / var(--length)));

@@ -37,7 +37,6 @@
       "layout": "sequential",
       "note": "J21 uses BeaglePlay schematic numbering. Pin 9 (AN) is at the upper left and pin 1 (GND) at the lower right. The mikroBUS driver may already own these lines.",
       "view": {
-        "turn": 90,
         "reverse": true,
         "swap": true,
         "style": "mikro"
@@ -437,11 +436,10 @@
       "id": "J7",
       "name": "Grove",
       "layout": "single",
-      "note": "2 mm Grove · Pin 1 is at the bottom. The clock line also connects to analog input AIN2.",
+      "note": "2 mm Grove · Pin 1 is at the top. The clock line also connects to analog input AIN2.",
       "view": {
-        "turn": -90,
-        "reverse": true,
-        "style": "grove"
+        "style": "grove",
+        "leadsLeft": true
       },
       "pins": [
         {
@@ -527,10 +525,11 @@
       "id": "J18",
       "name": "Qwiic",
       "layout": "single",
-      "note": "1 mm Qwiic · Pin 1 is at the top. The 3.3 V Qwiic bus connects to the 1.8 V MCU domain through level shifters.",
+      "note": "1 mm Qwiic · Pin 1 is at the bottom. The 3.3 V Qwiic bus connects to the 1.8 V MCU domain through level shifters.",
       "view": {
-        "turn": -90,
-        "style": "qwiic"
+        "style": "qwiic",
+        "leadsLeft": true,
+        "reverse": true
       },
       "pins": [
         {
@@ -589,9 +588,9 @@
       "id": "J6",
       "name": "Debug UART",
       "layout": "single",
-      "note": "Pin 1 is at the bottom. RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "note": "Pin 1 is at the left. RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
       "view": {
-        "reverse": true
+        "horizontal": true
       },
       "pins": [
         {

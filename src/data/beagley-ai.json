@@ -32,9 +32,6 @@
       "name": "HAT expansion",
       "layout": "odd-even",
       "note": "Pin 1 is at the upper left. Odd pins run down the left column. HAT aliases follow Raspberry Pi numbering.",
-      "view": {
-        "turn": -90
-      },
       "pins": [
         {
           "n": 1,
@@ -802,7 +799,6 @@
       "layout": "single",
       "note": "Top-entry socket · Pin 1 is at the bottom. RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
       "view": {
-        "turn": -90,
         "reverse": true,
         "style": "uart"
       },
@@ -869,9 +865,10 @@
       "id": "J18",
       "name": "Fan",
       "layout": "single",
-      "note": "Top-entry socket · Pin 1 is at the top. The fan connector uses dedicated level translation.",
+      "note": "Top-entry socket · Pin 1 is at the left. The fan connector uses dedicated level translation.",
       "view": {
-        "style": "fan"
+        "style": "fan",
+        "horizontal": true
       },
       "pins": [
         {

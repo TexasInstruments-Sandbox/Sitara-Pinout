@@ -40,9 +40,6 @@
       "name": "GPIO expansion",
       "layout": "odd-even",
       "note": "Pin 1 is at the upper left. Odd pins run down the left column. These signals are routed to HDMI by default. Check J29 and the VOUT0 switch settings in section 2.10 before using GPIO.",
-      "view": {
-        "turn": -90
-      },
       "pins": [
         {
           "n": 1,
@@ -755,9 +752,6 @@
       "name": "Power and GPIO",
       "layout": "odd-even",
       "note": "Pin 1 is at the upper left. Odd pins run down the left column. GPIO signals default to HDMI. The supply rails are controlled separately by the I/O expander or J25 and J26.",
-      "view": {
-        "turn": -90
-      },
       "pins": [
         {
           "n": 1,
@@ -932,10 +926,10 @@
       "id": "J11",
       "name": "ADC header",
       "layout": "odd-even",
-      "note": "A01 is at the lower right and B01 at the lower left. Rows count upward. Column A carries the potentiometer output and four ADC inputs. Column B is ground. Wait for the ADC supply before applying signals.",
+      "note": "A01 is at the upper right, with B01 below it. The A row carries the potentiometer output and four ADC inputs. The B row is ground. Wait for the ADC supply before applying signals.",
       "view": {
-        "reverse": true,
-        "swap": true
+        "horizontal": true,
+        "reverse": true
       },
       "pins": [
         {
@@ -1038,9 +1032,10 @@
       "id": "J16",
       "name": "MCAN0 header",
       "layout": "single",
-      "note": "Pin 1 is at the bottom, toward the audio jack. Logic-level TX and RX. Use an external CAN transceiver to connect to a CAN bus.",
+      "note": "Pin 1 is at the right, toward the audio jack. Logic-level TX and RX. Use an external CAN transceiver to connect to a CAN bus.",
       "view": {
-        "reverse": true
+        "reverse": true,
+        "horizontal": true
       },
       "pins": [
         {
@@ -1127,9 +1122,9 @@
       "id": "J6",
       "name": "MCAN1 header",
       "layout": "single",
-      "note": "Pin 1 is at the top, away from the M.2 slot. Logic-level TX and RX. Use an external CAN transceiver to connect to a CAN bus. U73 shares these pins with UART1 hardware flow control.",
+      "note": "Pin 1 is at the bottom, away from the M.2 slot. Logic-level TX and RX. Use an external CAN transceiver to connect to a CAN bus. U73 shares these pins with UART1 hardware flow control.",
       "view": {
-        "turn": 90
+        "reverse": true
       },
       "pins": [
         {
@@ -1212,7 +1207,10 @@
       "id": "J18",
       "name": "MCAN2 header",
       "layout": "single",
-      "note": "Pin 1 is at the top, toward J16. Logic-level TX and RX. Use an external CAN transceiver to connect to a CAN bus.",
+      "note": "Pin 1 is at the left, toward J16. Logic-level TX and RX. Use an external CAN transceiver to connect to a CAN bus.",
+      "view": {
+        "horizontal": true
+      },
       "pins": [
         {
           "n": 1,

@@ -41,7 +41,6 @@
       "layout": "odd-even",
       "note": "Back view. Pin 1 is at the upper right. Odd pins run down the right column. Some contacts share two SoC pads. Drive only one output at a time.",
       "view": {
-        "turn": -90,
         "swap": true
       },
       "pins": [
@@ -1070,7 +1069,6 @@
       "layout": "odd-even",
       "note": "Back view. Pin 1 is at the upper right. Odd pins run down the right column. Some contacts share two SoC pads. Drive only one output at a time.",
       "view": {
-        "turn": -90,
         "swap": true
       },
       "pins": [
@@ -2136,9 +2134,10 @@
       "id": "J4",
       "name": "Debug UART",
       "layout": "single",
-      "note": "1 mm debug socket · Pin 1 is at the top. RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "note": "1 mm debug socket · Pin 1 is at the left. RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
       "view": {
-        "style": "debug"
+        "style": "debug",
+        "horizontal": true
       },
       "pins": [
         {

@@ -28,9 +28,6 @@
       "name": "MCU safety header",
       "layout": "odd-even",
       "note": "Pin 1 is at the upper left. Odd pins run down the left column. This header carries MCU domain signals and reset lines.",
-      "view": {
-        "turn": 90
-      },
       "pins": [
         {
           "n": 1,
@@ -420,10 +417,9 @@
       "id": "J2",
       "name": "High-speed expansion",
       "layout": "matrix",
-      "note": "1.27 mm Samtec · A1 is at the upper right. Rows count down to 30. Some signals share routing with Ethernet, CAN, trace or FSI.",
+      "note": "1.27 mm Samtec · A1 is at the lower left. Rows count upward to 30. Some signals share routing with Ethernet, CAN, trace or FSI.",
       "view": {
-        "turn": -90,
-        "swap": true,
+        "reverse": true,
         "style": "samtec"
       },
       "pins": [
@@ -3208,9 +3204,6 @@
       "name": "ADC header",
       "layout": "odd-even",
       "note": "Pin 1 is at the upper left. Odd pins run down the left column. ADC0 exposes eight analog inputs. Check the ADC voltage limits in the AM64x datasheet before connecting a signal.",
-      "view": {
-        "turn": 90
-      },
       "pins": [
         {
           "n": 1,
@@ -3394,7 +3387,6 @@
       "layout": "single",
       "note": "Pin 1 is at the top of the 2.54 mm friction-lock header. This bus is shared with current monitors, I/O expanders and the display.",
       "view": {
-        "turn": 90,
         "style": "lock"
       },
       "pins": [
@@ -3474,9 +3466,9 @@
       "id": "J5",
       "name": "I2C0 test",
       "layout": "single",
-      "note": "Pin 1 is at the top. I2C0 is shared with the onboard identification EEPROM and J2.",
+      "note": "Pin 1 is at the bottom. I2C0 is shared with the onboard identification EEPROM and J2.",
       "view": {
-        "turn": -90
+        "reverse": true
       },
       "pins": [
         {
@@ -3522,7 +3514,11 @@
       "id": "J7",
       "name": "FSI header",
       "layout": "odd-even",
-      "note": "With Ethernet on the left, pin 1 is at the upper left of J7. PROC101C/D sheet 28 places RX on odd pins and TX on even pins, unlike guide Table 2-32. The FSI switch selects J7 or J2.",
+      "note": "Pin 1 is at the upper right, with pin 2 below it. PROC101C/D sheet 28 places RX on odd pins and TX on even pins, unlike guide Table 2-32. The FSI switch selects J7 or J2.",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      },
       "pins": [
         {
           "n": 1,
@@ -3720,9 +3716,6 @@
       "name": "CAN0 · CAN FD",
       "layout": "single",
       "note": "With Ethernet at the top, J31 is the lower CAN header. Pin 1 is at the top. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
-      "view": {
-        "turn": 90
-      },
       "pins": [
         {
           "n": 1,
@@ -3756,9 +3749,6 @@
       "name": "CAN1 · CAN FD",
       "layout": "single",
       "note": "With Ethernet at the top, J32 is the upper CAN header. Pin 1 is at the top. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
-      "view": {
-        "turn": 90
-      },
       "pins": [
         {
           "n": 1,

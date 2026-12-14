@@ -143,8 +143,8 @@ export function Masthead({ shareURL }) {
           <h3>Choose a board and header</h3>
           <p>
             Search by board name or processor. Open a board, then choose a header by its printed identifier.
-            The red outline locates the connector. Top-down views turn to match the diagram. For angled
-            photos, use the pin 1 note below the diagram. Zoom in to see the markings.
+            The red outline locates the connector. The diagram matches the top-down view. For angled photos,
+            use the pin 1 note below the diagram. Zoom in to see the markings.
           </p>
           <h3>Find a pin</h3>
           <p>

@@ -22,7 +22,7 @@ function Stage({ board, header, onHeader, expand }) {
   const area = useRef(null)
   const drag = useRef(null)
   const [view, setView] = useState(initial)
-  const angle = header.view?.turn || 0
+  const angle = photos[asset].turn || 0
   const transpose = Math.abs(angle) === 90
   const [l, t, r, b] = rotateRect(markers[header.id], angle)
   const group = board.id === 'sk-am68' && header.id !== 'J3'

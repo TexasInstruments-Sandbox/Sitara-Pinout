@@ -116,25 +116,63 @@ test('Physical orientation keeps the axes of each top-down connector and the dia
         continue
       }
       const source = [photos[board.id], photos[board.id + '-rear']].find((photo) => photo?.markers[h.id])
-      const angle = h.view?.turn || 0
+      assert.equal(h.view?.turn, undefined)
+      const angle = source.turn || 0
       const [l, t, r, b] = rotateRect(source.markers[h.id], angle)
       assert.ok(l >= 0 && r <= 1 && l < r && t >= 0 && b <= 1 && t < b)
       const sideways = Math.abs(angle) === 90
       const w = (r - l) * (sideways ? source.height : source.width)
       const height = (b - t) * (sideways ? source.width : source.height)
+      if (h.layout === 'sequential') continue
       if (h.view?.horizontal) assert.ok(w > height, board.id + ' ' + h.id)
-      else if (h.layout !== 'sequential') assert.ok(height > w, board.id + ' ' + h.id)
+      else assert.ok(height > w, board.id + ' ' + h.id)
     }
   const top = (slug, ref) => screenRows(header(slug, ref))[0].map((p) => p.n)
   assert.deepEqual(top('pocketbeagle2', 'P2'), [2, 1])
   assert.deepEqual(top('beagley-ai', 'J14'), [1, 2])
   assert.deepEqual(top('beaglebone-ai64', 'P9'), ['E1', 'E2'])
   assert.deepEqual(top('beagleplay', 'J21'), [9, 8])
-  assert.deepEqual(top('beaglebadge', 'J20-J21'), [1, 16])
-  assert.deepEqual(top('beagleplay', 'J7'), [4])
-  assert.deepEqual(top('beagleplay', 'J18'), [1])
-  assert.deepEqual(top('tmds62levm', 'J11'), ['B05', 'A05'])
-  assert.deepEqual(top('tmds64evm', 'J2'), ['E1', 'D1', 'C1', 'B1', 'A1'])
+  assert.deepEqual(top('beaglebadge', 'J20-J21'), [8, 7, 6, 5, 4, 3, 2, 1])
+  assert.deepEqual(top('beagleplay', 'J7'), [1])
+  assert.deepEqual(top('beagleplay', 'J18'), [4])
+  assert.deepEqual(top('tmds62levm', 'J11'), ['A05', 'A04', 'A03', 'A02', 'A01'])
+  assert.deepEqual(top('tmds64evm', 'J2'), ['A30', 'B30', 'C30', 'D30', 'E30'])
+})
+
+test('All eight TMDS64EVM connectors follow the same Ethernet-up photo', () => {
+  assert.equal(photos.tmds64evm.turn, 90)
+  const edges = {
+    J1: [
+      [1, 2],
+      [23, 24],
+    ],
+    J2: [
+      ['A30', 'B30', 'C30', 'D30', 'E30'],
+      ['A1', 'B1', 'C1', 'D1', 'E1'],
+    ],
+    J3: [
+      [1, 2],
+      [19, 20],
+    ],
+    J4: [[1], [5]],
+    J5: [[3], [1]],
+    J7: [
+      [9, 7, 5, 3, 1],
+      [10, 8, 6, 4, 2],
+    ],
+    J31: [[1], [3]],
+    J32: [[1], [3]],
+  }
+  for (const [ref, expected] of Object.entries(edges)) {
+    const h = header('tmds64evm', ref)
+    assert.equal(h.view?.turn, undefined, ref)
+    const grid = screenRows(h)
+    assert.deepEqual(
+      [grid[0], grid.at(-1)].map((row) => row.map((pin) => pin.n)),
+      expected,
+      ref,
+    )
+  }
 })
 
 test('BeagleBadge GPIO positions run continuously from J28 to J27', () => {

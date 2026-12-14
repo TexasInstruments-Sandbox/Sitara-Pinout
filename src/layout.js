@@ -3,11 +3,11 @@ import { rows } from './pins.js'
 // Layout in the displayed board view. Start with connector numbering,
 // then apply the physical direction of its rows and columns.
 export function screenRows(header) {
-  if (header.view?.horizontal) return [header.pins]
   const grid = rows(header)
   if (header.view?.reverse) grid.reverse()
   if (header.view?.swap) grid.forEach((row) => row.reverse())
-  return grid
+  // Transpose an entire contact grid, including two-row headers.
+  return header.view?.horizontal ? grid[0].map((_, i) => grid.map((row) => row[i])) : grid
 }
 
 // Marker boxes are normalized to the source image in photos.json.

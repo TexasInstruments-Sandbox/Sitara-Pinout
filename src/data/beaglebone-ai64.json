@@ -36,9 +36,6 @@
       "name": "Cape header",
       "layout": "odd-even",
       "note": "Pin 1 is at the upper left. Odd pins run down the left column. Use 3.3 V logic and wait for reset release before driving pins. PRG modes are omitted because TI excludes PRU_ICSSG on TDA4VM. See datasheet §5.2.",
-      "view": {
-        "turn": 90
-      },
       "pins": [
         {
           "n": 1,
@@ -1374,9 +1371,6 @@
       "name": "Cape header",
       "layout": "odd-even",
       "note": "E1–E4 occupy the top two rows. Pin 1 starts in the third row on the left. Use 3.3 V digital logic and wait for reset release. PRG modes are omitted because TI excludes PRU_ICSSG on TDA4VM. See datasheet §5.2.",
-      "view": {
-        "turn": 90
-      },
       "pins": [
         {
           "n": "E1",
@@ -2750,10 +2744,11 @@
       "id": "J10",
       "name": "mikroBUS Shuttle",
       "layout": "odd-even",
-      "note": "1.27 mm Shuttle · Pin 1 is at the upper left. Odd pins run down the left column.",
+      "note": "1.27 mm Shuttle · Pin 1 is at the lower left. Odd pins run along the lower row.",
       "view": {
-        "turn": 180,
-        "style": "shuttle"
+        "style": "shuttle",
+        "horizontal": true,
+        "swap": true
       },
       "pins": [
         {
@@ -3115,10 +3110,10 @@
       "id": "J2",
       "name": "Wakeup UART",
       "layout": "single",
-      "note": "Rev B1 lists a 1.5 mm JST B3B-ZR. Verify your board revision before choosing a cable. Pin 1 is at the bottom of the connector in the photo. RX and TX are from the board’s perspective.",
+      "note": "Rev B1 lists a 1.5 mm JST B3B-ZR. Verify your board revision before choosing a cable. Pin 1 is at the left. RX and TX are from the board’s perspective.",
       "view": {
-        "reverse": true,
-        "style": "console"
+        "style": "console",
+        "horizontal": true
       },
       "pins": [
         {
@@ -3167,10 +3162,10 @@
       "id": "J3",
       "name": "Main UART",
       "layout": "single",
-      "note": "Rev B1 lists a 1.5 mm JST B3B-ZR. Verify your board revision before choosing a cable. Pin 1 is at the bottom of the connector in the photo. RX and TX are from the board’s perspective.",
+      "note": "Rev B1 lists a 1.5 mm JST B3B-ZR. Verify your board revision before choosing a cable. Pin 1 is at the left. RX and TX are from the board’s perspective.",
       "view": {
-        "reverse": true,
-        "style": "console"
+        "style": "console",
+        "horizontal": true
       },
       "pins": [
         {

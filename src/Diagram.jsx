@@ -121,6 +121,8 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
   const style = header.view?.style || ''
   const ref = useRef(null)
   const horizontal = header.view?.horizontal
+  const direction = style === 'bank' ? 'horizontal' : horizontal ? 'across' : header.layout
+  const leadsLeft = header.view?.leadsLeft
   const matrix = header.layout === 'matrix'
   const groups = types
     .map((type) => ({ type, count: header.pins.filter((p) => supports(p, type)).length }))
@@ -205,10 +207,10 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
         onKeyDown={navigate}
       >
         <div
-          className={'diagram ' + (horizontal ? 'horizontal' : header.layout)}
+          className={'diagram ' + direction + (leadsLeft ? ' leads-left' : '')}
           style={{ '--rows': layout.length, '--columns': layout[0].length }}
         >
-          {horizontal ? (
+          {style === 'bank' ? (
             <div className="bank-keys">
               <span>J28 · 1–15</span>
               <span>J27 · 16–30</span>
@@ -222,7 +224,7 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
                 <Pin
                   key={p.n}
                   {...{ p, header, select, matrix }}
-                  right={i > 0 || header.layout === 'single'}
+                  right={!leadsLeft && (i > 0 || header.layout === 'single')}
                   current={p === pin}
                   filter={filter}
                 />
