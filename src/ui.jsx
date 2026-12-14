@@ -119,8 +119,8 @@ export function Masthead({ shareURL }) {
         )}
         <a
           className="github"
-          href="https://github.com/TexasInstruments-Sandbox"
-          title="Texas Instruments Sandbox on GitHub"
+          href="https://github.com/TexasInstruments-Sandbox/Sitara-Pinout"
+          title="Sitara Pinout source on GitHub"
           target="_blank"
           rel="noreferrer"
           aria-label="GitHub"
