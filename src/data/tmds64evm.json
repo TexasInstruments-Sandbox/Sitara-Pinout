@@ -1,0 +1,3235 @@
+{
+  "id": "tmds64evm",
+  "name": "TMDS64EVM",
+  "soc": "AM6442",
+  "vendor": "Texas Instruments",
+  "description": "AM64x evaluation module with MCU, high-speed expansion, analog and industrial interfaces.",
+  "sources": [
+    {
+      "title": "User guide SPRUJ63D · Tables 2-26 to 2-32",
+      "url": "https://www.ti.com/lit/ug/spruj63d/spruj63d.pdf#page=48"
+    },
+    {
+      "title": "PROC101C/D schematics · Sheets 21, 27–29 and 32–34 (ZIP)",
+      "url": "https://www.ti.com/lit/zip/SPRR462"
+    },
+    {
+      "title": "AM64x datasheet SPRSP56J · Table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am6442.pdf"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J1",
+      "name": "MCU safety header",
+      "layout": "odd-even",
+      "note": "With Ethernet on the left, pin 1 is at the lower left of J1. This header carries MCU domain signals and reset lines.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC_3V3_SYS"
+        },
+        {
+          "n": 2,
+          "label": "MCU_SPI0_D1",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D1",
+          "ball": "B6",
+          "gpio": "MCU_GPIO0_4",
+          "mux": {
+            "MCU_SPI0_D1": 0,
+            "MCU_GPIO0_4": 7
+          }
+        },
+        {
+          "n": 3,
+          "label": "MCU_SPI0_CS1",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CS1",
+          "ball": "C6",
+          "gpio": "MCU_GPIO0_12",
+          "alt": [
+            "MCU_OBSCLK0",
+            "MCU_SYSCLKOUT0"
+          ],
+          "mux": {
+            "MCU_SPI0_CS1": 0,
+            "MCU_OBSCLK0": 1,
+            "MCU_SYSCLKOUT0": 2,
+            "MCU_GPIO0_12": 7
+          }
+        },
+        {
+          "n": 4,
+          "label": "MCU_SPI0_D0",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D0",
+          "ball": "E7",
+          "gpio": "MCU_GPIO0_10",
+          "mux": {
+            "MCU_SPI0_D0": 0,
+            "MCU_GPIO0_10": 7
+          }
+        },
+        {
+          "n": 5,
+          "label": "MCU_GPIO0_8",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_8",
+          "ball": "C7",
+          "gpio": "MCU_GPIO0_8",
+          "alt": [
+            "MCU_SPI1_D0"
+          ],
+          "mux": {
+            "MCU_SPI1_D0": 0,
+            "MCU_GPIO0_8": 7
+          }
+        },
+        {
+          "n": 6,
+          "label": "MCU_SPI0_CS0",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CS0",
+          "ball": "D6",
+          "gpio": "MCU_GPIO0_13",
+          "mux": {
+            "MCU_SPI0_CS0": 0,
+            "MCU_GPIO0_13": 7
+          }
+        },
+        {
+          "n": 7,
+          "label": "MCU_GPIO0_5",
+          "type": "GPIO",
+          "signal": "TEST_LED2",
+          "ball": "A7",
+          "gpio": "MCU_GPIO0_5",
+          "alt": [
+            "MCU_SPI1_CS0"
+          ],
+          "mux": {
+            "MCU_SPI1_CS0": 0,
+            "MCU_GPIO0_5": 7
+          },
+          "note": "Shared with the onboard test LED."
+        },
+        {
+          "n": 8,
+          "label": "MCU_GPIO0_6",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_6",
+          "ball": "B7",
+          "gpio": "MCU_GPIO0_6",
+          "alt": [
+            "MCU_SPI1_CS1",
+            "MCU_EXT_REFCLK0"
+          ],
+          "mux": {
+            "MCU_SPI1_CS1": 0,
+            "MCU_EXT_REFCLK0": 1,
+            "MCU_GPIO0_6": 7
+          }
+        },
+        {
+          "n": 9,
+          "label": "MCU_GPIO0_7",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_7",
+          "ball": "D7",
+          "gpio": "MCU_GPIO0_7",
+          "alt": [
+            "MCU_SPI1_CLK"
+          ],
+          "mux": {
+            "MCU_SPI1_CLK": 0,
+            "MCU_GPIO0_7": 7
+          }
+        },
+        {
+          "n": 10,
+          "label": "MCU_UART1_CTSn",
+          "type": "UART",
+          "signal": "MCU_UART1_CTS_3V3",
+          "ball": "B8",
+          "gpio": "MCU_GPIO0_16",
+          "alt": [
+            "MCU_TIMER_IO2",
+            "MCU_SPI0_CS3"
+          ],
+          "mux": {
+            "MCU_UART1_CTSn": 0,
+            "MCU_TIMER_IO2": 1,
+            "MCU_SPI0_CS3": 2,
+            "MCU_GPIO0_16": 7
+          }
+        },
+        {
+          "n": 11,
+          "label": "MCU_UART1_RXD",
+          "type": "UART",
+          "signal": "MCU_UART1_RX_3V3",
+          "ball": "C9",
+          "gpio": "MCU_GPIO0_14",
+          "mux": {
+            "MCU_UART1_RXD": 0,
+            "MCU_GPIO0_14": 7
+          }
+        },
+        {
+          "n": 12,
+          "label": "MCU_GPIO0_9",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_9",
+          "ball": "C8",
+          "gpio": "MCU_GPIO0_9",
+          "alt": [
+            "MCU_SPI1_D1"
+          ],
+          "mux": {
+            "MCU_SPI1_D1": 0,
+            "MCU_GPIO0_9": 7
+          }
+        },
+        {
+          "n": 13,
+          "label": "MCU_UART1_RTSn",
+          "type": "UART",
+          "signal": "MCU_UART1_RTS_3V3",
+          "ball": "B9",
+          "gpio": "MCU_GPIO0_17",
+          "alt": [
+            "MCU_TIMER_IO3",
+            "MCU_SPI1_CS3"
+          ],
+          "mux": {
+            "MCU_UART1_RTSn": 0,
+            "MCU_TIMER_IO3": 1,
+            "MCU_SPI1_CS3": 2,
+            "MCU_GPIO0_17": 7
+          }
+        },
+        {
+          "n": 14,
+          "label": "MCU_I2C1_SDA",
+          "type": "I2C",
+          "signal": "MCU_I2C1_SDA",
+          "ball": "B10",
+          "gpio": "MCU_GPIO0_21",
+          "mux": {
+            "MCU_I2C1_SDA": 0,
+            "MCU_GPIO0_21": 7
+          }
+        },
+        {
+          "n": 15,
+          "label": "MCU_UART1_TXD",
+          "type": "UART",
+          "signal": "MCU_UART1_TX_3V3",
+          "ball": "D9",
+          "gpio": "MCU_GPIO0_15",
+          "mux": {
+            "MCU_UART1_TXD": 0,
+            "MCU_GPIO0_15": 7
+          }
+        },
+        {
+          "n": 16,
+          "label": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CLK",
+          "ball": "E6",
+          "gpio": "MCU_GPIO0_11",
+          "mux": {
+            "MCU_SPI0_CLK": 0,
+            "MCU_GPIO0_11": 7
+          }
+        },
+        {
+          "n": 17,
+          "label": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SDA",
+          "ball": "A10",
+          "gpio": "MCU_GPIO0_19",
+          "mux": {
+            "MCU_I2C0_SDA": 0,
+            "MCU_GPIO0_19": 7
+          }
+        },
+        {
+          "n": 18,
+          "label": "MCU_I2C1_SCL",
+          "type": "I2C",
+          "signal": "MCU_I2C1_SCL",
+          "ball": "A11",
+          "gpio": "MCU_GPIO0_20",
+          "mux": {
+            "MCU_I2C1_SCL": 0,
+            "MCU_GPIO0_20": 7
+          }
+        },
+        {
+          "n": 19,
+          "label": "MCU_RESETSTATz",
+          "type": "Other",
+          "signal": "MCU_RESETSTATz",
+          "ball": "B13",
+          "gpio": "MCU_GPIO0_22",
+          "mux": {
+            "MCU_RESETSTATz": 0,
+            "MCU_GPIO0_22": 7
+          },
+          "note": "MCU reset status output. Active low."
+        },
+        {
+          "n": 20,
+          "label": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SCL",
+          "ball": "E9",
+          "gpio": "MCU_GPIO0_18",
+          "mux": {
+            "MCU_I2C0_SCL": 0,
+            "MCU_GPIO0_18": 7
+          }
+        },
+        {
+          "n": 21,
+          "label": "MCU_RESETz",
+          "type": "Other",
+          "signal": "CONN_MCU_RESETz",
+          "ball": "B12",
+          "mux": {
+            "MCU_RESETz": 0
+          },
+          "note": "Warm reset input through board reset logic. Active low."
+        },
+        {
+          "n": 22,
+          "label": "MCU_SAFETY_ERRORn",
+          "type": "Other",
+          "signal": "MCU_SAFETY_ERRORz_3V3",
+          "ball": "A20",
+          "mux": {
+            "MCU_SAFETY_ERRORn": 0
+          },
+          "note": "MCU safety error output through a level translator."
+        },
+        {
+          "n": 23,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 24,
+          "label": "MCU_PORz",
+          "type": "Other",
+          "signal": "CONN_MCU_PORz",
+          "ball": "B21",
+          "mux": {
+            "MCU_PORz": 0
+          },
+          "note": "Power-on reset input through board reset logic. Active low."
+        }
+      ]
+    },
+    {
+      "id": "J2",
+      "name": "High-speed expansion",
+      "layout": "matrix",
+      "note": "With Ethernet on the left, A1 is at the lower right of J2. Some signals share routing with Ethernet, CAN, trace or FSI.",
+      "pins": [
+        {
+          "n": "A1",
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC_5V0_HSE"
+        },
+        {
+          "n": "A2",
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC_5V0_HSE"
+        },
+        {
+          "n": "A3",
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC_5V0_HSE"
+        },
+        {
+          "n": "A4",
+          "label": "PRG0_MDIO0_MDIO",
+          "type": "Other",
+          "signal": "PRG0_MDIO0_MDIO",
+          "ball": "P2",
+          "gpio": "GPIO1_40",
+          "alt": [
+            "GPMC0_A12"
+          ],
+          "mux": {
+            "PRG0_MDIO0_MDIO": 0,
+            "GPIO1_40": 7,
+            "GPMC0_A12": 9
+          }
+        },
+        {
+          "n": "A5",
+          "label": "PRG0_MDIO0_MDC",
+          "type": "Other",
+          "signal": "PRG0_MDIO0_MDC",
+          "ball": "P3",
+          "gpio": "GPIO1_41",
+          "alt": [
+            "GPMC0_A13"
+          ],
+          "mux": {
+            "PRG0_MDIO0_MDC": 0,
+            "GPIO1_41": 7,
+            "GPMC0_A13": 9
+          }
+        },
+        {
+          "n": "A6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "A7",
+          "label": "PRG0_PRU0_GPO8",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO8",
+          "ball": "T2",
+          "gpio": "GPIO1_8",
+          "alt": [
+            "PRG0_PRU0_GPI8",
+            "PRG0_PWM2_A1",
+            "GPMC0_A2",
+            "UART4_RTSn"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO8": 0,
+            "PRG0_PRU0_GPI8": 1,
+            "PRG0_PWM2_A1": 3,
+            "GPIO1_8": 7,
+            "GPMC0_A2": 9,
+            "UART4_RTSn": 10
+          }
+        },
+        {
+          "n": "A8",
+          "label": "PRG0_PRU0_GPO2",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO2",
+          "ball": "U2",
+          "gpio": "GPIO1_2",
+          "alt": [
+            "PRG0_PRU0_GPI2",
+            "PRG0_RGMII1_RD2",
+            "PRG0_PWM2_A0",
+            "GPMC0_A0",
+            "UART2_RTSn"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO2": 0,
+            "PRG0_PRU0_GPI2": 1,
+            "PRG0_RGMII1_RD2": 2,
+            "PRG0_PWM2_A0": 3,
+            "GPIO1_2": 7,
+            "GPMC0_A0": 9,
+            "UART2_RTSn": 10
+          }
+        },
+        {
+          "n": "A9",
+          "label": "PRG0_PRU0_GPO3",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO3",
+          "ball": "V2",
+          "gpio": "GPIO1_3",
+          "alt": [
+            "PRG0_PRU0_GPI3",
+            "PRG0_RGMII1_RD3",
+            "PRG0_PWM3_A2",
+            "UART3_CTSn"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO3": 0,
+            "PRG0_PRU0_GPI3": 1,
+            "PRG0_RGMII1_RD3": 2,
+            "PRG0_PWM3_A2": 3,
+            "GPIO1_3": 7,
+            "UART3_CTSn": 10
+          }
+        },
+        {
+          "n": "A10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "A11",
+          "label": "PRG0_PRU1_GPO1",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO1",
+          "ball": "W2",
+          "gpio": "GPIO1_21",
+          "alt": [
+            "PRG0_PRU1_GPI1",
+            "PRG0_RGMII2_RD1",
+            "EQEP0_B",
+            "UART5_TXD"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO1": 0,
+            "PRG0_PRU1_GPI1": 1,
+            "PRG0_RGMII2_RD1": 2,
+            "GPIO1_21": 7,
+            "EQEP0_B": 8,
+            "UART5_TXD": 10
+          }
+        },
+        {
+          "n": "A12",
+          "label": "PRG0_PRU1_GPO0",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO0",
+          "ball": "Y2",
+          "gpio": "GPIO1_20",
+          "alt": [
+            "PRG0_PRU1_GPI0",
+            "PRG0_RGMII2_RD0",
+            "EQEP0_A",
+            "UART5_CTSn"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO0": 0,
+            "PRG0_PRU1_GPI0": 1,
+            "PRG0_RGMII2_RD0": 2,
+            "GPIO1_20": 7,
+            "EQEP0_A": 8,
+            "UART5_CTSn": 10
+          }
+        },
+        {
+          "n": "A13",
+          "label": "PRG0_PRU0_GPO4",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO4",
+          "ball": "AA2",
+          "gpio": "GPIO1_4",
+          "alt": [
+            "PRG0_PRU0_GPI4",
+            "PRG0_RGMII1_RX_CTL",
+            "PRG0_PWM2_B0",
+            "GPMC0_A1",
+            "UART3_TXD"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO4": 0,
+            "PRG0_PRU0_GPI4": 1,
+            "PRG0_RGMII1_RX_CTL": 2,
+            "PRG0_PWM2_B0": 3,
+            "GPIO1_4": 7,
+            "GPMC0_A1": 9,
+            "UART3_TXD": 10
+          }
+        },
+        {
+          "n": "A14",
+          "label": "PRG0_PRU0_GPO12",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO12",
+          "ball": "AA3",
+          "gpio": "GPIO1_12",
+          "alt": [
+            "PRG0_PRU0_GPI12",
+            "PRG0_RGMII1_TD1",
+            "PRG0_PWM0_A0",
+            "GPMC0_A14"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO12": 0,
+            "PRG0_PRU0_GPI12": 1,
+            "PRG0_RGMII1_TD1": 2,
+            "PRG0_PWM0_A0": 3,
+            "GPIO1_12": 7,
+            "GPMC0_A14": 9
+          }
+        },
+        {
+          "n": "A15",
+          "label": "PRG0_PRU1_GPO16",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO16",
+          "ball": "AA4",
+          "gpio": "GPIO1_36",
+          "alt": [
+            "PRG0_PRU1_GPI16",
+            "PRG0_RGMII2_TXC",
+            "PRG0_PWM1_A2",
+            "GPMC0_A11",
+            "PRG0_ECAP0_SYNC_OUT"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO16": 0,
+            "PRG0_PRU1_GPI16": 1,
+            "PRG0_RGMII2_TXC": 2,
+            "PRG0_PWM1_A2": 3,
+            "GPIO1_36": 7,
+            "GPMC0_A11": 9,
+            "PRG0_ECAP0_SYNC_OUT": 10
+          }
+        },
+        {
+          "n": "A16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "A17",
+          "label": "PRG0_HSE_ETH1_CLK",
+          "type": "Other",
+          "signal": "PRG0_HSE_ETH1_CLK",
+          "note": "Ethernet clock from the on-board clock buffer."
+        },
+        {
+          "n": "A18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "A19",
+          "label": "GPMC0_AD15",
+          "type": "Other",
+          "signal": "GPMC0_AD15",
+          "ball": "Y20",
+          "gpio": "GPIO0_30",
+          "alt": [
+            "FSI_TX0_D1",
+            "UART6_TXD",
+            "EHRPWM3_SYNCI",
+            "TRC_DATA13"
+          ],
+          "mux": {
+            "GPMC0_AD15": 0,
+            "FSI_TX0_D1": 1,
+            "UART6_TXD": 2,
+            "EHRPWM3_SYNCI": 3,
+            "TRC_DATA13": 6,
+            "GPIO0_30": 7
+          },
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+        },
+        {
+          "n": "A20",
+          "label": "GPIO0_36",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_36",
+          "ball": "T19",
+          "gpio": "GPIO0_36",
+          "alt": [
+            "GPMC0_BE1n",
+            "FSI_TX0_CLK",
+            "EHRPWM5_A",
+            "TRC_DATA19",
+            "PRG0_PWM3_A2"
+          ],
+          "mux": {
+            "GPMC0_BE1n": 0,
+            "FSI_TX0_CLK": 1,
+            "EHRPWM5_A": 3,
+            "TRC_DATA19": 6,
+            "GPIO0_36": 7,
+            "PRG0_PWM3_A2": 9
+          },
+          "note": "The on-board FSI switch selects J2 or the J7 FSI header."
+        },
+        {
+          "n": "A21",
+          "label": "GPMC0_AD9",
+          "type": "Other",
+          "signal": "GPMC0_AD9",
+          "ball": "T17",
+          "gpio": "GPIO0_24",
+          "alt": [
+            "FSI_RX0_D0",
+            "UART3_CTSn",
+            "EHRPWM2_B",
+            "TRC_DATA7",
+            "PRG0_PWM2_B2"
+          ],
+          "mux": {
+            "GPMC0_AD9": 0,
+            "FSI_RX0_D0": 1,
+            "UART3_CTSn": 2,
+            "EHRPWM2_B": 3,
+            "TRC_DATA7": 6,
+            "GPIO0_24": 7,
+            "PRG0_PWM2_B2": 9
+          },
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+        },
+        {
+          "n": "A22",
+          "label": "GPMC0_AD8",
+          "type": "Other",
+          "signal": "GPMC0_AD8",
+          "ball": "V19",
+          "gpio": "GPIO0_23",
+          "alt": [
+            "FSI_RX0_CLK",
+            "UART2_CTSn",
+            "EHRPWM2_A",
+            "TRC_DATA6",
+            "PRG0_PWM2_A2"
+          ],
+          "mux": {
+            "GPMC0_AD8": 0,
+            "FSI_RX0_CLK": 1,
+            "UART2_CTSn": 2,
+            "EHRPWM2_A": 3,
+            "TRC_DATA6": 6,
+            "GPIO0_23": 7,
+            "PRG0_PWM2_A2": 9
+          },
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+        },
+        {
+          "n": "A23",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "A24",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "A25",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "A26",
+          "label": "NC",
+          "type": "NC"
+        },
+        {
+          "n": "A27",
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC3V3_IO_HSE"
+        },
+        {
+          "n": "A28",
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC3V3_IO_HSE"
+        },
+        {
+          "n": "A29",
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC3V3_IO_HSE"
+        },
+        {
+          "n": "A30",
+          "label": "NC",
+          "type": "NC"
+        },
+        {
+          "n": "B1",
+          "label": "SPI1_D1",
+          "type": "SPI",
+          "signal": "SOC_SPI1_MISO",
+          "ball": "A15",
+          "gpio": "GPIO1_51",
+          "alt": [
+            "EHRPWM6_B"
+          ],
+          "mux": {
+            "SPI1_D1": 0,
+            "EHRPWM6_B": 3,
+            "GPIO1_51": 7
+          }
+        },
+        {
+          "n": "B2",
+          "label": "SPI1_D0",
+          "type": "SPI",
+          "signal": "SOC_SPI1_MOSI",
+          "ball": "B15",
+          "gpio": "GPIO1_50",
+          "alt": [
+            "EHRPWM6_SYNCO"
+          ],
+          "mux": {
+            "SPI1_D0": 0,
+            "EHRPWM6_SYNCO": 3,
+            "GPIO1_50": 7
+          }
+        },
+        {
+          "n": "B3",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B4",
+          "label": "PRG0_PRU1_GPO8",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO8",
+          "ball": "R1",
+          "gpio": "GPIO1_28",
+          "alt": [
+            "PRG0_PRU1_GPI8",
+            "PRG0_PWM2_TZ_OUT",
+            "EQEP2_S",
+            "UART4_RTSn"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO8": 0,
+            "PRG0_PRU1_GPI8": 1,
+            "PRG0_PWM2_TZ_OUT": 3,
+            "GPIO1_28": 7,
+            "EQEP2_S": 8,
+            "UART4_RTSn": 10
+          }
+        },
+        {
+          "n": "B5",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B7",
+          "label": "PRG0_PRU0_GPO7",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO7",
+          "ball": "T1",
+          "gpio": "GPIO1_7",
+          "alt": [
+            "PRG0_PRU0_GPI7",
+            "PRG0_IEP0_EDC_LATCH_IN1",
+            "PRG0_PWM3_B1",
+            "CPTS0_HW2TSPUSH",
+            "CP_GEMAC_CPTS0_HW2TSPUSH",
+            "TIMER_IO6",
+            "UART4_TXD"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO7": 0,
+            "PRG0_PRU0_GPI7": 1,
+            "PRG0_IEP0_EDC_LATCH_IN1": 2,
+            "PRG0_PWM3_B1": 3,
+            "CPTS0_HW2TSPUSH": 4,
+            "CP_GEMAC_CPTS0_HW2TSPUSH": 5,
+            "TIMER_IO6": 6,
+            "GPIO1_7": 7,
+            "UART4_TXD": 10
+          }
+        },
+        {
+          "n": "B8",
+          "label": "PRG0_PRU0_GPO17",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO17",
+          "ball": "U1",
+          "gpio": "GPIO1_17",
+          "alt": [
+            "PRG0_PRU0_GPI17",
+            "PRG0_IEP0_EDC_SYNC_OUT1",
+            "PRG0_PWM0_B2",
+            "CPTS0_TS_SYNC",
+            "CP_GEMAC_CPTS0_TS_SYNC",
+            "SPI3_CS0",
+            "TIMER_IO11",
+            "GPMC0_A17"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO17": 0,
+            "PRG0_PRU0_GPI17": 1,
+            "PRG0_IEP0_EDC_SYNC_OUT1": 2,
+            "PRG0_PWM0_B2": 3,
+            "CPTS0_TS_SYNC": 4,
+            "CP_GEMAC_CPTS0_TS_SYNC": 5,
+            "SPI3_CS0": 6,
+            "GPIO1_17": 7,
+            "TIMER_IO11": 8,
+            "GPMC0_A17": 9
+          }
+        },
+        {
+          "n": "B9",
+          "label": "PRG0_PRU0_GPO18",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO18",
+          "ball": "V1",
+          "gpio": "GPIO1_18",
+          "alt": [
+            "PRG0_PRU0_GPI18",
+            "PRG0_IEP0_EDC_LATCH_IN0",
+            "PRG0_PWM0_TZ_IN",
+            "CPTS0_HW1TSPUSH",
+            "CP_GEMAC_CPTS0_HW1TSPUSH",
+            "EHRPWM8_A",
+            "UART4_CTSn",
+            "GPMC0_A5",
+            "UART2_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO18": 0,
+            "PRG0_PRU0_GPI18": 1,
+            "PRG0_IEP0_EDC_LATCH_IN0": 2,
+            "PRG0_PWM0_TZ_IN": 3,
+            "CPTS0_HW1TSPUSH": 4,
+            "CP_GEMAC_CPTS0_HW1TSPUSH": 5,
+            "EHRPWM8_A": 6,
+            "GPIO1_18": 7,
+            "UART4_CTSn": 8,
+            "GPMC0_A5": 9,
+            "UART2_RXD": 10
+          }
+        },
+        {
+          "n": "B10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B11",
+          "label": "PRG0_PRU0_GPO19",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO19",
+          "ball": "W1",
+          "gpio": "GPIO1_19",
+          "alt": [
+            "PRG0_PRU0_GPI19",
+            "PRG0_IEP0_EDC_SYNC_OUT0",
+            "PRG0_PWM0_TZ_OUT",
+            "CPTS0_TS_COMP",
+            "CP_GEMAC_CPTS0_TS_COMP",
+            "EHRPWM8_B",
+            "UART4_RTSn",
+            "GPMC0_A6",
+            "UART3_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO19": 0,
+            "PRG0_PRU0_GPI19": 1,
+            "PRG0_IEP0_EDC_SYNC_OUT0": 2,
+            "PRG0_PWM0_TZ_OUT": 3,
+            "CPTS0_TS_COMP": 4,
+            "CP_GEMAC_CPTS0_TS_COMP": 5,
+            "EHRPWM8_B": 6,
+            "GPIO1_19": 7,
+            "UART4_RTSn": 8,
+            "GPMC0_A6": 9,
+            "UART3_RXD": 10
+          }
+        },
+        {
+          "n": "B12",
+          "label": "PRG0_PRU0_GPO0",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO0",
+          "ball": "Y1",
+          "gpio": "GPIO1_0",
+          "alt": [
+            "PRG0_PRU0_GPI0",
+            "PRG0_RGMII1_RD0",
+            "PRG0_PWM3_A0",
+            "UART2_CTSn"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO0": 0,
+            "PRG0_PRU0_GPI0": 1,
+            "PRG0_RGMII1_RD0": 2,
+            "PRG0_PWM3_A0": 3,
+            "GPIO1_0": 7,
+            "UART2_CTSn": 10
+          }
+        },
+        {
+          "n": "B13",
+          "label": "PRG0_PRU1_GPO4",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO4",
+          "ball": "W3",
+          "gpio": "GPIO1_24",
+          "alt": [
+            "PRG0_PRU1_GPI4",
+            "PRG0_RGMII2_RX_CTL",
+            "PRG0_PWM2_B2",
+            "EQEP1_B",
+            "UART6_TXD"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO4": 0,
+            "PRG0_PRU1_GPI4": 1,
+            "PRG0_RGMII2_RX_CTL": 2,
+            "PRG0_PWM2_B2": 3,
+            "GPIO1_24": 7,
+            "EQEP1_B": 8,
+            "UART6_TXD": 10
+          }
+        },
+        {
+          "n": "B14",
+          "label": "PRG0_PRU0_GPO11",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO11",
+          "ball": "Y3",
+          "gpio": "GPIO1_11",
+          "alt": [
+            "PRG0_PRU0_GPI11",
+            "PRG0_RGMII1_TD0",
+            "PRG0_PWM3_TZ_OUT",
+            "UART4_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO11": 0,
+            "PRG0_PRU0_GPI11": 1,
+            "PRG0_RGMII1_TD0": 2,
+            "PRG0_PWM3_TZ_OUT": 3,
+            "GPIO1_11": 7,
+            "UART4_RXD": 10
+          }
+        },
+        {
+          "n": "B15",
+          "label": "PRG0_PRU1_GPO12",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO12",
+          "ball": "Y4",
+          "gpio": "GPIO1_32",
+          "alt": [
+            "PRG0_PRU1_GPI12",
+            "PRG0_RGMII2_TD1",
+            "PRG0_PWM1_A0",
+            "EQEP2_B",
+            "GPMC0_A7",
+            "UART4_TXD"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO12": 0,
+            "PRG0_PRU1_GPI12": 1,
+            "PRG0_RGMII2_TD1": 2,
+            "PRG0_PWM1_A0": 3,
+            "GPIO1_32": 7,
+            "EQEP2_B": 8,
+            "GPMC0_A7": 9,
+            "UART4_TXD": 10
+          }
+        },
+        {
+          "n": "B16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B17",
+          "label": "PRG0_HSE_ETH2_CLK",
+          "type": "Other",
+          "signal": "PRG0_HSE_ETH2_CLK",
+          "note": "Ethernet clock from the on-board clock buffer."
+        },
+        {
+          "n": "B18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B20",
+          "label": "GPMC0_AD14",
+          "type": "Other",
+          "signal": "GPMC0_AD14",
+          "ball": "Y21",
+          "gpio": "GPIO0_29",
+          "alt": [
+            "FSI_TX0_D0",
+            "UART6_RXD",
+            "EHRPWM3_B",
+            "TRC_DATA12",
+            "PRG0_PWM3_B0"
+          ],
+          "mux": {
+            "GPMC0_AD14": 0,
+            "FSI_TX0_D0": 1,
+            "UART6_RXD": 2,
+            "EHRPWM3_B": 3,
+            "TRC_DATA12": 6,
+            "GPIO0_29": 7,
+            "PRG0_PWM3_B0": 9
+          },
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+        },
+        {
+          "n": "B21",
+          "label": "GPMC0_AD10",
+          "type": "Other",
+          "signal": "GPMC0_AD10",
+          "ball": "R16",
+          "gpio": "GPIO0_25",
+          "alt": [
+            "FSI_RX0_D1",
+            "UART4_CTSn",
+            "EHRPWM_TZn_IN2",
+            "EHRPWM8_B",
+            "TRC_DATA8",
+            "PRG1_PWM2_B2"
+          ],
+          "mux": {
+            "GPMC0_AD10": 0,
+            "FSI_RX0_D1": 1,
+            "UART4_CTSn": 2,
+            "EHRPWM_TZn_IN2": 3,
+            "EHRPWM8_B": 4,
+            "TRC_DATA8": 6,
+            "GPIO0_25": 7,
+            "PRG1_PWM2_B2": 9
+          },
+          "note": "Boot strap signal during reset. The on-board FSI switch selects J2 or the J7 FSI header."
+        },
+        {
+          "n": "B22",
+          "label": "GPIO0_31",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_31",
+          "ball": "R17",
+          "gpio": "GPIO0_31",
+          "alt": [
+            "GPMC0_CLK",
+            "FSI_RX4_CLK",
+            "UART4_RTSn",
+            "EHRPWM3_SYNCO",
+            "GPMC0_FCLK_MUX",
+            "TRC_DATA14",
+            "PRG0_PWM3_TZ_OUT"
+          ],
+          "mux": {
+            "GPMC0_CLK": 0,
+            "FSI_RX4_CLK": 1,
+            "UART4_RTSn": 2,
+            "EHRPWM3_SYNCO": 3,
+            "GPMC0_FCLK_MUX": 4,
+            "TRC_DATA14": 6,
+            "GPIO0_31": 7,
+            "PRG0_PWM3_TZ_OUT": 9
+          }
+        },
+        {
+          "n": "B23",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B24",
+          "label": "GPIO0_35",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_35",
+          "ball": "P17",
+          "gpio": "GPIO0_35",
+          "alt": [
+            "GPMC0_BE0n_CLE",
+            "FSI_TX1_D0",
+            "UART6_RTSn",
+            "EHRPWM_TZn_IN4",
+            "EHRPWM7_A",
+            "TRC_DATA18",
+            "PRG1_PWM2_A1"
+          ],
+          "mux": {
+            "GPMC0_BE0n_CLE": 0,
+            "FSI_TX1_D0": 1,
+            "UART6_RTSn": 2,
+            "EHRPWM_TZn_IN4": 3,
+            "EHRPWM7_A": 5,
+            "TRC_DATA18": 6,
+            "GPIO0_35": 7,
+            "PRG1_PWM2_A1": 9
+          }
+        },
+        {
+          "n": "B25",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B26",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B27",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B28",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "B29",
+          "label": "PRG0_PRU0_GPO10",
+          "type": "Other",
+          "signal": "HSE_PRG0_PRU0_GPO10",
+          "ball": "AA5",
+          "gpio": "GPIO1_10",
+          "alt": [
+            "PRG0_PRU0_GPI10",
+            "PRG0_UART0_RTSn",
+            "PRG0_PWM2_B1",
+            "RGMII1_RXC",
+            "RMII_REF_CLK",
+            "PRG0_IEP0_EDIO_DATA_IN_OUT29",
+            "UART3_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO10": 0,
+            "PRG0_PRU0_GPI10": 1,
+            "PRG0_UART0_RTSn": 2,
+            "PRG0_PWM2_B1": 3,
+            "RGMII1_RXC": 4,
+            "RMII_REF_CLK": 5,
+            "PRG0_IEP0_EDIO_DATA_IN_OUT29": 6,
+            "GPIO1_10": 7,
+            "UART3_RXD": 10
+          },
+          "note": "Shared with Ethernet routing through an onboard switch."
+        },
+        {
+          "n": "B30",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C1",
+          "label": "SPI1_CLK",
+          "type": "SPI",
+          "signal": "SOC_SPI1_CLK",
+          "ball": "C14",
+          "gpio": "GPIO1_49",
+          "alt": [
+            "EHRPWM6_SYNCI"
+          ],
+          "mux": {
+            "SPI1_CLK": 0,
+            "EHRPWM6_SYNCI": 3,
+            "GPIO1_49": 7
+          }
+        },
+        {
+          "n": "C2",
+          "label": "1.8 V",
+          "type": "Power",
+          "signal": "VCC1V8_HSE"
+        },
+        {
+          "n": "C3",
+          "label": "1.8 V",
+          "type": "Power",
+          "signal": "VCC1V8_HSE"
+        },
+        {
+          "n": "C4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C5",
+          "label": "PRG0_PRU0_GPO13",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO13",
+          "ball": "R6",
+          "gpio": "GPIO1_13",
+          "alt": [
+            "PRG0_PRU0_GPI13",
+            "PRG0_RGMII1_TD2",
+            "PRG0_PWM0_B0",
+            "SPI3_D0",
+            "GPMC0_A15"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO13": 0,
+            "PRG0_PRU0_GPI13": 1,
+            "PRG0_RGMII1_TD2": 2,
+            "PRG0_PWM0_B0": 3,
+            "SPI3_D0": 6,
+            "GPIO1_13": 7,
+            "GPMC0_A15": 9
+          }
+        },
+        {
+          "n": "C6",
+          "label": "PRG0_PRU0_GPO5",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO5",
+          "ball": "R3",
+          "gpio": "GPIO1_5",
+          "alt": [
+            "PRG0_PRU0_GPI5",
+            "PRG0_PWM3_B2",
+            "UART3_RTSn"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO5": 0,
+            "PRG0_PRU0_GPI5": 1,
+            "PRG0_PWM3_B2": 3,
+            "GPIO1_5": 7,
+            "UART3_RTSn": 10
+          }
+        },
+        {
+          "n": "C7",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C8",
+          "label": "PRG0_PRU1_GPO3",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO3",
+          "ball": "T4",
+          "gpio": "GPIO1_23",
+          "alt": [
+            "PRG0_PRU1_GPI3",
+            "PRG0_RGMII2_RD3",
+            "EQEP1_A",
+            "GPMC0_A18",
+            "UART6_CTSn"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO3": 0,
+            "PRG0_PRU1_GPI3": 1,
+            "PRG0_RGMII2_RD3": 2,
+            "GPIO1_23": 7,
+            "EQEP1_A": 8,
+            "GPMC0_A18": 9,
+            "UART6_CTSn": 10
+          }
+        },
+        {
+          "n": "C9",
+          "label": "PRG0_PRU0_GPO14",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO14",
+          "ball": "V4",
+          "gpio": "GPIO1_14",
+          "alt": [
+            "PRG0_PRU0_GPI14",
+            "PRG0_RGMII1_TD3",
+            "PRG0_PWM0_A1",
+            "SPI3_D1",
+            "GPMC0_A3"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO14": 0,
+            "PRG0_PRU0_GPI14": 1,
+            "PRG0_RGMII1_TD3": 2,
+            "PRG0_PWM0_A1": 3,
+            "SPI3_D1": 6,
+            "GPIO1_14": 7,
+            "GPMC0_A3": 9
+          }
+        },
+        {
+          "n": "C10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C11",
+          "label": "PRG0_PRU1_GPO15",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO15",
+          "ball": "U5",
+          "gpio": "GPIO1_35",
+          "alt": [
+            "PRG0_PRU1_GPI15",
+            "PRG0_RGMII2_TX_CTL",
+            "PRG0_PWM1_B1",
+            "GPMC0_A10",
+            "PRG0_ECAP0_IN_APWM_OUT"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO15": 0,
+            "PRG0_PRU1_GPI15": 1,
+            "PRG0_RGMII2_TX_CTL": 2,
+            "PRG0_PWM1_B1": 3,
+            "GPIO1_35": 7,
+            "GPMC0_A10": 9,
+            "PRG0_ECAP0_IN_APWM_OUT": 10
+          }
+        },
+        {
+          "n": "C12",
+          "label": "PRG1_PRU1_GPO19",
+          "type": "Other",
+          "signal": "PRG1_PRU1GPO19",
+          "ball": "V12",
+          "gpio": "GPIO0_84",
+          "alt": [
+            "PRG1_PRU1_GPI19",
+            "PRG1_IEP1_EDC_SYNC_OUT0",
+            "PRG1_PWM1_TZ_OUT",
+            "RGMII1_RD3",
+            "RMII1_CRS_DV",
+            "SPI3_CS2",
+            "UART5_RTSn",
+            "PRG1_ECAP0_IN_APWM_OUT"
+          ],
+          "mux": {
+            "PRG1_PRU1_GPO19": 0,
+            "PRG1_PRU1_GPI19": 1,
+            "PRG1_IEP1_EDC_SYNC_OUT0": 2,
+            "PRG1_PWM1_TZ_OUT": 3,
+            "RGMII1_RD3": 4,
+            "RMII1_CRS_DV": 5,
+            "SPI3_CS2": 6,
+            "GPIO0_84": 7,
+            "UART5_RTSn": 8,
+            "PRG1_ECAP0_IN_APWM_OUT": 9
+          }
+        },
+        {
+          "n": "C13",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C14",
+          "label": "GPMC0_AD2",
+          "type": "Other",
+          "signal": "GPMC0_AD2",
+          "ball": "T18",
+          "gpio": "GPIO0_17",
+          "alt": [
+            "FSI_RX2_D1",
+            "UART2_RTSn",
+            "EHRPWM_TZn_IN0",
+            "TRC_DATA0",
+            "PRG0_PWM2_TZ_IN"
+          ],
+          "mux": {
+            "GPMC0_AD2": 0,
+            "FSI_RX2_D1": 1,
+            "UART2_RTSn": 2,
+            "EHRPWM_TZn_IN0": 3,
+            "TRC_DATA0": 6,
+            "GPIO0_17": 7,
+            "PRG0_PWM2_TZ_IN": 9
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "C15",
+          "label": "GPMC0_AD5",
+          "type": "Other",
+          "signal": "GPMC0_AD5",
+          "ball": "U19",
+          "gpio": "GPIO0_83",
+          "alt": [
+            "FSI_RX3_D1",
+            "UART3_RTSn",
+            "EHRPWM1_A",
+            "TRC_DATA3",
+            "PRG0_PWM2_A1"
+          ],
+          "mux": {
+            "GPMC0_AD5": 0,
+            "FSI_RX3_D1": 1,
+            "UART3_RTSn": 2,
+            "EHRPWM1_A": 3,
+            "TRC_DATA3": 6,
+            "GPIO0_83": 7,
+            "PRG0_PWM2_A1": 9
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "C16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C17",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C18",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C19",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C21",
+          "label": "GPMC0_AD12",
+          "type": "Other",
+          "signal": "GPMC0_AD12",
+          "ball": "W21",
+          "gpio": "GPIO0_27",
+          "alt": [
+            "FSI_RX1_D0",
+            "UART6_CTSn",
+            "EQEP1_B",
+            "TRC_DATA10",
+            "EHRPWM7_B"
+          ],
+          "mux": {
+            "GPMC0_AD12": 0,
+            "FSI_RX1_D0": 1,
+            "UART6_CTSn": 2,
+            "EQEP1_B": 3,
+            "TRC_DATA10": 6,
+            "GPIO0_27": 7,
+            "EHRPWM7_B": 8
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "C22",
+          "label": "GPIO0_32",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_32",
+          "ball": "P16",
+          "gpio": "GPIO0_32",
+          "alt": [
+            "GPMC0_ADVn_ALE",
+            "FSI_RX5_CLK",
+            "UART5_RXD",
+            "EHRPWM_TZn_IN3",
+            "TRC_DATA15",
+            "PRG0_PWM3_TZ_IN"
+          ],
+          "mux": {
+            "GPMC0_ADVn_ALE": 0,
+            "FSI_RX5_CLK": 1,
+            "UART5_RXD": 2,
+            "EHRPWM_TZn_IN3": 3,
+            "TRC_DATA15": 6,
+            "GPIO0_32": 7,
+            "PRG0_PWM3_TZ_IN": 9
+          }
+        },
+        {
+          "n": "C23",
+          "label": "GPIO0_34",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_34",
+          "ball": "T21",
+          "gpio": "GPIO0_34",
+          "alt": [
+            "GPMC0_WEn",
+            "FSI_RX5_D1",
+            "UART5_RTSn",
+            "EHRPWM4_B",
+            "TRC_DATA17",
+            "PRG0_PWM3_B1"
+          ],
+          "mux": {
+            "GPMC0_WEn": 0,
+            "FSI_RX5_D1": 1,
+            "UART5_RTSn": 2,
+            "EHRPWM4_B": 3,
+            "TRC_DATA17": 6,
+            "GPIO0_34": 7,
+            "PRG0_PWM3_B1": 9
+          }
+        },
+        {
+          "n": "C24",
+          "label": "GPIO0_37",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_37",
+          "ball": "W19",
+          "gpio": "GPIO0_37",
+          "alt": [
+            "GPMC0_WAIT0",
+            "EHRPWM5_B",
+            "TRC_DATA20",
+            "PRG0_PWM3_B2"
+          ],
+          "mux": {
+            "GPMC0_WAIT0": 0,
+            "EHRPWM5_B": 3,
+            "TRC_DATA20": 6,
+            "GPIO0_37": 7,
+            "PRG0_PWM3_B2": 9
+          }
+        },
+        {
+          "n": "C25",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "C26",
+          "label": "GPIO0_39",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_39",
+          "ball": "N16",
+          "gpio": "GPIO0_39",
+          "alt": [
+            "GPMC0_WPn",
+            "FSI_TX1_CLK",
+            "EQEP0_A",
+            "GPMC0_A22",
+            "TRC_DATA22",
+            "EHRPWM6_A",
+            "PRG1_PWM2_A0"
+          ],
+          "mux": {
+            "GPMC0_WPn": 0,
+            "FSI_TX1_CLK": 1,
+            "EQEP0_A": 3,
+            "GPMC0_A22": 4,
+            "TRC_DATA22": 6,
+            "GPIO0_39": 7,
+            "EHRPWM6_A": 8,
+            "PRG1_PWM2_A0": 9
+          }
+        },
+        {
+          "n": "C27",
+          "label": "NC",
+          "type": "NC",
+          "note": "The PROC101C and D schematics show this contact unconnected. Guide Table 2-26 lists a PRG0 function here."
+        },
+        {
+          "n": "C28",
+          "label": "PRG0_PRU1_GPO17",
+          "type": "Other",
+          "signal": "HSE_PRG0_PRU1_GPO17",
+          "ball": "V5",
+          "gpio": "GPIO1_37",
+          "alt": [
+            "PRG0_PRU1_GPI17",
+            "PRG0_IEP1_EDC_SYNC_OUT1",
+            "PRG0_PWM1_B2",
+            "RGMII1_RD3",
+            "RMII1_TXD1",
+            "PRG0_ECAP0_SYNC_OUT",
+            "PRG0_ECAP0_SYNC_IN"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO17": 0,
+            "PRG0_PRU1_GPI17": 1,
+            "PRG0_IEP1_EDC_SYNC_OUT1": 2,
+            "PRG0_PWM1_B2": 3,
+            "RGMII1_RD3": 4,
+            "RMII1_TXD1": 5,
+            "GPIO1_37": 7,
+            "PRG0_ECAP0_SYNC_OUT": 8,
+            "PRG0_ECAP0_SYNC_IN": 10
+          },
+          "note": "Shared with Ethernet routing through an onboard switch."
+        },
+        {
+          "n": "C29",
+          "label": "MCAN1_RX",
+          "type": "CAN",
+          "signal": "HSE_MCAN1_RX/I2C3_SDA",
+          "ball": "D17",
+          "gpio": "GPIO1_63",
+          "alt": [
+            "I2C3_SDA",
+            "ECAP2_IN_APWM_OUT",
+            "OBSCLK0",
+            "TIMER_IO5",
+            "UART5_TXD",
+            "EHRPWM_SOCB",
+            "EQEP2_B",
+            "UART0_DSRn"
+          ],
+          "mux": {
+            "MCAN1_RX": 0,
+            "I2C3_SDA": 1,
+            "ECAP2_IN_APWM_OUT": 2,
+            "OBSCLK0": 3,
+            "TIMER_IO5": 4,
+            "UART5_TXD": 5,
+            "EHRPWM_SOCB": 6,
+            "GPIO1_63": 7,
+            "EQEP2_B": 8,
+            "UART0_DSRn": 9
+          },
+          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2."
+        },
+        {
+          "n": "C30",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "D1",
+          "label": "SPI1_CS0",
+          "type": "SPI",
+          "signal": "SOC_SPI1_CS0",
+          "ball": "B14",
+          "gpio": "GPIO1_47",
+          "alt": [
+            "EHRPWM6_A"
+          ],
+          "mux": {
+            "SPI1_CS0": 0,
+            "EHRPWM6_A": 3,
+            "GPIO1_47": 7
+          }
+        },
+        {
+          "n": "D2",
+          "label": "SPI1_CS1",
+          "type": "SPI",
+          "signal": "SOC_SPI1_CS1",
+          "ball": "D14",
+          "gpio": "GPIO1_48",
+          "alt": [
+            "CPTS0_TS_SYNC",
+            "I2C2_SDA",
+            "PRG1_IEP0_EDIO_OUTVALID",
+            "UART6_TXD",
+            "ADC_EXT_TRIGGER1",
+            "TIMER_IO11"
+          ],
+          "mux": {
+            "SPI1_CS1": 0,
+            "CPTS0_TS_SYNC": 1,
+            "I2C2_SDA": 2,
+            "PRG1_IEP0_EDIO_OUTVALID": 4,
+            "UART6_TXD": 5,
+            "ADC_EXT_TRIGGER1": 6,
+            "GPIO1_48": 7,
+            "TIMER_IO11": 8
+          }
+        },
+        {
+          "n": "D3",
+          "label": "MCU_RESETz",
+          "type": "Other",
+          "signal": "MCU_RESETz",
+          "ball": "B12",
+          "mux": {
+            "MCU_RESETz": 0
+          },
+          "note": "MCU warm reset. Active low."
+        },
+        {
+          "n": "D4",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "D5",
+          "label": "PRG0_PRU1_GPO13",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO13",
+          "ball": "T6",
+          "gpio": "GPIO1_33",
+          "alt": [
+            "PRG0_PRU1_GPI13",
+            "PRG0_RGMII2_TD2",
+            "PRG0_PWM1_B0",
+            "EQEP0_I",
+            "GPMC0_A8",
+            "UART5_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO13": 0,
+            "PRG0_PRU1_GPI13": 1,
+            "PRG0_RGMII2_TD2": 2,
+            "PRG0_PWM1_B0": 3,
+            "GPIO1_33": 7,
+            "EQEP0_I": 8,
+            "GPMC0_A8": 9,
+            "UART5_RXD": 10
+          }
+        },
+        {
+          "n": "D6",
+          "label": "PRG0_PRU1_GPO5",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO5",
+          "ball": "P4",
+          "gpio": "GPIO1_25",
+          "alt": [
+            "PRG0_PRU1_GPI5",
+            "EQEP1_S",
+            "UART6_RTSn"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO5": 0,
+            "PRG0_PRU1_GPI5": 1,
+            "GPIO1_25": 7,
+            "EQEP1_S": 8,
+            "UART6_RTSn": 10
+          }
+        },
+        {
+          "n": "D7",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "D8",
+          "label": "PRG0_PRU0_GPO6",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO6",
+          "ball": "T3",
+          "gpio": "GPIO1_6",
+          "alt": [
+            "PRG0_PRU0_GPI6",
+            "PRG0_RGMII1_RXC",
+            "PRG0_PWM3_A1",
+            "UART4_CTSn"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO6": 0,
+            "PRG0_PRU0_GPI6": 1,
+            "PRG0_RGMII1_RXC": 2,
+            "PRG0_PWM3_A1": 3,
+            "GPIO1_6": 7,
+            "UART4_CTSn": 10
+          }
+        },
+        {
+          "n": "D9",
+          "label": "PRG0_PRU1_GPO2",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO2",
+          "ball": "V3",
+          "gpio": "GPIO1_22",
+          "alt": [
+            "PRG0_PRU1_GPI2",
+            "PRG0_RGMII2_RD2",
+            "PRG0_PWM2_A2",
+            "EQEP0_S",
+            "UART5_RTSn"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO2": 0,
+            "PRG0_PRU1_GPI2": 1,
+            "PRG0_RGMII2_RD2": 2,
+            "PRG0_PWM2_A2": 3,
+            "GPIO1_22": 7,
+            "EQEP0_S": 8,
+            "UART5_RTSn": 10
+          }
+        },
+        {
+          "n": "D10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "D11",
+          "label": "PRG0_PRU1_GPO11",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO11",
+          "ball": "W4",
+          "gpio": "GPIO1_31",
+          "alt": [
+            "PRG0_PRU1_GPI11",
+            "PRG0_RGMII2_TD0",
+            "EQEP2_I",
+            "UART4_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO11": 0,
+            "PRG0_PRU1_GPI11": 1,
+            "PRG0_RGMII2_TD0": 2,
+            "GPIO1_31": 7,
+            "EQEP2_I": 8,
+            "UART4_RXD": 10
+          }
+        },
+        {
+          "n": "D12",
+          "label": "PRG0_PRU0_GPO15",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO15",
+          "ball": "T5",
+          "gpio": "GPIO1_15",
+          "alt": [
+            "PRG0_PRU0_GPI15",
+            "PRG0_RGMII1_TX_CTL",
+            "PRG0_PWM0_B1",
+            "SPI3_CS1",
+            "GPMC0_A16"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO15": 0,
+            "PRG0_PRU0_GPI15": 1,
+            "PRG0_RGMII1_TX_CTL": 2,
+            "PRG0_PWM0_B1": 3,
+            "SPI3_CS1": 6,
+            "GPIO1_15": 7,
+            "GPMC0_A16": 9
+          }
+        },
+        {
+          "n": "D13",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "D14",
+          "label": "GPMC0_AD1",
+          "type": "Other",
+          "signal": "GPMC0_AD1",
+          "ball": "U21",
+          "gpio": "GPIO0_16",
+          "alt": [
+            "FSI_RX2_D0",
+            "UART2_TXD",
+            "EHRPWM0_SYNCO",
+            "TRC_CTL",
+            "PRG0_PWM2_TZ_OUT"
+          ],
+          "mux": {
+            "GPMC0_AD1": 0,
+            "FSI_RX2_D0": 1,
+            "UART2_TXD": 2,
+            "EHRPWM0_SYNCO": 3,
+            "TRC_CTL": 6,
+            "GPIO0_16": 7,
+            "PRG0_PWM2_TZ_OUT": 9
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "D15",
+          "label": "GPMC0_AD4",
+          "type": "Other",
+          "signal": "GPMC0_AD4",
+          "ball": "U18",
+          "gpio": "GPIO0_82",
+          "alt": [
+            "FSI_RX3_D0",
+            "UART3_TXD",
+            "EHRPWM0_B",
+            "TRC_DATA2",
+            "PRG0_PWM2_B0"
+          ],
+          "mux": {
+            "GPMC0_AD4": 0,
+            "FSI_RX3_D0": 1,
+            "UART3_TXD": 2,
+            "EHRPWM0_B": 3,
+            "TRC_DATA2": 6,
+            "GPIO0_82": 7,
+            "PRG0_PWM2_B0": 9
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "D16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "D17",
+          "label": "GPMC0_AD7",
+          "type": "Other",
+          "signal": "GPMC0_AD7",
+          "ball": "V21",
+          "gpio": "GPIO0_22",
+          "alt": [
+            "FSI_RX4_D1",
+            "UART4_TXD",
+            "EHRPWM_TZn_IN1",
+            "EHRPWM8_A",
+            "TRC_DATA5",
+            "PRG1_PWM2_A2"
+          ],
+          "mux": {
+            "GPMC0_AD7": 0,
+            "FSI_RX4_D1": 1,
+            "UART4_TXD": 2,
+            "EHRPWM_TZn_IN1": 3,
+            "EHRPWM8_A": 4,
+            "TRC_DATA5": 6,
+            "GPIO0_22": 7,
+            "PRG1_PWM2_A2": 9
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "D18",
+          "label": "GPMC0_CSn2",
+          "type": "Other",
+          "signal": "GPMC0_CSn2",
+          "ball": "P19",
+          "gpio": "GPIO0_43",
+          "alt": [
+            "I2C2_SCL",
+            "TIMER_IO8",
+            "EQEP1_S",
+            "EHRPWM_TZn_IN4",
+            "PRG1_PWM2_TZ_IN"
+          ],
+          "mux": {
+            "GPMC0_CSn2": 0,
+            "I2C2_SCL": 1,
+            "TIMER_IO8": 2,
+            "EQEP1_S": 3,
+            "EHRPWM_TZn_IN4": 5,
+            "GPIO0_43": 7,
+            "PRG1_PWM2_TZ_IN": 9
+          }
+        },
+        {
+          "n": "D19",
+          "label": "GPMC0_CSn3",
+          "type": "Other",
+          "signal": "GPMC0_CSn3",
+          "ball": "R21",
+          "gpio": "GPIO0_44",
+          "alt": [
+            "I2C2_SDA",
+            "TIMER_IO9",
+            "EQEP1_I",
+            "GPMC0_A20",
+            "EHRPWM_TZn_IN5"
+          ],
+          "mux": {
+            "GPMC0_CSn3": 0,
+            "I2C2_SDA": 1,
+            "TIMER_IO9": 2,
+            "EQEP1_I": 3,
+            "GPMC0_A20": 4,
+            "EHRPWM_TZn_IN5": 5,
+            "GPIO0_44": 7
+          }
+        },
+        {
+          "n": "D20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "D21",
+          "label": "GPMC0_AD13",
+          "type": "Other",
+          "signal": "GPMC0_AD13",
+          "ball": "V18",
+          "gpio": "GPIO0_28",
+          "alt": [
+            "FSI_RX1_D1",
+            "EHRPWM3_A",
+            "TRC_DATA11",
+            "PRG0_PWM3_A0"
+          ],
+          "mux": {
+            "GPMC0_AD13": 0,
+            "FSI_RX1_D1": 1,
+            "EHRPWM3_A": 3,
+            "TRC_DATA11": 6,
+            "GPIO0_28": 7,
+            "PRG0_PWM3_A0": 9
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "D22",
+          "label": "GPIO0_33",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_33",
+          "ball": "R18",
+          "gpio": "GPIO0_33",
+          "alt": [
+            "GPMC0_OEn_REn",
+            "FSI_RX5_D0",
+            "UART5_TXD",
+            "EHRPWM4_A",
+            "TRC_DATA16",
+            "PRG0_PWM3_A1"
+          ],
+          "mux": {
+            "GPMC0_OEn_REn": 0,
+            "FSI_RX5_D0": 1,
+            "UART5_TXD": 2,
+            "EHRPWM4_A": 3,
+            "TRC_DATA16": 6,
+            "GPIO0_33": 7,
+            "PRG0_PWM3_A1": 9
+          }
+        },
+        {
+          "n": "D23",
+          "label": "PRG0_PRU1_GPO7",
+          "type": "Other",
+          "signal": "HSE_PRG0_PRU1_GPO7",
+          "ball": "W5",
+          "gpio": "GPIO1_27",
+          "alt": [
+            "PRG0_PRU1_GPI7",
+            "PRG0_IEP1_EDC_LATCH_IN1",
+            "RGMII1_RD0",
+            "RMII1_RXD0",
+            "EQEP2_B",
+            "UART4_TXD"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO7": 0,
+            "PRG0_PRU1_GPI7": 1,
+            "PRG0_IEP1_EDC_LATCH_IN1": 2,
+            "RGMII1_RD0": 4,
+            "RMII1_RXD0": 5,
+            "GPIO1_27": 7,
+            "EQEP2_B": 8,
+            "UART4_TXD": 10
+          },
+          "note": "Shared with Ethernet routing through an onboard switch."
+        },
+        {
+          "n": "D24",
+          "label": "MCAN0_TX",
+          "type": "CAN",
+          "signal": "HSE_MCAN0_TX/UART4_RXD",
+          "ball": "A17",
+          "gpio": "GPIO1_60",
+          "alt": [
+            "UART4_RXD",
+            "TIMER_IO2",
+            "SYNC2_OUT",
+            "SPI4_CS1",
+            "EQEP2_I",
+            "UART0_DTRn"
+          ],
+          "mux": {
+            "MCAN0_TX": 0,
+            "UART4_RXD": 1,
+            "TIMER_IO2": 2,
+            "SYNC2_OUT": 3,
+            "SPI4_CS1": 6,
+            "GPIO1_60": 7,
+            "EQEP2_I": 8,
+            "UART0_DTRn": 9
+          },
+          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2."
+        },
+        {
+          "n": "D25",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "D26",
+          "label": "GPIO0_41",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_41",
+          "ball": "R19",
+          "gpio": "GPIO0_41",
+          "alt": [
+            "GPMC0_CSn0",
+            "EQEP0_S",
+            "TRC_DATA23",
+            "EHRPWM6_SYNCI"
+          ],
+          "mux": {
+            "GPMC0_CSn0": 0,
+            "EQEP0_S": 3,
+            "TRC_DATA23": 6,
+            "GPIO0_41": 7,
+            "EHRPWM6_SYNCI": 8
+          }
+        },
+        {
+          "n": "D27",
+          "label": "NC",
+          "type": "NC",
+          "note": "The PROC101C and D schematics show this contact unconnected. Guide Table 2-26 lists a PRG0 function here."
+        },
+        {
+          "n": "D28",
+          "label": "PRG0_PRU0_GPO9",
+          "type": "Other",
+          "signal": "HSE_PRG0_PRU0_GPO9",
+          "ball": "W6",
+          "gpio": "GPIO1_9",
+          "alt": [
+            "PRG0_PRU0_GPI9",
+            "PRG0_UART0_CTSn",
+            "PRG0_PWM3_TZ_IN",
+            "RGMII1_RX_CTL",
+            "RMII1_RX_ER",
+            "PRG0_IEP0_EDIO_DATA_IN_OUT28",
+            "UART2_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO9": 0,
+            "PRG0_PRU0_GPI9": 1,
+            "PRG0_UART0_CTSn": 2,
+            "PRG0_PWM3_TZ_IN": 3,
+            "RGMII1_RX_CTL": 4,
+            "RMII1_RX_ER": 5,
+            "PRG0_IEP0_EDIO_DATA_IN_OUT28": 6,
+            "GPIO1_9": 7,
+            "UART2_RXD": 10
+          },
+          "note": "Shared with Ethernet routing through an onboard switch."
+        },
+        {
+          "n": "D29",
+          "label": "MCAN1_TX",
+          "type": "CAN",
+          "signal": "HSE_MCAN1_TX/I2C3_SCL",
+          "ball": "C17",
+          "gpio": "GPIO1_62",
+          "alt": [
+            "I2C3_SCL",
+            "ECAP1_IN_APWM_OUT",
+            "SYSCLKOUT0",
+            "TIMER_IO4",
+            "UART5_RXD",
+            "EHRPWM_SOCA",
+            "EQEP2_A",
+            "UART0_DCDn"
+          ],
+          "mux": {
+            "MCAN1_TX": 0,
+            "I2C3_SCL": 1,
+            "ECAP1_IN_APWM_OUT": 2,
+            "SYSCLKOUT0": 3,
+            "TIMER_IO4": 4,
+            "UART5_RXD": 5,
+            "EHRPWM_SOCA": 6,
+            "GPIO1_62": 7,
+            "EQEP2_A": 8,
+            "UART0_DCDn": 9
+          },
+          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2."
+        },
+        {
+          "n": "D30",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E1",
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "SoC_I2C0_SCL",
+          "ball": "A18",
+          "gpio": "GPIO1_64",
+          "mux": {
+            "I2C0_SCL": 0,
+            "GPIO1_64": 7
+          }
+        },
+        {
+          "n": "E2",
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "SoC_I2C0_SDA",
+          "ball": "B18",
+          "gpio": "GPIO1_65",
+          "mux": {
+            "I2C0_SDA": 0,
+            "GPIO1_65": 7
+          }
+        },
+        {
+          "n": "E3",
+          "label": "MCU_RESETSTATz",
+          "type": "Other",
+          "signal": "MCU_RESETSTATz",
+          "ball": "B13",
+          "gpio": "MCU_GPIO0_22",
+          "mux": {
+            "MCU_RESETSTATz": 0,
+            "MCU_GPIO0_22": 7
+          },
+          "note": "MCU reset status output. Active low."
+        },
+        {
+          "n": "E4",
+          "label": "DETECT",
+          "type": "Other",
+          "signal": "HSE_DETECT",
+          "note": "Expansion board presence detect."
+        },
+        {
+          "n": "E5",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E6",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E7",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E8",
+          "label": "PRG0_PRU0_GPO1",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO1",
+          "ball": "R4",
+          "gpio": "GPIO1_1",
+          "alt": [
+            "PRG0_PRU0_GPI1",
+            "PRG0_RGMII1_RD1",
+            "PRG0_PWM3_B0",
+            "UART2_TXD"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO1": 0,
+            "PRG0_PRU0_GPI1": 1,
+            "PRG0_RGMII1_RD1": 2,
+            "PRG0_PWM3_B0": 3,
+            "GPIO1_1": 7,
+            "UART2_TXD": 10
+          }
+        },
+        {
+          "n": "E9",
+          "label": "PRG0_PRU0_GPO16",
+          "type": "Other",
+          "signal": "PRG0_PRU0GPO16",
+          "ball": "U4",
+          "gpio": "GPIO1_16",
+          "alt": [
+            "PRG0_PRU0_GPI16",
+            "PRG0_RGMII1_TXC",
+            "PRG0_PWM0_A2",
+            "SPI3_CLK",
+            "GPMC0_A4"
+          ],
+          "mux": {
+            "PRG0_PRU0_GPO16": 0,
+            "PRG0_PRU0_GPI16": 1,
+            "PRG0_RGMII1_TXC": 2,
+            "PRG0_PWM0_A2": 3,
+            "SPI3_CLK": 6,
+            "GPIO1_16": 7,
+            "GPMC0_A4": 9
+          }
+        },
+        {
+          "n": "E10",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E11",
+          "label": "PRG0_PRU1_GPO6",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO6",
+          "ball": "R5",
+          "gpio": "GPIO1_26",
+          "alt": [
+            "PRG0_PRU1_GPI6",
+            "PRG0_RGMII2_RXC",
+            "EQEP2_A",
+            "GPMC0_A19",
+            "UART4_CTSn"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO6": 0,
+            "PRG0_PRU1_GPI6": 1,
+            "PRG0_RGMII2_RXC": 2,
+            "GPIO1_26": 7,
+            "EQEP2_A": 8,
+            "GPMC0_A19": 9,
+            "UART4_CTSn": 10
+          }
+        },
+        {
+          "n": "E12",
+          "label": "PRG0_PRU1_GPO14",
+          "type": "Other",
+          "signal": "PRG0_PRU1GPO14",
+          "ball": "U6",
+          "gpio": "GPIO1_34",
+          "alt": [
+            "PRG0_PRU1_GPI14",
+            "PRG0_RGMII2_TD3",
+            "PRG0_PWM1_A1",
+            "EQEP1_I",
+            "GPMC0_A9",
+            "UART6_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO14": 0,
+            "PRG0_PRU1_GPI14": 1,
+            "PRG0_RGMII2_TD3": 2,
+            "PRG0_PWM1_A1": 3,
+            "GPIO1_34": 7,
+            "EQEP1_I": 8,
+            "GPMC0_A9": 9,
+            "UART6_RXD": 10
+          }
+        },
+        {
+          "n": "E13",
+          "label": "PRG1_PRU1_GPO18",
+          "type": "Other",
+          "signal": "PRG1_PRU1GPO18",
+          "ball": "Y13",
+          "gpio": "GPIO0_20",
+          "alt": [
+            "PRG1_PRU1_GPI18",
+            "PRG1_IEP1_EDC_LATCH_IN0",
+            "PRG1_PWM1_TZ_IN",
+            "RGMII1_RD2",
+            "RMII1_TX_EN",
+            "UART5_CTSn",
+            "PRG1_ECAP0_SYNC_IN"
+          ],
+          "mux": {
+            "PRG1_PRU1_GPO18": 0,
+            "PRG1_PRU1_GPI18": 1,
+            "PRG1_IEP1_EDC_LATCH_IN0": 2,
+            "PRG1_PWM1_TZ_IN": 3,
+            "RGMII1_RD2": 4,
+            "RMII1_TX_EN": 5,
+            "GPIO0_20": 7,
+            "UART5_CTSn": 8,
+            "PRG1_ECAP0_SYNC_IN": 9
+          }
+        },
+        {
+          "n": "E14",
+          "label": "GPMC0_AD0",
+          "type": "Other",
+          "signal": "GPMC0_AD0",
+          "ball": "T20",
+          "gpio": "GPIO0_15",
+          "alt": [
+            "FSI_RX2_CLK",
+            "UART2_RXD",
+            "EHRPWM0_SYNCI",
+            "TRC_CLK"
+          ],
+          "mux": {
+            "GPMC0_AD0": 0,
+            "FSI_RX2_CLK": 1,
+            "UART2_RXD": 2,
+            "EHRPWM0_SYNCI": 3,
+            "TRC_CLK": 6,
+            "GPIO0_15": 7
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "E15",
+          "label": "GPMC0_AD3",
+          "type": "Other",
+          "signal": "GPMC0_AD3",
+          "ball": "U20",
+          "gpio": "GPIO0_18",
+          "alt": [
+            "FSI_RX3_CLK",
+            "UART3_RXD",
+            "EHRPWM0_A",
+            "TRC_DATA1",
+            "PRG0_PWM2_A0"
+          ],
+          "mux": {
+            "GPMC0_AD3": 0,
+            "FSI_RX3_CLK": 1,
+            "UART3_RXD": 2,
+            "EHRPWM0_A": 3,
+            "TRC_DATA1": 6,
+            "GPIO0_18": 7,
+            "PRG0_PWM2_A0": 9
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "E16",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E17",
+          "label": "GPMC0_AD6",
+          "type": "Other",
+          "signal": "GPMC0_AD6",
+          "ball": "V20",
+          "gpio": "GPIO0_21",
+          "alt": [
+            "FSI_RX4_D0",
+            "UART4_RXD",
+            "EHRPWM1_B",
+            "TRC_DATA4",
+            "PRG0_PWM2_B1"
+          ],
+          "mux": {
+            "GPMC0_AD6": 0,
+            "FSI_RX4_D0": 1,
+            "UART4_RXD": 2,
+            "EHRPWM1_B": 3,
+            "TRC_DATA4": 6,
+            "GPIO0_21": 7,
+            "PRG0_PWM2_B1": 9
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "E18",
+          "label": "GPMC0_DIR",
+          "type": "Other",
+          "signal": "GPMC0_DIR",
+          "ball": "N17",
+          "gpio": "GPIO0_40",
+          "alt": [
+            "EQEP0_B",
+            "EHRPWM6_B",
+            "PRG1_PWM2_B0"
+          ],
+          "mux": {
+            "GPMC0_DIR": 0,
+            "EQEP0_B": 3,
+            "GPIO0_40": 7,
+            "EHRPWM6_B": 8,
+            "PRG1_PWM2_B0": 9
+          }
+        },
+        {
+          "n": "E19",
+          "label": "GPMC0_CSn1",
+          "type": "Other",
+          "signal": "GPMC0_CSn1",
+          "ball": "R20",
+          "gpio": "GPIO0_42",
+          "alt": [
+            "EQEP0_I",
+            "EHRPWM_TZn_IN2",
+            "EHRPWM6_SYNCO",
+            "PRG1_PWM2_TZ_OUT"
+          ],
+          "mux": {
+            "GPMC0_CSn1": 0,
+            "EQEP0_I": 3,
+            "EHRPWM_TZn_IN2": 5,
+            "GPIO0_42": 7,
+            "EHRPWM6_SYNCO": 8,
+            "PRG1_PWM2_TZ_OUT": 9
+          }
+        },
+        {
+          "n": "E20",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E21",
+          "label": "GPMC0_AD11",
+          "type": "Other",
+          "signal": "GPMC0_AD11",
+          "ball": "W20",
+          "gpio": "GPIO0_26",
+          "alt": [
+            "FSI_RX1_CLK",
+            "UART5_CTSn",
+            "EQEP1_A",
+            "TRC_DATA9",
+            "EHRPWM7_A"
+          ],
+          "mux": {
+            "GPMC0_AD11": 0,
+            "FSI_RX1_CLK": 1,
+            "UART5_CTSn": 2,
+            "EQEP1_A": 3,
+            "TRC_DATA9": 6,
+            "GPIO0_26": 7,
+            "EHRPWM7_A": 8
+          },
+          "note": "Boot strap signal during reset."
+        },
+        {
+          "n": "E22",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E23",
+          "label": "PRG0_PRU1_GPO9",
+          "type": "Other",
+          "signal": "HSE_PRG0_PRU1_GPO9",
+          "ball": "Y5",
+          "gpio": "GPIO1_29",
+          "alt": [
+            "PRG0_PRU1_GPI9",
+            "PRG0_UART0_RXD",
+            "RGMII1_RD1",
+            "RMII1_RXD1",
+            "PRG0_IEP0_EDIO_DATA_IN_OUT30",
+            "EQEP0_I",
+            "UART5_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO9": 0,
+            "PRG0_PRU1_GPI9": 1,
+            "PRG0_UART0_RXD": 2,
+            "RGMII1_RD1": 4,
+            "RMII1_RXD1": 5,
+            "PRG0_IEP0_EDIO_DATA_IN_OUT30": 6,
+            "GPIO1_29": 7,
+            "EQEP0_I": 8,
+            "UART5_RXD": 10
+          },
+          "note": "Shared with Ethernet routing through an onboard switch."
+        },
+        {
+          "n": "E24",
+          "label": "MCAN0_RX",
+          "type": "CAN",
+          "signal": "HSE_MCAN0_RX/UART4_TXD",
+          "ball": "B17",
+          "gpio": "GPIO1_61",
+          "alt": [
+            "UART4_TXD",
+            "TIMER_IO3",
+            "SYNC3_OUT",
+            "SPI4_CS2",
+            "EQEP2_S",
+            "UART0_RIn"
+          ],
+          "mux": {
+            "MCAN0_RX": 0,
+            "UART4_TXD": 1,
+            "TIMER_IO3": 2,
+            "SYNC3_OUT": 3,
+            "SPI4_CS2": 6,
+            "GPIO1_61": 7,
+            "EQEP2_S": 8,
+            "UART0_RIn": 9
+          },
+          "note": "The CAN_MUX_SEL signal steers these processor pins between the CAN transceivers and J2."
+        },
+        {
+          "n": "E25",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E26",
+          "label": "GPIO0_38",
+          "type": "GPIO",
+          "signal": "HSE_GPIO0_38",
+          "ball": "Y18",
+          "gpio": "GPIO0_38",
+          "alt": [
+            "GPMC0_WAIT1",
+            "FSI_TX1_D1",
+            "EHRPWM_TZn_IN5",
+            "GPMC0_A21",
+            "EHRPWM7_B",
+            "TRC_DATA21",
+            "PRG1_PWM2_B1"
+          ],
+          "mux": {
+            "GPMC0_WAIT1": 0,
+            "FSI_TX1_D1": 1,
+            "EHRPWM_TZn_IN5": 3,
+            "GPMC0_A21": 4,
+            "EHRPWM7_B": 5,
+            "TRC_DATA21": 6,
+            "GPIO0_38": 7,
+            "PRG1_PWM2_B1": 9
+          }
+        },
+        {
+          "n": "E27",
+          "label": "PRG0_PRU1_GPO10",
+          "type": "Other",
+          "signal": "HSE_PRG0_PRU1_GPO10",
+          "ball": "V6",
+          "gpio": "GPIO1_30",
+          "alt": [
+            "PRG0_PRU1_GPI10",
+            "PRG0_UART0_TXD",
+            "PRG0_PWM2_TZ_IN",
+            "RGMII1_RD2",
+            "RMII1_TXD0",
+            "PRG0_IEP0_EDIO_DATA_IN_OUT31",
+            "EQEP1_I",
+            "UART6_RXD"
+          ],
+          "mux": {
+            "PRG0_PRU1_GPO10": 0,
+            "PRG0_PRU1_GPI10": 1,
+            "PRG0_UART0_TXD": 2,
+            "PRG0_PWM2_TZ_IN": 3,
+            "RGMII1_RD2": 4,
+            "RMII1_TXD0": 5,
+            "PRG0_IEP0_EDIO_DATA_IN_OUT31": 6,
+            "GPIO1_30": 7,
+            "EQEP1_I": 8,
+            "UART6_RXD": 10
+          },
+          "note": "Shared with Ethernet routing through an onboard switch."
+        },
+        {
+          "n": "E28",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E29",
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": "E30",
+          "label": "MCU_PORz",
+          "type": "Other",
+          "signal": "MCU_PORz",
+          "ball": "B21",
+          "mux": {
+            "MCU_PORz": 0
+          },
+          "note": "MCU power-on reset. Active low."
+        }
+      ]
+    },
+    {
+      "id": "J3",
+      "name": "ADC header",
+      "layout": "odd-even",
+      "note": "Pin 1 is at the lower left with Ethernet on the left. ADC0 exposes eight analog inputs. Check the ADC voltage limits in the AM64x datasheet before connecting a signal.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 2,
+          "label": "NC",
+          "type": "NC"
+        },
+        {
+          "n": 3,
+          "label": "ADC0_AIN6",
+          "type": "Analog",
+          "signal": "ADC0_AIN6",
+          "ball": "F19"
+        },
+        {
+          "n": 4,
+          "label": "VDDA_ADC",
+          "type": "Power",
+          "signal": "VDDA_ADC"
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 6,
+          "label": "ADC0_AIN2",
+          "type": "Analog",
+          "signal": "ADC0_AIN2",
+          "ball": "E21"
+        },
+        {
+          "n": 7,
+          "label": "ADC0_AIN5",
+          "type": "Analog",
+          "signal": "ADC0_AIN5",
+          "ball": "F21"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 10,
+          "label": "ADC0_AIN4",
+          "type": "Analog",
+          "signal": "ADC0_AIN4",
+          "ball": "G21"
+        },
+        {
+          "n": 11,
+          "label": "ADC0_AIN7",
+          "type": "Analog",
+          "signal": "ADC0_AIN7",
+          "ball": "E20"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 13,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 14,
+          "label": "ADC0_AIN1",
+          "type": "Analog",
+          "signal": "ADC0_AIN1",
+          "ball": "F20"
+        },
+        {
+          "n": 15,
+          "label": "ADC0_AIN0",
+          "type": "Analog",
+          "signal": "ADC0_AIN0",
+          "ball": "G20"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 17,
+          "label": "VDDA_ADC",
+          "type": "Power",
+          "signal": "VDDA_ADC"
+        },
+        {
+          "n": 18,
+          "label": "ADC0_AIN3",
+          "type": "Analog",
+          "signal": "ADC0_AIN3",
+          "ball": "D20"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC"
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        }
+      ]
+    },
+    {
+      "id": "J4",
+      "name": "I2C1 test",
+      "layout": "single",
+      "note": "Pin 1 is at the left end with Ethernet on the left. This bus is shared with current monitors, I/O expanders and the display.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "I2C1_SCL",
+          "type": "I2C",
+          "signal": "SoC_I2C1_SCL",
+          "ball": "C18",
+          "gpio": "GPIO1_66",
+          "alt": [
+            "CPTS0_HW1TSPUSH",
+            "TIMER_IO0",
+            "SPI2_CS1"
+          ],
+          "mux": {
+            "I2C1_SCL": 0,
+            "CPTS0_HW1TSPUSH": 1,
+            "TIMER_IO0": 2,
+            "SPI2_CS1": 3,
+            "GPIO1_66": 7
+          }
+        },
+        {
+          "n": 2,
+          "label": "I2C1_SDA",
+          "type": "I2C",
+          "signal": "SoC_I2C1_SDA",
+          "ball": "B19",
+          "gpio": "GPIO1_67",
+          "alt": [
+            "CPTS0_HW2TSPUSH",
+            "TIMER_IO1",
+            "SPI2_CS2"
+          ],
+          "mux": {
+            "I2C1_SDA": 0,
+            "CPTS0_HW2TSPUSH": 1,
+            "TIMER_IO1": 2,
+            "SPI2_CS2": 3,
+            "GPIO1_67": 7
+          },
+          "note": "PROC101C/D sheet 21 confirms I2C1. Table 2-31 in the user guide prints I2C0 for this line."
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 4,
+          "label": "INA_ALERT",
+          "type": "Other",
+          "signal": "INA_ALERT",
+          "note": "The current monitor alert resistors are unpopulated in the reference schematic."
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "type": "NC"
+        }
+      ]
+    },
+    {
+      "id": "J5",
+      "name": "I2C0 test",
+      "layout": "single",
+      "note": "Pin 1 is at the right end with Ethernet on the left. I2C0 is shared with the onboard identification EEPROM and J2.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 2,
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "SoC_I2C0_SDA",
+          "ball": "B18",
+          "gpio": "GPIO1_65",
+          "mux": {
+            "I2C0_SDA": 0,
+            "GPIO1_65": 7
+          }
+        },
+        {
+          "n": 3,
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "SoC_I2C0_SCL",
+          "ball": "A18",
+          "gpio": "GPIO1_64",
+          "mux": {
+            "I2C0_SCL": 0,
+            "GPIO1_64": 7
+          }
+        }
+      ]
+    },
+    {
+      "id": "J7",
+      "name": "FSI header",
+      "layout": "odd-even",
+      "note": "With Ethernet on the left, pin 1 is at the upper left of J7. PROC101C/D sheet 28 places RX on odd pins and TX on even pins, unlike guide Table 2-32. The FSI switch selects J7 or J2.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "FSI_RX0_CLK",
+          "type": "Other",
+          "signal": "FSI_RX0_CLK",
+          "ball": "V19",
+          "gpio": "GPIO0_23",
+          "alt": [
+            "GPMC0_AD8",
+            "UART2_CTSn",
+            "EHRPWM2_A",
+            "TRC_DATA6",
+            "PRG0_PWM2_A2"
+          ],
+          "mux": {
+            "GPMC0_AD8": 0,
+            "FSI_RX0_CLK": 1,
+            "UART2_CTSn": 2,
+            "EHRPWM2_A": 3,
+            "TRC_DATA6": 6,
+            "GPIO0_23": 7,
+            "PRG0_PWM2_A2": 9
+          }
+        },
+        {
+          "n": 2,
+          "label": "FSI_TX0_CLK",
+          "type": "Other",
+          "signal": "FSI_TX0_CLK",
+          "ball": "T19",
+          "gpio": "GPIO0_36",
+          "alt": [
+            "GPMC0_BE1n",
+            "EHRPWM5_A",
+            "TRC_DATA19",
+            "PRG0_PWM3_A2"
+          ],
+          "mux": {
+            "GPMC0_BE1n": 0,
+            "FSI_TX0_CLK": 1,
+            "EHRPWM5_A": 3,
+            "TRC_DATA19": 6,
+            "GPIO0_36": 7,
+            "PRG0_PWM3_A2": 9
+          }
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 5,
+          "label": "FSI_RX0_D0",
+          "type": "Other",
+          "signal": "FSI_RX0_D0",
+          "ball": "T17",
+          "gpio": "GPIO0_24",
+          "alt": [
+            "GPMC0_AD9",
+            "UART3_CTSn",
+            "EHRPWM2_B",
+            "TRC_DATA7",
+            "PRG0_PWM2_B2"
+          ],
+          "mux": {
+            "GPMC0_AD9": 0,
+            "FSI_RX0_D0": 1,
+            "UART3_CTSn": 2,
+            "EHRPWM2_B": 3,
+            "TRC_DATA7": 6,
+            "GPIO0_24": 7,
+            "PRG0_PWM2_B2": 9
+          }
+        },
+        {
+          "n": 6,
+          "label": "FSI_TX0_D0",
+          "type": "Other",
+          "signal": "FSI_TX0_D0",
+          "ball": "Y21",
+          "gpio": "GPIO0_29",
+          "alt": [
+            "GPMC0_AD14",
+            "UART6_RXD",
+            "EHRPWM3_B",
+            "TRC_DATA12",
+            "PRG0_PWM3_B0"
+          ],
+          "mux": {
+            "GPMC0_AD14": 0,
+            "FSI_TX0_D0": 1,
+            "UART6_RXD": 2,
+            "EHRPWM3_B": 3,
+            "TRC_DATA12": 6,
+            "GPIO0_29": 7,
+            "PRG0_PWM3_B0": 9
+          }
+        },
+        {
+          "n": 7,
+          "label": "FSI_RX0_D1",
+          "type": "Other",
+          "signal": "FSI_RX0_D1",
+          "ball": "R16",
+          "gpio": "GPIO0_25",
+          "alt": [
+            "GPMC0_AD10",
+            "UART4_CTSn",
+            "EHRPWM_TZn_IN2",
+            "EHRPWM8_B",
+            "TRC_DATA8",
+            "PRG1_PWM2_B2"
+          ],
+          "mux": {
+            "GPMC0_AD10": 0,
+            "FSI_RX0_D1": 1,
+            "UART4_CTSn": 2,
+            "EHRPWM_TZn_IN2": 3,
+            "EHRPWM8_B": 4,
+            "TRC_DATA8": 6,
+            "GPIO0_25": 7,
+            "PRG1_PWM2_B2": 9
+          }
+        },
+        {
+          "n": 8,
+          "label": "FSI_TX0_D1",
+          "type": "Other",
+          "signal": "FSI_TX0_D1",
+          "ball": "Y20",
+          "gpio": "GPIO0_30",
+          "alt": [
+            "GPMC0_AD15",
+            "UART6_TXD",
+            "EHRPWM3_SYNCI",
+            "TRC_DATA13"
+          ],
+          "mux": {
+            "GPMC0_AD15": 0,
+            "FSI_TX0_D1": 1,
+            "UART6_TXD": 2,
+            "EHRPWM3_SYNCI": 3,
+            "TRC_DATA13": 6,
+            "GPIO0_30": 7
+          }
+        },
+        {
+          "n": 9,
+          "label": "NC",
+          "type": "NC",
+          "note": "PROC101C/D sheet 28 marks this pin unconnected."
+        },
+        {
+          "n": 10,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC_3V3_SYS"
+        }
+      ]
+    },
+    {
+      "id": "J31",
+      "name": "CAN0 · CAN FD",
+      "layout": "single",
+      "note": "J31 is the right-hand CAN header with Ethernet on the left. Pin 1 is on the left. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CAN-H",
+          "type": "CAN",
+          "signal": "MCAN0_H"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 3,
+          "label": "CAN-L",
+          "type": "CAN",
+          "signal": "MCAN0_L"
+        }
+      ]
+    },
+    {
+      "id": "J32",
+      "name": "CAN1 · CAN FD",
+      "layout": "single",
+      "note": "J32 is the left-hand CAN header with Ethernet on the left. Pin 1 is on the left. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CAN-H",
+          "type": "CAN",
+          "signal": "MCAN1_H"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 3,
+          "label": "CAN-L",
+          "type": "CAN",
+          "signal": "MCAN1_L"
+        }
+      ]
+    }
+  ]
+}

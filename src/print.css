@@ -1,0 +1,114 @@
+@media print {
+  @page {
+    size: landscape;
+    margin: 10mm;
+  }
+  html,
+  body,
+  #root {
+    height: auto !important;
+    overflow: visible !important;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+  .masthead,
+  dialog,
+  .arrows,
+  .copy,
+  .detail-actions,
+  .zoom-tools,
+  .pick-header svg,
+  .board-head svg,
+  .find,
+  .filters,
+  .orientation,
+  .board-side > .inspector .pin-note {
+    display: none !important;
+  }
+  .workspace {
+    --heading: 18pt;
+    --pad: 3mm;
+    display: grid;
+    grid-template-columns: 43% 57%;
+    height: 180mm;
+    min-height: 0;
+  }
+  .workspace .board-side,
+  .workspace .pinout {
+    overflow: visible;
+    padding: 2mm 5mm;
+  }
+  .board-side > .inspector,
+  .paper {
+    display: block;
+  }
+  .inspector,
+  .board-head p,
+  .paper,
+  .pinout .pick-header span {
+    font-size: 10pt;
+  }
+  .paper {
+    margin-top: 3mm;
+    line-height: 1.35;
+  }
+  .inspector .detail-head h2 {
+    font-size: 15pt;
+  }
+  .inspector dl > div {
+    min-height: 0;
+    padding: 1.5mm 0;
+  }
+  .stage {
+    height: 70mm;
+    margin: 3mm auto;
+  }
+  .stage .photo {
+    transform: none !important;
+  }
+  .pinout .diagram-space {
+    height: auto;
+    max-height: none;
+    overflow: visible;
+    flex: 1;
+  }
+  .diagram:not(.matrix) {
+    --pitch: min(9mm, calc(145mm / var(--rows)));
+    --rail: 16mm;
+    --reach: 8mm;
+    font-size: 10pt;
+    padding-block: 5mm;
+  }
+  .diagram.single {
+    --rail: 12mm;
+  }
+  .diagram .contact.muted {
+    opacity: 1;
+  }
+  .diagram .contact .net {
+    font-size: min(10pt, calc(50mm / var(--length)));
+    padding-inline: 2mm;
+  }
+  .diagram .contact .terminal {
+    font-size: 9pt;
+  }
+  .matrix {
+    --pitch: 5.15mm;
+    padding: 1mm 0;
+  }
+  .matrix .contact {
+    flex-direction: row;
+    height: 95%;
+  }
+  .matrix .contact .terminal {
+    font-size: 6pt;
+    height: 3mm;
+    min-width: 4mm;
+  }
+  .matrix .contact .net {
+    font-size: 5.5pt;
+    line-height: 1;
+    padding: 0;
+    word-break: break-all;
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "id": "beagley-ai",
+  "name": "BeagleY-AI",
+  "vendor": "BeagleBoard",
+  "soc": "AM67A",
+  "description": "AI development board with a 40-pin HAT connector, a debug UART and a fan header.",
+  "sources": [
+    {
+      "title": "Rev A schematic · sheet 27",
+      "url": "https://github.com/beagleboard/BeagleY-AI/blob/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/BeagleY-AI_SCH.pdf#page=27"
+    },
+    {
+      "title": "BeagleY-AI · expansion schematic",
+      "url": "https://docs.beagleboard.org/boards/beagley/ai/03-design.html"
+    },
+    {
+      "title": "BeagleY-AI · HAT aliases",
+      "url": "https://pinout.beagley.ai/"
+    },
+    {
+      "title": "TI AM67A · pin attributes, table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am67a.pdf"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J14",
+      "name": "HAT expansion",
+      "layout": "odd-even",
+      "note": "Pin 1 is at the upper right of the header in the photo. Rotate the board a quarter turn counterclockwise to match the diagram. HAT aliases follow Raspberry Pi numbering.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VSYS_3V3_EXP"
+        },
+        {
+          "n": 2,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC_IN_5V"
+        },
+        {
+          "n": 3,
+          "label": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SDA",
+          "ball": "E11",
+          "gpio": "MCU_GPIO0_18",
+          "alt": [
+            "HAT GPIO 2"
+          ],
+          "mux": {
+            "MCU_I2C0_SDA": 0,
+            "MCU_GPIO0_18": 7
+          },
+          "note": "HAT alias GPIO 2."
+        },
+        {
+          "n": 4,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC_IN_5V"
+        },
+        {
+          "n": 5,
+          "label": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SCL",
+          "ball": "B13",
+          "gpio": "MCU_GPIO0_17",
+          "alt": [
+            "HAT GPIO 3"
+          ],
+          "mux": {
+            "MCU_I2C0_SCL": 0,
+            "MCU_GPIO0_17": 7
+          },
+          "note": "HAT alias GPIO 3."
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 7,
+          "label": "REFCLK2",
+          "type": "Audio",
+          "signal": "AUDIO_EXT_REFCLK2",
+          "ball": "W26",
+          "gpio": "GPIO0_38",
+          "alt": [
+            "GPMC0_WAIT1",
+            "VOUT0_EXTPCLKIN",
+            "GPMC0_A21",
+            "UART6_RXD",
+            "EQEP2_I",
+            "HAT GPIO 4"
+          ],
+          "mux": {
+            "GPMC0_WAIT1": 0,
+            "VOUT0_EXTPCLKIN": 1,
+            "GPMC0_A21": 2,
+            "UART6_RXD": 3,
+            "AUDIO_EXT_REFCLK2": 4,
+            "GPIO0_38": 7,
+            "EQEP2_I": 8
+          },
+          "note": "HAT alias GPIO 4."
+        },
+        {
+          "n": 8,
+          "label": "UART1_TXD",
+          "type": "UART",
+          "signal": "UART1_TXD",
+          "ball": "F24",
+          "gpio": "GPIO1_14",
+          "alt": [
+            "MCASP0_ACLKR",
+            "SPI2_CLK",
+            "EHRPWM0_B",
+            "EQEP1_I",
+            "HAT GPIO 14"
+          ],
+          "mux": {
+            "MCASP0_ACLKR": 0,
+            "SPI2_CLK": 1,
+            "UART1_TXD": 2,
+            "EHRPWM0_B": 6,
+            "GPIO1_14": 7,
+            "EQEP1_I": 8
+          },
+          "note": "HAT alias GPIO 14."
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 10,
+          "label": "UART1_RXD",
+          "type": "UART",
+          "signal": "UART1_RXD",
+          "ball": "C27",
+          "gpio": "GPIO1_13",
+          "alt": [
+            "MCASP0_AFSR",
+            "SPI2_CS0",
+            "EHRPWM0_A",
+            "EQEP1_S",
+            "HAT GPIO 15"
+          ],
+          "mux": {
+            "MCASP0_AFSR": 0,
+            "SPI2_CS0": 1,
+            "UART1_RXD": 2,
+            "EHRPWM0_A": 6,
+            "GPIO1_13": 7,
+            "EQEP1_S": 8
+          },
+          "note": "HAT alias GPIO 15."
+        },
+        {
+          "n": 11,
+          "label": "UART1_RTSn",
+          "type": "UART",
+          "signal": "UART1_RTSn",
+          "ball": "A26",
+          "gpio": "GPIO1_8",
+          "alt": [
+            "MCASP0_AXR2",
+            "SPI2_D1",
+            "UART6_TXD",
+            "ECAP2_IN_APWM_OUT",
+            "EQEP0_B",
+            "HAT GPIO 17"
+          ],
+          "mux": {
+            "MCASP0_AXR2": 0,
+            "SPI2_D1": 1,
+            "UART1_RTSn": 2,
+            "UART6_TXD": 3,
+            "ECAP2_IN_APWM_OUT": 5,
+            "GPIO1_8": 7,
+            "EQEP0_B": 8
+          },
+          "note": "HAT alias GPIO 17."
+        },
+        {
+          "n": 12,
+          "label": "MCASP0_ACLKX",
+          "type": "Audio",
+          "signal": "MCASP0_ACLKX",
+          "ball": "D25",
+          "gpio": "GPIO1_11",
+          "alt": [
+            "SPI2_CS1",
+            "ECAP2_IN_APWM_OUT",
+            "EQEP1_A",
+            "HAT GPIO 18"
+          ],
+          "mux": {
+            "MCASP0_ACLKX": 0,
+            "SPI2_CS1": 1,
+            "ECAP2_IN_APWM_OUT": 2,
+            "GPIO1_11": 7,
+            "EQEP1_A": 8
+          },
+          "note": "HAT alias GPIO 18."
+        },
+        {
+          "n": 13,
+          "label": "GPIO0_33",
+          "type": "GPIO",
+          "signal": "GPIO0_33",
+          "ball": "N22",
+          "gpio": "GPIO0_33",
+          "alt": [
+            "GPMC0_OEn_REn",
+            "MCASP1_AXR1",
+            "TRC_DATA8",
+            "HAT GPIO 27"
+          ],
+          "mux": {
+            "GPMC0_OEn_REn": 0,
+            "MCASP1_AXR1": 2,
+            "TRC_DATA8": 6,
+            "GPIO0_33": 7
+          },
+          "note": "HAT alias GPIO 27."
+        },
+        {
+          "n": 14,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 15,
+          "label": "GPIO0_41",
+          "type": "GPIO",
+          "signal": "GPIO0_41",
+          "ball": "R27",
+          "gpio": "GPIO0_41",
+          "alt": [
+            "GPMC0_CSn0",
+            "I2C4_SCL",
+            "MCASP2_AXR14",
+            "TRC_DATA15",
+            "HAT GPIO 22"
+          ],
+          "mux": {
+            "GPMC0_CSn0": 0,
+            "I2C4_SCL": 1,
+            "MCASP2_AXR14": 3,
+            "TRC_DATA15": 6,
+            "GPIO0_41": 7
+          },
+          "note": "HAT alias GPIO 22."
+        },
+        {
+          "n": 16,
+          "label": "MCU_GPIO0_7",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_7",
+          "ball": "B5",
+          "gpio": "MCU_GPIO0_7",
+          "alt": [
+            "MCU_UART0_CTSn",
+            "MCU_TIMER_IO0",
+            "MCU_SPI1_D0",
+            "HAT GPIO 23"
+          ],
+          "mux": {
+            "MCU_UART0_CTSn": 0,
+            "MCU_TIMER_IO0": 1,
+            "MCU_SPI1_D0": 3,
+            "MCU_GPIO0_7": 7
+          },
+          "note": "HAT alias GPIO 23."
+        },
+        {
+          "n": 17,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VSYS_3V3_EXP"
+        },
+        {
+          "n": 18,
+          "label": "MCU_GPIO0_10",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_10",
+          "ball": "C8",
+          "gpio": "MCU_GPIO0_10",
+          "alt": [
+            "WKUP_UART0_TXD",
+            "MCU_SPI1_CS2",
+            "HAT GPIO 24"
+          ],
+          "mux": {
+            "WKUP_UART0_TXD": 0,
+            "MCU_SPI1_CS2": 2,
+            "MCU_GPIO0_10": 7
+          },
+          "note": "HAT alias GPIO 24. Also carries WKUP_UART0_TXD in mode 0."
+        },
+        {
+          "n": 19,
+          "label": "SPI0 MOSI",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D0",
+          "ball": "B12",
+          "gpio": "MCU_GPIO0_3",
+          "alt": [
+            "HAT GPIO 10"
+          ],
+          "mux": {
+            "MCU_SPI0_D0": 0,
+            "MCU_GPIO0_3": 7
+          },
+          "note": "HAT alias GPIO 10. MOSI on the HAT interface. The processor signal is MCU_SPI0_D0."
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 21,
+          "label": "SPI0 MISO",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D1",
+          "ball": "C11",
+          "gpio": "MCU_GPIO0_4",
+          "alt": [
+            "HAT GPIO 9"
+          ],
+          "mux": {
+            "MCU_SPI0_D1": 0,
+            "MCU_GPIO0_4": 7
+          },
+          "note": "HAT alias GPIO 9. MISO on the HAT interface. The processor signal is MCU_SPI0_D1."
+        },
+        {
+          "n": 22,
+          "label": "GPIO0_42",
+          "type": "GPIO",
+          "signal": "GPIO0_42",
+          "ball": "P21",
+          "gpio": "GPIO0_42",
+          "alt": [
+            "GPMC0_CSn1",
+            "I2C4_SDA",
+            "MCASP2_AXR15",
+            "TRC_DATA16",
+            "HAT GPIO 25"
+          ],
+          "mux": {
+            "GPMC0_CSn1": 0,
+            "I2C4_SDA": 1,
+            "MCASP2_AXR15": 3,
+            "TRC_DATA16": 6,
+            "GPIO0_42": 7
+          },
+          "note": "HAT alias GPIO 25."
+        },
+        {
+          "n": 23,
+          "label": "SPI0 CLK",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CLK",
+          "ball": "A9",
+          "gpio": "MCU_GPIO0_2",
+          "alt": [
+            "HAT GPIO 11"
+          ],
+          "mux": {
+            "MCU_SPI0_CLK": 0,
+            "MCU_GPIO0_2": 7
+          },
+          "note": "HAT alias GPIO 11."
+        },
+        {
+          "n": 24,
+          "label": "SPI0 CS0",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CS0",
+          "ball": "C12",
+          "gpio": "MCU_GPIO0_0",
+          "alt": [
+            "WKUP_TIMER_IO1",
+            "HAT GPIO 8"
+          ],
+          "mux": {
+            "MCU_SPI0_CS0": 0,
+            "WKUP_TIMER_IO1": 4,
+            "MCU_GPIO0_0": 7
+          },
+          "note": "HAT alias GPIO 8."
+        },
+        {
+          "n": 25,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 26,
+          "label": "SPI0 CS2",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CS2",
+          "ball": "B3",
+          "gpio": "MCU_GPIO0_9",
+          "alt": [
+            "WKUP_UART0_RXD",
+            "HAT GPIO 7"
+          ],
+          "mux": {
+            "WKUP_UART0_RXD": 0,
+            "MCU_SPI0_CS2": 2,
+            "MCU_GPIO0_9": 7
+          },
+          "note": "HAT alias GPIO 7. HAT CE1 connects to CS2 on MCU_SPI0. This pad can also receive WKUP_UART0_RXD."
+        },
+        {
+          "n": 27,
+          "label": "WKUP_I2C0_SDA",
+          "type": "I2C",
+          "signal": "WKUP_I2C0_SDA",
+          "ball": "D11",
+          "gpio": "MCU_GPIO0_20",
+          "alt": [
+            "HAT GPIO 0"
+          ],
+          "mux": {
+            "WKUP_I2C0_SDA": 0,
+            "MCU_GPIO0_20": 7
+          },
+          "note": "HAT alias GPIO 0. HAT ID_SD. The RTC shares this bus."
+        },
+        {
+          "n": 28,
+          "label": "WKUP_I2C0_SCL",
+          "type": "I2C",
+          "signal": "WKUP_I2C0_SCL",
+          "ball": "B9",
+          "gpio": "MCU_GPIO0_19",
+          "alt": [
+            "HAT GPIO 1"
+          ],
+          "mux": {
+            "WKUP_I2C0_SCL": 0,
+            "MCU_GPIO0_19": 7
+          },
+          "note": "HAT alias GPIO 1. HAT ID_SC. The RTC shares this bus."
+        },
+        {
+          "n": 29,
+          "label": "EHRPWM0_A",
+          "type": "PWM",
+          "signal": "EHRPWM0_A",
+          "ball": "B20",
+          "gpio": "GPIO1_15",
+          "alt": [
+            "SPI0_CS0",
+            "HAT GPIO 5"
+          ],
+          "mux": {
+            "SPI0_CS0": 0,
+            "EHRPWM0_A": 2,
+            "GPIO1_15": 7
+          },
+          "note": "HAT alias GPIO 5."
+        },
+        {
+          "n": 30,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 31,
+          "label": "EHRPWM1_A",
+          "type": "PWM",
+          "signal": "EHRPWM1_A",
+          "ball": "D20",
+          "gpio": "GPIO1_17",
+          "alt": [
+            "SPI0_CLK",
+            "CP_GEMAC_CPTS0_TS_SYNC",
+            "HAT GPIO 6"
+          ],
+          "mux": {
+            "SPI0_CLK": 0,
+            "CP_GEMAC_CPTS0_TS_SYNC": 1,
+            "EHRPWM1_A": 2,
+            "GPIO1_17": 7
+          },
+          "note": "HAT alias GPIO 6."
+        },
+        {
+          "n": 32,
+          "label": "EHRPWM0_B",
+          "type": "PWM",
+          "signal": "EHRPWM0_B",
+          "ball": "C20",
+          "gpio": "GPIO1_16",
+          "alt": [
+            "SPI0_CS1",
+            "CP_GEMAC_CPTS0_TS_COMP",
+            "ECAP0_IN_APWM_OUT",
+            "MAIN_ERRORn",
+            "EHRPWM_TZn_IN5",
+            "HAT GPIO 12"
+          ],
+          "mux": {
+            "SPI0_CS1": 0,
+            "CP_GEMAC_CPTS0_TS_COMP": 1,
+            "EHRPWM0_B": 2,
+            "ECAP0_IN_APWM_OUT": 3,
+            "MAIN_ERRORn": 5,
+            "GPIO1_16": 7,
+            "EHRPWM_TZn_IN5": 9
+          },
+          "note": "HAT alias GPIO 12."
+        },
+        {
+          "n": 33,
+          "label": "EHRPWM1_B",
+          "type": "PWM",
+          "signal": "EHRPWM1_B",
+          "ball": "E19",
+          "gpio": "GPIO1_18",
+          "alt": [
+            "SPI0_D0",
+            "CP_GEMAC_CPTS0_HW1TSPUSH",
+            "HAT GPIO 13"
+          ],
+          "mux": {
+            "SPI0_D0": 0,
+            "CP_GEMAC_CPTS0_HW1TSPUSH": 1,
+            "EHRPWM1_B": 2,
+            "GPIO1_18": 7
+          },
+          "note": "HAT alias GPIO 13."
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 35,
+          "label": "MCASP0_AFSX",
+          "type": "Audio",
+          "signal": "MCASP0_AFSX",
+          "ball": "C26",
+          "gpio": "GPIO1_12",
+          "alt": [
+            "SPI2_CS3",
+            "AUDIO_EXT_REFCLK1",
+            "EQEP1_B",
+            "HAT GPIO 19"
+          ],
+          "mux": {
+            "MCASP0_AFSX": 0,
+            "SPI2_CS3": 1,
+            "AUDIO_EXT_REFCLK1": 2,
+            "GPIO1_12": 7,
+            "EQEP1_B": 8
+          },
+          "note": "HAT alias GPIO 19."
+        },
+        {
+          "n": 36,
+          "label": "UART1_CTSn",
+          "type": "UART",
+          "signal": "UART1_CTSn",
+          "ball": "A25",
+          "gpio": "GPIO1_7",
+          "alt": [
+            "MCASP0_AXR3",
+            "SPI2_D0",
+            "UART6_RXD",
+            "ECAP1_IN_APWM_OUT",
+            "EQEP0_A",
+            "HAT GPIO 16"
+          ],
+          "mux": {
+            "MCASP0_AXR3": 0,
+            "SPI2_D0": 1,
+            "UART1_CTSn": 2,
+            "UART6_RXD": 3,
+            "ECAP1_IN_APWM_OUT": 5,
+            "GPIO1_7": 7,
+            "EQEP0_A": 8
+          },
+          "note": "HAT alias GPIO 16."
+        },
+        {
+          "n": 37,
+          "label": "GPIO0_36",
+          "type": "GPIO",
+          "signal": "GPIO0_36",
+          "ball": "P26",
+          "gpio": "GPIO0_36",
+          "alt": [
+            "GPMC0_BE1n",
+            "MCASP2_AXR12",
+            "TRC_DATA11",
+            "HAT GPIO 26"
+          ],
+          "mux": {
+            "GPMC0_BE1n": 0,
+            "MCASP2_AXR12": 3,
+            "TRC_DATA11": 6,
+            "GPIO0_36": 7
+          },
+          "note": "HAT alias GPIO 26."
+        },
+        {
+          "n": 38,
+          "label": "MCASP0_AXR0",
+          "type": "Audio",
+          "signal": "MCASP0_AXR0",
+          "ball": "F23",
+          "gpio": "GPIO1_10",
+          "alt": [
+            "AUDIO_EXT_REFCLK0",
+            "EHRPWM1_B",
+            "EQEP0_I",
+            "HAT GPIO 20"
+          ],
+          "mux": {
+            "MCASP0_AXR0": 0,
+            "AUDIO_EXT_REFCLK0": 2,
+            "EHRPWM1_B": 6,
+            "GPIO1_10": 7,
+            "EQEP0_I": 8
+          },
+          "note": "HAT alias GPIO 20."
+        },
+        {
+          "n": 39,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 40,
+          "label": "MCASP0_AXR1",
+          "type": "Audio",
+          "signal": "MCASP0_AXR1",
+          "ball": "B25",
+          "gpio": "GPIO1_9",
+          "alt": [
+            "SPI2_CS2",
+            "ECAP1_IN_APWM_OUT",
+            "MAIN_ERRORn",
+            "EHRPWM1_A",
+            "EQEP0_S",
+            "HAT GPIO 21"
+          ],
+          "mux": {
+            "MCASP0_AXR1": 0,
+            "SPI2_CS2": 1,
+            "ECAP1_IN_APWM_OUT": 2,
+            "MAIN_ERRORn": 5,
+            "EHRPWM1_A": 6,
+            "GPIO1_9": 7,
+            "EQEP0_S": 8
+          },
+          "note": "HAT alias GPIO 21."
+        }
+      ]
+    },
+    {
+      "id": "J13",
+      "name": "Debug UART",
+      "layout": "single",
+      "note": "RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "UART0_RXD",
+          "type": "UART",
+          "signal": "UART0_RXD",
+          "ball": "F19"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 3,
+          "label": "UART0_TXD",
+          "type": "UART",
+          "signal": "UART0_TXD",
+          "ball": "F20"
+        }
+      ]
+    },
+    {
+      "id": "J18",
+      "name": "Fan",
+      "layout": "single",
+      "note": "The fan connector uses dedicated level translation.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC_IN_5V"
+        },
+        {
+          "n": 2,
+          "label": "Fan PWM",
+          "type": "PWM",
+          "signal": "FAN_PWM",
+          "ball": "F26",
+          "note": "EHRPWM2_A drives the fan through a level translator."
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 4,
+          "label": "Fan tach",
+          "type": "Other",
+          "signal": "FAN_TACH",
+          "ball": "E22",
+          "note": "The tachometer signal reaches TIMER_IO6 through Q3."
+        }
+      ]
+    }
+  ]
+}

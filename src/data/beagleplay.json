@@ -1,0 +1,512 @@
+{
+  "id": "beagleplay",
+  "name": "BeaglePlay",
+  "vendor": "BeagleBoard",
+  "soc": "AM6254",
+  "description": "Connected development board with mikroBUS, Grove and Qwiic sensor interfaces.",
+  "sources": [
+    {
+      "title": "v1.0 schematic · sheets 22, 13, 16 and 18",
+      "url": "https://github.com/beagleboard/Beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_sch.pdf#page=22"
+    },
+    {
+      "title": "BeaglePlay · expansion",
+      "url": "https://docs.beagleboard.org/boards/beagleplay/04-expansion.html"
+    },
+    {
+      "title": "BeaglePlay · hardware design",
+      "url": "https://docs.beagleboard.org/boards/beagleplay/03-design.html"
+    },
+    {
+      "title": "TI AM6254 · pin attributes, table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am625.pdf"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J21",
+      "name": "mikroBUS",
+      "layout": "sequential",
+      "note": "J21 uses schematic numbering. Rotate the board a quarter turn counterclockwise to match the diagram. The mikroBUS driver may already own these lines.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 2,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "MB_5V",
+          "note": "Fed from VSYS_5V through D22."
+        },
+        {
+          "n": 3,
+          "label": "I2C3_SDA",
+          "type": "I2C",
+          "signal": "I2C3_SDA",
+          "ball": "B15",
+          "gpio": "GPIO1_23",
+          "alt": [
+            "UART0_RTSn",
+            "SPI0_CS3",
+            "UART2_TXD",
+            "TIMER_IO7",
+            "AUDIO_EXT_REFCLK1",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "MCASP2_ACLKX",
+            "MMC2_SDWP"
+          ],
+          "mux": {
+            "UART0_RTSn": 0,
+            "SPI0_CS3": 1,
+            "I2C3_SDA": 2,
+            "UART2_TXD": 3,
+            "TIMER_IO7": 4,
+            "AUDIO_EXT_REFCLK1": 5,
+            "PR0_ECAP0_IN_APWM_OUT": 6,
+            "GPIO1_23": 7,
+            "MCASP2_ACLKX": 8,
+            "MMC2_SDWP": 9
+          }
+        },
+        {
+          "n": 4,
+          "label": "I2C3_SCL",
+          "type": "I2C",
+          "signal": "I2C3_SCL",
+          "ball": "A15",
+          "gpio": "GPIO1_22",
+          "alt": [
+            "UART0_CTSn",
+            "SPI0_CS2",
+            "UART2_RXD",
+            "TIMER_IO6",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_ECAP0_SYNC_OUT",
+            "MCASP2_AFSX",
+            "MMC2_SDCD"
+          ],
+          "mux": {
+            "UART0_CTSn": 0,
+            "SPI0_CS2": 1,
+            "I2C3_SCL": 2,
+            "UART2_RXD": 3,
+            "TIMER_IO6": 4,
+            "AUDIO_EXT_REFCLK0": 5,
+            "PR0_ECAP0_SYNC_OUT": 6,
+            "GPIO1_22": 7,
+            "MCASP2_AFSX": 8,
+            "MMC2_SDCD": 9
+          }
+        },
+        {
+          "n": 5,
+          "label": "UART5_TXD",
+          "type": "UART",
+          "signal": "UART5_TXD",
+          "ball": "E15",
+          "gpio": "GPIO1_25",
+          "alt": [
+            "MCAN0_RX",
+            "TIMER_IO3",
+            "SYNC3_OUT",
+            "UART1_RIn",
+            "EQEP2_S",
+            "PR0_UART0_TXD",
+            "MCASP2_AXR1",
+            "EHRPWM_TZn_IN4"
+          ],
+          "mux": {
+            "MCAN0_RX": 0,
+            "UART5_TXD": 1,
+            "TIMER_IO3": 2,
+            "SYNC3_OUT": 3,
+            "UART1_RIn": 4,
+            "EQEP2_S": 5,
+            "PR0_UART0_TXD": 6,
+            "GPIO1_25": 7,
+            "MCASP2_AXR1": 8,
+            "EHRPWM_TZn_IN4": 9
+          }
+        },
+        {
+          "n": 6,
+          "label": "UART5_RXD",
+          "type": "UART",
+          "signal": "UART5_RXD",
+          "ball": "C15",
+          "gpio": "GPIO1_24",
+          "alt": [
+            "MCAN0_TX",
+            "TIMER_IO2",
+            "SYNC2_OUT",
+            "UART1_DTRn",
+            "EQEP2_I",
+            "PR0_UART0_RXD",
+            "MCASP2_AXR0",
+            "EHRPWM_TZn_IN3"
+          ],
+          "mux": {
+            "MCAN0_TX": 0,
+            "UART5_RXD": 1,
+            "TIMER_IO2": 2,
+            "SYNC2_OUT": 3,
+            "UART1_DTRn": 4,
+            "EQEP2_I": 5,
+            "PR0_UART0_RXD": 6,
+            "GPIO1_24": 7,
+            "MCASP2_AXR0": 8,
+            "EHRPWM_TZn_IN3": 9
+          }
+        },
+        {
+          "n": 7,
+          "label": "INT",
+          "type": "GPIO",
+          "signal": "GPIO1_9",
+          "ball": "B18",
+          "gpio": "GPIO1_9",
+          "alt": [
+            "MCASP0_AXR1",
+            "SPI2_CS2",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EHRPWM1_A",
+            "EQEP0_S"
+          ],
+          "mux": {
+            "MCASP0_AXR1": 0,
+            "SPI2_CS2": 1,
+            "ECAP1_IN_APWM_OUT": 2,
+            "PR0_UART0_RXD": 5,
+            "EHRPWM1_A": 6,
+            "GPIO1_9": 7,
+            "EQEP0_S": 8
+          }
+        },
+        {
+          "n": 8,
+          "label": "PWM",
+          "type": "PWM",
+          "signal": "GPIO1_11",
+          "ball": "B20",
+          "gpio": "GPIO1_11",
+          "alt": [
+            "MCASP0_ACLKX",
+            "SPI2_CS1",
+            "ECAP2_IN_APWM_OUT",
+            "EQEP1_A"
+          ],
+          "mux": {
+            "MCASP0_ACLKX": 0,
+            "SPI2_CS1": 1,
+            "ECAP2_IN_APWM_OUT": 2,
+            "GPIO1_11": 7,
+            "EQEP1_A": 8
+          },
+          "note": "The socket PWM contact connects to a pad with an eCAP APWM output option."
+        },
+        {
+          "n": 9,
+          "label": "AIN1",
+          "type": "Analog",
+          "signal": "GPIO1_10",
+          "ball": "E18",
+          "gpio": "GPIO1_10",
+          "alt": [
+            "MCASP0_AXR0",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_UART0_TXD",
+            "EHRPWM1_B",
+            "EQEP0_I",
+            "ADC102S051 IN1"
+          ],
+          "mux": {
+            "MCASP0_AXR0": 0,
+            "PR0_ECAP0_IN_APWM_OUT": 1,
+            "AUDIO_EXT_REFCLK0": 2,
+            "PR0_UART0_TXD": 5,
+            "EHRPWM1_B": 6,
+            "GPIO1_10": 7,
+            "EQEP0_I": 8
+          },
+          "note": "The AN contact is shared with input 1 of the ADC102S051 converter."
+        },
+        {
+          "n": 10,
+          "label": "RST",
+          "type": "GPIO",
+          "signal": "GPIO1_12",
+          "ball": "D20",
+          "gpio": "GPIO1_12",
+          "alt": [
+            "MCASP0_AFSX",
+            "SPI2_CS3",
+            "AUDIO_EXT_REFCLK1",
+            "EQEP1_B"
+          ],
+          "mux": {
+            "MCASP0_AFSX": 0,
+            "SPI2_CS3": 1,
+            "AUDIO_EXT_REFCLK1": 2,
+            "GPIO1_12": 7,
+            "EQEP1_B": 8
+          }
+        },
+        {
+          "n": 11,
+          "label": "SPI2_CS0",
+          "type": "SPI",
+          "signal": "SPI2_CS0",
+          "ball": "E19",
+          "gpio": "GPIO1_13",
+          "alt": [
+            "MCASP0_AFSR",
+            "UART1_RXD",
+            "EHRPWM0_A",
+            "EQEP1_S"
+          ],
+          "mux": {
+            "MCASP0_AFSR": 0,
+            "SPI2_CS0": 1,
+            "UART1_RXD": 2,
+            "EHRPWM0_A": 6,
+            "GPIO1_13": 7,
+            "EQEP1_S": 8
+          }
+        },
+        {
+          "n": 12,
+          "label": "SPI2_CLK",
+          "type": "SPI",
+          "signal": "SPI2_CLK",
+          "ball": "A20",
+          "gpio": "GPIO1_14",
+          "alt": [
+            "MCASP0_ACLKR",
+            "UART1_TXD",
+            "EHRPWM0_B",
+            "EQEP1_I"
+          ],
+          "mux": {
+            "MCASP0_ACLKR": 0,
+            "SPI2_CLK": 1,
+            "UART1_TXD": 2,
+            "EHRPWM0_B": 6,
+            "GPIO1_14": 7,
+            "EQEP1_I": 8
+          }
+        },
+        {
+          "n": 13,
+          "label": "SPI2 MISO",
+          "type": "SPI",
+          "signal": "SPI2_D0",
+          "ball": "B19",
+          "gpio": "GPIO1_7",
+          "alt": [
+            "MCASP0_AXR3",
+            "UART1_CTSn",
+            "UART6_RXD",
+            "PR0_IEP0_EDIO_DATA_IN_OUT28",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EQEP0_A"
+          ],
+          "mux": {
+            "MCASP0_AXR3": 0,
+            "SPI2_D0": 1,
+            "UART1_CTSn": 2,
+            "UART6_RXD": 3,
+            "PR0_IEP0_EDIO_DATA_IN_OUT28": 4,
+            "ECAP1_IN_APWM_OUT": 5,
+            "PR0_UART0_RXD": 6,
+            "GPIO1_7": 7,
+            "EQEP0_A": 8
+          }
+        },
+        {
+          "n": 14,
+          "label": "SPI2 MOSI",
+          "type": "SPI",
+          "signal": "SPI2_D1",
+          "ball": "A19",
+          "gpio": "GPIO1_8",
+          "alt": [
+            "MCASP0_AXR2",
+            "UART1_RTSn",
+            "UART6_TXD",
+            "PR0_IEP0_EDIO_DATA_IN_OUT29",
+            "ECAP2_IN_APWM_OUT",
+            "PR0_UART0_TXD",
+            "EQEP0_B"
+          ],
+          "mux": {
+            "MCASP0_AXR2": 0,
+            "SPI2_D1": 1,
+            "UART1_RTSn": 2,
+            "UART6_TXD": 3,
+            "PR0_IEP0_EDIO_DATA_IN_OUT29": 4,
+            "ECAP2_IN_APWM_OUT": 5,
+            "PR0_UART0_TXD": 6,
+            "GPIO1_8": 7,
+            "EQEP0_B": 8
+          }
+        },
+        {
+          "n": 15,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "MB_3V3",
+          "note": "Fed from VDD_3V3 through D21."
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        }
+      ]
+    },
+    {
+      "id": "J7",
+      "name": "Grove",
+      "layout": "single",
+      "note": "Grove shares its clock line with analog input AIN2.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "I2C1_SCL",
+          "type": "I2C",
+          "signal": "I2C1_SCL",
+          "ball": "B17",
+          "gpio": "GPIO1_28",
+          "alt": [
+            "UART1_RXD",
+            "TIMER_IO0",
+            "SPI2_CS1",
+            "EHRPWM0_SYNCI",
+            "EHRPWM2_A",
+            "MMC2_SDCD",
+            "AIN2"
+          ],
+          "mux": {
+            "I2C1_SCL": 0,
+            "UART1_RXD": 1,
+            "TIMER_IO0": 2,
+            "SPI2_CS1": 3,
+            "EHRPWM0_SYNCI": 4,
+            "GPIO1_28": 7,
+            "EHRPWM2_A": 8,
+            "MMC2_SDCD": 9
+          },
+          "note": "Shared with input 2 of the ADC102S051 converter."
+        },
+        {
+          "n": 2,
+          "label": "I2C1_SDA",
+          "type": "I2C",
+          "signal": "I2C1_SDA",
+          "ball": "A17",
+          "gpio": "GPIO1_29",
+          "alt": [
+            "UART1_TXD",
+            "TIMER_IO1",
+            "SPI2_CLK",
+            "EHRPWM0_SYNCO",
+            "EHRPWM2_B",
+            "MMC2_SDWP"
+          ],
+          "mux": {
+            "I2C1_SDA": 0,
+            "UART1_TXD": 1,
+            "TIMER_IO1": 2,
+            "SPI2_CLK": 3,
+            "EHRPWM0_SYNCO": 4,
+            "GPIO1_29": 7,
+            "EHRPWM2_B": 8,
+            "MMC2_SDWP": 9
+          }
+        },
+        {
+          "n": 3,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VDD_3V3"
+        },
+        {
+          "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        }
+      ]
+    },
+    {
+      "id": "J18",
+      "name": "Qwiic",
+      "layout": "single",
+      "note": "The 3.3 V Qwiic bus connects to the 1.8 V MCU domain through level shifters.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 2,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VDD_3V3"
+        },
+        {
+          "n": 3,
+          "label": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SDA",
+          "ball": "D10"
+        },
+        {
+          "n": 4,
+          "label": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SCL",
+          "ball": "A8"
+        }
+      ]
+    },
+    {
+      "id": "J6",
+      "name": "Debug UART",
+      "layout": "single",
+      "note": "RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 2,
+          "label": "UART0_RXD",
+          "type": "UART",
+          "signal": "UART0_RXD",
+          "ball": "D14"
+        },
+        {
+          "n": 3,
+          "label": "UART0_TXD",
+          "type": "UART",
+          "signal": "UART0_TXD",
+          "ball": "E14"
+        }
+      ]
+    }
+  ]
+}

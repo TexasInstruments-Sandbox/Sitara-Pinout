@@ -1,0 +1,1931 @@
+{
+  "id": "pocketbeagle2",
+  "name": "PocketBeagle 2",
+  "vendor": "BeagleBoard",
+  "soc": "AM6254",
+  "description": "Rev A1 Linux board with two 36-pin cape headers and an MSPM0 analog controller.",
+  "sources": [
+    {
+      "title": "PocketBeagle 2 · P1 and P2 pin tables",
+      "url": "https://docs.beagleboard.org/boards/pocketbeagle-2/04-expansion.html"
+    },
+    {
+      "title": "Schematic · sheets 16 and 15",
+      "url": "https://github.com/beagleboard/pocketbeagle-2/blob/be5f0a4a84b8279968722a813887cf7cae3e22ff/pocketbeagle2_sch.pdf#page=16"
+    },
+    {
+      "title": "PocketBeagle 2 · component locations and revision",
+      "url": "https://docs.beagleboard.org/boards/pocketbeagle-2/01-introduction.html"
+    },
+    {
+      "title": "PocketBeagle 2 · hardware design",
+      "url": "https://docs.beagleboard.org/boards/pocketbeagle-2/03-design-and-specifications.html"
+    },
+    {
+      "title": "TI AM6254 · pin attributes, table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am625.pdf"
+    }
+  ],
+  "headers": [
+    {
+      "id": "P1",
+      "name": "Cape header",
+      "layout": "odd-even",
+      "note": "On the back, pin 1 is at the lower right of the socket. Odd pins run left along the lower row. Some contacts share two SoC pads. Drive only one output at a time.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "5 V in",
+          "type": "Power",
+          "signal": "VIN_5V"
+        },
+        {
+          "n": 2,
+          "label": "AIN6",
+          "type": "Analog",
+          "signal": "AIN6",
+          "ball": "E18 / AA19",
+          "gpio": "GPIO1_10 / GPIO0_87",
+          "alt": [
+            "MCASP0_AXR0",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_UART0_TXD",
+            "EHRPWM1_B",
+            "EQEP0_I",
+            "RGMII2_TX_CTL",
+            "RMII2_TX_EN",
+            "MCASP2_AXR4",
+            "PR0_PRU1_GPO0",
+            "PR0_PRU1_GPI0",
+            "MSPM0 PA16"
+          ],
+          "mux": {
+            "MCASP0_AXR0": 0,
+            "PR0_ECAP0_IN_APWM_OUT": 1,
+            "AUDIO_EXT_REFCLK0": 2,
+            "PR0_UART0_TXD": 5,
+            "EHRPWM1_B": 6,
+            "GPIO1_10": 7,
+            "EQEP0_I": 8,
+            "RGMII2_TX_CTL": 0,
+            "RMII2_TX_EN": 1,
+            "MCASP2_AXR4": 2,
+            "PR0_PRU1_GPO0": 3,
+            "PR0_PRU1_GPI0": 4,
+            "GPIO0_87": 7
+          },
+          "pads": {
+            "MCASP0_AXR0": "E18",
+            "PR0_ECAP0_IN_APWM_OUT": "E18",
+            "AUDIO_EXT_REFCLK0": "E18",
+            "PR0_UART0_TXD": "E18",
+            "EHRPWM1_B": "E18",
+            "GPIO1_10": "E18",
+            "EQEP0_I": "E18",
+            "RGMII2_TX_CTL": "AA19",
+            "RMII2_TX_EN": "AA19",
+            "MCASP2_AXR4": "AA19",
+            "PR0_PRU1_GPO0": "AA19",
+            "PR0_PRU1_GPI0": "AA19",
+            "GPIO0_87": "AA19"
+          },
+          "note": "This contact also connects to PA16 on the MSPM0L1105 ADC controller. Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 3,
+          "label": "USB1 DRVVBUS",
+          "type": "Other",
+          "signal": "USB1_DRVVBUS",
+          "ball": "F18",
+          "gpio": "GPIO1_51",
+          "mux": {
+            "USB1_DRVVBUS": 0,
+            "GPIO1_51": 7
+          }
+        },
+        {
+          "n": 4,
+          "label": "GPIO0_89",
+          "type": "GPIO",
+          "signal": "GPIO0_89",
+          "ball": "D20 / Y18",
+          "gpio": "GPIO1_12 / GPIO0_89",
+          "alt": [
+            "MCASP0_AFSX",
+            "SPI2_CS3",
+            "AUDIO_EXT_REFCLK1",
+            "EQEP1_B",
+            "RGMII2_TD0",
+            "RMII2_TXD0",
+            "MCASP2_AXR6",
+            "PR0_PRU1_GPO2",
+            "PR0_PRU1_GPI2"
+          ],
+          "mux": {
+            "MCASP0_AFSX": 0,
+            "SPI2_CS3": 1,
+            "AUDIO_EXT_REFCLK1": 2,
+            "GPIO1_12": 7,
+            "EQEP1_B": 8,
+            "RGMII2_TD0": 0,
+            "RMII2_TXD0": 1,
+            "MCASP2_AXR6": 2,
+            "PR0_PRU1_GPO2": 3,
+            "PR0_PRU1_GPI2": 4,
+            "GPIO0_89": 7
+          },
+          "pads": {
+            "MCASP0_AFSX": "D20",
+            "SPI2_CS3": "D20",
+            "AUDIO_EXT_REFCLK1": "D20",
+            "GPIO1_12": "D20",
+            "EQEP1_B": "D20",
+            "RGMII2_TD0": "Y18",
+            "RMII2_TXD0": "Y18",
+            "MCASP2_AXR6": "Y18",
+            "PR0_PRU1_GPO2": "Y18",
+            "PR0_PRU1_GPI2": "Y18",
+            "GPIO0_89": "Y18"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 5,
+          "label": "VBUS sense",
+          "type": "Other",
+          "signal": "USB1_VBUS",
+          "ball": "AB10",
+          "note": "USB1 VBUS sense input through R68 and R67. The separate VIN_USB supply is on pin 7."
+        },
+        {
+          "n": 6,
+          "label": "SPI2_CS0",
+          "type": "SPI",
+          "signal": "SPI2_CS0",
+          "ball": "E19 / AD18",
+          "gpio": "GPIO1_13 / GPIO0_78",
+          "alt": [
+            "MCASP0_AFSR",
+            "UART1_RXD",
+            "EHRPWM0_A",
+            "EQEP1_S",
+            "RGMII1_TD3",
+            "PR0_UART0_TXD"
+          ],
+          "mux": {
+            "MCASP0_AFSR": 0,
+            "SPI2_CS0": 1,
+            "UART1_RXD": 2,
+            "EHRPWM0_A": 6,
+            "GPIO1_13": 7,
+            "EQEP1_S": 8,
+            "RGMII1_TD3": 0,
+            "PR0_UART0_TXD": 2,
+            "GPIO0_78": 7
+          },
+          "pads": {
+            "MCASP0_AFSR": "E19",
+            "SPI2_CS0": "E19",
+            "UART1_RXD": "E19",
+            "EHRPWM0_A": "E19",
+            "GPIO1_13": "E19",
+            "EQEP1_S": "E19",
+            "RGMII1_TD3": "AD18",
+            "PR0_UART0_TXD": "AD18",
+            "GPIO0_78": "AD18"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 7,
+          "label": "USB 5 V",
+          "type": "Power",
+          "signal": "USB_5V"
+        },
+        {
+          "n": 8,
+          "label": "SPI2_CLK",
+          "type": "SPI",
+          "signal": "SPI2_CLK",
+          "ball": "A20",
+          "gpio": "GPIO1_14",
+          "alt": [
+            "MCASP0_ACLKR",
+            "UART1_TXD",
+            "EHRPWM0_B",
+            "EQEP1_I"
+          ],
+          "mux": {
+            "MCASP0_ACLKR": 0,
+            "SPI2_CLK": 1,
+            "UART1_TXD": 2,
+            "EHRPWM0_B": 6,
+            "GPIO1_14": 7,
+            "EQEP1_I": 8
+          }
+        },
+        {
+          "n": 9,
+          "label": "USB1 D−",
+          "type": "Other",
+          "signal": "USB1_DM",
+          "ball": "AD10"
+        },
+        {
+          "n": 10,
+          "label": "SPI2 MISO",
+          "type": "SPI",
+          "signal": "SPI2_D0",
+          "ball": "A18 / B19",
+          "gpio": "GPIO1_30 / GPIO1_7",
+          "alt": [
+            "EXT_REFCLK1",
+            "SYNC1_OUT",
+            "SPI2_CS3",
+            "SYSCLKOUT0",
+            "TIMER_IO4",
+            "CLKOUT0",
+            "CP_GEMAC_CPTS0_RFT_CLK",
+            "ECAP0_IN_APWM_OUT",
+            "MCASP0_AXR3",
+            "UART1_CTSn",
+            "UART6_RXD",
+            "PR0_IEP0_EDIO_DATA_IN_OUT28",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EQEP0_A"
+          ],
+          "mux": {
+            "EXT_REFCLK1": 0,
+            "SYNC1_OUT": 1,
+            "SPI2_CS3": 2,
+            "SYSCLKOUT0": 3,
+            "TIMER_IO4": 4,
+            "CLKOUT0": 5,
+            "CP_GEMAC_CPTS0_RFT_CLK": 6,
+            "GPIO1_30": 7,
+            "ECAP0_IN_APWM_OUT": 8,
+            "MCASP0_AXR3": 0,
+            "SPI2_D0": 1,
+            "UART1_CTSn": 2,
+            "UART6_RXD": 3,
+            "PR0_IEP0_EDIO_DATA_IN_OUT28": 4,
+            "ECAP1_IN_APWM_OUT": 5,
+            "PR0_UART0_RXD": 6,
+            "GPIO1_7": 7,
+            "EQEP0_A": 8
+          },
+          "pads": {
+            "EXT_REFCLK1": "A18",
+            "SYNC1_OUT": "A18",
+            "SPI2_CS3": "A18",
+            "SYSCLKOUT0": "A18",
+            "TIMER_IO4": "A18",
+            "CLKOUT0": "A18",
+            "CP_GEMAC_CPTS0_RFT_CLK": "A18",
+            "GPIO1_30": "A18",
+            "ECAP0_IN_APWM_OUT": "A18",
+            "MCASP0_AXR3": "B19",
+            "SPI2_D0": "B19",
+            "UART1_CTSn": "B19",
+            "UART6_RXD": "B19",
+            "PR0_IEP0_EDIO_DATA_IN_OUT28": "B19",
+            "ECAP1_IN_APWM_OUT": "B19",
+            "PR0_UART0_RXD": "B19",
+            "GPIO1_7": "B19",
+            "EQEP0_A": "B19"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 11,
+          "label": "USB1 D+",
+          "type": "Other",
+          "signal": "USB1_DP",
+          "ball": "AE9"
+        },
+        {
+          "n": 12,
+          "label": "SPI2 MOSI",
+          "type": "SPI",
+          "signal": "SPI2_D1",
+          "ball": "A19 / AE18",
+          "gpio": "GPIO1_8 / GPIO0_77",
+          "alt": [
+            "MCASP0_AXR2",
+            "UART1_RTSn",
+            "UART6_TXD",
+            "PR0_IEP0_EDIO_DATA_IN_OUT29",
+            "ECAP2_IN_APWM_OUT",
+            "PR0_UART0_TXD",
+            "EQEP0_B",
+            "RGMII1_TD2",
+            "PR0_UART0_RXD"
+          ],
+          "mux": {
+            "MCASP0_AXR2": 0,
+            "SPI2_D1": 1,
+            "UART1_RTSn": 2,
+            "UART6_TXD": 3,
+            "PR0_IEP0_EDIO_DATA_IN_OUT29": 4,
+            "ECAP2_IN_APWM_OUT": 5,
+            "PR0_UART0_TXD": 6,
+            "GPIO1_8": 7,
+            "EQEP0_B": 8,
+            "RGMII1_TD2": 0,
+            "PR0_UART0_RXD": 2,
+            "GPIO0_77": 7
+          },
+          "pads": {
+            "MCASP0_AXR2": "A19",
+            "SPI2_D1": "A19",
+            "UART1_RTSn": "A19",
+            "UART6_TXD": "A19",
+            "PR0_IEP0_EDIO_DATA_IN_OUT29": "A19",
+            "ECAP2_IN_APWM_OUT": "A19",
+            "PR0_UART0_TXD": "A19",
+            "GPIO1_8": "A19",
+            "EQEP0_B": "A19",
+            "RGMII1_TD2": "AE18",
+            "PR0_UART0_RXD": "AE18",
+            "GPIO0_77": "AE18"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 13,
+          "label": "GPIO0_36",
+          "type": "GPIO",
+          "signal": "GPIO0_36",
+          "ball": "N20",
+          "gpio": "GPIO0_36",
+          "alt": [
+            "GPMC0_BE1n",
+            "MCASP2_AXR12",
+            "PR0_PRU0_GPO13",
+            "PR0_PRU0_GPI13",
+            "TRC_DATA11"
+          ],
+          "mux": {
+            "GPMC0_BE1n": 0,
+            "MCASP2_AXR12": 3,
+            "PR0_PRU0_GPO13": 4,
+            "PR0_PRU0_GPI13": 5,
+            "TRC_DATA11": 6,
+            "GPIO0_36": 7
+          },
+          "note": "The P1 connector symbol names this pin USB1.ID."
+        },
+        {
+          "n": 14,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VDD_3V3"
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 17,
+          "label": "AIN REF−",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 18,
+          "label": "AIN REF+",
+          "type": "Power",
+          "signal": "VDD_3V3",
+          "note": "Connected through R48."
+        },
+        {
+          "n": 19,
+          "label": "AIN0",
+          "type": "Analog",
+          "signal": "AIN0",
+          "ball": "AD22",
+          "gpio": "GPIO1_1",
+          "alt": [
+            "RGMII2_RX_CTL",
+            "RMII2_RX_ER",
+            "MCASP2_AXR3",
+            "PR0_PRU0_GPO0",
+            "PR0_PRU0_GPI0",
+            "MSPM0 PA26"
+          ],
+          "mux": {
+            "RGMII2_RX_CTL": 0,
+            "RMII2_RX_ER": 1,
+            "MCASP2_AXR3": 2,
+            "PR0_PRU0_GPO0": 3,
+            "PR0_PRU0_GPI0": 4,
+            "GPIO1_1": 7
+          },
+          "note": "This contact also connects to PA26 on the MSPM0L1105 ADC controller."
+        },
+        {
+          "n": 20,
+          "label": "GPIO0_50",
+          "type": "GPIO",
+          "signal": "GPIO0_50",
+          "ball": "Y24",
+          "gpio": "GPIO0_50",
+          "alt": [
+            "VOUT0_DATA5",
+            "GPMC0_A5",
+            "PR0_PRU1_GPO5",
+            "PR0_PRU1_GPI5",
+            "UART4_TXD",
+            "PR0_PRU0_GPO13",
+            "PR0_PRU0_GPI13"
+          ],
+          "mux": {
+            "VOUT0_DATA5": 0,
+            "GPMC0_A5": 1,
+            "PR0_PRU1_GPO5": 2,
+            "PR0_PRU1_GPI5": 3,
+            "UART4_TXD": 4,
+            "PR0_PRU0_GPO13": 5,
+            "PR0_PRU0_GPI13": 6,
+            "GPIO0_50": 7
+          }
+        },
+        {
+          "n": 21,
+          "label": "AIN1",
+          "type": "Analog",
+          "signal": "AIN1",
+          "ball": "AE22",
+          "gpio": "GPIO1_6",
+          "alt": [
+            "RGMII2_RD3",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_PRU0_GPO16",
+            "PR0_PRU0_GPI16",
+            "PR0_UART0_TXD",
+            "EQEP2_B",
+            "MSPM0 PA25"
+          ],
+          "mux": {
+            "RGMII2_RD3": 0,
+            "AUDIO_EXT_REFCLK0": 2,
+            "PR0_PRU0_GPO16": 3,
+            "PR0_PRU0_GPI16": 4,
+            "PR0_UART0_TXD": 5,
+            "GPIO1_6": 7,
+            "EQEP2_B": 8
+          },
+          "note": "This contact also connects to PA25 on the MSPM0L1105 ADC controller."
+        },
+        {
+          "n": 22,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 23,
+          "label": "AIN2",
+          "type": "Analog",
+          "signal": "AIN2",
+          "ball": "AC21",
+          "gpio": "GPIO1_5",
+          "alt": [
+            "RGMII2_RD2",
+            "MCASP2_AXR0",
+            "PR0_PRU0_GPO4",
+            "PR0_PRU0_GPI4",
+            "PR0_UART0_RXD",
+            "EQEP2_A",
+            "MSPM0 PA24"
+          ],
+          "mux": {
+            "RGMII2_RD2": 0,
+            "MCASP2_AXR0": 2,
+            "PR0_PRU0_GPO4": 3,
+            "PR0_PRU0_GPI4": 4,
+            "PR0_UART0_RXD": 5,
+            "GPIO1_5": 7,
+            "EQEP2_A": 8
+          },
+          "note": "This contact also connects to PA24 on the MSPM0L1105 ADC controller."
+        },
+        {
+          "n": 24,
+          "label": "VOUT",
+          "type": "Power",
+          "signal": "VSYS"
+        },
+        {
+          "n": 25,
+          "label": "AIN3",
+          "type": "Analog",
+          "signal": "AIN3",
+          "ball": "AB20",
+          "gpio": "GPIO1_4",
+          "alt": [
+            "RGMII2_RD1",
+            "RMII2_RXD1",
+            "MCASP2_AFSR",
+            "PR0_PRU0_GPO3",
+            "PR0_PRU0_GPI3",
+            "MCASP2_AXR7",
+            "MSPM0 PA22"
+          ],
+          "mux": {
+            "RGMII2_RD1": 0,
+            "RMII2_RXD1": 1,
+            "MCASP2_AFSR": 2,
+            "PR0_PRU0_GPO3": 3,
+            "PR0_PRU0_GPI3": 4,
+            "MCASP2_AXR7": 5,
+            "GPIO1_4": 7
+          },
+          "note": "This contact also connects to PA22 on the MSPM0L1105 ADC controller."
+        },
+        {
+          "n": 26,
+          "label": "I2C2_SDA",
+          "type": "I2C",
+          "signal": "I2C2_SDA",
+          "ball": "K24 / D6",
+          "gpio": "GPIO0_44 / MCU_GPIO0_13",
+          "alt": [
+            "GPMC0_CSn3",
+            "GPMC0_A20",
+            "UART4_TXD",
+            "MCASP1_AXR5",
+            "TRC_DATA18",
+            "MCASP1_ACLKR",
+            "MCU_MCAN0_TX",
+            "WKUP_TIMER_IO0",
+            "MCU_SPI0_CS3"
+          ],
+          "mux": {
+            "GPMC0_CSn3": 0,
+            "I2C2_SDA": 1,
+            "GPMC0_A20": 2,
+            "UART4_TXD": 3,
+            "MCASP1_AXR5": 4,
+            "TRC_DATA18": 6,
+            "GPIO0_44": 7,
+            "MCASP1_ACLKR": 8,
+            "MCU_MCAN0_TX": 0,
+            "WKUP_TIMER_IO0": 1,
+            "MCU_SPI0_CS3": 2,
+            "MCU_GPIO0_13": 7
+          },
+          "pads": {
+            "GPMC0_CSn3": "K24",
+            "I2C2_SDA": "K24",
+            "GPMC0_A20": "K24",
+            "UART4_TXD": "K24",
+            "MCASP1_AXR5": "K24",
+            "TRC_DATA18": "K24",
+            "GPIO0_44": "K24",
+            "MCASP1_ACLKR": "K24",
+            "MCU_MCAN0_TX": "D6",
+            "WKUP_TIMER_IO0": "D6",
+            "MCU_SPI0_CS3": "D6",
+            "MCU_GPIO0_13": "D6"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 27,
+          "label": "AIN4",
+          "type": "Analog",
+          "signal": "AIN4",
+          "ball": "AE23",
+          "gpio": "GPIO1_3",
+          "alt": [
+            "RGMII2_RD0",
+            "RMII2_RXD0",
+            "MCASP2_AXR2",
+            "PR0_PRU0_GPO2",
+            "PR0_PRU0_GPI2",
+            "PR0_UART0_RTSn",
+            "MSPM0 PA21"
+          ],
+          "mux": {
+            "RGMII2_RD0": 0,
+            "RMII2_RXD0": 1,
+            "MCASP2_AXR2": 2,
+            "PR0_PRU0_GPO2": 3,
+            "PR0_PRU0_GPI2": 4,
+            "PR0_UART0_RTSn": 6,
+            "GPIO1_3": 7
+          },
+          "note": "This contact also connects to PA21 on the MSPM0L1105 ADC controller."
+        },
+        {
+          "n": 28,
+          "label": "I2C2_SCL",
+          "type": "I2C",
+          "signal": "I2C2_SCL",
+          "ball": "K22 / B3",
+          "gpio": "GPIO0_43 / MCU_GPIO0_14",
+          "alt": [
+            "GPMC0_CSn2",
+            "MCASP1_AXR4",
+            "UART4_RXD",
+            "PR0_PRU0_GPO19",
+            "PR0_PRU0_GPI19",
+            "TRC_DATA17",
+            "MCASP1_AFSR",
+            "MCU_MCAN0_RX",
+            "MCU_TIMER_IO0",
+            "MCU_SPI1_CS3"
+          ],
+          "mux": {
+            "GPMC0_CSn2": 0,
+            "I2C2_SCL": 1,
+            "MCASP1_AXR4": 2,
+            "UART4_RXD": 3,
+            "PR0_PRU0_GPO19": 4,
+            "PR0_PRU0_GPI19": 5,
+            "TRC_DATA17": 6,
+            "GPIO0_43": 7,
+            "MCASP1_AFSR": 8,
+            "MCU_MCAN0_RX": 0,
+            "MCU_TIMER_IO0": 1,
+            "MCU_SPI1_CS3": 2,
+            "MCU_GPIO0_14": 7
+          },
+          "pads": {
+            "GPMC0_CSn2": "K22",
+            "I2C2_SCL": "K22",
+            "MCASP1_AXR4": "K22",
+            "UART4_RXD": "K22",
+            "PR0_PRU0_GPO19": "K22",
+            "PR0_PRU0_GPI19": "K22",
+            "TRC_DATA17": "K22",
+            "GPIO0_43": "K22",
+            "MCASP1_AFSR": "K22",
+            "MCU_MCAN0_RX": "B3",
+            "MCU_TIMER_IO0": "B3",
+            "MCU_SPI1_CS3": "B3",
+            "MCU_GPIO0_14": "B3"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 29,
+          "label": "GPIO0_62",
+          "type": "GPIO",
+          "signal": "GPIO0_62",
+          "ball": "Y20",
+          "gpio": "GPIO0_62",
+          "alt": [
+            "VOUT0_DE",
+            "GPMC0_A17",
+            "PR0_PRU1_GPO17",
+            "PR0_PRU1_GPI17",
+            "UART3_CTSn",
+            "PR0_PRU0_GPO7",
+            "PR0_PRU0_GPI7"
+          ],
+          "mux": {
+            "VOUT0_DE": 0,
+            "GPMC0_A17": 1,
+            "PR0_PRU1_GPO17": 2,
+            "PR0_PRU1_GPI17": 3,
+            "UART3_CTSn": 4,
+            "PR0_PRU0_GPO7": 5,
+            "PR0_PRU0_GPI7": 6,
+            "GPIO0_62": 7
+          }
+        },
+        {
+          "n": 30,
+          "label": "UART0_TXD",
+          "type": "UART",
+          "signal": "UART0_TXD",
+          "ball": "E14",
+          "gpio": "GPIO1_21",
+          "alt": [
+            "ECAP2_IN_APWM_OUT",
+            "SPI2_D1",
+            "EHRPWM2_B"
+          ],
+          "mux": {
+            "UART0_TXD": 0,
+            "ECAP2_IN_APWM_OUT": 1,
+            "SPI2_D1": 2,
+            "EHRPWM2_B": 3,
+            "GPIO1_21": 7
+          }
+        },
+        {
+          "n": 31,
+          "label": "GPIO0_59",
+          "type": "GPIO",
+          "signal": "GPIO0_59",
+          "ball": "Y22",
+          "gpio": "GPIO0_59",
+          "alt": [
+            "VOUT0_DATA14",
+            "GPMC0_A14",
+            "PR0_PRU1_GPO13",
+            "PR0_PRU1_GPI13",
+            "UART4_RTSn",
+            "PR0_PRU0_GPO4",
+            "PR0_PRU0_GPI4"
+          ],
+          "mux": {
+            "VOUT0_DATA14": 0,
+            "GPMC0_A14": 1,
+            "PR0_PRU1_GPO13": 2,
+            "PR0_PRU1_GPI13": 3,
+            "UART4_RTSn": 4,
+            "PR0_PRU0_GPO4": 5,
+            "PR0_PRU0_GPI4": 6,
+            "GPIO0_59": 7
+          }
+        },
+        {
+          "n": 32,
+          "label": "UART0_RXD",
+          "type": "UART",
+          "signal": "UART0_RXD",
+          "ball": "D14",
+          "gpio": "GPIO1_20",
+          "alt": [
+            "ECAP1_IN_APWM_OUT",
+            "SPI2_D0",
+            "EHRPWM2_A"
+          ],
+          "mux": {
+            "UART0_RXD": 0,
+            "ECAP1_IN_APWM_OUT": 1,
+            "SPI2_D0": 2,
+            "EHRPWM2_A": 3,
+            "GPIO1_20": 7
+          }
+        },
+        {
+          "n": 33,
+          "label": "I2C1_SDA",
+          "type": "I2C",
+          "signal": "I2C1_SDA",
+          "ball": "A17 / AA23",
+          "gpio": "GPIO1_29 / GPIO0_56",
+          "alt": [
+            "UART1_TXD",
+            "TIMER_IO1",
+            "SPI2_CLK",
+            "EHRPWM0_SYNCO",
+            "EHRPWM2_B",
+            "MMC2_SDWP",
+            "VOUT0_DATA11",
+            "GPMC0_A11",
+            "PR0_PRU1_GPO10",
+            "PR0_PRU1_GPI10",
+            "UART6_CTSn",
+            "PR0_PRU0_GPO1",
+            "PR0_PRU0_GPI1"
+          ],
+          "mux": {
+            "I2C1_SDA": 0,
+            "UART1_TXD": 1,
+            "TIMER_IO1": 2,
+            "SPI2_CLK": 3,
+            "EHRPWM0_SYNCO": 4,
+            "GPIO1_29": 7,
+            "EHRPWM2_B": 8,
+            "MMC2_SDWP": 9,
+            "VOUT0_DATA11": 0,
+            "GPMC0_A11": 1,
+            "PR0_PRU1_GPO10": 2,
+            "PR0_PRU1_GPI10": 3,
+            "UART6_CTSn": 4,
+            "PR0_PRU0_GPO1": 5,
+            "PR0_PRU0_GPI1": 6,
+            "GPIO0_56": 7
+          },
+          "pads": {
+            "I2C1_SDA": "A17",
+            "UART1_TXD": "A17",
+            "TIMER_IO1": "A17",
+            "SPI2_CLK": "A17",
+            "EHRPWM0_SYNCO": "A17",
+            "GPIO1_29": "A17",
+            "EHRPWM2_B": "A17",
+            "MMC2_SDWP": "A17",
+            "VOUT0_DATA11": "AA23",
+            "GPMC0_A11": "AA23",
+            "PR0_PRU1_GPO10": "AA23",
+            "PR0_PRU1_GPI10": "AA23",
+            "UART6_CTSn": "AA23",
+            "PR0_PRU0_GPO1": "AA23",
+            "PR0_PRU0_GPI1": "AA23",
+            "GPIO0_56": "AA23"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 34,
+          "label": "GPIO1_2",
+          "type": "GPIO",
+          "signal": "GPIO1_2",
+          "ball": "AD23",
+          "gpio": "GPIO1_2",
+          "alt": [
+            "RGMII2_RXC",
+            "RMII2_REF_CLK",
+            "MCASP2_AXR1",
+            "PR0_PRU0_GPO1",
+            "PR0_PRU0_GPI1",
+            "PR0_ECAP0_SYNC_IN"
+          ],
+          "mux": {
+            "RGMII2_RXC": 0,
+            "RMII2_REF_CLK": 1,
+            "MCASP2_AXR1": 2,
+            "PR0_PRU0_GPO1": 3,
+            "PR0_PRU0_GPI1": 4,
+            "PR0_ECAP0_SYNC_IN": 5,
+            "GPIO1_2": 7
+          }
+        },
+        {
+          "n": 35,
+          "label": "GPIO0_88",
+          "type": "GPIO",
+          "signal": "GPIO0_88",
+          "ball": "AE21",
+          "gpio": "GPIO0_88",
+          "alt": [
+            "RGMII2_TXC",
+            "RMII2_CRS_DV",
+            "MCASP2_AXR5",
+            "PR0_PRU1_GPO1",
+            "PR0_PRU1_GPI1"
+          ],
+          "mux": {
+            "RGMII2_TXC": 0,
+            "RMII2_CRS_DV": 1,
+            "MCASP2_AXR5": 2,
+            "PR0_PRU1_GPO1": 3,
+            "PR0_PRU1_GPI1": 4,
+            "GPIO0_88": 7
+          }
+        },
+        {
+          "n": 36,
+          "label": "EHRPWM2_A",
+          "type": "PWM",
+          "signal": "EHRPWM2_A",
+          "ball": "V20 / B17",
+          "gpio": "GPIO0_55 / GPIO1_28",
+          "alt": [
+            "VOUT0_DATA10",
+            "GPMC0_A10",
+            "PR0_PRU1_GPO9",
+            "PR0_PRU1_GPI9",
+            "UART6_RTSn",
+            "PR0_PRU0_GPO0",
+            "PR0_PRU0_GPI0",
+            "I2C1_SCL",
+            "UART1_RXD",
+            "TIMER_IO0",
+            "SPI2_CS1",
+            "EHRPWM0_SYNCI",
+            "MMC2_SDCD"
+          ],
+          "mux": {
+            "VOUT0_DATA10": 0,
+            "GPMC0_A10": 1,
+            "PR0_PRU1_GPO9": 2,
+            "PR0_PRU1_GPI9": 3,
+            "UART6_RTSn": 4,
+            "PR0_PRU0_GPO0": 5,
+            "PR0_PRU0_GPI0": 6,
+            "GPIO0_55": 7,
+            "I2C1_SCL": 0,
+            "UART1_RXD": 1,
+            "TIMER_IO0": 2,
+            "SPI2_CS1": 3,
+            "EHRPWM0_SYNCI": 4,
+            "GPIO1_28": 7,
+            "EHRPWM2_A": 8,
+            "MMC2_SDCD": 9
+          },
+          "pads": {
+            "VOUT0_DATA10": "V20",
+            "GPMC0_A10": "V20",
+            "PR0_PRU1_GPO9": "V20",
+            "PR0_PRU1_GPI9": "V20",
+            "UART6_RTSn": "V20",
+            "PR0_PRU0_GPO0": "V20",
+            "PR0_PRU0_GPI0": "V20",
+            "GPIO0_55": "V20",
+            "I2C1_SCL": "B17",
+            "UART1_RXD": "B17",
+            "TIMER_IO0": "B17",
+            "SPI2_CS1": "B17",
+            "EHRPWM0_SYNCI": "B17",
+            "GPIO1_28": "B17",
+            "EHRPWM2_A": "B17",
+            "MMC2_SDCD": "B17"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Cape header",
+      "layout": "odd-even",
+      "note": "On the back, pin 1 is at the lower right of the socket. Odd pins run left along the lower row. Some contacts share two SoC pads. Drive only one output at a time.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "APWM2",
+          "type": "PWM",
+          "signal": "ECAP2_IN_APWM_OUT",
+          "ball": "B20 / AD24",
+          "gpio": "GPIO1_11 / GPIO0_86",
+          "alt": [
+            "MCASP0_ACLKX",
+            "SPI2_CS1",
+            "EQEP1_A",
+            "MDIO0_MDC"
+          ],
+          "mux": {
+            "MCASP0_ACLKX": 0,
+            "SPI2_CS1": 1,
+            "ECAP2_IN_APWM_OUT": 2,
+            "GPIO1_11": 7,
+            "EQEP1_A": 8,
+            "MDIO0_MDC": 0,
+            "GPIO0_86": 7
+          },
+          "pads": {
+            "MCASP0_ACLKX": "B20",
+            "SPI2_CS1": "B20",
+            "ECAP2_IN_APWM_OUT": "B20",
+            "GPIO1_11": "B20",
+            "EQEP1_A": "B20",
+            "MDIO0_MDC": "AD24",
+            "GPIO0_86": "AD24"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 2,
+          "label": "GPIO0_45",
+          "type": "GPIO",
+          "signal": "GPIO0_45",
+          "ball": "U22",
+          "gpio": "GPIO0_45",
+          "alt": [
+            "VOUT0_DATA0",
+            "GPMC0_A0",
+            "PR0_PRU1_GPO0",
+            "PR0_PRU1_GPI0",
+            "UART2_RXD",
+            "PR0_PRU0_GPO8",
+            "PR0_PRU0_GPI8"
+          ],
+          "mux": {
+            "VOUT0_DATA0": 0,
+            "GPMC0_A0": 1,
+            "PR0_PRU1_GPO0": 2,
+            "PR0_PRU1_GPI0": 3,
+            "UART2_RXD": 4,
+            "PR0_PRU0_GPO8": 5,
+            "PR0_PRU0_GPI8": 6,
+            "GPIO0_45": 7
+          }
+        },
+        {
+          "n": 3,
+          "label": "EHRPWM1_A",
+          "type": "PWM",
+          "signal": "EHRPWM1_A",
+          "ball": "B18 / AB22",
+          "gpio": "GPIO1_9 / GPIO0_85",
+          "alt": [
+            "MCASP0_AXR1",
+            "SPI2_CS2",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EQEP0_S",
+            "MDIO0_MDIO"
+          ],
+          "mux": {
+            "MCASP0_AXR1": 0,
+            "SPI2_CS2": 1,
+            "ECAP1_IN_APWM_OUT": 2,
+            "PR0_UART0_RXD": 5,
+            "EHRPWM1_A": 6,
+            "GPIO1_9": 7,
+            "EQEP0_S": 8,
+            "MDIO0_MDIO": 0,
+            "GPIO0_85": 7
+          },
+          "pads": {
+            "MCASP0_AXR1": "B18",
+            "SPI2_CS2": "B18",
+            "ECAP1_IN_APWM_OUT": "B18",
+            "PR0_UART0_RXD": "B18",
+            "EHRPWM1_A": "B18",
+            "GPIO1_9": "B18",
+            "EQEP0_S": "B18",
+            "MDIO0_MDIO": "AB22",
+            "GPIO0_85": "AB22"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 4,
+          "label": "GPIO0_46",
+          "type": "GPIO",
+          "signal": "GPIO0_46",
+          "ball": "V24",
+          "gpio": "GPIO0_46",
+          "alt": [
+            "VOUT0_DATA1",
+            "GPMC0_A1",
+            "PR0_PRU1_GPO1",
+            "PR0_PRU1_GPI1",
+            "UART2_TXD",
+            "PR0_PRU0_GPO9",
+            "PR0_PRU0_GPI9"
+          ],
+          "mux": {
+            "VOUT0_DATA1": 0,
+            "GPMC0_A1": 1,
+            "PR0_PRU1_GPO1": 2,
+            "PR0_PRU1_GPI1": 3,
+            "UART2_TXD": 4,
+            "PR0_PRU0_GPO9": 5,
+            "PR0_PRU0_GPI9": 6,
+            "GPIO0_46": 7
+          }
+        },
+        {
+          "n": 5,
+          "label": "UART5_RXD",
+          "type": "UART",
+          "signal": "UART5_RXD",
+          "ball": "C15 / B5",
+          "gpio": "GPIO1_24 / MCU_GPIO0_5",
+          "alt": [
+            "MCAN0_TX",
+            "TIMER_IO2",
+            "SYNC2_OUT",
+            "UART1_DTRn",
+            "EQEP2_I",
+            "PR0_UART0_RXD",
+            "MCASP2_AXR0",
+            "EHRPWM_TZn_IN3",
+            "MCU_UART0_RXD"
+          ],
+          "mux": {
+            "MCAN0_TX": 0,
+            "UART5_RXD": 1,
+            "TIMER_IO2": 2,
+            "SYNC2_OUT": 3,
+            "UART1_DTRn": 4,
+            "EQEP2_I": 5,
+            "PR0_UART0_RXD": 6,
+            "GPIO1_24": 7,
+            "MCASP2_AXR0": 8,
+            "EHRPWM_TZn_IN3": 9,
+            "MCU_UART0_RXD": 0,
+            "MCU_GPIO0_5": 7
+          },
+          "pads": {
+            "MCAN0_TX": "C15",
+            "UART5_RXD": "C15",
+            "TIMER_IO2": "C15",
+            "SYNC2_OUT": "C15",
+            "UART1_DTRn": "C15",
+            "EQEP2_I": "C15",
+            "PR0_UART0_RXD": "C15",
+            "GPIO1_24": "C15",
+            "MCASP2_AXR0": "C15",
+            "EHRPWM_TZn_IN3": "C15",
+            "MCU_UART0_RXD": "B5",
+            "MCU_GPIO0_5": "B5"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 6,
+          "label": "GPIO0_47",
+          "type": "GPIO",
+          "signal": "GPIO0_47",
+          "ball": "W25",
+          "gpio": "GPIO0_47",
+          "alt": [
+            "VOUT0_DATA2",
+            "GPMC0_A2",
+            "PR0_PRU1_GPO2",
+            "PR0_PRU1_GPI2",
+            "UART3_RXD",
+            "PR0_PRU0_GPO10",
+            "PR0_PRU0_GPI10"
+          ],
+          "mux": {
+            "VOUT0_DATA2": 0,
+            "GPMC0_A2": 1,
+            "PR0_PRU1_GPO2": 2,
+            "PR0_PRU1_GPI2": 3,
+            "UART3_RXD": 4,
+            "PR0_PRU0_GPO10": 5,
+            "PR0_PRU0_GPI10": 6,
+            "GPIO0_47": 7
+          }
+        },
+        {
+          "n": 7,
+          "label": "UART5_TXD",
+          "type": "UART",
+          "signal": "UART5_TXD",
+          "ball": "E15 / A5",
+          "gpio": "GPIO1_25 / MCU_GPIO0_6",
+          "alt": [
+            "MCAN0_RX",
+            "TIMER_IO3",
+            "SYNC3_OUT",
+            "UART1_RIn",
+            "EQEP2_S",
+            "PR0_UART0_TXD",
+            "MCASP2_AXR1",
+            "EHRPWM_TZn_IN4",
+            "MCU_UART0_TXD"
+          ],
+          "mux": {
+            "MCAN0_RX": 0,
+            "UART5_TXD": 1,
+            "TIMER_IO3": 2,
+            "SYNC3_OUT": 3,
+            "UART1_RIn": 4,
+            "EQEP2_S": 5,
+            "PR0_UART0_TXD": 6,
+            "GPIO1_25": 7,
+            "MCASP2_AXR1": 8,
+            "EHRPWM_TZn_IN4": 9,
+            "MCU_UART0_TXD": 0,
+            "MCU_GPIO0_6": 7
+          },
+          "pads": {
+            "MCAN0_RX": "E15",
+            "UART5_TXD": "E15",
+            "TIMER_IO3": "E15",
+            "SYNC3_OUT": "E15",
+            "UART1_RIn": "E15",
+            "EQEP2_S": "E15",
+            "PR0_UART0_TXD": "E15",
+            "GPIO1_25": "E15",
+            "MCASP2_AXR1": "E15",
+            "EHRPWM_TZn_IN4": "E15",
+            "MCU_UART0_TXD": "A5",
+            "MCU_GPIO0_6": "A5"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 8,
+          "label": "GPIO0_48",
+          "type": "GPIO",
+          "signal": "GPIO0_48",
+          "ball": "W24",
+          "gpio": "GPIO0_48",
+          "alt": [
+            "VOUT0_DATA3",
+            "GPMC0_A3",
+            "PR0_PRU1_GPO3",
+            "PR0_PRU1_GPI3",
+            "UART3_TXD",
+            "PR0_PRU0_GPO11",
+            "PR0_PRU0_GPI11"
+          ],
+          "mux": {
+            "VOUT0_DATA3": 0,
+            "GPMC0_A3": 1,
+            "PR0_PRU1_GPO3": 2,
+            "PR0_PRU1_GPI3": 3,
+            "UART3_TXD": 4,
+            "PR0_PRU0_GPO11": 5,
+            "PR0_PRU0_GPI11": 6,
+            "GPIO0_48": 7
+          }
+        },
+        {
+          "n": 9,
+          "label": "I2C3_SCL",
+          "type": "I2C",
+          "signal": "I2C3_SCL",
+          "ball": "A15 / D4",
+          "gpio": "GPIO1_22 / MCU_GPIO0_16",
+          "alt": [
+            "UART0_CTSn",
+            "SPI0_CS2",
+            "UART2_RXD",
+            "TIMER_IO6",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_ECAP0_SYNC_OUT",
+            "MCASP2_AFSX",
+            "MMC2_SDCD",
+            "MCU_MCAN1_RX",
+            "MCU_TIMER_IO3",
+            "MCU_SPI0_CS2",
+            "MCU_SPI1_CS2",
+            "MCU_SPI1_CLK"
+          ],
+          "mux": {
+            "UART0_CTSn": 0,
+            "SPI0_CS2": 1,
+            "I2C3_SCL": 2,
+            "UART2_RXD": 3,
+            "TIMER_IO6": 4,
+            "AUDIO_EXT_REFCLK0": 5,
+            "PR0_ECAP0_SYNC_OUT": 6,
+            "GPIO1_22": 7,
+            "MCASP2_AFSX": 8,
+            "MMC2_SDCD": 9,
+            "MCU_MCAN1_RX": 0,
+            "MCU_TIMER_IO3": 1,
+            "MCU_SPI0_CS2": 2,
+            "MCU_SPI1_CS2": 3,
+            "MCU_SPI1_CLK": 4,
+            "MCU_GPIO0_16": 7
+          },
+          "pads": {
+            "UART0_CTSn": "A15",
+            "SPI0_CS2": "A15",
+            "I2C3_SCL": "A15",
+            "UART2_RXD": "A15",
+            "TIMER_IO6": "A15",
+            "AUDIO_EXT_REFCLK0": "A15",
+            "PR0_ECAP0_SYNC_OUT": "A15",
+            "GPIO1_22": "A15",
+            "MCASP2_AFSX": "A15",
+            "MMC2_SDCD": "A15",
+            "MCU_MCAN1_RX": "D4",
+            "MCU_TIMER_IO3": "D4",
+            "MCU_SPI0_CS2": "D4",
+            "MCU_SPI1_CS2": "D4",
+            "MCU_SPI1_CLK": "D4",
+            "MCU_GPIO0_16": "D4"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 10,
+          "label": "GPIO0_91",
+          "type": "GPIO",
+          "signal": "GPIO0_91",
+          "ball": "AD21",
+          "gpio": "GPIO0_91",
+          "alt": [
+            "RGMII2_TD2",
+            "MCASP2_AFSX",
+            "PR0_PRU1_GPO4",
+            "PR0_PRU1_GPI4",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "EQEP2_I"
+          ],
+          "mux": {
+            "RGMII2_TD2": 0,
+            "MCASP2_AFSX": 2,
+            "PR0_PRU1_GPO4": 3,
+            "PR0_PRU1_GPI4": 4,
+            "PR0_ECAP0_IN_APWM_OUT": 5,
+            "GPIO0_91": 7,
+            "EQEP2_I": 8
+          }
+        },
+        {
+          "n": 11,
+          "label": "I2C3_SDA",
+          "type": "I2C",
+          "signal": "I2C3_SDA",
+          "ball": "B15 / E5",
+          "gpio": "GPIO1_23 / MCU_GPIO0_15",
+          "alt": [
+            "UART0_RTSn",
+            "SPI0_CS3",
+            "UART2_TXD",
+            "TIMER_IO7",
+            "AUDIO_EXT_REFCLK1",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "MCASP2_ACLKX",
+            "MMC2_SDWP",
+            "MCU_MCAN1_TX",
+            "MCU_TIMER_IO2",
+            "MCU_SPI1_CS1",
+            "MCU_EXT_REFCLK0"
+          ],
+          "mux": {
+            "UART0_RTSn": 0,
+            "SPI0_CS3": 1,
+            "I2C3_SDA": 2,
+            "UART2_TXD": 3,
+            "TIMER_IO7": 4,
+            "AUDIO_EXT_REFCLK1": 5,
+            "PR0_ECAP0_IN_APWM_OUT": 6,
+            "GPIO1_23": 7,
+            "MCASP2_ACLKX": 8,
+            "MMC2_SDWP": 9,
+            "MCU_MCAN1_TX": 0,
+            "MCU_TIMER_IO2": 1,
+            "MCU_SPI1_CS1": 3,
+            "MCU_EXT_REFCLK0": 4,
+            "MCU_GPIO0_15": 7
+          },
+          "pads": {
+            "UART0_RTSn": "B15",
+            "SPI0_CS3": "B15",
+            "I2C3_SDA": "B15",
+            "UART2_TXD": "B15",
+            "TIMER_IO7": "B15",
+            "AUDIO_EXT_REFCLK1": "B15",
+            "PR0_ECAP0_IN_APWM_OUT": "B15",
+            "GPIO1_23": "B15",
+            "MCASP2_ACLKX": "B15",
+            "MMC2_SDWP": "B15",
+            "MCU_MCAN1_TX": "E5",
+            "MCU_TIMER_IO2": "E5",
+            "MCU_SPI1_CS1": "E5",
+            "MCU_EXT_REFCLK0": "E5",
+            "MCU_GPIO0_15": "E5"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 12,
+          "label": "Power button",
+          "type": "Other",
+          "signal": "PWR_BTN"
+        },
+        {
+          "n": 13,
+          "label": "VOUT",
+          "type": "Power",
+          "signal": "VSYS"
+        },
+        {
+          "n": 14,
+          "label": "VBAT",
+          "type": "Power",
+          "signal": "VBAT"
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 16,
+          "label": "Battery temp",
+          "type": "Analog",
+          "signal": "BAT_TS"
+        },
+        {
+          "n": 17,
+          "label": "GPIO0_64",
+          "type": "GPIO",
+          "signal": "GPIO0_64",
+          "ball": "AC24",
+          "gpio": "GPIO0_64",
+          "alt": [
+            "VOUT0_PCLK",
+            "GPMC0_A19",
+            "PR0_PRU1_GPO19",
+            "PR0_PRU1_GPI19",
+            "UART2_CTSn",
+            "PR0_PRU0_GPO19",
+            "PR0_PRU0_GPI19",
+            "PR0_ECAP0_IN_APWM_OUT"
+          ],
+          "mux": {
+            "VOUT0_PCLK": 0,
+            "GPMC0_A19": 1,
+            "PR0_PRU1_GPO19": 2,
+            "PR0_PRU1_GPI19": 3,
+            "UART2_CTSn": 4,
+            "PR0_PRU0_GPO19": 5,
+            "PR0_PRU0_GPI19": 6,
+            "GPIO0_64": 7,
+            "PR0_ECAP0_IN_APWM_OUT": 8
+          }
+        },
+        {
+          "n": 18,
+          "label": "GPIO0_53",
+          "type": "GPIO",
+          "signal": "GPIO0_53",
+          "ball": "V21",
+          "gpio": "GPIO0_53",
+          "alt": [
+            "VOUT0_DATA8",
+            "GPMC0_A8",
+            "PR0_PRU1_GPO16",
+            "PR0_PRU1_GPI16",
+            "UART6_RXD",
+            "PR0_PRU0_GPO17",
+            "PR0_PRU0_GPI17"
+          ],
+          "mux": {
+            "VOUT0_DATA8": 0,
+            "GPMC0_A8": 1,
+            "PR0_PRU1_GPO16": 2,
+            "PR0_PRU1_GPI16": 3,
+            "UART6_RXD": 4,
+            "PR0_PRU0_GPO17": 5,
+            "PR0_PRU0_GPI17": 6,
+            "GPIO0_53": 7
+          }
+        },
+        {
+          "n": 19,
+          "label": "GPIO1_0",
+          "type": "GPIO",
+          "signal": "GPIO1_0",
+          "ball": "AC20",
+          "gpio": "GPIO1_0",
+          "alt": [
+            "RGMII2_TD3",
+            "MCASP2_ACLKX",
+            "PR0_PRU1_GPO16",
+            "PR0_PRU1_GPI16",
+            "PR0_ECAP0_SYNC_OUT",
+            "PR0_UART0_CTSn",
+            "EQEP2_S"
+          ],
+          "mux": {
+            "RGMII2_TD3": 0,
+            "MCASP2_ACLKX": 2,
+            "PR0_PRU1_GPO16": 3,
+            "PR0_PRU1_GPI16": 4,
+            "PR0_ECAP0_SYNC_OUT": 5,
+            "PR0_UART0_CTSn": 6,
+            "GPIO1_0": 7,
+            "EQEP2_S": 8
+          }
+        },
+        {
+          "n": 20,
+          "label": "GPIO0_49",
+          "type": "GPIO",
+          "signal": "GPIO0_49",
+          "ball": "Y25",
+          "gpio": "GPIO0_49",
+          "alt": [
+            "VOUT0_DATA4",
+            "GPMC0_A4",
+            "PR0_PRU1_GPO4",
+            "PR0_PRU1_GPI4",
+            "UART4_RXD",
+            "PR0_PRU0_GPO12",
+            "PR0_PRU0_GPI12"
+          ],
+          "mux": {
+            "VOUT0_DATA4": 0,
+            "GPMC0_A4": 1,
+            "PR0_PRU1_GPO4": 2,
+            "PR0_PRU1_GPI4": 3,
+            "UART4_RXD": 4,
+            "PR0_PRU0_GPO12": 5,
+            "PR0_PRU0_GPI12": 6,
+            "GPIO0_49": 7
+          }
+        },
+        {
+          "n": 21,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 22,
+          "label": "GPIO0_63",
+          "type": "GPIO",
+          "signal": "GPIO0_63",
+          "ball": "AC25",
+          "gpio": "GPIO0_63",
+          "alt": [
+            "VOUT0_VSYNC",
+            "GPMC0_A18",
+            "PR0_PRU1_GPO18",
+            "PR0_PRU1_GPI18",
+            "UART2_RTSn",
+            "PR0_PRU0_GPO18",
+            "PR0_PRU0_GPI18"
+          ],
+          "mux": {
+            "VOUT0_VSYNC": 0,
+            "GPMC0_A18": 1,
+            "PR0_PRU1_GPO18": 2,
+            "PR0_PRU1_GPI18": 3,
+            "UART2_RTSn": 4,
+            "PR0_PRU0_GPO18": 5,
+            "PR0_PRU0_GPI18": 6,
+            "GPIO0_63": 7
+          }
+        },
+        {
+          "n": 23,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VDD_3V3"
+        },
+        {
+          "n": 24,
+          "label": "GPIO0_51",
+          "type": "GPIO",
+          "signal": "GPIO0_51",
+          "ball": "Y23",
+          "gpio": "GPIO0_51",
+          "alt": [
+            "VOUT0_DATA6",
+            "GPMC0_A6",
+            "PR0_PRU1_GPO6",
+            "PR0_PRU1_GPI6",
+            "UART5_RXD",
+            "PR0_PRU0_GPO14",
+            "PR0_PRU0_GPI14"
+          ],
+          "mux": {
+            "VOUT0_DATA6": 0,
+            "GPMC0_A6": 1,
+            "PR0_PRU1_GPO6": 2,
+            "PR0_PRU1_GPI6": 3,
+            "UART5_RXD": 4,
+            "PR0_PRU0_GPO14": 5,
+            "PR0_PRU0_GPI14": 6,
+            "GPIO0_51": 7
+          }
+        },
+        {
+          "n": 25,
+          "label": "SPI0 MOSI",
+          "type": "SPI",
+          "signal": "SPI0_D1",
+          "ball": "B14",
+          "gpio": "GPIO1_19",
+          "alt": [
+            "CP_GEMAC_CPTS0_HW2TSPUSH",
+            "EHRPWM_TZn_IN0"
+          ],
+          "mux": {
+            "SPI0_D1": 0,
+            "CP_GEMAC_CPTS0_HW2TSPUSH": 1,
+            "EHRPWM_TZn_IN0": 2,
+            "GPIO1_19": 7
+          }
+        },
+        {
+          "n": 26,
+          "label": "Reset",
+          "type": "Other",
+          "signal": "nRESET"
+        },
+        {
+          "n": 27,
+          "label": "SPI0 MISO",
+          "type": "SPI",
+          "signal": "SPI0_D0",
+          "ball": "B13",
+          "gpio": "GPIO1_18",
+          "alt": [
+            "CP_GEMAC_CPTS0_HW1TSPUSH",
+            "EHRPWM1_B"
+          ],
+          "mux": {
+            "SPI0_D0": 0,
+            "CP_GEMAC_CPTS0_HW1TSPUSH": 1,
+            "EHRPWM1_B": 2,
+            "GPIO1_18": 7
+          }
+        },
+        {
+          "n": 28,
+          "label": "GPIO0_61",
+          "type": "GPIO",
+          "signal": "GPIO0_61",
+          "ball": "AB24",
+          "gpio": "GPIO0_61",
+          "alt": [
+            "VOUT0_HSYNC",
+            "GPMC0_A16",
+            "PR0_PRU1_GPO15",
+            "PR0_PRU1_GPI15",
+            "UART3_RTSn",
+            "PR0_PRU0_GPO6",
+            "PR0_PRU0_GPI6"
+          ],
+          "mux": {
+            "VOUT0_HSYNC": 0,
+            "GPMC0_A16": 1,
+            "PR0_PRU1_GPO15": 2,
+            "PR0_PRU1_GPI15": 3,
+            "UART3_RTSn": 4,
+            "PR0_PRU0_GPO6": 5,
+            "PR0_PRU0_GPI6": 6,
+            "GPIO0_61": 7
+          }
+        },
+        {
+          "n": 29,
+          "label": "SPI0_CLK",
+          "type": "SPI",
+          "signal": "SPI0_CLK",
+          "ball": "A14 / M22",
+          "gpio": "GPIO1_17 / GPIO0_40",
+          "alt": [
+            "CP_GEMAC_CPTS0_TS_SYNC",
+            "EHRPWM1_A",
+            "GPMC0_DIR",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "MCASP2_AXR13",
+            "PR0_PRU0_GPO16",
+            "PR0_PRU0_GPI16",
+            "TRC_DATA14",
+            "EQEP2_S"
+          ],
+          "mux": {
+            "SPI0_CLK": 0,
+            "CP_GEMAC_CPTS0_TS_SYNC": 1,
+            "EHRPWM1_A": 2,
+            "GPIO1_17": 7,
+            "GPMC0_DIR": 0,
+            "PR0_ECAP0_IN_APWM_OUT": 1,
+            "MCASP2_AXR13": 3,
+            "PR0_PRU0_GPO16": 4,
+            "PR0_PRU0_GPI16": 5,
+            "TRC_DATA14": 6,
+            "GPIO0_40": 7,
+            "EQEP2_S": 8
+          },
+          "pads": {
+            "SPI0_CLK": "A14",
+            "CP_GEMAC_CPTS0_TS_SYNC": "A14",
+            "EHRPWM1_A": "A14",
+            "GPIO1_17": "A14",
+            "GPMC0_DIR": "M22",
+            "PR0_ECAP0_IN_APWM_OUT": "M22",
+            "MCASP2_AXR13": "M22",
+            "PR0_PRU0_GPO16": "M22",
+            "PR0_PRU0_GPI16": "M22",
+            "TRC_DATA14": "M22",
+            "GPIO0_40": "M22",
+            "EQEP2_S": "M22"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 30,
+          "label": "GPIO0_58",
+          "type": "GPIO",
+          "signal": "GPIO0_58",
+          "ball": "AA24",
+          "gpio": "GPIO0_58",
+          "alt": [
+            "VOUT0_DATA13",
+            "GPMC0_A13",
+            "PR0_PRU1_GPO12",
+            "PR0_PRU1_GPI12",
+            "UART5_CTSn",
+            "PR0_PRU0_GPO3",
+            "PR0_PRU0_GPI3"
+          ],
+          "mux": {
+            "VOUT0_DATA13": 0,
+            "GPMC0_A13": 1,
+            "PR0_PRU1_GPO12": 2,
+            "PR0_PRU1_GPI12": 3,
+            "UART5_CTSn": 4,
+            "PR0_PRU0_GPO3": 5,
+            "PR0_PRU0_GPI3": 6,
+            "GPIO0_58": 7
+          }
+        },
+        {
+          "n": 31,
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "signal": "SPI0_CS0",
+          "ball": "A13 / AA18",
+          "gpio": "GPIO1_15 / GPIO0_90",
+          "alt": [
+            "EHRPWM0_A",
+            "PR0_ECAP0_SYNC_IN",
+            "RGMII2_TD1",
+            "RMII2_TXD1",
+            "MCASP2_ACLKR",
+            "PR0_PRU1_GPO3",
+            "PR0_PRU1_GPI3",
+            "MCASP2_AXR8"
+          ],
+          "mux": {
+            "SPI0_CS0": 0,
+            "EHRPWM0_A": 2,
+            "PR0_ECAP0_SYNC_IN": 6,
+            "GPIO1_15": 7,
+            "RGMII2_TD1": 0,
+            "RMII2_TXD1": 1,
+            "MCASP2_ACLKR": 2,
+            "PR0_PRU1_GPO3": 3,
+            "PR0_PRU1_GPI3": 4,
+            "MCASP2_AXR8": 5,
+            "GPIO0_90": 7
+          },
+          "pads": {
+            "SPI0_CS0": "A13",
+            "EHRPWM0_A": "A13",
+            "PR0_ECAP0_SYNC_IN": "A13",
+            "GPIO1_15": "A13",
+            "RGMII2_TD1": "AA18",
+            "RMII2_TXD1": "AA18",
+            "MCASP2_ACLKR": "AA18",
+            "PR0_PRU1_GPO3": "AA18",
+            "PR0_PRU1_GPI3": "AA18",
+            "MCASP2_AXR8": "AA18",
+            "GPIO0_90": "AA18"
+          },
+          "note": "Both processor pads share the contact. Enable only one output."
+        },
+        {
+          "n": 32,
+          "label": "GPIO0_57",
+          "type": "GPIO",
+          "signal": "GPIO0_57",
+          "ball": "AB25",
+          "gpio": "GPIO0_57",
+          "alt": [
+            "VOUT0_DATA12",
+            "GPMC0_A12",
+            "PR0_PRU1_GPO11",
+            "PR0_PRU1_GPI11",
+            "UART5_RTSn",
+            "PR0_PRU0_GPO2",
+            "PR0_PRU0_GPI2"
+          ],
+          "mux": {
+            "VOUT0_DATA12": 0,
+            "GPMC0_A12": 1,
+            "PR0_PRU1_GPO11": 2,
+            "PR0_PRU1_GPI11": 3,
+            "UART5_RTSn": 4,
+            "PR0_PRU0_GPO2": 5,
+            "PR0_PRU0_GPI2": 6,
+            "GPIO0_57": 7
+          }
+        },
+        {
+          "n": 33,
+          "label": "GPIO0_52",
+          "type": "GPIO",
+          "signal": "GPIO0_52",
+          "ball": "AA25",
+          "gpio": "GPIO0_52",
+          "alt": [
+            "VOUT0_DATA7",
+            "GPMC0_A7",
+            "PR0_PRU1_GPO7",
+            "PR0_PRU1_GPI7",
+            "UART5_TXD",
+            "PR0_PRU0_GPO15",
+            "PR0_PRU0_GPI15"
+          ],
+          "mux": {
+            "VOUT0_DATA7": 0,
+            "GPMC0_A7": 1,
+            "PR0_PRU1_GPO7": 2,
+            "PR0_PRU1_GPI7": 3,
+            "UART5_TXD": 4,
+            "PR0_PRU0_GPO15": 5,
+            "PR0_PRU0_GPI15": 6,
+            "GPIO0_52": 7
+          }
+        },
+        {
+          "n": 34,
+          "label": "GPIO0_60",
+          "type": "GPIO",
+          "signal": "GPIO0_60",
+          "ball": "AA21",
+          "gpio": "GPIO0_60",
+          "alt": [
+            "VOUT0_DATA15",
+            "GPMC0_A15",
+            "PR0_PRU1_GPO14",
+            "PR0_PRU1_GPI14",
+            "UART4_CTSn",
+            "PR0_PRU0_GPO5",
+            "PR0_PRU0_GPI5"
+          ],
+          "mux": {
+            "VOUT0_DATA15": 0,
+            "GPMC0_A15": 1,
+            "PR0_PRU1_GPO14": 2,
+            "PR0_PRU1_GPI14": 3,
+            "UART4_CTSn": 4,
+            "PR0_PRU0_GPO5": 5,
+            "PR0_PRU0_GPI5": 6,
+            "GPIO0_60": 7
+          }
+        },
+        {
+          "n": 35,
+          "label": "AIN5",
+          "type": "Analog",
+          "signal": "AIN5",
+          "ball": "W21",
+          "gpio": "GPIO0_54",
+          "alt": [
+            "VOUT0_DATA9",
+            "GPMC0_A9",
+            "PR0_PRU1_GPO8",
+            "PR0_PRU1_GPI8",
+            "UART6_TXD",
+            "PR0_PRU0_GPO16",
+            "PR0_PRU0_GPI16",
+            "MSPM0 PA20"
+          ],
+          "mux": {
+            "VOUT0_DATA9": 0,
+            "GPMC0_A9": 1,
+            "PR0_PRU1_GPO8": 2,
+            "PR0_PRU1_GPI8": 3,
+            "UART6_TXD": 4,
+            "PR0_PRU0_GPO16": 5,
+            "PR0_PRU0_GPI16": 6,
+            "GPIO0_54": 7
+          },
+          "note": "This contact also connects to PA20 on the MSPM0L1105 ADC controller."
+        },
+        {
+          "n": 36,
+          "label": "AIN7",
+          "type": "Analog",
+          "signal": "AIN7",
+          "ball": "C13",
+          "gpio": "GPIO1_16",
+          "alt": [
+            "SPI0_CS1",
+            "CP_GEMAC_CPTS0_TS_COMP",
+            "EHRPWM0_B",
+            "ECAP0_IN_APWM_OUT",
+            "EHRPWM_TZn_IN5",
+            "MSPM0 PA15"
+          ],
+          "mux": {
+            "SPI0_CS1": 0,
+            "CP_GEMAC_CPTS0_TS_COMP": 1,
+            "EHRPWM0_B": 2,
+            "ECAP0_IN_APWM_OUT": 3,
+            "GPIO1_16": 7,
+            "EHRPWM_TZn_IN5": 9
+          },
+          "note": "This contact also connects to PA15 on the MSPM0L1105 ADC controller."
+        }
+      ]
+    },
+    {
+      "id": "J4",
+      "name": "Debug UART",
+      "layout": "single",
+      "note": "RX and TX are from the board’s perspective. A buffer fixes the signal direction.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "UART6_RXD",
+          "type": "UART",
+          "signal": "UART6_RXD",
+          "ball": "J23"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND"
+        },
+        {
+          "n": 3,
+          "label": "UART6_TXD",
+          "type": "UART",
+          "signal": "UART6_TXD",
+          "ball": "J25"
+        }
+      ]
+    }
+  ]
+}

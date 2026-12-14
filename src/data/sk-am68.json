@@ -1,0 +1,839 @@
+{
+  "id": "sk-am68",
+  "name": "SK-AM68",
+  "soc": "AM68A",
+  "vendor": "Texas Instruments",
+  "description": "AM68A vision starter kit with a processor module and expansion baseboard.",
+  "sources": [
+    {
+      "title": "User guide SPRUJ68A · Tables 2-7 to 2-9 and 3-1",
+      "url": "https://www.ti.com/lit/ug/spruj68a/spruj68a.pdf#page=10"
+    },
+    {
+      "title": "PROC125E2 schematic · Sheets 10 and 22 (ZIP)",
+      "url": "https://www.ti.com/lit/zip/SPRR463"
+    },
+    {
+      "title": "AM68x datasheet SPRSP91D · Table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am68a.pdf"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J3",
+      "name": "Expansion header",
+      "layout": "odd-even",
+      "note": "With Ethernet on the right, pin 1 is at the upper right of J3. Signal pins use 3.3 V logic. A switch isolates several boot signals during reset.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VSYS_3V3"
+        },
+        {
+          "n": 2,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VSYS_5V0"
+        },
+        {
+          "n": 3,
+          "label": "I2C4_SDA",
+          "type": "I2C",
+          "signal": "I2C4_SDA",
+          "ball": "AF28",
+          "gpio": "GPIO0_4",
+          "alt": [
+            "MCAN13_RX",
+            "UART0_DTRn",
+            "DSS_FSYNC3",
+            "GPMC0_A21",
+            "TRC_DATA1",
+            "UART6_TXD"
+          ],
+          "mux": {
+            "MCAN13_RX": 0,
+            "UART0_DTRn": 1,
+            "DSS_FSYNC3": 3,
+            "GPMC0_A21": 6,
+            "GPIO0_4": 7,
+            "I2C4_SDA": 8,
+            "TRC_DATA1": 10,
+            "UART6_TXD": 11
+          }
+        },
+        {
+          "n": 4,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VSYS_5V0"
+        },
+        {
+          "n": 5,
+          "label": "I2C4_SCL",
+          "type": "I2C",
+          "signal": "I2C4_SCL",
+          "ball": "AD25",
+          "gpio": "GPIO0_5",
+          "alt": [
+            "MCAN14_TX",
+            "UART0_RIn",
+            "GPMC0_A20",
+            "TRC_DATA2",
+            "UART6_RXD"
+          ],
+          "mux": {
+            "MCAN14_TX": 0,
+            "UART0_RIn": 1,
+            "GPMC0_A20": 6,
+            "GPIO0_5": 7,
+            "I2C4_SCL": 8,
+            "TRC_DATA2": 10,
+            "UART6_RXD": 11
+          }
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 7,
+          "label": "WKUP_GPIO0_66",
+          "type": "GPIO",
+          "signal": "RPI_WKUP_GPIO0_66",
+          "ball": "G25",
+          "gpio": "WKUP_GPIO0_66",
+          "mux": {
+            "WKUP_GPIO0_66": 7
+          },
+          "note": "The processor pin table specifies GPIO mode 7 only for this ball. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+        },
+        {
+          "n": 8,
+          "label": "UART5_TXD",
+          "type": "UART",
+          "signal": "UART5_TXD",
+          "ball": "W25",
+          "gpio": "GPIO0_1",
+          "alt": [
+            "MCAN12_TX",
+            "DSS_FSYNC0",
+            "GPMC0_A24",
+            "TRC_CLK",
+            "GPMC0_CLK"
+          ],
+          "mux": {
+            "MCAN12_TX": 0,
+            "DSS_FSYNC0": 3,
+            "GPMC0_A24": 6,
+            "GPIO0_1": 7,
+            "TRC_CLK": 10,
+            "UART5_TXD": 11,
+            "GPMC0_CLK": 12
+          }
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 10,
+          "label": "UART5_RXD",
+          "type": "UART",
+          "signal": "UART5_RXD",
+          "ball": "AC24",
+          "gpio": "GPIO0_2",
+          "alt": [
+            "MCAN12_RX",
+            "UART0_DCDn",
+            "DSS_FSYNC1",
+            "GPMC0_A23",
+            "TRC_CTL",
+            "GPMC0_CSn3"
+          ],
+          "mux": {
+            "MCAN12_RX": 0,
+            "UART0_DCDn": 1,
+            "DSS_FSYNC1": 3,
+            "GPMC0_A23": 6,
+            "GPIO0_2": 7,
+            "TRC_CTL": 10,
+            "UART5_RXD": 11,
+            "GPMC0_CSn3": 12
+          }
+        },
+        {
+          "n": 11,
+          "label": "GPIO0_42",
+          "type": "GPIO",
+          "signal": "GPIO0_42/UART5_RTSn",
+          "ball": "U24",
+          "gpio": "GPIO0_42",
+          "alt": [
+            "MCAN8_RX",
+            "MCASP0_AXR14",
+            "MCASP2_AXR4",
+            "MCASP0_ACLKR",
+            "GPMC0_A7",
+            "RGMII1_RD3",
+            "CLKOUT",
+            "EQEP0_A",
+            "SPI2_D0",
+            "UART5_RTSn",
+            "UART7_TXD"
+          ],
+          "mux": {
+            "MCAN8_RX": 0,
+            "MCASP0_AXR14": 1,
+            "MCASP2_AXR4": 2,
+            "MCASP0_ACLKR": 3,
+            "GPMC0_A7": 5,
+            "RGMII1_RD3": 6,
+            "GPIO0_42": 7,
+            "CLKOUT": 8,
+            "EQEP0_A": 9,
+            "SPI2_D0": 10,
+            "UART5_RTSn": 11,
+            "UART7_TXD": 13
+          }
+        },
+        {
+          "n": 12,
+          "label": "MCASP1_ACLKX",
+          "type": "Audio",
+          "signal": "MCASP1_ACLKX",
+          "ball": "AA24",
+          "gpio": "GPIO0_46",
+          "alt": [
+            "MCAN10_RX",
+            "DP0_HPD",
+            "GPMC0_A11",
+            "RGMII1_RD0",
+            "EQEP0_S",
+            "UART4_RTSn",
+            "SPI3_CS3",
+            "UART9_RTSn"
+          ],
+          "mux": {
+            "MCAN10_RX": 0,
+            "MCASP1_ACLKX": 1,
+            "DP0_HPD": 3,
+            "GPMC0_A11": 5,
+            "RGMII1_RD0": 6,
+            "GPIO0_46": 7,
+            "EQEP0_S": 9,
+            "UART4_RTSn": 11,
+            "SPI3_CS3": 12,
+            "UART9_RTSn": 13
+          },
+          "note": "I2S bit clock."
+        },
+        {
+          "n": 13,
+          "label": "GPIO0_36",
+          "type": "GPIO",
+          "signal": "GPIO0_36",
+          "ball": "W24",
+          "gpio": "GPIO0_36",
+          "alt": [
+            "MCAN5_RX",
+            "MCASP0_AXR8",
+            "MCASP4_AFSR",
+            "GPMC0_A1",
+            "RGMII1_TD1",
+            "RMII1_RXD0",
+            "EHRPWM_TZn_IN3",
+            "UART4_TXD"
+          ],
+          "mux": {
+            "MCAN5_RX": 0,
+            "MCASP0_AXR8": 1,
+            "MCASP4_AFSR": 3,
+            "GPMC0_A1": 5,
+            "RGMII1_TD1": 6,
+            "GPIO0_36": 7,
+            "RMII1_RXD0": 8,
+            "EHRPWM_TZn_IN3": 9,
+            "UART4_TXD": 11
+          }
+        },
+        {
+          "n": 14,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 15,
+          "label": "WKUP_GPIO0_49",
+          "type": "GPIO",
+          "signal": "WKUP_GPIO0_49",
+          "ball": "K26",
+          "gpio": "WKUP_GPIO0_49",
+          "alt": [
+            "PMIC_WAKE1",
+            "MCU_EXT_REFCLK0",
+            "MCU_CPTS0_RFT_CLK"
+          ],
+          "mux": {
+            "PMIC_WAKE1": 0,
+            "MCU_EXT_REFCLK0": 1,
+            "MCU_CPTS0_RFT_CLK": 2,
+            "WKUP_GPIO0_49": 7
+          }
+        },
+        {
+          "n": 16,
+          "label": "GPIO0_3",
+          "type": "GPIO",
+          "signal": "GPIO0_3",
+          "ball": "AE28",
+          "gpio": "GPIO0_3",
+          "alt": [
+            "MCAN13_TX",
+            "UART0_DSRn",
+            "DSS_FSYNC2",
+            "GPMC0_A22",
+            "TRC_DATA0",
+            "UART4_TXD",
+            "GPMC0_WAIT2"
+          ],
+          "mux": {
+            "MCAN13_TX": 0,
+            "UART0_DSRn": 1,
+            "DSS_FSYNC2": 3,
+            "GPMC0_A22": 6,
+            "GPIO0_3": 7,
+            "TRC_DATA0": 10,
+            "UART4_TXD": 11,
+            "GPMC0_WAIT2": 12
+          }
+        },
+        {
+          "n": 17,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VSYS_3V3"
+        },
+        {
+          "n": 18,
+          "label": "AUDIO_EXT_REFCLK0",
+          "type": "Audio",
+          "signal": "AUDIO_EXT_REFCLK0",
+          "ball": "AD24",
+          "gpio": "GPIO0_13",
+          "alt": [
+            "PMIC_WAKE0",
+            "MCASP4_AXR0",
+            "DSS_FSYNC1",
+            "MCAN17_RX",
+            "GPMC0_WEn",
+            "SPI6_CS0",
+            "TRC_DATA0",
+            "UART9_RTSn",
+            "UART7_TXD"
+          ],
+          "mux": {
+            "PMIC_WAKE0": 0,
+            "MCASP4_AXR0": 1,
+            "DSS_FSYNC1": 4,
+            "MCAN17_RX": 5,
+            "GPMC0_WEn": 6,
+            "GPIO0_13": 7,
+            "SPI6_CS0": 8,
+            "TRC_DATA0": 10,
+            "UART9_RTSn": 11,
+            "UART7_TXD": 13,
+            "AUDIO_EXT_REFCLK0": 14
+          },
+          "note": "Audio reference clock input or GPIO0_13 in mode 7."
+        },
+        {
+          "n": 19,
+          "label": "MCU_SPI1_D0",
+          "type": "SPI",
+          "signal": "MCU_SPI1_D0_EXP",
+          "ball": "E24",
+          "gpio": "WKUP_GPIO0_1",
+          "mux": {
+            "MCU_SPI1_D0": 0,
+            "WKUP_GPIO0_1": 7
+          },
+          "note": "SPI data 0 (MOSI / PICO). TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 21,
+          "label": "MCU_SPI1_D1",
+          "type": "SPI",
+          "signal": "MCU_SPI1_D1_EXP",
+          "ball": "C28",
+          "gpio": "WKUP_GPIO0_2",
+          "mux": {
+            "MCU_SPI1_D1": 0,
+            "WKUP_GPIO0_2": 7
+          },
+          "note": "SPI data 1 (MISO / POCI). TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+        },
+        {
+          "n": 22,
+          "label": "WKUP_GPIO0_67",
+          "type": "GPIO",
+          "signal": "RPI_WKUP_GPIO0_67",
+          "ball": "J27",
+          "gpio": "WKUP_GPIO0_67",
+          "alt": [
+            "WKUP_LF_CLKIN"
+          ],
+          "mux": {
+            "WKUP_LF_CLKIN": 1,
+            "WKUP_GPIO0_67": 7
+          },
+          "note": "This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+        },
+        {
+          "n": 23,
+          "label": "MCU_SPI1_CLK",
+          "type": "SPI",
+          "signal": "MCU_SPI1_CLK_EXP",
+          "ball": "D26",
+          "gpio": "WKUP_GPIO0_0",
+          "mux": {
+            "MCU_SPI1_CLK": 0,
+            "WKUP_GPIO0_0": 7
+          },
+          "note": "SPI serial clock. TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+        },
+        {
+          "n": 24,
+          "label": "MCU_SPI1_CS0",
+          "type": "SPI",
+          "signal": "MCU_SPI1_CS0",
+          "ball": "C27",
+          "gpio": "WKUP_GPIO0_3",
+          "mux": {
+            "MCU_SPI1_CS0": 0,
+            "WKUP_GPIO0_3": 7
+          },
+          "note": "SPI chip select 0. TI lists this signal in mux modes 0 and 1. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9."
+        },
+        {
+          "n": 25,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 26,
+          "label": "MCU_SPI1_CS2",
+          "type": "SPI",
+          "signal": "MCU_SPI1_CS2_EXP",
+          "ball": "D25",
+          "gpio": "WKUP_GPIO0_15",
+          "alt": [
+            "MCU_UART0_RTSn",
+            "MCU_TIMER_IO9"
+          ],
+          "mux": {
+            "MCU_UART0_RTSn": 0,
+            "MCU_SPI1_CS2": 1,
+            "MCU_TIMER_IO9": 4,
+            "WKUP_GPIO0_15": 7
+          },
+          "note": "The header position called SPI_CS1 connects to MCU_SPI1_CS2. The E2 schematic and guide Table 3-1 identify MCU_SPI1 despite the SPI0 description in Table 2-9. This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+        },
+        {
+          "n": 27,
+          "label": "WKUP_I2C0_SDA",
+          "type": "I2C",
+          "signal": "WKUP_I2C0_SDA",
+          "ball": "H27",
+          "gpio": "WKUP_GPIO0_64",
+          "mux": {
+            "WKUP_I2C0_SDA": 0,
+            "WKUP_GPIO0_64": 7
+          },
+          "note": "ID bus shared with the onboard identification EEPROM."
+        },
+        {
+          "n": 28,
+          "label": "WKUP_I2C0_SCL",
+          "type": "I2C",
+          "signal": "WKUP_I2C0_SCL",
+          "ball": "H24",
+          "gpio": "WKUP_GPIO0_63",
+          "mux": {
+            "WKUP_I2C0_SCL": 0,
+            "WKUP_GPIO0_63": 7
+          },
+          "note": "ID bus shared with the onboard identification EEPROM."
+        },
+        {
+          "n": 29,
+          "label": "WKUP_GPIO0_56",
+          "type": "GPIO",
+          "signal": "RPI_WKUP_GPIO0_56",
+          "ball": "G27",
+          "gpio": "WKUP_GPIO0_56",
+          "alt": [
+            "MCU_TIMER_IO6"
+          ],
+          "mux": {
+            "MCU_TIMER_IO6": 4,
+            "WKUP_GPIO0_56": 7
+          },
+          "note": "This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+        },
+        {
+          "n": 30,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 31,
+          "label": "WKUP_GPIO0_57",
+          "type": "GPIO",
+          "signal": "RPI_WKUP_GPIO0_57",
+          "ball": "J26",
+          "gpio": "WKUP_GPIO0_57",
+          "alt": [
+            "MCU_TIMER_IO7"
+          ],
+          "mux": {
+            "MCU_TIMER_IO7": 4,
+            "WKUP_GPIO0_57": 7
+          },
+          "note": "This line passes through U42, controlled by RPi_GPIO_BUF_EN."
+        },
+        {
+          "n": 32,
+          "label": "EHRPWM3_A",
+          "type": "PWM",
+          "signal": "EHRPWM3_A",
+          "ball": "T25",
+          "gpio": "GPIO0_35",
+          "alt": [
+            "MCAN5_TX",
+            "MCASP0_AXR7",
+            "MCASP4_ACLKR",
+            "GPMC0_A0",
+            "RGMII1_TD0",
+            "GPMC0_A14",
+            "UART4_RXD",
+            "GPMC0_CSn2",
+            "USB0_DRVVBUS"
+          ],
+          "mux": {
+            "MCAN5_TX": 0,
+            "MCASP0_AXR7": 1,
+            "MCASP4_ACLKR": 3,
+            "GPMC0_A0": 5,
+            "RGMII1_TD0": 6,
+            "GPIO0_35": 7,
+            "GPMC0_A14": 8,
+            "EHRPWM3_A": 9,
+            "UART4_RXD": 11,
+            "GPMC0_CSn2": 12,
+            "USB0_DRVVBUS": 14
+          }
+        },
+        {
+          "n": 33,
+          "label": "EHRPWM0_A",
+          "type": "PWM",
+          "signal": "EHRPWM0_A",
+          "ball": "AE27",
+          "gpio": "GPIO0_51",
+          "alt": [
+            "SPI0_CS0",
+            "MCASP3_ACLKX",
+            "MCASP3_ACLKR",
+            "MCAN14_TX"
+          ],
+          "mux": {
+            "SPI0_CS0": 0,
+            "MCASP3_ACLKX": 3,
+            "MCASP3_ACLKR": 4,
+            "EHRPWM0_A": 5,
+            "GPIO0_51": 7,
+            "MCAN14_TX": 9
+          }
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 35,
+          "label": "MCASP1_AFSX",
+          "type": "Audio",
+          "signal": "MCASP1_AFSX",
+          "ball": "V28",
+          "gpio": "GPIO0_47",
+          "alt": [
+            "MCAN11_TX",
+            "GPMC0_A12",
+            "MDIO0_MDIO",
+            "SPI3_CS0",
+            "EQEP0_I",
+            "UART0_RXD"
+          ],
+          "mux": {
+            "MCAN11_TX": 0,
+            "MCASP1_AFSX": 1,
+            "GPMC0_A12": 5,
+            "MDIO0_MDIO": 6,
+            "GPIO0_47": 7,
+            "SPI3_CS0": 8,
+            "EQEP0_I": 9,
+            "UART0_RXD": 11
+          },
+          "note": "I2S frame sync."
+        },
+        {
+          "n": 36,
+          "label": "GPIO0_41",
+          "type": "GPIO",
+          "signal": "GPIO0_41/UART5_CTSn",
+          "ball": "T23",
+          "gpio": "GPIO0_41",
+          "alt": [
+            "MCAN8_TX",
+            "MCASP0_AXR13",
+            "MCASP2_AFSR",
+            "GPMC0_A6",
+            "RGMII1_RD2",
+            "RMII_REF_CLK",
+            "EHRPWM4_A",
+            "SPI2_CS0",
+            "UART5_CTSn",
+            "UART7_RXD"
+          ],
+          "mux": {
+            "MCAN8_TX": 0,
+            "MCASP0_AXR13": 1,
+            "MCASP2_AFSR": 3,
+            "GPMC0_A6": 5,
+            "RGMII1_RD2": 6,
+            "GPIO0_41": 7,
+            "RMII_REF_CLK": 8,
+            "EHRPWM4_A": 9,
+            "SPI2_CS0": 10,
+            "UART5_CTSn": 11,
+            "UART7_RXD": 13
+          }
+        },
+        {
+          "n": 37,
+          "label": "GPIO0_27",
+          "type": "GPIO",
+          "signal": "GPIO0_27",
+          "ball": "V26",
+          "gpio": "GPIO0_27",
+          "alt": [
+            "MCAN1_TX",
+            "MCASP4_AFSX",
+            "VOUT0_EXTPCLKIN",
+            "HYP1_TXPMCLK",
+            "DSS_FSYNC0",
+            "GPMC0_AD7",
+            "EHRPWM_TZn_IN5",
+            "TRC_CTL",
+            "UART6_TXD"
+          ],
+          "mux": {
+            "MCAN1_TX": 0,
+            "MCASP4_AFSX": 1,
+            "VOUT0_EXTPCLKIN": 2,
+            "HYP1_TXPMCLK": 3,
+            "DSS_FSYNC0": 4,
+            "GPMC0_AD7": 6,
+            "GPIO0_27": 7,
+            "EHRPWM_TZn_IN5": 9,
+            "TRC_CTL": 10,
+            "UART6_TXD": 11
+          }
+        },
+        {
+          "n": 38,
+          "label": "MCASP1_AXR0",
+          "type": "Audio",
+          "signal": "MCASP1_AXR0",
+          "ball": "T28",
+          "gpio": "GPIO0_48",
+          "alt": [
+            "MCAN11_RX",
+            "GPMC0_A13",
+            "MDIO0_MDC",
+            "SPI3_CLK",
+            "EQEP1_S",
+            "UART0_TXD",
+            "GPMC0_WAIT3",
+            "SYNC2_OUT"
+          ],
+          "mux": {
+            "MCAN11_RX": 0,
+            "MCASP1_AXR0": 1,
+            "GPMC0_A13": 5,
+            "MDIO0_MDC": 6,
+            "GPIO0_48": 7,
+            "SPI3_CLK": 8,
+            "EQEP1_S": 9,
+            "UART0_TXD": 11,
+            "GPMC0_WAIT3": 12,
+            "SYNC2_OUT": 14
+          },
+          "note": "I2S data input."
+        },
+        {
+          "n": 39,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 40,
+          "label": "MCASP1_AXR4",
+          "type": "Audio",
+          "signal": "MCASP1_AXR4",
+          "ball": "U25",
+          "gpio": "GPIO0_45",
+          "alt": [
+            "MCAN10_TX",
+            "GPMC0_A10",
+            "RGMII1_TXC",
+            "EQEP1_B",
+            "UART4_RXD"
+          ],
+          "mux": {
+            "MCAN10_TX": 0,
+            "MCASP1_AXR4": 1,
+            "GPMC0_A10": 5,
+            "RGMII1_TXC": 6,
+            "GPIO0_45": 7,
+            "EQEP1_B": 9,
+            "UART4_RXD": 11
+          },
+          "note": "I2S data output."
+        }
+      ]
+    },
+    {
+      "id": "J1",
+      "name": "MCU_CAN0 · CAN FD",
+      "layout": "single",
+      "note": "The photo shows the CAN group. With Ethernet on the right, this is the upper left header. Pin 1 is on the left.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CAN-H",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_H"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 3,
+          "label": "CAN-L",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_L"
+        }
+      ]
+    },
+    {
+      "id": "J2",
+      "name": "CAN7 · CAN FD",
+      "layout": "single",
+      "note": "The photo shows the CAN group. With Ethernet on the right, this is the upper right header. Pin 1 is on the left.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CAN-H",
+          "type": "CAN",
+          "signal": "MCAN7_H"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 3,
+          "label": "CAN-L",
+          "type": "CAN",
+          "signal": "MCAN7_L"
+        }
+      ]
+    },
+    {
+      "id": "J5",
+      "name": "MCU_CAN1 · CAN FD",
+      "layout": "single",
+      "note": "The photo shows the CAN group. With Ethernet on the right, this is the lower left header. Pin 1 is on the left.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CAN-H",
+          "type": "CAN",
+          "signal": "MCU_MCAN1_H"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 3,
+          "label": "CAN-L",
+          "type": "CAN",
+          "signal": "MCU_MCAN1_L"
+        }
+      ]
+    },
+    {
+      "id": "J6",
+      "name": "CAN6 · CAN FD",
+      "layout": "single",
+      "note": "The photo shows the CAN group. With Ethernet on the right, this is the lower right header. Pin 1 is on the left.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "CAN-H",
+          "type": "CAN",
+          "signal": "MCAN6_H"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 3,
+          "label": "CAN-L",
+          "type": "CAN",
+          "signal": "MCAN6_L"
+        }
+      ]
+    }
+  ]
+}

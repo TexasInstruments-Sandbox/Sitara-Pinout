@@ -1,0 +1,1512 @@
+{
+  "id": "sk-am62b",
+  "name": "SK-AM62B",
+  "soc": "AM6254",
+  "vendor": "Texas Instruments",
+  "description": "Starter kit with a quad-core Cortex-A53 and a Cortex-M4F.",
+  "sources": [
+    {
+      "title": "User guide SPRUJ40F · Tables 2-27–2-29",
+      "url": "https://www.ti.com/lit/ug/spruj40f/spruj40f.pdf#page=58"
+    },
+    {
+      "title": "PROC114A1 schematic and PCB nets · Sheets 32–34, 37, 42 (ZIP)",
+      "url": "https://www.ti.com/lit/zip/SPRR481"
+    },
+    {
+      "title": "AM625 data sheet · Table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am625.pdf#page=12"
+    },
+    {
+      "title": "SK-AM62B product page",
+      "url": "https://www.ti.com/tool/SK-AM62B"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J3",
+      "name": "User expansion",
+      "layout": "odd-even",
+      "note": "Pin 1 is at the upper left. Odd pins run down the left column. Do not power the board through this header or drive inputs while the board is off.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC3V3_EXP",
+          "note": "Switched 3.3 V output. The expansion rail supplies up to 500 mA in total."
+        },
+        {
+          "n": 2,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC5V0_EXP",
+          "note": "Switched 5 V output. The expansion rail supplies up to 155 mA in total."
+        },
+        {
+          "n": 3,
+          "label": "I2C2_SDA",
+          "type": "I2C",
+          "signal": "EXP_I2C2_SDA",
+          "gpio": "GPIO0_44",
+          "ball": "K24",
+          "alt": [
+            "GPMC0_CSn3",
+            "GPMC0_A20",
+            "UART4_TXD",
+            "MCASP1_AXR5",
+            "TRC_DATA18",
+            "MCASP1_ACLKR"
+          ],
+          "mux": {
+            "GPMC0_CSn3": 0,
+            "I2C2_SDA": 1,
+            "GPMC0_A20": 2,
+            "UART4_TXD": 3,
+            "MCASP1_AXR5": 4,
+            "TRC_DATA18": 6,
+            "GPIO0_44": 7,
+            "MCASP1_ACLKR": 8
+          },
+          "note": "I2C2 reaches this header through an I²C switch shared with CSI. Other pad functions may not pass through the switch."
+        },
+        {
+          "n": 4,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC5V0_EXP",
+          "note": "Switched 5 V output. The expansion rail supplies up to 155 mA in total."
+        },
+        {
+          "n": 5,
+          "label": "I2C2_SCL",
+          "type": "I2C",
+          "signal": "EXP_I2C2_SCL",
+          "gpio": "GPIO0_43",
+          "ball": "K22",
+          "alt": [
+            "GPMC0_CSn2",
+            "MCASP1_AXR4",
+            "UART4_RXD",
+            "PR0_PRU0_GPO19",
+            "PR0_PRU0_GPI19",
+            "TRC_DATA17",
+            "MCASP1_AFSR"
+          ],
+          "mux": {
+            "GPMC0_CSn2": 0,
+            "I2C2_SCL": 1,
+            "MCASP1_AXR4": 2,
+            "UART4_RXD": 3,
+            "PR0_PRU0_GPO19": 4,
+            "PR0_PRU0_GPI19": 5,
+            "TRC_DATA17": 6,
+            "GPIO0_43": 7,
+            "MCASP1_AFSR": 8
+          },
+          "note": "I2C2 reaches this header through an I²C switch shared with CSI. Other pad functions may not pass through the switch."
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 7,
+          "label": "CLKOUT0",
+          "type": "Other",
+          "signal": "EXP_CLKOUT0",
+          "gpio": "GPIO1_30",
+          "ball": "A18",
+          "alt": [
+            "EXT_REFCLK1",
+            "SYNC1_OUT",
+            "SPI2_CS3",
+            "SYSCLKOUT0",
+            "TIMER_IO4",
+            "CP_GEMAC_CPTS0_RFT_CLK",
+            "ECAP0_IN_APWM_OUT"
+          ],
+          "mux": {
+            "EXT_REFCLK1": 0,
+            "SYNC1_OUT": 1,
+            "SPI2_CS3": 2,
+            "SYSCLKOUT0": 3,
+            "TIMER_IO4": 4,
+            "CLKOUT0": 5,
+            "CP_GEMAC_CPTS0_RFT_CLK": 6,
+            "GPIO1_30": 7,
+            "ECAP0_IN_APWM_OUT": 8
+          }
+        },
+        {
+          "n": 8,
+          "label": "UART5_TXD",
+          "type": "UART",
+          "signal": "EXP_UART5_TXD",
+          "gpio": "GPIO1_25",
+          "ball": "E15",
+          "alt": [
+            "MCAN0_RX",
+            "TIMER_IO3",
+            "SYNC3_OUT",
+            "UART1_RIn",
+            "EQEP2_S",
+            "PR0_UART0_TXD",
+            "MCASP2_AXR1",
+            "EHRPWM_TZn_IN4"
+          ],
+          "mux": {
+            "MCAN0_RX": 0,
+            "UART5_TXD": 1,
+            "TIMER_IO3": 2,
+            "SYNC3_OUT": 3,
+            "UART1_RIn": 4,
+            "EQEP2_S": 5,
+            "PR0_UART0_TXD": 6,
+            "GPIO1_25": 7,
+            "MCASP2_AXR1": 8,
+            "EHRPWM_TZn_IN4": 9
+          }
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 10,
+          "label": "UART5_RXD",
+          "type": "UART",
+          "signal": "EXP_UART5_RXD",
+          "gpio": "GPIO1_24",
+          "ball": "C15",
+          "alt": [
+            "MCAN0_TX",
+            "TIMER_IO2",
+            "SYNC2_OUT",
+            "UART1_DTRn",
+            "EQEP2_I",
+            "PR0_UART0_RXD",
+            "MCASP2_AXR0",
+            "EHRPWM_TZn_IN3"
+          ],
+          "mux": {
+            "MCAN0_TX": 0,
+            "UART5_RXD": 1,
+            "TIMER_IO2": 2,
+            "SYNC2_OUT": 3,
+            "UART1_DTRn": 4,
+            "EQEP2_I": 5,
+            "PR0_UART0_RXD": 6,
+            "GPIO1_24": 7,
+            "MCASP2_AXR0": 8,
+            "EHRPWM_TZn_IN3": 9
+          }
+        },
+        {
+          "n": 11,
+          "label": "SPI2_CS1",
+          "type": "SPI",
+          "signal": "EXP_SPI2_CS1",
+          "gpio": "GPIO1_11",
+          "ball": "B20",
+          "alt": [
+            "MCASP0_ACLKX",
+            "ECAP2_IN_APWM_OUT",
+            "EQEP1_A"
+          ],
+          "mux": {
+            "MCASP0_ACLKX": 0,
+            "SPI2_CS1": 1,
+            "ECAP2_IN_APWM_OUT": 2,
+            "GPIO1_11": 7,
+            "EQEP1_A": 8
+          }
+        },
+        {
+          "n": 12,
+          "label": "SPI2_CS0",
+          "type": "SPI",
+          "signal": "EXP_SPI2_CS0/EHRPWM0_A",
+          "gpio": "GPIO1_13",
+          "ball": "E19",
+          "alt": [
+            "MCASP0_AFSR",
+            "UART1_RXD",
+            "EHRPWM0_A",
+            "EQEP1_S"
+          ],
+          "mux": {
+            "MCASP0_AFSR": 0,
+            "SPI2_CS0": 1,
+            "UART1_RXD": 2,
+            "EHRPWM0_A": 6,
+            "GPIO1_13": 7,
+            "EQEP1_S": 8
+          },
+          "note": "Routed through the UART1 switch. Select the expansion path before using this contact."
+        },
+        {
+          "n": 13,
+          "label": "GPIO0_42",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_42",
+          "gpio": "GPIO0_42",
+          "ball": "L21",
+          "alt": [
+            "GPMC0_CSn1",
+            "PR0_PRU1_GPO16",
+            "PR0_PRU1_GPI16",
+            "MCASP2_AXR15",
+            "PR0_PRU0_GPO18",
+            "PR0_PRU0_GPI18",
+            "TRC_DATA16"
+          ],
+          "mux": {
+            "GPMC0_CSn1": 0,
+            "PR0_PRU1_GPO16": 1,
+            "PR0_PRU1_GPI16": 2,
+            "MCASP2_AXR15": 3,
+            "PR0_PRU0_GPO18": 4,
+            "PR0_PRU0_GPI18": 5,
+            "TRC_DATA16": 6,
+            "GPIO0_42": 7
+          }
+        },
+        {
+          "n": 14,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 15,
+          "label": "GPIO1_22",
+          "type": "GPIO",
+          "signal": "EXP_GPIO1_22",
+          "gpio": "GPIO1_22",
+          "ball": "A15",
+          "alt": [
+            "UART0_CTSn",
+            "SPI0_CS2",
+            "I2C3_SCL",
+            "UART2_RXD",
+            "TIMER_IO6",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_ECAP0_SYNC_OUT",
+            "MCASP2_AFSX",
+            "MMC2_SDCD"
+          ],
+          "mux": {
+            "UART0_CTSn": 0,
+            "SPI0_CS2": 1,
+            "I2C3_SCL": 2,
+            "UART2_RXD": 3,
+            "TIMER_IO6": 4,
+            "AUDIO_EXT_REFCLK0": 5,
+            "PR0_ECAP0_SYNC_OUT": 6,
+            "GPIO1_22": 7,
+            "MCASP2_AFSX": 8,
+            "MMC2_SDCD": 9
+          },
+          "note": "PROC114A1 schematic sheets 33 and 42 route this pin to GPIO1_22 at A15. The user guide lists GPIO0_32."
+        },
+        {
+          "n": 16,
+          "label": "GPIO0_38",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_38",
+          "gpio": "GPIO0_38",
+          "ball": "V25",
+          "alt": [
+            "GPMC0_WAIT1",
+            "VOUT0_EXTPCLKIN",
+            "GPMC0_A21",
+            "UART6_RXD",
+            "EQEP2_I"
+          ],
+          "mux": {
+            "GPMC0_WAIT1": 0,
+            "VOUT0_EXTPCLKIN": 1,
+            "GPMC0_A21": 2,
+            "UART6_RXD": 3,
+            "GPIO0_38": 7,
+            "EQEP2_I": 8
+          }
+        },
+        {
+          "n": 17,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC3V3_EXP",
+          "note": "Switched 3.3 V output. The expansion rail supplies up to 500 mA in total."
+        },
+        {
+          "n": 18,
+          "label": "GPIO0_39",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_39",
+          "gpio": "GPIO0_39",
+          "ball": "K25",
+          "alt": [
+            "GPMC0_WPn",
+            "AUDIO_EXT_REFCLK1",
+            "GPMC0_A22",
+            "UART6_TXD",
+            "PR0_PRU0_GPO15",
+            "PR0_PRU0_GPI15",
+            "TRC_DATA13"
+          ],
+          "mux": {
+            "GPMC0_WPn": 0,
+            "AUDIO_EXT_REFCLK1": 1,
+            "GPMC0_A22": 2,
+            "UART6_TXD": 3,
+            "PR0_PRU0_GPO15": 4,
+            "PR0_PRU0_GPI15": 5,
+            "TRC_DATA13": 6,
+            "GPIO0_39": 7
+          }
+        },
+        {
+          "n": 19,
+          "label": "SPI0_D0",
+          "type": "SPI",
+          "signal": "EXP_SPI0_D0",
+          "gpio": "GPIO1_18",
+          "ball": "B13",
+          "alt": [
+            "CP_GEMAC_CPTS0_HW1TSPUSH",
+            "EHRPWM1_B"
+          ],
+          "mux": {
+            "SPI0_D0": 0,
+            "CP_GEMAC_CPTS0_HW1TSPUSH": 1,
+            "EHRPWM1_B": 2,
+            "GPIO1_18": 7
+          }
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 21,
+          "label": "SPI0_D1",
+          "type": "SPI",
+          "signal": "EXP_SPI0_D1",
+          "gpio": "GPIO1_19",
+          "ball": "B14",
+          "alt": [
+            "CP_GEMAC_CPTS0_HW2TSPUSH",
+            "EHRPWM_TZn_IN0"
+          ],
+          "mux": {
+            "SPI0_D1": 0,
+            "CP_GEMAC_CPTS0_HW2TSPUSH": 1,
+            "EHRPWM_TZn_IN0": 2,
+            "GPIO1_19": 7
+          }
+        },
+        {
+          "n": 22,
+          "label": "GPIO0_14",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_14",
+          "gpio": "GPIO0_14",
+          "ball": "E24",
+          "alt": [
+            "OSPI0_CSn3",
+            "OSPI0_RESET_OUT0",
+            "OSPI0_ECC_FAIL",
+            "MCASP1_ACLKR",
+            "MCASP1_AXR3",
+            "UART5_TXD"
+          ],
+          "mux": {
+            "OSPI0_CSn3": 0,
+            "OSPI0_RESET_OUT0": 1,
+            "OSPI0_ECC_FAIL": 2,
+            "MCASP1_ACLKR": 3,
+            "MCASP1_AXR3": 4,
+            "UART5_TXD": 5,
+            "GPIO0_14": 7
+          },
+          "note": "A level translator sits between the header and the processor."
+        },
+        {
+          "n": 23,
+          "label": "SPI0_CLK",
+          "type": "SPI",
+          "signal": "EXP_SPI0_CLK",
+          "gpio": "GPIO1_17",
+          "ball": "A14",
+          "alt": [
+            "CP_GEMAC_CPTS0_TS_SYNC",
+            "EHRPWM1_A"
+          ],
+          "mux": {
+            "SPI0_CLK": 0,
+            "CP_GEMAC_CPTS0_TS_SYNC": 1,
+            "EHRPWM1_A": 2,
+            "GPIO1_17": 7
+          }
+        },
+        {
+          "n": 24,
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "signal": "EXP_SPI0_CS0",
+          "gpio": "GPIO1_15",
+          "ball": "A13",
+          "alt": [
+            "EHRPWM0_A",
+            "PR0_ECAP0_SYNC_IN"
+          ],
+          "mux": {
+            "SPI0_CS0": 0,
+            "EHRPWM0_A": 2,
+            "PR0_ECAP0_SYNC_IN": 6,
+            "GPIO1_15": 7
+          }
+        },
+        {
+          "n": 25,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 26,
+          "label": "SPI0_CS1",
+          "type": "SPI",
+          "signal": "EXP_SPI0_CS1",
+          "gpio": "GPIO1_16",
+          "ball": "C13",
+          "alt": [
+            "CP_GEMAC_CPTS0_TS_COMP",
+            "EHRPWM0_B",
+            "ECAP0_IN_APWM_OUT",
+            "EHRPWM_TZn_IN5"
+          ],
+          "mux": {
+            "SPI0_CS1": 0,
+            "CP_GEMAC_CPTS0_TS_COMP": 1,
+            "EHRPWM0_B": 2,
+            "ECAP0_IN_APWM_OUT": 3,
+            "GPIO1_16": 7,
+            "EHRPWM_TZn_IN5": 9
+          }
+        },
+        {
+          "n": 27,
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "SoC_I2C0_SDA",
+          "gpio": "GPIO1_27",
+          "ball": "A16",
+          "alt": [
+            "PR0_IEP0_EDIO_DATA_IN_OUT31",
+            "SPI2_CS2",
+            "TIMER_IO5",
+            "UART1_DSRn",
+            "EQEP2_B",
+            "EHRPWM_SOCB",
+            "ECAP2_IN_APWM_OUT"
+          ],
+          "mux": {
+            "I2C0_SDA": 0,
+            "PR0_IEP0_EDIO_DATA_IN_OUT31": 1,
+            "SPI2_CS2": 2,
+            "TIMER_IO5": 3,
+            "UART1_DSRn": 4,
+            "EQEP2_B": 5,
+            "EHRPWM_SOCB": 6,
+            "GPIO1_27": 7,
+            "ECAP2_IN_APWM_OUT": 8
+          },
+          "note": "Shared I²C bus. Check the board address map for devices already connected."
+        },
+        {
+          "n": 28,
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "SoC_I2C0_SCL",
+          "gpio": "GPIO1_26",
+          "ball": "B16",
+          "alt": [
+            "PR0_IEP0_EDIO_DATA_IN_OUT30",
+            "SYNC0_OUT",
+            "OBSCLK0",
+            "UART1_DCDn",
+            "EQEP2_A",
+            "EHRPWM_SOCA",
+            "ECAP1_IN_APWM_OUT",
+            "SPI2_CS0"
+          ],
+          "mux": {
+            "I2C0_SCL": 0,
+            "PR0_IEP0_EDIO_DATA_IN_OUT30": 1,
+            "SYNC0_OUT": 2,
+            "OBSCLK0": 3,
+            "UART1_DCDn": 4,
+            "EQEP2_A": 5,
+            "EHRPWM_SOCA": 6,
+            "GPIO1_26": 7,
+            "ECAP1_IN_APWM_OUT": 8,
+            "SPI2_CS0": 9
+          },
+          "note": "Shared I²C bus. Check the board address map for devices already connected."
+        },
+        {
+          "n": 29,
+          "label": "GPIO0_36",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_36",
+          "gpio": "GPIO0_36",
+          "ball": "N20",
+          "alt": [
+            "GPMC0_BE1n",
+            "MCASP2_AXR12",
+            "PR0_PRU0_GPO13",
+            "PR0_PRU0_GPI13",
+            "TRC_DATA11"
+          ],
+          "mux": {
+            "GPMC0_BE1n": 0,
+            "MCASP2_AXR12": 3,
+            "PR0_PRU0_GPO13": 4,
+            "PR0_PRU0_GPI13": 5,
+            "TRC_DATA11": 6,
+            "GPIO0_36": 7
+          }
+        },
+        {
+          "n": 30,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 31,
+          "label": "GPIO0_33",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_33",
+          "gpio": "GPIO0_33",
+          "ball": "L24",
+          "alt": [
+            "GPMC0_OEn_REn",
+            "MCASP1_AXR1",
+            "PR0_PRU0_GPO10",
+            "PR0_PRU0_GPI10",
+            "TRC_DATA8"
+          ],
+          "mux": {
+            "GPMC0_OEn_REn": 0,
+            "MCASP1_AXR1": 2,
+            "PR0_PRU0_GPO10": 4,
+            "PR0_PRU0_GPI10": 5,
+            "TRC_DATA8": 6,
+            "GPIO0_33": 7
+          }
+        },
+        {
+          "n": 32,
+          "label": "GPIO0_40",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_40/PR0_ECAP0_IN_APWM_OUT",
+          "gpio": "GPIO0_40",
+          "ball": "M22",
+          "alt": [
+            "GPMC0_DIR",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "MCASP2_AXR13",
+            "PR0_PRU0_GPO16",
+            "PR0_PRU0_GPI16",
+            "TRC_DATA14",
+            "EQEP2_S"
+          ],
+          "mux": {
+            "GPMC0_DIR": 0,
+            "PR0_ECAP0_IN_APWM_OUT": 1,
+            "MCASP2_AXR13": 3,
+            "PR0_PRU0_GPO16": 4,
+            "PR0_PRU0_GPI16": 5,
+            "TRC_DATA14": 6,
+            "GPIO0_40": 7,
+            "EQEP2_S": 8
+          }
+        },
+        {
+          "n": 33,
+          "label": "EHRPWM1_B",
+          "type": "PWM",
+          "signal": "EXP_EHRPWM1_B",
+          "gpio": "GPIO1_10",
+          "ball": "E18",
+          "alt": [
+            "MCASP0_AXR0",
+            "PR0_ECAP0_IN_APWM_OUT",
+            "AUDIO_EXT_REFCLK0",
+            "PR0_UART0_TXD",
+            "EQEP0_I"
+          ],
+          "mux": {
+            "MCASP0_AXR0": 0,
+            "PR0_ECAP0_IN_APWM_OUT": 1,
+            "AUDIO_EXT_REFCLK0": 2,
+            "PR0_UART0_TXD": 5,
+            "EHRPWM1_B": 6,
+            "GPIO1_10": 7,
+            "EQEP0_I": 8
+          }
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 35,
+          "label": "SPI2_D1",
+          "type": "SPI",
+          "signal": "EXP_SPI2_D1/ECAP2_IN_APWM_OUT",
+          "gpio": "GPIO1_8",
+          "ball": "A19",
+          "alt": [
+            "MCASP0_AXR2",
+            "UART1_RTSn",
+            "UART6_TXD",
+            "PR0_IEP0_EDIO_DATA_IN_OUT29",
+            "ECAP2_IN_APWM_OUT",
+            "PR0_UART0_TXD",
+            "EQEP0_B"
+          ],
+          "mux": {
+            "MCASP0_AXR2": 0,
+            "SPI2_D1": 1,
+            "UART1_RTSn": 2,
+            "UART6_TXD": 3,
+            "PR0_IEP0_EDIO_DATA_IN_OUT29": 4,
+            "ECAP2_IN_APWM_OUT": 5,
+            "PR0_UART0_TXD": 6,
+            "GPIO1_8": 7,
+            "EQEP0_B": 8
+          },
+          "note": "Routed through the UART1 switch. Select the expansion path before using this contact."
+        },
+        {
+          "n": 36,
+          "label": "SPI2_CS2",
+          "type": "SPI",
+          "signal": "EXP_SPI2_CS2",
+          "gpio": "GPIO1_9",
+          "ball": "B18",
+          "alt": [
+            "MCASP0_AXR1",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EHRPWM1_A",
+            "EQEP0_S"
+          ],
+          "mux": {
+            "MCASP0_AXR1": 0,
+            "SPI2_CS2": 1,
+            "ECAP1_IN_APWM_OUT": 2,
+            "PR0_UART0_RXD": 5,
+            "EHRPWM1_A": 6,
+            "GPIO1_9": 7,
+            "EQEP0_S": 8
+          }
+        },
+        {
+          "n": 37,
+          "label": "GPIO0_41",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_41",
+          "gpio": "GPIO0_41",
+          "ball": "M21",
+          "alt": [
+            "GPMC0_CSn0",
+            "MCASP2_AXR14",
+            "PR0_PRU0_GPO17",
+            "PR0_PRU0_GPI17",
+            "TRC_DATA15"
+          ],
+          "mux": {
+            "GPMC0_CSn0": 0,
+            "MCASP2_AXR14": 3,
+            "PR0_PRU0_GPO17": 4,
+            "PR0_PRU0_GPI17": 5,
+            "TRC_DATA15": 6,
+            "GPIO0_41": 7
+          }
+        },
+        {
+          "n": 38,
+          "label": "SPI2_D0",
+          "type": "SPI",
+          "signal": "EXP_SPI2_D0",
+          "gpio": "GPIO1_7",
+          "ball": "B19",
+          "alt": [
+            "MCASP0_AXR3",
+            "UART1_CTSn",
+            "UART6_RXD",
+            "PR0_IEP0_EDIO_DATA_IN_OUT28",
+            "ECAP1_IN_APWM_OUT",
+            "PR0_UART0_RXD",
+            "EQEP0_A"
+          ],
+          "mux": {
+            "MCASP0_AXR3": 0,
+            "SPI2_D0": 1,
+            "UART1_CTSn": 2,
+            "UART6_RXD": 3,
+            "PR0_IEP0_EDIO_DATA_IN_OUT28": 4,
+            "ECAP1_IN_APWM_OUT": 5,
+            "PR0_UART0_RXD": 6,
+            "GPIO1_7": 7,
+            "EQEP0_A": 8
+          },
+          "note": "Routed through the UART1 switch. Select the expansion path before using this contact."
+        },
+        {
+          "n": 39,
+          "label": "HAT_DETECT",
+          "type": "Other",
+          "signal": "EXP_HAT_DETECT",
+          "note": "Active-low add-on board detect input to the I/O expander. This pin is not ground."
+        },
+        {
+          "n": 40,
+          "label": "SPI2_CLK",
+          "type": "SPI",
+          "signal": "EXP_SPI2_CLK",
+          "gpio": "GPIO1_14",
+          "ball": "A20",
+          "alt": [
+            "MCASP0_ACLKR",
+            "UART1_TXD",
+            "EHRPWM0_B",
+            "EQEP1_I"
+          ],
+          "mux": {
+            "MCASP0_ACLKR": 0,
+            "SPI2_CLK": 1,
+            "UART1_TXD": 2,
+            "EHRPWM0_B": 6,
+            "GPIO1_14": 7,
+            "EQEP1_I": 8
+          },
+          "note": "Routed through the UART1 switch. Select the expansion path before using this contact."
+        }
+      ]
+    },
+    {
+      "id": "J9",
+      "name": "MCU header",
+      "layout": "odd-even",
+      "note": "Pin 1 is at the upper left. Odd pins run down the left column. MCU domain signals and reset controls. Check UART routing before connecting serial hardware.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC_3V3_SYS",
+          "note": "The 3.3 V supply for the MCU header is limited to 100 mA."
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 3,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC"
+        },
+        {
+          "n": 4,
+          "label": "MCU_SPI0_D1",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D1",
+          "gpio": "MCU_GPIO0_4",
+          "ball": "C9",
+          "mux": {
+            "MCU_SPI0_D1": 0,
+            "MCU_GPIO0_4": 7
+          }
+        },
+        {
+          "n": 5,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC"
+        },
+        {
+          "n": 6,
+          "label": "MCU_SPI0_D0",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D0",
+          "gpio": "MCU_GPIO0_3",
+          "ball": "D9",
+          "mux": {
+            "MCU_SPI0_D0": 0,
+            "MCU_GPIO0_3": 7
+          }
+        },
+        {
+          "n": 7,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 8,
+          "label": "MCU_SPI0_CS1",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CS1",
+          "gpio": "MCU_GPIO0_1",
+          "ball": "B8",
+          "alt": [
+            "MCU_OBSCLK0",
+            "MCU_SYSCLKOUT0",
+            "MCU_EXT_REFCLK0",
+            "MCU_TIMER_IO1"
+          ],
+          "mux": {
+            "MCU_SPI0_CS1": 0,
+            "MCU_OBSCLK0": 1,
+            "MCU_SYSCLKOUT0": 2,
+            "MCU_EXT_REFCLK0": 3,
+            "MCU_TIMER_IO1": 4,
+            "MCU_GPIO0_1": 7
+          }
+        },
+        {
+          "n": 9,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC"
+        },
+        {
+          "n": 10,
+          "label": "MCU_GPIO0_15",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_15",
+          "gpio": "MCU_GPIO0_15",
+          "ball": "E5",
+          "alt": [
+            "MCU_MCAN1_TX",
+            "MCU_TIMER_IO2",
+            "MCU_SPI1_CS1",
+            "MCU_EXT_REFCLK0"
+          ],
+          "mux": {
+            "MCU_MCAN1_TX": 0,
+            "MCU_TIMER_IO2": 1,
+            "MCU_SPI1_CS1": 3,
+            "MCU_EXT_REFCLK0": 4,
+            "MCU_GPIO0_15": 7
+          }
+        },
+        {
+          "n": 11,
+          "label": "MCU_GPIO0_16",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_16",
+          "gpio": "MCU_GPIO0_16",
+          "ball": "D4",
+          "alt": [
+            "MCU_MCAN1_RX",
+            "MCU_TIMER_IO3",
+            "MCU_SPI0_CS2",
+            "MCU_SPI1_CS2",
+            "MCU_SPI1_CLK"
+          ],
+          "mux": {
+            "MCU_MCAN1_RX": 0,
+            "MCU_TIMER_IO3": 1,
+            "MCU_SPI0_CS2": 2,
+            "MCU_SPI1_CS2": 3,
+            "MCU_SPI1_CLK": 4,
+            "MCU_GPIO0_16": 7
+          }
+        },
+        {
+          "n": 12,
+          "label": "MCU_UART0_CTSn",
+          "type": "UART",
+          "signal": "MCU_UART0_CTS_CONN",
+          "gpio": "MCU_GPIO0_7",
+          "ball": "A6",
+          "alt": [
+            "MCU_TIMER_IO0",
+            "MCU_SPI1_D0"
+          ],
+          "mux": {
+            "MCU_UART0_CTSn": 0,
+            "MCU_TIMER_IO0": 1,
+            "MCU_SPI1_D0": 3,
+            "MCU_GPIO0_7": 7
+          },
+          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge."
+        },
+        {
+          "n": 13,
+          "label": "MCU_UART0_RXD",
+          "type": "UART",
+          "signal": "MCU_UART0_RXD_CONN",
+          "gpio": "MCU_GPIO0_5",
+          "ball": "B5",
+          "mux": {
+            "MCU_UART0_RXD": 0,
+            "MCU_GPIO0_5": 7
+          },
+          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge."
+        },
+        {
+          "n": 14,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC"
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 16,
+          "label": "MCU_MCAN0_TX",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_TX",
+          "gpio": "MCU_GPIO0_13",
+          "ball": "D6",
+          "alt": [
+            "WKUP_TIMER_IO0",
+            "MCU_SPI0_CS3"
+          ],
+          "mux": {
+            "MCU_MCAN0_TX": 0,
+            "WKUP_TIMER_IO0": 1,
+            "MCU_SPI0_CS3": 2,
+            "MCU_GPIO0_13": 7
+          },
+          "note": "Logic-level CAN signal. Use an external CAN transceiver for a CAN bus."
+        },
+        {
+          "n": 17,
+          "label": "MCU_UART0_RTSn",
+          "type": "UART",
+          "signal": "MCU_UART0_RTS_CONN",
+          "gpio": "MCU_GPIO0_8",
+          "ball": "B6",
+          "alt": [
+            "MCU_TIMER_IO1",
+            "MCU_SPI1_D1"
+          ],
+          "mux": {
+            "MCU_UART0_RTSn": 0,
+            "MCU_TIMER_IO1": 1,
+            "MCU_SPI1_D1": 3,
+            "MCU_GPIO0_8": 7
+          },
+          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge."
+        },
+        {
+          "n": 18,
+          "label": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CLK",
+          "gpio": "MCU_GPIO0_2",
+          "ball": "A7",
+          "mux": {
+            "MCU_SPI0_CLK": 0,
+            "MCU_GPIO0_2": 7
+          }
+        },
+        {
+          "n": 19,
+          "label": "MCU_UART0_TXD",
+          "type": "UART",
+          "signal": "MCU_UART0_TXD_CONN",
+          "gpio": "MCU_GPIO0_6",
+          "ball": "A5",
+          "mux": {
+            "MCU_UART0_TXD": 0,
+            "MCU_GPIO0_6": 7
+          },
+          "note": "MCU UART0 is switched between this connector and the onboard USB-to-UART bridge."
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 21,
+          "label": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SDA",
+          "gpio": "MCU_GPIO0_18",
+          "ball": "D10",
+          "mux": {
+            "MCU_I2C0_SDA": 0,
+            "MCU_GPIO0_18": 7
+          }
+        },
+        {
+          "n": 22,
+          "label": "MCU_MCAN0_RX",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_RX",
+          "gpio": "MCU_GPIO0_14",
+          "ball": "B3",
+          "alt": [
+            "MCU_TIMER_IO0",
+            "MCU_SPI1_CS3"
+          ],
+          "mux": {
+            "MCU_MCAN0_RX": 0,
+            "MCU_TIMER_IO0": 1,
+            "MCU_SPI1_CS3": 2,
+            "MCU_GPIO0_14": 7
+          },
+          "note": "Logic-level CAN signal. Use an external CAN transceiver for a CAN bus."
+        },
+        {
+          "n": 23,
+          "label": "MCU_RESETSTATz",
+          "type": "Other",
+          "signal": "MCU_RESETSTATz",
+          "gpio": "MCU_GPIO0_21",
+          "ball": "B12",
+          "mux": {
+            "MCU_RESETSTATz": 0,
+            "MCU_GPIO0_21": 7
+          },
+          "note": "MCU reset status output."
+        },
+        {
+          "n": 24,
+          "label": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SCL",
+          "gpio": "MCU_GPIO0_17",
+          "ball": "A8",
+          "mux": {
+            "MCU_I2C0_SCL": 0,
+            "MCU_GPIO0_17": 7
+          }
+        },
+        {
+          "n": 25,
+          "label": "MCU_RESETz",
+          "type": "Other",
+          "signal": "CONN_MCU_RESETz",
+          "ball": "E11",
+          "mux": {
+            "MCU_RESETz": 0
+          },
+          "note": "Active-low MCU warm reset input."
+        },
+        {
+          "n": 26,
+          "label": "MCU_ERRORn",
+          "type": "Other",
+          "signal": "MCU_SAFETY_ERRORz_3V3",
+          "ball": "D1",
+          "mux": {
+            "MCU_ERRORn": 0
+          },
+          "note": "MCU error signal translated to 3.3 V at the header."
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 28,
+          "label": "MCU_PORz",
+          "type": "Other",
+          "signal": "CONN_MCU_PORz",
+          "ball": "D2",
+          "mux": {
+            "MCU_PORz": 0
+          },
+          "note": "Active-low power-on reset input."
+        }
+      ]
+    },
+    {
+      "id": "J10",
+      "name": "PRU header",
+      "layout": "odd-even",
+      "note": "Pin 1 is at the upper left. Odd pins run down the left column. PRU0 signals share the processor’s boot configuration pins. Avoid loading those pins during reset.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC3V3_PRU",
+          "note": "Switched 3.3 V output, limited to 500 mA."
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND"
+        },
+        {
+          "n": 3,
+          "label": "PRU_DETECT",
+          "type": "Other",
+          "signal": "PRU_DETECT",
+          "note": "Card detect input to the I/O expander."
+        },
+        {
+          "n": 4,
+          "label": "PRU_RESETz",
+          "type": "Other",
+          "signal": "PRU_RESETz",
+          "ball": "F22",
+          "alt": [
+            "RESETSTATz"
+          ],
+          "mux": {
+            "RESETSTATz": 0
+          },
+          "note": "Main reset status by default."
+        },
+        {
+          "n": 5,
+          "label": "PRU_INTn",
+          "type": "Other",
+          "signal": "PRU_INTn",
+          "gpio": "GPIO1_31",
+          "ball": "D16",
+          "alt": [
+            "EXTINTn"
+          ],
+          "mux": {
+            "EXTINTn": 0,
+            "GPIO1_31": 7
+          },
+          "note": "Shared with the Ethernet PHY interrupt."
+        },
+        {
+          "n": 6,
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "SoC_I2C0_SCL",
+          "gpio": "GPIO1_26",
+          "ball": "B16",
+          "alt": [
+            "PR0_IEP0_EDIO_DATA_IN_OUT30",
+            "SYNC0_OUT",
+            "OBSCLK0",
+            "UART1_DCDn",
+            "EQEP2_A",
+            "EHRPWM_SOCA",
+            "ECAP1_IN_APWM_OUT",
+            "SPI2_CS0"
+          ],
+          "mux": {
+            "I2C0_SCL": 0,
+            "PR0_IEP0_EDIO_DATA_IN_OUT30": 1,
+            "SYNC0_OUT": 2,
+            "OBSCLK0": 3,
+            "UART1_DCDn": 4,
+            "EQEP2_A": 5,
+            "EHRPWM_SOCA": 6,
+            "GPIO1_26": 7,
+            "ECAP1_IN_APWM_OUT": 8,
+            "SPI2_CS0": 9
+          },
+          "note": "Shared I²C bus. Check the board address map for devices already connected."
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC"
+        },
+        {
+          "n": 8,
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "SoC_I2C0_SDA",
+          "gpio": "GPIO1_27",
+          "ball": "A16",
+          "alt": [
+            "PR0_IEP0_EDIO_DATA_IN_OUT31",
+            "SPI2_CS2",
+            "TIMER_IO5",
+            "UART1_DSRn",
+            "EQEP2_B",
+            "EHRPWM_SOCB",
+            "ECAP2_IN_APWM_OUT"
+          ],
+          "mux": {
+            "I2C0_SDA": 0,
+            "PR0_IEP0_EDIO_DATA_IN_OUT31": 1,
+            "SPI2_CS2": 2,
+            "TIMER_IO5": 3,
+            "UART1_DSRn": 4,
+            "EQEP2_B": 5,
+            "EHRPWM_SOCB": 6,
+            "GPIO1_27": 7,
+            "ECAP2_IN_APWM_OUT": 8
+          },
+          "note": "Shared I²C bus. Check the board address map for devices already connected."
+        },
+        {
+          "n": 9,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC"
+        },
+        {
+          "n": 10,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC"
+        },
+        {
+          "n": 11,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC"
+        },
+        {
+          "n": 12,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC"
+        },
+        {
+          "n": 13,
+          "label": "PR0_PRU0_GPO0",
+          "type": "Other",
+          "signal": "PR0_PRU0_GPO0",
+          "gpio": "GPIO0_15",
+          "ball": "M25",
+          "alt": [
+            "GPMC0_AD0",
+            "PR0_PRU1_GPO8",
+            "PR0_PRU1_GPI8",
+            "MCASP2_AXR4",
+            "PR0_PRU0_GPI0",
+            "TRC_CLK"
+          ],
+          "mux": {
+            "GPMC0_AD0": 0,
+            "PR0_PRU1_GPO8": 1,
+            "PR0_PRU1_GPI8": 2,
+            "MCASP2_AXR4": 3,
+            "PR0_PRU0_GPO0": 4,
+            "PR0_PRU0_GPI0": 5,
+            "TRC_CLK": 6,
+            "GPIO0_15": 7
+          }
+        },
+        {
+          "n": 14,
+          "label": "PR0_PRU0_GPO1",
+          "type": "Other",
+          "signal": "PR0_PRU0_GPO1",
+          "gpio": "GPIO0_16",
+          "ball": "N23",
+          "alt": [
+            "GPMC0_AD1",
+            "PR0_PRU1_GPO9",
+            "PR0_PRU1_GPI9",
+            "MCASP2_AXR5",
+            "PR0_PRU0_GPI1",
+            "TRC_CTL"
+          ],
+          "mux": {
+            "GPMC0_AD1": 0,
+            "PR0_PRU1_GPO9": 1,
+            "PR0_PRU1_GPI9": 2,
+            "MCASP2_AXR5": 3,
+            "PR0_PRU0_GPO1": 4,
+            "PR0_PRU0_GPI1": 5,
+            "TRC_CTL": 6,
+            "GPIO0_16": 7
+          }
+        },
+        {
+          "n": 15,
+          "label": "PR0_PRU0_GPO2",
+          "type": "Other",
+          "signal": "PR0_PRU0_GPO2",
+          "gpio": "GPIO0_17",
+          "ball": "N24",
+          "alt": [
+            "GPMC0_AD2",
+            "PR0_PRU1_GPO10",
+            "PR0_PRU1_GPI10",
+            "MCASP2_AXR6",
+            "PR0_PRU0_GPI2",
+            "TRC_DATA0"
+          ],
+          "mux": {
+            "GPMC0_AD2": 0,
+            "PR0_PRU1_GPO10": 1,
+            "PR0_PRU1_GPI10": 2,
+            "MCASP2_AXR6": 3,
+            "PR0_PRU0_GPO2": 4,
+            "PR0_PRU0_GPI2": 5,
+            "TRC_DATA0": 6,
+            "GPIO0_17": 7
+          }
+        },
+        {
+          "n": 16,
+          "label": "PR0_PRU0_GPO3",
+          "type": "Other",
+          "signal": "PR0_PRU0_GPO3",
+          "gpio": "GPIO0_18",
+          "ball": "N25",
+          "alt": [
+            "GPMC0_AD3",
+            "PR0_PRU1_GPO11",
+            "PR0_PRU1_GPI11",
+            "MCASP2_AXR7",
+            "PR0_PRU0_GPI3",
+            "TRC_DATA1"
+          ],
+          "mux": {
+            "GPMC0_AD3": 0,
+            "PR0_PRU1_GPO11": 1,
+            "PR0_PRU1_GPI11": 2,
+            "MCASP2_AXR7": 3,
+            "PR0_PRU0_GPO3": 4,
+            "PR0_PRU0_GPI3": 5,
+            "TRC_DATA1": 6,
+            "GPIO0_18": 7
+          }
+        },
+        {
+          "n": 17,
+          "label": "PR0_PRU0_GPO4",
+          "type": "Other",
+          "signal": "PR0_PRU0_GPO4",
+          "gpio": "GPIO0_19",
+          "ball": "P24",
+          "alt": [
+            "GPMC0_AD4",
+            "PR0_PRU1_GPO12",
+            "PR0_PRU1_GPI12",
+            "MCASP2_AXR8",
+            "PR0_PRU0_GPI4",
+            "TRC_DATA2"
+          ],
+          "mux": {
+            "GPMC0_AD4": 0,
+            "PR0_PRU1_GPO12": 1,
+            "PR0_PRU1_GPI12": 2,
+            "MCASP2_AXR8": 3,
+            "PR0_PRU0_GPO4": 4,
+            "PR0_PRU0_GPI4": 5,
+            "TRC_DATA2": 6,
+            "GPIO0_19": 7
+          }
+        },
+        {
+          "n": 18,
+          "label": "PR0_PRU0_GPO5",
+          "type": "Other",
+          "signal": "PR0_PRU0_GPO5",
+          "gpio": "GPIO0_20",
+          "ball": "P22",
+          "alt": [
+            "GPMC0_AD5",
+            "PR0_PRU1_GPO13",
+            "PR0_PRU1_GPI13",
+            "MCASP2_AXR9",
+            "PR0_PRU0_GPI5",
+            "TRC_DATA3"
+          ],
+          "mux": {
+            "GPMC0_AD5": 0,
+            "PR0_PRU1_GPO13": 1,
+            "PR0_PRU1_GPI13": 2,
+            "MCASP2_AXR9": 3,
+            "PR0_PRU0_GPO5": 4,
+            "PR0_PRU0_GPI5": 5,
+            "TRC_DATA3": 6,
+            "GPIO0_20": 7
+          }
+        },
+        {
+          "n": 19,
+          "label": "PR0_PRU0_GPO6",
+          "type": "Other",
+          "signal": "PR0_PRU0_GPO6",
+          "gpio": "GPIO0_21",
+          "ball": "P21",
+          "alt": [
+            "GPMC0_AD6",
+            "PR0_PRU1_GPO14",
+            "PR0_PRU1_GPI14",
+            "MCASP2_AXR10",
+            "PR0_PRU0_GPI6",
+            "TRC_DATA4"
+          ],
+          "mux": {
+            "GPMC0_AD6": 0,
+            "PR0_PRU1_GPO14": 1,
+            "PR0_PRU1_GPI14": 2,
+            "MCASP2_AXR10": 3,
+            "PR0_PRU0_GPO6": 4,
+            "PR0_PRU0_GPI6": 5,
+            "TRC_DATA4": 6,
+            "GPIO0_21": 7
+          }
+        },
+        {
+          "n": 20,
+          "label": "PR0_PRU0_GPO7",
+          "type": "Other",
+          "signal": "PR0_PRU0_GPO7",
+          "gpio": "GPIO0_22",
+          "ball": "R23",
+          "alt": [
+            "GPMC0_AD7",
+            "PR0_PRU1_GPO15",
+            "PR0_PRU1_GPI15",
+            "MCASP2_AXR11",
+            "PR0_PRU0_GPI7",
+            "TRC_DATA5"
+          ],
+          "mux": {
+            "GPMC0_AD7": 0,
+            "PR0_PRU1_GPO15": 1,
+            "PR0_PRU1_GPI15": 2,
+            "MCASP2_AXR11": 3,
+            "PR0_PRU0_GPO7": 4,
+            "PR0_PRU0_GPI7": 5,
+            "TRC_DATA5": 6,
+            "GPIO0_22": 7
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "sk-am62b": {
+    "url": "https://dam.ti.com/transform/88d5bd22-189f-4a1b-ab3a-2318bccf11ea/sk-am62b-top-png",
+    "sourceSize": [
+      2000,
+      1333
+    ],
+    "sourceSHA256": "8fb4beaac49efd877b5fbec64e86b9c01a0ecfe61415ab8aadbd64f7afdc23a0",
+    "width": 1600,
+    "height": 970,
+    "sha256": "6e6c5326f7e47242d6070dc772387fcde013d618b0ad0cd5141c3686434f4ff3",
+    "markers": {
+      "J3": [
+        0.806,
+        0.1007,
+        0.8424,
+        0.6587
+      ],
+      "J9": [
+        0.3701,
+        0.1608,
+        0.4065,
+        0.5527
+      ],
+      "J10": [
+        0.321,
+        0.1608,
+        0.3552,
+        0.4433
+      ]
+    }
+  },
+  "sk-am62-lp": {
+    "url": "https://dam.ti.com/transform/6d0fa349-b4a3-41fa-aca5-71d90f3b1452/SK-AM62-LP-top",
+    "sourceSize": [
+      2000,
+      1125
+    ],
+    "sourceSHA256": "070e2a7cf79a2b90dc1d08616e6b7293cb48ea74d34039145d4540c9cbf26132",
+    "width": 948,
+    "height": 574,
+    "sha256": "4db4e44250b6522c3492159e6880f4c0a4fe46fab2e3e2e91bf3c67c03e78579",
+    "markers": {
+      "J3": [
+        0.8074,
+        0.0957,
+        0.844,
+        0.6585
+      ],
+      "J10": [
+        0.3685,
+        0.156,
+        0.4092,
+        0.5513
+      ],
+      "J11": [
+        0.3198,
+        0.156,
+        0.3563,
+        0.4374
+      ]
+    }
+  },
+  "sk-am62p": {
+    "url": "https://dam.ti.com/transform/4b48e5d7-43ba-4f82-8e08-d2d707ed4c04/SK-AM62-LP-top",
+    "sourceSize": [
+      2000,
+      1334
+    ],
+    "sourceSHA256": "5b4f87427db3e1ad83e7b5fe0ebb6359135ca9e8999e6bfbef90209fbadc48ba",
+    "width": 1600,
+    "height": 968,
+    "sha256": "e1306395d2f5971c266da034ca1151549b93f7ff79f5eb8c7252dd092ef5f2f4",
+    "markers": {
+      "J4": [
+        0.8099,
+        0.1002,
+        0.8458,
+        0.6544
+      ],
+      "J11": [
+        0.3732,
+        0.1525,
+        0.4091,
+        0.5463
+      ],
+      "J14": [
+        0.3226,
+        0.1525,
+        0.3585,
+        0.4348
+      ],
+      "J1": [
+        0.9661,
+        0.6265,
+        0.9872,
+        0.7101
+      ]
+    }
+  },
+  "sk-am62-sip": {
+    "url": "https://dam.ti.com/transform/38da360f-bc27-4775-a620-95779d1f55a2/sk-am62-sip-top-png",
+    "sourceSize": [
+      2000,
+      1334
+    ],
+    "sourceSHA256": "6c50da3359fa3fbe7a98702df3c14c1aa0c4e05df334b7836fe85d88aa1275df",
+    "width": 1600,
+    "height": 966,
+    "sha256": "553cdfd0af2a568c79600ae34db1d1359e6e698f2ef7e038e81d7b870063e999",
+    "markers": {
+      "J3": [
+        0.807,
+        0.1032,
+        0.8428,
+        0.6639
+      ],
+      "J9": [
+        0.3715,
+        0.159,
+        0.4073,
+        0.5524
+      ],
+      "J10": [
+        0.321,
+        0.159,
+        0.3568,
+        0.4375
+      ]
+    }
+  },
+  "sk-am64b": {
+    "url": "https://dam.ti.com/transform/8647ef5d-4740-4187-950f-8489d6d54901/sk-am64b-top-png",
+    "sourceSize": [
+      2000,
+      1333
+    ],
+    "sourceSHA256": "2bbca0f0a20e05d0c1158fb1951d9a210033c620557a5758856455a68d0c00e9",
+    "width": 1532,
+    "height": 1074,
+    "sha256": "6d5d7afcfdbfe9125c532587875c659c35dc048f583d984bee91e1c705e7a5ce",
+    "markers": {
+      "J4": [
+        0.7796,
+        0.0906,
+        0.8248,
+        0.6574
+      ],
+      "J9": [
+        0.2775,
+        0.148,
+        0.3202,
+        0.5462
+      ],
+      "J10": [
+        0.2173,
+        0.148,
+        0.2625,
+        0.9085
+      ]
+    }
+  },
+  "sk-tda4vm": {
+    "url": "https://dam.ti.com/transform/90032a42-0eb4-4234-951f-027ac247edfa/j721exskg01evm-top-png",
+    "sourceSize": [
+      2000,
+      1333
+    ],
+    "sourceSHA256": "64dfd1d366b511e40e13b9db9cdb96645e1748ce5c35e96415ebd45eb7651718",
+    "width": 1443,
+    "height": 1197,
+    "sha256": "40661ffe4b9a9caf61f66d0f10be5880371d57290fca09458ea7b9e8c18a490a",
+    "markers": {
+      "J3": [
+        0.2244,
+        0.9255,
+        0.6456,
+        0.9834
+      ],
+      "J1": [
+        0.8535,
+        0.948,
+        0.9228,
+        0.9802
+      ],
+      "J2": [
+        0.7708,
+        0.948,
+        0.8401,
+        0.9802
+      ],
+      "J5": [
+        0.8535,
+        0.9062,
+        0.9228,
+        0.9383
+      ],
+      "J6": [
+        0.7708,
+        0.9062,
+        0.8401,
+        0.9383
+      ]
+    }
+  },
+  "tmds64evm": {
+    "url": "https://dam.ti.com/transform/18d3847f-5cce-41e6-a6b9-84b86c2526c3/tmds64evm-top-png",
+    "sourceSize": [
+      2000,
+      1333
+    ],
+    "sourceSHA256": "28033117db0fbd433874726d6b005708743e4d6e9ed3ea66be5603e217f179f0",
+    "width": 1577,
+    "height": 1117,
+    "sha256": "2a18d362c9df1d07469cec5672c0000d68c626fec6f3f7e06524dfa89206229b",
+    "markers": {
+      "J1": [
+        0.7571,
+        0.0425,
+        0.9205,
+        0.0873
+      ],
+      "J2": [
+        0.1986,
+        0.0321,
+        0.4327,
+        0.0976
+      ],
+      "J3": [
+        0.5644,
+        0.0459,
+        0.6986,
+        0.0907
+      ],
+      "J4": [
+        0.6912,
+        0.0942,
+        0.7595,
+        0.1149
+      ],
+      "J5": [
+        0.5644,
+        0.0942,
+        0.6059,
+        0.1183
+      ],
+      "J7": [
+        0.0376,
+        0.1011,
+        0.0669,
+        0.1977
+      ],
+      "J31": [
+        0.123,
+        0.039,
+        0.1669,
+        0.0597
+      ],
+      "J32": [
+        0.0718,
+        0.039,
+        0.1157,
+        0.0597
+      ]
+    }
+  },
+  "beagley-ai": {
+    "url": "https://raw.githubusercontent.com/beagleboard/beagley-ai/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/images/beagley-ai-board-front.png",
+    "sourceSize": [
+      2003,
+      1275
+    ],
+    "sourceSHA256": "e7580fded87d622468b7ad80afe3314cf69beaa66b9ca83d9433cc566026cad2",
+    "width": 1600,
+    "height": 1018,
+    "sha256": "9a2649c8eb7aa2e40854d20c9abcb068e6d5c03d418ad4ad0e092c811da7357e",
+    "markers": {
+      "J14": [
+        0.3635,
+        0.8912,
+        0.9212,
+        0.9879
+      ],
+      "J13": [
+        0.6096,
+        0.0665,
+        0.6731,
+        0.1269
+      ],
+      "J18": [
+        0.25,
+        0.8671,
+        0.2904,
+        0.9879
+      ]
+    }
+  },
+  "tmds62levm": {
+    "url": "https://dam.ti.com/transform/e6d86f14-3a70-4db3-b1c6-157a132aa19c/TMDS62LEVM",
+    "sourceSize": [
+      2000,
+      1125
+    ],
+    "sourceSHA256": "68e9df4277e3def14b4190ce174a67f6b27e5eb7ecdcd939892a2848869d91d1",
+    "width": 1008,
+    "height": 945,
+    "sha256": "71c578b7b93397a4f368df54c482cecc09fec8c10a33fb922d20184f0b5707e4",
+    "markers": {
+      "J2": [
+        0.0256,
+        0.0086,
+        0.2927,
+        0.0453
+      ],
+      "J3": [
+        0.3042,
+        0.0086,
+        0.3919,
+        0.0453
+      ],
+      "J11": [
+        0.4072,
+        0.3022,
+        0.4415,
+        0.4
+      ],
+      "J16": [
+        0.9109,
+        0.665,
+        0.9299,
+        0.7425
+      ],
+      "J6": [
+        0.2737,
+        0.1636,
+        0.3462,
+        0.184
+      ],
+      "J18": [
+        0.9223,
+        0.7629,
+        0.9414,
+        0.8403
+      ]
+    }
+  },
+  "beaglebone-ai64": {
+    "url": "https://raw.githubusercontent.com/beagleboard/beaglebone-ai-64/7313ca3cca8a7035bd077dc51d4a9b3a40e4c1a3/doc/SRM/images/front.png",
+    "sourceSize": [
+      2202,
+      1822
+    ],
+    "sourceSHA256": "5855f0e2601736eaa7eb175c0770a21946f4c62ee663caa989fec6f32c63e3d6",
+    "width": 1600,
+    "height": 1324,
+    "sha256": "145a9879a36471f881789e0a0401ab6e9fb21de3b9c203be1afa0084f81049e5",
+    "markers": {
+      "P8": [
+        0.3288,
+        0.007,
+        0.9173,
+        0.0791
+      ],
+      "P9": [
+        0.2769,
+        0.5884,
+        0.9192,
+        0.6535
+      ],
+      "J10": [
+        0.9212,
+        0.6558,
+        0.9846,
+        0.8581
+      ],
+      "J2": [
+        0,
+        0.6023,
+        0.0365,
+        0.6837
+      ],
+      "J3": [
+        0,
+        0.6953,
+        0.0365,
+        0.7744
+      ]
+    }
+  },
+  "pocketbeagle2": {
+    "url": "https://raw.githubusercontent.com/beagleboard/pocketbeagle-2/be5f0a4a84b8279968722a813887cf7cae3e22ff/images/pocketbeagle2-back.jpg",
+    "sourceSize": [
+      3514,
+      2635
+    ],
+    "sourceSHA256": "4a98d7221e62c1c9bf5bb3fd67215dc80bbe2c530fb62e21dc9358779e65aa45",
+    "width": 1600,
+    "height": 1012,
+    "sha256": "ccfdd4327a470739d7f61b26b5fd4564362f20459d0b26107d72f5cf86d7adbf",
+    "markers": {
+      "P1": [
+        0.0772,
+        0.7902,
+        0.9064,
+        0.9398
+      ],
+      "P2": [
+        0.0772,
+        0.0701,
+        0.9064,
+        0.2197
+      ],
+      "J4": [
+        0.0072,
+        0.2695,
+        0.0877,
+        0.4357
+      ]
+    }
+  },
+  "beagleplay": {
+    "url": "https://www.beagleboard.org/app/uploads/2023/03/font.png-1.webp",
+    "sourceSize": [
+      1522,
+      1626
+    ],
+    "sourceSHA256": "93506c4aba43f9cc3fecc9960fc7288ba907df311c7c28428e6717c1012fb8d1",
+    "width": 1497,
+    "height": 1600,
+    "sha256": "8cd4dc3d1de4737791ee9c8e6d249284e6cad239ed2de6ed00373a5517931be6",
+    "markers": {
+      "J21": [
+        0.4406,
+        0.1808,
+        0.7309,
+        0.4827
+      ],
+      "J7": [
+        0.5806,
+        0.0019,
+        0.7371,
+        0.1192
+      ],
+      "J18": [
+        0.7742,
+        0.0135,
+        0.8627,
+        0.0692
+      ],
+      "J6": [
+        0.1668,
+        0.8462,
+        0.2059,
+        0.9385
+      ]
+    }
+  },
+  "beaglebadge": {
+    "url": "https://www.beagleboard.org/app/uploads/2026/05/BeagleBadge-on-lanyard-no-background.png",
+    "sourceSize": [
+      727,
+      563
+    ],
+    "sourceSHA256": "fa47121089cf40108461907c03e0e70027efab7051ba0e8b206c56aeb7a724cb",
+    "width": 726,
+    "height": 562,
+    "sha256": "ca4e4088adbccd53e52e7c7329c5e73ca2df2578806e3bae03ff58441a1b6548",
+    "markers": {
+      "J28": [
+        0.3741,
+        0.058,
+        0.6033,
+        0.0879
+      ],
+      "J27": [
+        0.6052,
+        0.0555,
+        0.8363,
+        0.0854
+      ]
+    }
+  },
+  "beaglebadge-rear": {
+    "url": "https://github.com/beagleboard/BeagleBadge/tree/913d7402e97a5b6f7b6fb2332bcc9b7b52c6a5e1/design/gerber",
+    "sourceSize": [
+      1324,
+      1600
+    ],
+    "sourceSHA256": "7c76a3f65afacad23628f2df5edc3c99ca4a3ef66155a5509b02f3e920b8347c",
+    "width": 1324,
+    "height": 1600,
+    "sha256": "fc6bb9a85688019b01aeee14da4eb7598aa7f368722d9bdd4ce2432e1622eb9c",
+    "markers": {
+      "J20-J21": [
+        0.7473,
+        0.691,
+        0.9819,
+        0.951
+      ],
+      "J6": [
+        0.0157,
+        0.941,
+        0.1004,
+        0.998
+      ],
+      "J7": [
+        0.1161,
+        0.941,
+        0.2044,
+        0.998
+      ],
+      "J25": [
+        0.0834,
+        0.803,
+        0.1971,
+        0.922
+      ]
+    }
+  },
+  "sk-am68": {
+    "url": "https://raw.githubusercontent.com/armbian/armbian.github.io/main/board-images/sk-am68.png",
+    "sourceSize": [
+      1920,
+      1080
+    ],
+    "sourceSHA256": "536ad59669bdee34fd685fae6595757b364f969ae9d6ba02d71cda2a778fe79d",
+    "width": 1166,
+    "height": 852,
+    "sha256": "437db6364dddfc5a13bbb907e5747a9f12a089fe31620ec58af5081c0cf543f2",
+    "markers": {
+      "J3": [
+        0.3886,
+        0.0321,
+        0.6017,
+        0.1715
+      ],
+      "J1": [
+        0.1198,
+        0.1848,
+        0.1804,
+        0.2943
+      ],
+      "J2": [
+        0.1198,
+        0.1848,
+        0.1804,
+        0.2943
+      ],
+      "J5": [
+        0.1198,
+        0.1848,
+        0.1804,
+        0.2943
+      ],
+      "J6": [
+        0.1198,
+        0.1848,
+        0.1804,
+        0.2943
+      ]
+    }
+  },
+  "sk-am69": {
+    "url": "https://raw.githubusercontent.com/armbian/armbian.github.io/main/board-images/sk-am69.png",
+    "sourceSize": [
+      1920,
+      1080
+    ],
+    "sourceSHA256": "8557553b5a13210448810268211cfb8ba86f9b98a1949df8e4d7f8a1eea10eed",
+    "width": 1051,
+    "height": 799,
+    "sha256": "a830b0302035a379ee54c3c628258b0307364290c94e1f39f5d2ca350aaa7697",
+    "markers": {
+      "J27": [
+        0.6822,
+        0.6068,
+        0.9616,
+        0.7695
+      ],
+      "J4": [
+        0.0213,
+        0.2635,
+        0.0455,
+        0.3379
+      ],
+      "J5": [
+        0.0428,
+        0.2565,
+        0.0643,
+        0.3272
+      ],
+      "J8": [
+        0.0401,
+        0.3131,
+        0.0643,
+        0.3839
+      ],
+      "J9": [
+        0.0616,
+        0.306,
+        0.0831,
+        0.3732
+      ]
+    }
+  }
+}
