@@ -53,7 +53,14 @@ export async function loadMap(id) {
 export function route() {
   const [id, ref, position] = location.hash.slice(1).split('/')
   const board = loaded.get(id) || boards.find((b) => b.id === id)
-  if (!board) return {}
+  if (!board) {
+    // Old links to a deferred module or carrier must never fall through to
+    // the pinout of a different assembly.
+    const product = id && products.find((p) => p.variants.some((v) => v.id === id))
+    if (!product) return {}
+    const option = product.variants.find((v) => v.id === id)
+    return { deferred: { name: product.name, ...option } }
+  }
   if (!board.headers) return { pending: id }
   const header =
     board.headers.find((h) => h.id === ref || h.pins.some((p) => p.contact?.startsWith(ref + '.'))) ||

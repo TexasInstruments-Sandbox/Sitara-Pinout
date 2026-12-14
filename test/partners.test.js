@@ -3,7 +3,7 @@ import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import test from 'node:test'
-import { listProducts, vendorOrder } from '../src/partners.js'
+import { listProducts, vendorOrder, visibleVariants } from '../src/partners.js'
 import { filterBoards, supports, types } from '../src/pins.js'
 import { screenRows } from '../src/layout.js'
 
@@ -16,6 +16,7 @@ const base = readdirSync(path('src/data')).map((f) => data('data/' + f.slice(0, 
 const products = listProducts(base, modules)
 const variants = modules.flatMap((m) => m.variants || [])
 const active = variants.filter((v) => v.count)
+const mapped = variants.filter((v) => v.count || v.draftCount)
 const load = (id) => data('partners/maps/' + id)
 const hash = (name) =>
   createHash('sha256')
@@ -51,30 +52,62 @@ test('featured firms precede the alphabetical tier groups, with local badge and 
   for (const v of order.slice(2)) assert.ok(existsSync(path('public/vendors/' + brands[v].logo)), v)
 })
 
-test('carrier search includes aliases and available filtering excludes placeholder-only matches', () => {
-  assert.equal(filterBoards(products, '', 'Dahlia', true).length, 2)
-  assert.equal(filterBoards(products, 'Toradex', 'Lotus').length, 1)
-  assert.equal(filterBoards(products, 'Toradex', 'Lotus', true).length, 0)
-  assert.equal(filterBoards(products, '', 'BeagleMod', true).length, 0)
-  assert.equal(filterBoards(products, 'BeagleBoard', 'black', true).length, 2)
+test('published boards and carrier combinations are the default, including for filtered searches', () => {
+  assert.equal(filterBoards(products, '', '').length, 42)
+  assert.equal(filterBoards(products, '', '', true).length, 88)
+  assert.equal(filterBoards(products, '', 'Mallow').length, 2)
+  assert.equal(filterBoards(products, 'Toradex', 'Lotus', true).length, 1)
+  assert.equal(filterBoards(products, 'Toradex', 'Lotus').length, 0)
+  assert.equal(filterBoards(products, '', 'BeagleMod').length, 0)
+  assert.equal(filterBoards(products, 'BeagleBoard', 'black').length, 2)
+  for (const m of products) {
+    assert.deepEqual(
+      visibleVariants(m),
+      m.variants.filter((v) => v.count),
+    )
+    assert.deepEqual(visibleVariants(m, true), m.variants)
+  }
 })
 
-test('only published options have routable maps and every pending option is tracked', () => {
+test('hold maps lacking a helpful connector photo or useful coverage, independently of the carrier', () => {
+  const tq = modules.find((m) => m.id === 'tqma65xx-tq-am65')
+  assert.equal(visibleVariants(tq).length, 0)
+  assert.ok(tq.variants.every((v) => v.needs === 'photo'))
+  for (const v of mapped) {
+    if (v.draftCount) {
+      assert.ok(!v.count && v.reason && ['photo', 'coverage'].includes(v.needs), v.id)
+    } else {
+      const { headers } = load(v.id)
+      assert.ok(!v.needs && !v.partial && photos[v.id], v.id)
+      assert.ok(
+        headers.some((h) => !/JTAG|Serial console|Debug UART/i.test(h.name)),
+        v.id,
+      )
+    }
+  }
+  assert.ok(!active.some((v) => v.id === 'conga-stda4-congatec-tda4vm'))
+  assert.deepEqual(
+    visibleVariants(modules.find((m) => m.name === 'MITYSOM-AM62A')).map((v) => v.carrier),
+    [''],
+  )
+})
+
+test('published and draft maps are accounted for and every pending option is tracked', () => {
   assert.equal(new Set(variants.map((v) => v.id)).size, variants.length)
   for (const v of variants) {
     assert.match(v.id, /^[a-z0-9-]+$/)
     assert.equal(new URL(v.source).protocol, 'https:')
     if (v.thumbnail) assert.ok(existsSync(path('public/catalog/' + v.thumbnail + '.webp')))
   }
-  assert.deepEqual(readdirSync(path('src/partners/maps')).sort(), active.map((v) => v.id + '.json').sort())
+  assert.deepEqual(readdirSync(path('src/partners/maps')).sort(), mapped.map((v) => v.id + '.json').sort())
   execFileSync(process.execPath, ['scripts/placeholders.mjs', '--check'], { cwd: path('.') })
 })
 
 test('partner contact identifiers, source links, diagrams, pin classes and routes are consistent', () => {
-  for (const v of active) {
+  for (const v of mapped) {
     const board = load(v.id)
-    assert.equal(board.headers.length, v.count)
-    assert.equal(new Set(board.headers.map((h) => h.id)).size, v.count)
+    assert.equal(board.headers.length, v.count || v.draftCount)
+    assert.equal(new Set(board.headers.map((h) => h.id)).size, v.count || v.draftCount)
     assert.ok(board.sources.length > 0)
     for (const { title, url } of board.sources) {
       assert.ok(title && new URL(url).protocol === 'https:', v.id)
@@ -97,7 +130,7 @@ test('partner contact identifiers, source links, diagrams, pin classes and route
 })
 
 test('photo hashes and normalized marker coordinates match the shipped boards', () => {
-  for (const { id } of active) {
+  for (const { id } of mapped) {
     const board = load(id)
     assert.ok(photos[id], id)
     for (const face of [id, id + '-rear']) {
@@ -133,4 +166,34 @@ test('carrier selection changes the connector set and maintains physical pin num
   assert.ok(cape.pins.some((p) => supports(p, 'CAN')))
   assert.ok(supports({ mux: { EHRPWM2A: 4 } }, 'PWM'))
   assert.ok(supports({ alt: ['dcan0_tx'] }, 'CAN'))
+})
+
+test('PICO-AM62 Mini Card slots have opposing pin-one ends and a keyed contact bank', () => {
+  const headers = load('pico-am62-aaeon-am62').headers
+  for (const [id, first, last, split] of [
+    ['CN12', [1, 2], [51, 52], 8],
+    ['CN13', [52, 51], [2, 1], 18],
+  ]) {
+    const h = headers.find((h) => h.id === id)
+    assert.equal(h.view.style, 'mini-card')
+    const grid = screenRows(h).map((row) => row.map((p) => p.n))
+    assert.deepEqual(grid[0], first)
+    assert.deepEqual(grid.at(-1), last)
+    assert.deepEqual(
+      [...grid[split - 1], ...grid[split]].sort((a, b) => a - b),
+      [15, 16, 17, 18],
+    )
+  }
+})
+
+test('all partner photos and thumbnails have transparency, including the shared Dahlia carrier', () => {
+  const files = [
+    ...Object.entries(photos).map(([id, f]) => 'boards/' + (f.file || id)),
+    ...[...modules, ...variants].filter((m) => m.thumbnail).map((m) => 'catalog/' + m.thumbnail),
+  ]
+  for (const file of new Set(files)) {
+    const webp = readFileSync(path('public/' + file + '.webp'))
+    assert.equal(webp.toString('ascii', 12, 16), 'VP8X', file)
+    assert.ok(webp[20] & 0x10, file)
+  }
 })

@@ -11,13 +11,14 @@ function section(title, rows) {
   return [
     '## ' + title,
     '',
-    '| Manufacturer | Product | Configuration | What still needs verification |',
-    '| --- | --- | --- | --- |',
+    '| Manufacturer | Product | Configuration | Needed | What to check |',
+    '| --- | --- | --- | --- | --- |',
     ...rows.flatMap((m) =>
       m.variants
         .filter((v) => !v.count)
         .map((v) => {
           const name = v.carrier || (m.variants.length > 1 ? 'Module only' : 'Board or module')
+          const need = v.needs === 'photo' ? 'Photo' : v.needs === 'coverage' ? 'Pinout coverage' : 'Pin data'
           const note =
             v.reason ||
             (v.carrier
@@ -25,7 +26,7 @@ function section(title, rows) {
               : 'Verify the contact assignments against a manufacturer pin table or schematic.')
           return (
             '| ' +
-            [m.vendor, m.name, '[' + name + '](<' + v.source + '>)', note.replaceAll('|', '\\|')].join(
+            [m.vendor, m.name, '[' + name + '](<' + v.source + '>)', need, note.replaceAll('|', '\\|')].join(
               ' | ',
             ) +
             ' |'
@@ -49,7 +50,7 @@ const result = [
     partial.length +
     ' have a working pinout alongside a pending module or carrier option. Each link opens a starting reference for verification.',
   '',
-  'A pending entry means this project has not verified the individual contacts. Additional documents may be available from the manufacturer.',
+  'A published option needs a useful view of its main connectors and substantial documented pin coverage. A debug port, a console or a few isolated contacts alone do not qualify. Draft maps stay in the repository until the gaps below are resolved.',
   '',
   ...section('Products with no published maps', only),
   ...section('Pending options on supported products', partial),

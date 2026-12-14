@@ -1,8 +1,9 @@
-import { ArrowRight, Cpu, ChevronDown } from 'lucide-react'
+import { ArrowRight, Cpu, ChevronDown, Eye, EyeOff } from 'lucide-react'
 import { products, vendors, boardLink } from './model'
-import { variantName } from './partners'
+import { variantName, visibleVariants } from './partners'
 import { filterBoards, normalize } from './pins'
 import { SearchField } from './ui'
+import { thumbnailURL } from './assets'
 import partnerBrands from './partners/brands.json'
 
 const brands = {
@@ -11,21 +12,23 @@ const brands = {
   ...partnerBrands,
 }
 
-function ProductCard({ item, selected, choose, query, available }) {
-  const variants = item.variants.filter((v) => !available || v.count)
+function ProductCard({ item, selected, choose, query, showComingSoon }) {
+  const variants = visibleVariants(item, showComingSoon)
   const matched =
     normalize(query) && variants.find((v) => normalize(v.carrier || '').includes(normalize(query)))
-  const choice = variants.find((v) => v.id === selected) || matched || variants[0]
-  const multiple = item.variants.length > 1
+  const choice =
+    variants.find((v) => v.id === selected) || matched || variants.find((v) => v.count) || variants[0]
+  const multiple = variants.length > 1
   const Tag = choice.count ? 'a' : 'div'
   const thumb = choice.thumbnail || item.thumbnail
-  const photo = thumb && './catalog/' + thumb + '.webp'
+  const photo = thumb && thumbnailURL(thumb)
   return (
     <article className={'product' + (item.headers ? '' : ' partner') + (!choice.count ? ' pending' : '')}>
       <Tag
         className="board"
         href={choice.count ? boardLink(choice) : undefined}
         aria-disabled={choice.count ? undefined : true}
+        title={choice.count ? undefined : choice.reason}
       >
         <div className="thumbnail dots">
           {photo ? (
@@ -34,7 +37,7 @@ function ProductCard({ item, selected, choose, query, available }) {
             <Cpu aria-hidden="true" />
           )}
           {!choice.count && <span className="soon">Coming soon</span>}
-          {choice.partial && <span className="soon">Partial pinout</span>}
+          {!!choice.count && choice.partial && <span className="soon">Partial pinout</span>}
         </div>
         <div className="caption">
           <div>
@@ -114,60 +117,74 @@ function BoardGroup({ name, items, choices, setChoices, ...filters }) {
   )
 }
 
-export function Catalog({ query, setQuery, vendor, setVendor, available, setAvailable, ...selection }) {
-  const matches = filterBoards(products, vendor, query)
-  const availableMatches = filterBoards(matches, vendor, query, true)
-  const list = available ? availableMatches : matches
-  const groups = vendors.map((name) => ({ name, items: list.filter((b) => b.vendor === name) }))
+export function Catalog({
+  query,
+  setQuery,
+  vendor,
+  setVendor,
+  showComingSoon,
+  setShowComingSoon,
+  ...selection
+}) {
+  const matches = filterBoards(products, '', query, showComingSoon)
+  const groups = vendors.map((name) => ({ name, items: matches.filter((b) => b.vendor === name) }))
+  const shown = groups.filter((g) => (!vendor || g.name === vendor) && g.items.length)
+  const pendingMatches =
+    !shown.length && !showComingSoon && filterBoards(products, vendor, query, true).length > 0
   const changeSearch = (q) => {
     setQuery(q)
     selection.setChoices({})
   }
+  const Icon = showComingSoon ? EyeOff : Eye
   return (
     <main className="catalog">
       <div className="catalog-head">
         <h1>Explore pinouts for TI and partner evaluation boards.</h1>
-        <SearchField
-          label="Search boards, processors or carriers"
-          placeholder="Board, processor or carrier"
-          value={query}
-          setValue={changeSearch}
-        />
+        <div className="vendors" role="group" aria-label="Board filters">
+          <SearchField
+            label="Search boards, processors or carriers"
+            placeholder="Board, processor or carrier"
+            value={query}
+            setValue={changeSearch}
+          />
+          <label className="vendor-select">
+            <select value={vendor} aria-label="Manufacturer" onChange={(e) => setVendor(e.target.value)}>
+              <option value="">All manufacturers ({matches.length})</option>
+              {groups
+                .filter((g) => g.items.length || g.name === vendor)
+                .map(({ name, items }) => (
+                  <option key={name} value={name}>
+                    {name} ({items.length})
+                  </option>
+                ))}
+            </select>
+            <ChevronDown aria-hidden="true" />
+          </label>
+          <button
+            type="button"
+            className="soon-toggle"
+            onClick={() => setShowComingSoon((visible) => !visible)}
+          >
+            <Icon aria-hidden="true" />
+            {showComingSoon ? 'Hide coming soon' : 'Show coming soon'}
+          </button>
+        </div>
       </div>
-      <div className="vendors" role="group" aria-label="Board filters">
-        <button aria-pressed={!available} onClick={() => setAvailable(false)}>
-          All boards <span>{matches.length}</span>
-        </button>
-        <button aria-pressed={available} onClick={() => setAvailable(true)}>
-          Available <span>{availableMatches.length}</span>
-        </button>
-        <label className="vendor-select">
-          <select value={vendor} aria-label="Manufacturer" onChange={(e) => setVendor(e.target.value)}>
-            <option value="">All manufacturers</option>
-            {vendors.map((name) => (
-              <option key={name}>{name}</option>
-            ))}
-          </select>
-          <ChevronDown aria-hidden="true" />
-        </label>
-      </div>
-      {groups
-        .filter((g) => g.items.length)
-        .map((group) => (
-          <BoardGroup key={group.name} {...group} {...selection} {...{ query, available }} />
-        ))}
-      {!list.length && (
+      {shown.map((group) => (
+        <BoardGroup key={group.name} {...group} {...selection} {...{ query, showComingSoon }} />
+      ))}
+      {!shown.length && (
         <div className="empty" role="status">
-          <h2>No boards found</h2>
+          <h2>{pendingMatches ? 'Matching pinouts are coming soon' : 'No boards found'}</h2>
+          {pendingMatches && <p>Use “Show coming soon” to see the matching boards and carriers.</p>}
           <button
             className="text-link"
             onClick={() => {
               setVendor('')
               changeSearch('')
-              setAvailable(false)
             }}
           >
-            Show all boards
+            Clear filters
           </button>
         </div>
       )}

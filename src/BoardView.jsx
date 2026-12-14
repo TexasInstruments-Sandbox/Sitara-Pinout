@@ -42,11 +42,13 @@ function Stage({ board, header, onHeader, expand, asset, face, showFace, connect
     marked.add(rect.join())
     const skew =
       board.id === 'sk-am68' && id === 'J3' ? -14 : board.id === 'sk-am69' && id === 'J27' ? -15 : 0
+    const rotation = images[asset].markerAngles?.[id]
     const style = {
       left: x * 100 + '%',
       top: y * 100 + '%',
       width: (end - x) * 100 + '%',
       height: (base - y) * 100 + '%',
+      ...(rotation && { transform: 'rotate(' + rotation + 'deg)' }),
       ...(skew && { transform: 'rotate(' + skew + 'deg) scaleY(.54)' }),
     }
     const name = canGroup(id) ? 'CAN group' : id
@@ -65,7 +67,7 @@ function Stage({ board, header, onHeader, expand, asset, face, showFace, connect
       />
     )
   })
-  const below = t <= 0.105 && b < 0.63
+  const below = board.product ? t <= 0.18 && b < 0.8 : t <= 0.105 && b < 0.63
   const tagStyle = { left: 50 * (l + r) + '%', top: (below ? b : t) * 100 + '%' }
   return (
     <>

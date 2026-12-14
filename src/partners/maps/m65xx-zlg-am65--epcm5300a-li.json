@@ -63,7 +63,10 @@
         }
       ],
       "note": "3.81 mm terminal block with separate isolated returns.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "LVDS",
@@ -304,7 +307,8 @@
         }
       ],
       "note": "DB9. Only pins listed in the manual are shown.",
-      "layout": "single"
+      "layout": "single",
+      "index": true
     },
     {
       "id": "COM2",
@@ -347,7 +351,8 @@
         }
       ],
       "note": "DB9. Only pins listed in the manual are shown.",
-      "layout": "single"
+      "layout": "single",
+      "index": true
     }
   ]
 }

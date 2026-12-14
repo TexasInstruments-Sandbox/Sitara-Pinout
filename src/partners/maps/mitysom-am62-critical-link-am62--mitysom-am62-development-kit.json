@@ -380,7 +380,11 @@
         }
       ],
       "note": "Use the development kit reference designators. Check the matching connector drawing before wiring.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      }
     },
     {
       "id": "J15",
@@ -692,7 +696,8 @@
         }
       ],
       "note": "Use the development kit reference designators. Check the matching connector drawing before wiring.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "index": true
     },
     {
       "id": "J9",
@@ -848,7 +853,11 @@
         }
       ],
       "note": "Use the development kit reference designators. Check the matching connector drawing before wiring.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "reverse": true,
+        "swap": true
+      }
     }
   ]
 }

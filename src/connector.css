@@ -1,3 +1,4 @@
+@import './mini-card.css';
 .connector {
   position: absolute;
   overflow: hidden;

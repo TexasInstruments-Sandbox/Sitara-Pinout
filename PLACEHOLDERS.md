@@ -2,74 +2,124 @@
 
 Generated from [the product catalog](src/partners/catalog.json) with `npm run placeholders`. Update the catalog first. The tests check that this list stays in sync.
 
-25 products have only “Coming soon” entries. Another 16 have a working pinout alongside a pending module or carrier option. Each link opens a starting reference for verification.
+46 products have only “Coming soon” entries. Another 18 have a working pinout alongside a pending module or carrier option. Each link opens a starting reference for verification.
 
-A pending entry means this project has not verified the individual contacts. Additional documents may be available from the manufacturer.
+A published option needs a useful view of its main connectors and substantial documented pin coverage. A debug port, a console or a few isolated contacts alone do not qualify. Draft maps stay in the repository until the gaps below are resolved.
 
 ## Products with no published maps
 
-| Manufacturer | Product | Configuration | What still needs verification |
-| --- | --- | --- | --- |
-| BeagleBoard | BeagleMod-AM62 | [Board or module](<https://www.beagleboard.org/boards/beaglemod-am62>) | The AM62-MQ4-16 is a solder-down OSM Size-M module. Connector assignments depend on the carrier board. No verified carrier pin map is available. |
-| Phytec | phyCORE-AM62x-DSC | [Board or module](<https://www.phytec.com/product/phycore-am62x/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Phytec | phyCORE-AM68A | [Module only](<https://www.phytec.com/product/phycore-am68a/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Phytec | phyCORE-AM68A | [phyBOARD-AM68Ax (PBA-C-27-001.A1)](<https://phytec.com/products/phyboard-am68ax-development-kit>) | Verify the connector numbers and signals for this carrier revision. |
-| Phytec | PHYFLEX-AM62L | [Module only](<https://www.phytec.eu/en/produkte/system-on-modules/phyflex-am62lx-fpsc/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Phytec | PHYFLEX-AM62L | [phyFLEX-Libra](<https://www.phytec.de/produkte/development-kits/phyflex-am62l-fpsc-kit/>) | Verify the connector numbers and signals for this carrier revision. |
-| Beacon Embedded | BEACON-AM62L | [Board or module](<https://beaconembedded.com/project/am62l-som/>) | Individual module contact assignments have not been verified. |
-| BytesAtWork | byteENGINE AM62L OSM | [Module only](<https://bytewiki.readthedocs.io/en/latest/som/am62l_osm.html>) | The module pinout workbook requires vendor access. |
-| BytesAtWork | byteENGINE AM62L OSM | [byteDEVKIT OSM AM62L](<https://bytewiki.readthedocs.io/en/latest/devkit/bytedevkit_osm_am62l.html>) | The AM62L OSM-S module is soldered to this board. Confirm header assignments in the carrier documentation. |
-| BytesAtWork | byteENGINE AM62P54 | [Board or module](<https://bytesatwork.io/en/shop/produkte/700719-byteENGINE-AM62P54.php>) | Individual module contact assignments have not been verified. |
-| Conclusive Engineering | RCHD-AM62 | [Board or module](<https://conclusive.atlassian.net/wiki/spaces/CW/pages/66879519/RCHD-AM62>) | Individual module contact assignments have not been verified. |
-| Engicam | i.Core-AM62x | [C.Touch 3.0](<https://www.engicam.com/vis-prod/102905/ctouch-carrier-board-30>) | The vendor lists this carrier for i.Core AM62x. Header contacts have not been verified. |
-| Engicam | i.Core-AM62x | [C.Touch 3.1](<https://www.engicam.com/vis-prod/103292/ctouch-31>) | The vendor lists this carrier for i.Core AM62x. Header contacts have not been verified. |
-| Engicam | i.Core-AM62x | [EDIMM 2.0 Starter Kit](<https://www.engicam.com/vis-prod/101366/EDIMM-2-0-STARTER-KIT-EDIMM-2-0-Form-Factor-Capacitive-Evaluation-Board>) | The vendor lists this carrier for i.Core AM62x. Header contacts have not been verified. |
-| Engicam | i.Core-AM62x | [Module only](<https://www.ti.com/tool/ENGCM-3P-ICORE-AM62X>) | Individual module contact assignments have not been verified. |
-| HZHYTECH | HZ-CORE-AM62X | [Module only](<https://www.ti.com/tool/HZHYT-3P-HZ-CORE-AM62X>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| HZHYTECH | HZ-CORE-AM62X | [HZ-KIT-AM62X](<https://www.ti.com/tool/HZHYT-3P-HZ-CORE-AM62X>) | Verify the connector numbers and signals for this carrier revision. |
-| Iesy | OSM-LF-AM62 | [Board or module](<https://www.ti.com/tool/IESY-3P-OSM-LF-AM62>) | Individual module contact assignments have not been verified. |
-| Kontron | SMARC-sAM67 | [Board or module](<https://www.kontron.com/landingpages/cn/products/smarc-sam67/p186374>) | SMARC contact functions have not been confirmed for this module. |
-| MYIR | MYC-YM62LX | [Module only](<https://www.myirtech.com/list.asp?id=844>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| MYIR | MYC-YM62LX | [MYD-YM62LX](<https://www.myirtech.com/list.asp?id=844>) | Verify the connector numbers and signals for this carrier revision. |
-| Octavo | OSD62X | [Board or module](<https://octavosystems.com/octavo_products/osd62x/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Technexion | AXON-AM62X | [Board or module](<https://www.ti.com/tool/TECHN-3P-SOM-AXON-AM62>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Technexion | ROVY-4VM | [Module only](<https://www.ti.com/content/dam/videos/external-videos/en-us/10/3816841626001/build-cost-effective-robots-faster-rovy-4vm.mp4/subassets/build-cost-effective-robots-faster-rovy-4vm-presentation.pdf>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Technexion | ROVY-4VM | [ROVY-EVM](<https://www.ti.com/content/dam/videos/external-videos/en-us/10/3816841626001/build-cost-effective-robots-faster-rovy-4vm.mp4/subassets/build-cost-effective-robots-faster-rovy-4vm-presentation.pdf>) | Verify the connector numbers and signals for this carrier revision. |
-| Tessolve | M2A-AM62XX | [Module only](<https://www.tessolve.com/wp-content/uploads/2023/01/TI-Module-Datasheet.pdf>) | SMARC 2.1 module. The product brief does not specify individual contacts. |
-| Tessolve | M2A-AM62XX | [TI AM62x Application Board](<https://www.tessolve.com/wp-content/uploads/2023/01/TI-Module-Datasheet.pdf#page=3>) | Tessolve documents the carrier interfaces without individual pin assignments. |
-| Tronlong | SOM-AM335 | [Module only](<https://www.tronlong.com/productinfo123.html>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Tronlong | SOM-AM335 | [TL335x-EVM-S](<https://www.tronlong.com/productinfo124.html>) | Verify the connector numbers and signals for this carrier revision. |
-| Tronlong | SOM-AM437 | [Module only](<https://www.tronlong.com/productinfo117.html>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Tronlong | SOM-AM437 | [TL437x-EVM](<https://www.tronlong.com/productinfo117.html>) | Verify the connector numbers and signals for this carrier revision. |
-| Tronlong | SOM-TL62Lx | [Module only](<https://www.tronlong.com/productinfo267.html>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Tronlong | SOM-TL62Lx | [TL62Lx-MiniEVM](<https://www.tronlong.com/upload/download/TL62Lx-MiniEVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf>) | Verify the connector numbers and signals for this carrier revision. |
-| Tronlong | SOM-TL62X | [Module only](<https://www.tronlong.com/index.php/productinfo174.html>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Tronlong | SOM-TL62X | [TL62x-EVM](<https://www.tronlong.com/upload/download/TL62x-EVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf>) | Verify the connector numbers and signals for this carrier revision. |
-| Tronlong | SOM-TL64x | [Module only](<https://www.tronlong.com/productinfo182.html>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Tronlong | SOM-TL64x | [TL64x-EVM](<https://www.tronlong.com/upload/download/TL64x-EVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf>) | Verify the connector numbers and signals for this carrier revision. |
-| Vanteon | VANWS-VGATEWAY | [Board or module](<https://vanteon.com/vgateway/>) | Individual module contact assignments have not been verified. |
-| iWave | iG-G69M | [Module only](<https://iwave-global.com/product/ti-am62lx-size-sf-osm/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| iWave | iG-G69M | [AM62Lx SBC](<https://iwave-global.com/wp-content/uploads/2025/06/TI-AM62ALx-SBC_Brochure_R1.0.pdf>) | Verify the connector numbers and signals for this carrier revision. |
-| iWave | iW-RainboW-G55M | [Module only](<https://www.iwavesystems.com/product/ti-am62ax-based-osm-lf-module/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| iWave | iW-RainboW-G55M | [TI AM62Ax OSM Development Kit](<https://www.iwavesystems.com/wp-content/uploads/2023/09/TI-AM62Ax-OSM-LF-Module_Brochure_R1.1.pdf>) | Verify the connector numbers and signals for this carrier revision. |
+| Manufacturer | Product | Configuration | Needed | What to check |
+| --- | --- | --- | --- | --- |
+| BeagleBoard | BeagleMod-AM62 | [Board or module](<https://www.beagleboard.org/boards/beaglemod-am62>) | Pin data | The AM62-MQ4-16 is a solder-down OSM Size-M module. Connector assignments depend on the carrier board. No verified carrier pin map is available. |
+| Phytec | phyCore-AM62A | [phyBOARD-Lyra (PBA-C-24.A5)](<https://phytec.com/products/phyboard-am62ax-development-kit>) | Pinout coverage | Only 9 positions on X17 are mapped. Complete the expansion pinout. |
+| Phytec | phyCore-AM62A | [Module only](<https://www.phytec.com/product/phycore-am62a/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Phytec | phyCORE-AM62x-DSC | [Board or module](<https://www.phytec.com/product/phycore-am62x/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Phytec | phyCORE-AM67x | [phyBOARD-Rigel (PBA-C-36.A2)](<https://phytec.com/products/phyboard-am67x-development-kit>) | Pinout coverage | Only 5 positions on X37 are mapped. Complete the expansion pinout. |
+| Phytec | phyCORE-AM67x | [Module only](<https://www.phytec.com/product/phycore-am67x/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Phytec | phyCORE-AM68A | [Module only](<https://www.phytec.com/product/phycore-am68a/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Phytec | phyCORE-AM68A | [phyBOARD-AM68Ax (PBA-C-27-001.A1)](<https://phytec.com/products/phyboard-am68ax-development-kit>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Phytec | PHYFLEX-AM62L | [Module only](<https://www.phytec.eu/en/produkte/system-on-modules/phyflex-am62lx-fpsc/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Phytec | PHYFLEX-AM62L | [phyFLEX-Libra](<https://www.phytec.de/produkte/development-kits/phyflex-am62l-fpsc-kit/>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Phytec | phyFLEX-AM62P | [phyFLEX-Libra](<https://phytec.com/products/phyflex%C2%AE-am62p-fpsc%C2%AE-development-kit>) | Pinout coverage | Only X10 JTAG is mapped. Document an expansion connector or the module interface. |
+| Phytec | phyFLEX-AM62P | [Module only](<https://www.phytec.com/product/phyflex-am62px/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| TQ | TQMA243XL | [MBaX4XxL](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf>) | Photo | The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed. |
+| TQ | TQMA243XL | [Module only](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-LGA/TQMaX4XxL/TQMaX4XxL.UM.0100.pdf#page=28>) | Photo | The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed. |
+| TQ | TQMA335X | [MBa335x](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa335x/MBa335x.UM.0202.pdf>) | Photo | The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed. |
+| TQ | TQMA335X | [Module only](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa335x/TQMa335x.UM.0106.pdf#page=34>) | Photo | The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed. |
+| TQ | TQMA57XX | [MBa57xx](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa57xx/MBa57xx.UM.0101.pdf>) | Photo | The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed. |
+| TQ | TQMA57XX | [Module only](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa57xx/TQMa57xx.UM.0105.pdf#page=12>) | Photo | The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed. |
+| TQ | TQMa62LxxOA-S | [Board or module](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/OSM/TQMa62LxxOA-S/TQMa62LxxOA-S.UM.0001.pdf#page=21>) | Photo | The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed. |
+| TQ | TQMA62XX | [MBa62xx](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf>) | Photo | The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed. |
+| TQ | TQMA62XX | [Module only](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa62xx/TQMa62xx.UM.0102.pdf#page=24>) | Photo | The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed. |
+| TQ | TQMA64XXL | [MBaX4XxL](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf>) | Photo | The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed. |
+| TQ | TQMA64XXL | [Module only](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-LGA/TQMaX4XxL/TQMaX4XxL.UM.0100.pdf#page=28>) | Photo | The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed. |
+| TQ | TQMA65XX | [MBa65xx](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa65xx/MBa65xx.UM.0100.pdf>) | Photo | The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed. |
+| TQ | TQMA65XX | [Module only](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa65xx/TQMa65xx.UM.0100.pdf#page=12>) | Photo | The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed. |
+| TQ | TQMa67xx / TQMa67xxL | [MBa67xx](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/MBa67xx.UM.0100.pdf>) | Photo | The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed. |
+| TQ | TQMa67xx / TQMa67xxL | [Module only](<https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/TQMa67xx.UM.0100.pdf#page=24>) | Photo | The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed. |
+| Beacon Embedded | BEACON-AM62L | [Board or module](<https://beaconembedded.com/project/am62l-som/>) | Pin data | Individual module contact assignments have not been verified. |
+| BytesAtWork | BE-AM6254 | [Module only](<https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteENGINE_AM62xx-3.pdf>) | Photo | A connector-side photo showing X1 through X4 is needed. |
+| BytesAtWork | BE-AM6254 | [byteDEVKIT AM62xx](<https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteDEVKIT_AM62xx.pdf>) | Photo | The photo shows the module alone. Show the carrier and its expansion headers. |
+| BytesAtWork | byteENGINE AM62L OSM | [Module only](<https://bytewiki.readthedocs.io/en/latest/som/am62l_osm.html>) | Pin data | The module pinout workbook requires vendor access. |
+| BytesAtWork | byteENGINE AM62L OSM | [byteDEVKIT OSM AM62L](<https://bytewiki.readthedocs.io/en/latest/devkit/bytedevkit_osm_am62l.html>) | Pin data | The AM62L OSM-S module is soldered to this board. Confirm header assignments in the carrier documentation. |
+| BytesAtWork | byteENGINE AM62P54 | [Board or module](<https://bytesatwork.io/en/shop/produkte/700719-byteENGINE-AM62P54.php>) | Pin data | Individual module contact assignments have not been verified. |
+| Conclusive Engineering | RCHD-AM62 | [Board or module](<https://conclusive.atlassian.net/wiki/spaces/CW/pages/66879519/RCHD-AM62>) | Pin data | Individual module contact assignments have not been verified. |
+| congatec | conga-STDA4 | [Board or module](<https://www.congatec.com/fileadmin/user_upload/Documents/Manual/conga-STDA4.pdf>) | Pinout coverage | Only the X1 serial console is mapped. Document the module interface or a full expansion connector. |
+| Engicam | i.Core-AM62x | [C.Touch 3.0](<https://www.engicam.com/vis-prod/102905/ctouch-carrier-board-30>) | Pin data | The vendor lists this carrier for i.Core AM62x. Header contacts have not been verified. |
+| Engicam | i.Core-AM62x | [C.Touch 3.1](<https://www.engicam.com/vis-prod/103292/ctouch-31>) | Pin data | The vendor lists this carrier for i.Core AM62x. Header contacts have not been verified. |
+| Engicam | i.Core-AM62x | [EDIMM 2.0 Starter Kit](<https://www.engicam.com/vis-prod/101366/EDIMM-2-0-STARTER-KIT-EDIMM-2-0-Form-Factor-Capacitive-Evaluation-Board>) | Pin data | The vendor lists this carrier for i.Core AM62x. Header contacts have not been verified. |
+| Engicam | i.Core-AM62x | [Module only](<https://www.ti.com/tool/ENGCM-3P-ICORE-AM62X>) | Pin data | Individual module contact assignments have not been verified. |
+| HZHYTECH | HZ-CORE-AM62X | [Module only](<https://www.ti.com/tool/HZHYT-3P-HZ-CORE-AM62X>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| HZHYTECH | HZ-CORE-AM62X | [HZ-KIT-AM62X](<https://www.ti.com/tool/HZHYT-3P-HZ-CORE-AM62X>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Iesy | OSM-LF-AM62 | [Board or module](<https://www.ti.com/tool/IESY-3P-OSM-LF-AM62>) | Pin data | Individual module contact assignments have not been verified. |
+| Kontron | OSM-S AM62L | [DK AM62L DC OSM-S](<https://docs.kontron-electronics.de/sw/ked/docs/docs/hw/am62l.html>) | Photo | The current view shows the module. A photo of X1501, X1401 and X1402 on the carrier is needed. |
+| Kontron | OSM-S AM62L | [Module only](<https://www.kontron.com/en/products/som-osm-s-am62l/p189468>) | Pin data | Individual module contact assignments have not been verified. |
+| Kontron | SMARC-sAM67 | [Board or module](<https://www.kontron.com/landingpages/cn/products/smarc-sam67/p186374>) | Pin data | SMARC contact functions have not been confirmed for this module. |
+| MYIR | MYC-YM62LX | [Module only](<https://www.myirtech.com/list.asp?id=844>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| MYIR | MYC-YM62LX | [MYD-YM62LX](<https://www.myirtech.com/list.asp?id=844>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| MYIR | MYC-YM62X | [Module only](<https://myirtech.com/down-load1.asp?id=1048>) | Photo | Only the shield is visible. A connector-side photo of the module is needed. |
+| MYIR | MYC-YM62X | [MYD-YM62X](<https://www.myirtech.com/list.asp?id=730>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Octavo | OSD62X | [Board or module](<https://octavosystems.com/octavo_products/osd62x/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Octavo | OSD62x-PM | [Module only](<https://octavosystems.com/wp-content/uploads/2025/07/OSD62x-PM-Pin-Mapping-V1.0.xlsx>) | Photo | The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed. |
+| Octavo | OSD62x-PM | [OSD62-PM-BRK](<https://octavosystems.com/wp-content/uploads/2025/08/OSD62-PM-BRK-100mil-Expansion-Header-Info.xlsx>) | Photo | The image shows the module alone. A photo of the actual carrier and its mapped headers is needed. |
+| Technexion | AXON-AM62X | [Board or module](<https://www.ti.com/tool/TECHN-3P-SOM-AXON-AM62>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Technexion | ROVY-4VM | [Module only](<https://www.ti.com/content/dam/videos/external-videos/en-us/10/3816841626001/build-cost-effective-robots-faster-rovy-4vm.mp4/subassets/build-cost-effective-robots-faster-rovy-4vm-presentation.pdf>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Technexion | ROVY-4VM | [ROVY-EVM](<https://www.ti.com/content/dam/videos/external-videos/en-us/10/3816841626001/build-cost-effective-robots-faster-rovy-4vm.mp4/subassets/build-cost-effective-robots-faster-rovy-4vm-presentation.pdf>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Tessolve | M2A-AM62XX | [Module only](<https://www.tessolve.com/wp-content/uploads/2023/01/TI-Module-Datasheet.pdf>) | Pin data | SMARC 2.1 module. The product brief does not specify individual contacts. |
+| Tessolve | M2A-AM62XX | [TI AM62x Application Board](<https://www.tessolve.com/wp-content/uploads/2023/01/TI-Module-Datasheet.pdf#page=3>) | Pin data | Tessolve documents the carrier interfaces without individual pin assignments. |
+| Tronlong | SOM-AM335 | [Module only](<https://www.tronlong.com/productinfo123.html>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Tronlong | SOM-AM335 | [TL335x-EVM-S](<https://www.tronlong.com/productinfo124.html>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Tronlong | SOM-AM437 | [Module only](<https://www.tronlong.com/productinfo117.html>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Tronlong | SOM-AM437 | [TL437x-EVM](<https://www.tronlong.com/productinfo117.html>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Tronlong | SOM-TL62Lx | [Module only](<https://www.tronlong.com/productinfo267.html>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Tronlong | SOM-TL62Lx | [TL62Lx-MiniEVM](<https://www.tronlong.com/upload/download/TL62Lx-MiniEVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Tronlong | SOM-TL62X | [Module only](<https://www.tronlong.com/index.php/productinfo174.html>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Tronlong | SOM-TL62X | [TL62x-EVM](<https://www.tronlong.com/upload/download/TL62x-EVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Tronlong | SOM-TL64x | [Module only](<https://www.tronlong.com/productinfo182.html>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Tronlong | SOM-TL64x | [TL64x-EVM](<https://www.tronlong.com/upload/download/TL64x-EVM%E5%B7%A5%E4%B8%9A%E8%AF%84%E4%BC%B0%E6%9D%BF%E8%A7%84%E6%A0%BC%E4%B9%A6.pdf>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Vanteon | VANWS-VGATEWAY | [Board or module](<https://vanteon.com/vgateway/>) | Pin data | Individual module contact assignments have not been verified. |
+| Vantron | G405 | [Board or module](<https://vt-website-service.s3.us-west-1.amazonaws.com/G405_Edge_Computing_Gateway_User_Manual_V1_4_64e0c7f657.pdf#page=19>) | Photo | The oblique enclosure view does not show which terminal groups are COM1 and COM2. A clear view of the labeled terminal blocks is needed. |
+| Vantron | VOSM62L | [Board or module](<https://vt-website-service.s3.us-west-1.amazonaws.com/VOSM_62_L_System_on_Module_Datasheet_V1_5_2e1e788ffc.pdf#page=4>) | Photo | The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed. |
+| Ezurio | CarbonAM62 | [Generic OSM Evaluation Kit](<https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit>) | Photo | The small angled view obscures the 14 header locations. Obtain a labeled overhead view of the evaluation kit. |
+| Ezurio | CarbonAM62 | [Module only](<https://www.ezurio.com/system-on-module/osm-som/carbon-am62-osm-mf-som>) | Pin data | Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts. |
+| Ezurio | CarbonAM62L | [Generic OSM Evaluation Kit](<https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit>) | Photo | The small angled view obscures the 14 header locations. Obtain a labeled overhead view of the evaluation kit. |
+| Ezurio | CarbonAM62L | [Module only](<https://www.ezurio.com/product/carbon-am62l-osm-sf-som>) | Pin data | Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts. |
+| Ezurio | CarbonAM67 | [Generic OSM Evaluation Kit](<https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit>) | Photo | The small angled view obscures the 14 header locations. Obtain a labeled overhead view of the evaluation kit. |
+| Ezurio | CarbonAM67 | [Module only](<https://www.ezurio.com/system-on-module/osm-som/carbon-am67-som>) | Pin data | Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts. |
+| iWave | iG-G69M | [Module only](<https://iwave-global.com/product/ti-am62lx-size-sf-osm/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| iWave | iG-G69M | [AM62Lx SBC](<https://iwave-global.com/wp-content/uploads/2025/06/TI-AM62ALx-SBC_Brochure_R1.0.pdf>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| iWave | iW-RainboW-G55M | [Module only](<https://www.iwavesystems.com/product/ti-am62ax-based-osm-lf-module/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| iWave | iW-RainboW-G55M | [TI AM62Ax OSM Development Kit](<https://www.iwavesystems.com/wp-content/uploads/2023/09/TI-AM62Ax-OSM-LF-Module_Brochure_R1.1.pdf>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
 
 ## Pending options on supported products
 
-| Manufacturer | Product | Configuration | What still needs verification |
-| --- | --- | --- | --- |
-| Phytec | phyCore-AM335x | [PCM-953.A3](<https://phytec.com/products/phycore-am335x-development-kit>) | Verify the connector numbers and signals for this carrier revision. |
-| Phytec | phyCore-AM57x | [PCM-948.A6](<https://phytec.com/products/phycore-am57x-development-kit>) | Verify the connector numbers and signals for this carrier revision. |
-| Phytec | phyCore-AM62A | [Module only](<https://www.phytec.com/product/phycore-am62a/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Phytec | phyCORE-AM62P | [Module only](<https://www.phytec.com/product/phycore-am62px/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Phytec | phyCORE-AM62x | [Module only](<https://www.phytec.com/product/phycore-am62x/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Phytec | phyCore-AM64x | [Module only](<https://www.phytec.com/product/phycore-am64x/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Phytec | phyCORE-AM67x | [Module only](<https://www.phytec.com/product/phycore-am67x/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Phytec | phyFLEX-AM62P | [Module only](<https://www.phytec.com/product/phyflex-am62px/>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Toradex | AQUILA-AM69 | [Lotus Carrier Board](<https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/lotus-carrier-board/>) | Toradex identifies Lotus as an Aquila carrier. Its public block diagram does not assign individual header contacts. |
-| Forlinx | FET6254-C | [Module only](<https://www.forlinx.net/product/am625x-system-on-module-127.html>) | Verify the contact assignments against a manufacturer pin table or schematic. |
-| Kontron | OSM-S AM62L | [Module only](<https://www.kontron.com/en/products/som-osm-s-am62l/p189468>) | Individual module contact assignments have not been verified. |
-| MYIR | MYC-YM62X | [MYD-YM62X](<https://www.myirtech.com/list.asp?id=730>) | Verify the connector numbers and signals for this carrier revision. |
-| WEATHINK | WTC-AM6254S | [AM6254 Industrial Evaluation Kit](<https://www.weathink.cn/products/hexinban/11.html>) | Verify the connector numbers and signals for this carrier revision. |
-| Ezurio | CarbonAM62 | [Module only](<https://www.ezurio.com/system-on-module/osm-som/carbon-am62-osm-mf-som>) | Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts. |
-| Ezurio | CarbonAM62L | [Module only](<https://www.ezurio.com/product/carbon-am62l-osm-sf-som>) | Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts. |
-| Ezurio | CarbonAM67 | [Module only](<https://www.ezurio.com/system-on-module/osm-som/carbon-am67-som>) | Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts. |
+| Manufacturer | Product | Configuration | Needed | What to check |
+| --- | --- | --- | --- | --- |
+| Phytec | phyCore-AM335x | [Module only](<https://www.phytec.com/product/phycore-am335x/>) | Photo | The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed. |
+| Phytec | phyCore-AM335x | [PCM-953.A3](<https://phytec.com/products/phycore-am335x-development-kit>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Phytec | phyCore-AM57x | [Module only](<https://www.phytec.com/product/phycore-am57x/>) | Photo | The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed. |
+| Phytec | phyCore-AM57x | [PCM-948.A6](<https://phytec.com/products/phycore-am57x-development-kit>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| Phytec | phyCORE-AM62P | [Module only](<https://www.phytec.com/product/phycore-am62px/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Phytec | phyCORE-AM62x | [Module only](<https://www.phytec.com/product/phycore-am62x/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Phytec | phyCore-AM64x | [Module only](<https://www.phytec.com/product/phycore-am64x/>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| Toradex | AQUILA-AM69 | [Module only](<https://developer.toradex.com/hardware/aquila-som-family/modules/aquila-am69/>) | Photo | The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed. |
+| Toradex | AQUILA-AM69 | [Clover Carrier Board](<https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/clover-carrier-board/>) | Photo | Clover V1.0A shows the backs of two similar expansion rows without readable J22/J23 labels. A connector-side view of the mapped V1.1 carrier is needed. |
+| Toradex | AQUILA-AM69 | [Lotus Carrier Board](<https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/lotus-carrier-board/>) | Pin data | Toradex identifies Lotus as an Aquila carrier. Its public block diagram does not assign individual header contacts. |
+| Toradex | VERDIN-AM62 | [Dahlia Carrier Board](<https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/dahlia-carrier-board/>) | Photo | The mapped expansion headers are out of focus at the far edge. A closer view of X20 and X19 is needed. |
+| Toradex | VERDIN-AM62 | [Zinnia Carrier Board](<https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/zinnia-carrier-board/>) | Photo | The field connector is visible from above, but a clear view of the contact face and pin 1 of J13 is needed. |
+| Toradex | VERDIN-AM62 | [Verdin Development Board](<https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/verdin-development-board/>) | Photo | The angled image does not distinguish the three similar X3, X6 and X16 banks. A closer labeled view is needed. |
+| Toradex | VERDIN-AM62P | [Dahlia Carrier Board](<https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/dahlia-carrier-board/>) | Photo | The mapped expansion headers are out of focus at the far edge. A closer view of X20 and X19 is needed. |
+| Toradex | VERDIN-AM62P | [Zinnia Carrier Board](<https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/zinnia-carrier-board/>) | Photo | The field connector is visible from above, but a clear view of the contact face and pin 1 of J13 is needed. |
+| Toradex | VERDIN-AM62P | [Verdin Development Board](<https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/verdin-development-board/>) | Photo | The angled image does not distinguish the three similar X3, X6 and X16 banks. A closer labeled view is needed. |
+| Forlinx | FET6254-C | [Module only](<https://www.forlinx.net/product/am625x-system-on-module-127.html>) | Pin data | Verify the contact assignments against a manufacturer pin table or schematic. |
+| WEATHINK | WTC-AM6254S | [AM6254 Industrial Evaluation Kit](<https://www.weathink.cn/products/hexinban/11.html>) | Pin data | Verify the connector numbers and signals for this carrier revision. |
+| ZLG | M335x-T | [Module only](<https://www.zlg.cn/ipc/ipc/product/id/87.html>) | Photo | The overlapping module views obscure connectors. A full connector-side view with identifiable banks is needed. |
+| ZLG | M62xx-T | [Module only](<https://manual.zlg.cn/web/#/235/9168>) | Photo | Only the component side is shown. A clear view of all four mapped module connectors is needed. |
+| ZLG | M64xx | [Module only](<https://manual.zlg.cn/web/#/230/8873>) | Photo | Only the component side is shown. A clear view of all four mapped module connectors is needed. |
+| ZLG | M65xx | [Module only](<https://www.zlg.cn/ipc/ipc/product/id/314.html>) | Photo | The overlapping module views obscure connectors. A full connector-side view with identifiable banks is needed. |
+| Critical Link | MITYSOM-AM62A | [MitySOM-AM62 Development Kit](<https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf>) | Pinout coverage | Only J9 JTAG is mapped. Document an expansion connector or the module interface. |
+| Critical Link | MITYSOM-AM62P | [MitySOM-AM62 Development Kit](<https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf>) | Pinout coverage | Only J9 JTAG is mapped. Document an expansion connector or the module interface. |
+| Variscite | VAR-SOM-AM62 | [Symphony-Board V2.1](<https://variscite.com/carrier-boards/symphony-board/>) | Photo | The low-resolution carrier photo does not distinguish J16 from J18. A clearer view of the labeled headers is needed. |
+| Variscite | VAR-SOM-AM62 | [Symphony-Board V1.7](<https://variscite.com/carrier-boards/symphony-board/>) | Photo | The image shows the module alone. A photo of the actual carrier and its mapped headers is needed. |
+| Variscite | VAR-SOM-AM62P | [Symphony-Board V2.1](<https://variscite.com/carrier-boards/symphony-board/>) | Photo | The low-resolution carrier photo does not distinguish J16 from J18. A clearer view of the labeled headers is needed. |
+| Variscite | VAR-SOM-AM62P | [Symphony-Board V1.7](<https://variscite.com/carrier-boards/symphony-board/>) | Photo | The image shows the module alone. A photo of the actual carrier and its mapped headers is needed. |

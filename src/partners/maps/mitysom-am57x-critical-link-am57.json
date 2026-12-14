@@ -5385,7 +5385,7 @@
           ]
         }
       ],
-      "note": "Use the J3 numbering in the module datasheet. Pin options are listed by signal name.",
+      "note": "J3 is on the underside of the module. Use the J3 numbering in the module datasheet. Pin options are listed by signal name.",
       "layout": "single",
       "index": true
     },
@@ -5535,7 +5535,11 @@
         }
       ],
       "note": "Numbering follows table 8 in the module datasheet. Check the probe reference voltage before use.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
     }
   ]
 }

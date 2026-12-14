@@ -466,7 +466,11 @@
         }
       ],
       "note": "Manual section 2.16. Match the pin 1 mark to the connector drawing. 2.54 mm pitch.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      }
     },
     {
       "id": "EXP2",
@@ -929,7 +933,11 @@
         }
       ],
       "note": "Manual section 2.17. Match the pin 1 mark to the connector drawing. 2.54 mm pitch.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      }
     },
     {
       "id": "DBG",
@@ -965,7 +973,10 @@
         }
       ],
       "note": "Manual section 2.3. Match the pin 1 mark to the connector drawing.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "CAN",
@@ -994,7 +1005,10 @@
         }
       ],
       "note": "Manual section 2.8. Match the pin 1 mark to the connector drawing. Isolated return.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "RS232",
@@ -1037,7 +1051,10 @@
         }
       ],
       "note": "Manual section 2.6. Match the pin 1 mark to the connector drawing. Isolated return.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "RS485",
@@ -1066,7 +1083,10 @@
         }
       ],
       "note": "Manual section 2.7. Match the pin 1 mark to the connector drawing. Isolated return.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "I2S",
@@ -1172,7 +1192,11 @@
         }
       ],
       "note": "Manual section 2.14. Match the pin 1 mark to the connector drawing.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      }
     },
     {
       "id": "LVDS",
@@ -1459,7 +1483,7 @@
           "voltage": "0 V"
         }
       ],
-      "note": "Manual section 2.12. Match the pin 1 mark to the connector drawing.",
+      "note": "LVDS0 is highlighted. LVDS1 is directly above it. Both connectors count from bottom to top. See section 2.12.",
       "layout": "single",
       "index": true
     },
@@ -1692,7 +1716,7 @@
           "voltage": null
         }
       ],
-      "note": "Manual section 2.13. Match the pin 1 mark to the connector drawing.",
+      "note": "The camera connector is on the underside. Pin 1 is at the top in the rear view in Figure 2.",
       "layout": "single",
       "index": true
     },
@@ -1723,7 +1747,10 @@
         }
       ],
       "note": "Manual section 2.1. Match the pin 1 mark to the connector drawing.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      }
     }
   ]
 }

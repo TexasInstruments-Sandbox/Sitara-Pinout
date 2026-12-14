@@ -1,7 +1,10 @@
+import { visibleVariants } from './partners.js'
+
 export const types = [
   'Power',
   'Ground',
   'GPIO',
+  'PRU',
   'I2C',
   'SPI',
   'UART',
@@ -38,6 +41,7 @@ export function matchedField(pin, header, query) {
     [pin.n, 'pin' + pin.n, header.id + pin.n, header.id + 'pin' + pin.n].some((x) => normalize(x) === needle)
   )
     return pin.label
+  if (needle === 'pru') return modesFor(pin, 'PRU')[0] || null
   if (pin.contact && normalize(pin.contact) === needle) return pin.contact
   if (/^\d+$/.test(needle)) return null
   const fields = [
@@ -57,27 +61,30 @@ export function matchedField(pin, header, query) {
   )
 }
 
-export function filterBoards(boards, vendor, query, available = false) {
+export function filterBoards(boards, vendor, query, showComingSoon = false) {
   const search = normalize(query)
-  return boards.filter(
-    (b) =>
-      (!vendor || b.vendor === vendor) &&
-      (!available || b.variants.some((v) => v.count)) &&
-      [
-        b.name,
-        b.id,
-        b.vendor,
-        b.soc,
-        b.carrier || '',
-        ...(b.variants || []).filter((v) => !available || v.count).map((v) => v.carrier || ''),
-        b.vendor === 'Texas Instruments' ? 'TI Sitara' : '',
-      ].some((field) => normalize(field).includes(search)),
-  )
+  return boards.filter((b) => {
+    if (vendor && b.vendor !== vendor) return false
+    const variants = visibleVariants(b, showComingSoon)
+    if (b.variants && !variants.length) return false
+    return [
+      b.name,
+      b.id,
+      b.vendor,
+      b.soc,
+      b.carrier || '',
+      ...variants.map((v) => v.carrier || ''),
+      b.vendor === 'Texas Instruments' ? 'TI Sitara' : '',
+    ].some((field) => normalize(field).includes(search))
+  })
 }
 
 // Match peripheral names at component boundaries. For example PRG0_UART0_RXD
 // is a UART signal, but MAIN_ERRORn is not an analog input.
 const families = {
+  // PRU direct I/O uses GPI/GPO on K3 and R30/R31 on earlier devices.
+  // PRG UART, PWM, management signals and board net names alone are not direct I/O.
+  PRU: /(?:^|[_/])PRU\d+_?(?:GP(?:IO|I|O)\d+|(?:PRU_)?R3[01][_.]\d+)(?:$|[_/])/,
   GPIO: /(?:^|_)GPIO\d*_/,
   I2C: /(?:^|_)I2C\d*_/,
   SPI: /(?:^|_)(?:O|Q)?SPI\d*_/,
@@ -97,16 +104,33 @@ export function modesFor(pin, type) {
   const names = new Set([
     ...Object.keys(pin.mux || {}),
     ...Object.keys(pin.pads || {}),
+    ...Object.keys(pin.additionalModes || {}),
+    // Some partner tables group both directions as PRU0_GPIO or give
+    // the alternate signal in parentheses, without a numbered mux table.
+    ...(type === 'PRU' && pin.label && !pin.mux ? pin.label.split(/[()\s]+/) : []),
     ...(pin.gpio?.split(' / ') || []),
     ...(pin.alt || []),
   ])
   return [...names].filter((name) => pattern.test(name.toUpperCase()))
 }
 
-export const supports = (pin, type) => type === 'All' || pin.type === type || modesFor(pin, type).length > 0
+export function primaryType(pin) {
+  if (
+    pin.type === 'Other' &&
+    pin.label &&
+    families.PRU.test(pin.label.toUpperCase()) &&
+    modesFor(pin, 'PRU').length
+  )
+    return 'PRU'
+  return pin.type
+}
+
+export const supports = (pin, type) =>
+  type === 'All' || primaryType(pin) === type || modesFor(pin, type).length > 0
 
 // The primary signal appears first, followed by the other available families
 // in the same order as the diagram controls. Each family appears only once.
 export function pinTypes(pin) {
-  return [pin.type, ...types.filter((type) => type !== pin.type && supports(pin, type))]
+  const primary = primaryType(pin)
+  return [primary, ...types.filter((type) => type !== primary && supports(pin, type))]
 }

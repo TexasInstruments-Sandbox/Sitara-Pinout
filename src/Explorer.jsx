@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { BookOpen, ArrowUpRight, ChevronDown, ChevronLeft, ChevronRight, Check, ListTree } from 'lucide-react'
 import { boards, boardLink } from './model'
-import { variantName } from './partners'
+import { variantName, visibleVariants } from './partners'
 import { BoardView } from './BoardView'
-import { assetFor, assetURL, images, boardFaces } from './assets'
+import { assetFor, assetURL, images, boardFaces, thumbnailURL } from './assets'
 import { BootModes } from './BootModes'
 import { Diagram } from './Diagram'
 import { Modal, CopyButton, SearchField } from './ui'
@@ -159,7 +159,7 @@ function Inspector({ board, header, pin, step, open, filter, highlight }) {
   )
 }
 
-export function Explorer({ board, header, pin, select }) {
+export function Explorer({ board, header, pin, select, showComingSoon }) {
   const [modal, open] = useState(() =>
     location.hash.split('/').length === 3 && window.matchMedia('(max-width: 820px)').matches ? 'details' : '',
   )
@@ -201,6 +201,7 @@ export function Explorer({ board, header, pin, select }) {
   }
   const boardMatches = modal === 'board' ? filterBoards(boards, '', boardQuery) : []
   const product = board.product
+  const variants = visibleVariants(product, showComingSoon)
   const inspector = <Inspector {...{ board, header, pin, step, open, filter, highlight }} />
   return (
     <main className="workspace">
@@ -218,7 +219,7 @@ export function Explorer({ board, header, pin, select }) {
             {board.vendor} <i>·</i> {board.soc}
           </p>
         </div>
-        {product && product.variants.length > 1 && (
+        {variants.length > 1 && (
           <label className="variant-picker">
             <span>Pinout</span>
             <select
@@ -228,7 +229,7 @@ export function Explorer({ board, header, pin, select }) {
                 location.hash = e.target.value
               }}
             >
-              {product.variants.map((option) => (
+              {variants.map((option) => (
                 <option key={option.id} value={option.id} disabled={!option.count}>
                   {variantName(product, option)}
                   {option.count ? '' : ' · Coming soon'}
@@ -260,7 +261,7 @@ export function Explorer({ board, header, pin, select }) {
               <div className="pick-list">
                 {boardMatches.map((b) => (
                   <a key={b.id} href={boardLink(b)} onClick={close}>
-                    <img loading="lazy" src={'./catalog/' + (b.thumbnail || b.id) + '.webp'} alt="" />
+                    <img loading="lazy" src={thumbnailURL(b.thumbnail || b.id)} alt="" />
                     <span>
                       {b.name}
                       {b.product?.variants.length > 1 && (

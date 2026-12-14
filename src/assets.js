@@ -29,3 +29,6 @@ export function assetURL(asset, guide = false) {
     (guide ? '-' + Object.keys(images[asset].markers).length : '')
   )
 }
+
+// Refresh cached thumbnails when the cutouts change, including shared carriers.
+export const thumbnailURL = (id) => './catalog/' + id + '.webp?v=2'

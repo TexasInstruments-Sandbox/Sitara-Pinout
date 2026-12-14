@@ -493,7 +493,8 @@
       "layout": "single",
       "view": {
         "horizontal": true,
-        "reverse": true
+        "reverse": true,
+        "style": "micro-usb"
       },
       "note": "Micro-USB mating face with pin 1 at the right. An XR21V1410 bridges USB to the debug UART.",
       "pins": [
@@ -566,7 +567,8 @@
       "name": "DC input",
       "layout": "single",
       "view": {
-        "horizontal": true
+        "horizontal": true,
+        "style": "dc-terminal"
       },
       "note": "Read the input rating on your board before applying power. Pin 1 is the positive terminal, shown at the left in the mating-face drawing.",
       "pins": [
@@ -966,8 +968,10 @@
       "id": "CN12",
       "name": "4G Mini Card",
       "layout": "odd-even",
-      "view": {},
-      "note": "Full-size 4G slot. The two columns list odd and even card contacts on opposite faces. Check the socket key before inserting a card.",
+      "view": {
+        "style": "mini-card"
+      },
+      "note": "Full-size 4G Mini Card. Pin 1 is at the upper left. The short contact bank is above the key. The card extends to the right.",
       "pins": [
         {
           "n": 1,
@@ -1334,8 +1338,12 @@
       "id": "CN13",
       "name": "Wi-Fi Mini Card",
       "layout": "odd-even",
-      "view": {},
-      "note": "Half-size Wi-Fi and Bluetooth slot. The two columns list odd and even card contacts on opposite faces. Check the socket key before inserting a card.",
+      "view": {
+        "style": "mini-card",
+        "reverse": true,
+        "swap": true
+      },
+      "note": "Half-size Wi-Fi and Bluetooth Mini Card. Pin 1 is at the lower right. The short contact bank is below the key. The card extends to the left.",
       "pins": [
         {
           "n": 1,
@@ -1702,7 +1710,8 @@
       "layout": "single",
       "view": {
         "horizontal": true,
-        "reverse": true
+        "reverse": true,
+        "style": "micro-sd"
       },
       "note": "Rear microSD slot. Looking into the socket, pin 1 is at the right.",
       "pins": [

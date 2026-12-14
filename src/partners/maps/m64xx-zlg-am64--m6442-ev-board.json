@@ -328,8 +328,12 @@
           "ball": "B12"
         }
       ],
-      "note": "Manual section 2.12. Match the pin 1 mark to the connector drawing. 2.54 mm pitch.",
-      "layout": "odd-even"
+      "note": "The lower GPIO socket starts at the upper right. Follow the odd pins to the left. See Figures 13 and 14. 2.54 mm pitch.",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
     },
     {
       "id": "J10",
@@ -644,8 +648,12 @@
           "ball": "E20"
         }
       ],
-      "note": "Manual section 2.12. Match the pin 1 mark to the connector drawing. 2.54 mm pitch.",
-      "layout": "odd-even"
+      "note": "The upper GPIO socket starts at the upper right. Follow the odd pins to the left. See Figures 13 and 14. 2.54 mm pitch.",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
     },
     {
       "id": "J11",
@@ -964,7 +972,7 @@
           "ball": "AA7"
         }
       ],
-      "note": "Manual section 2.11. Match the pin 1 mark to the connector drawing. 2.54 mm pitch.",
+      "note": "Outer GPMC socket. Pin 1 is at the top left. See Figures 12 and 14. 2.54 mm pitch.",
       "layout": "odd-even"
     },
     {
@@ -1288,7 +1296,7 @@
           "ball": "Y4"
         }
       ],
-      "note": "Manual section 2.11. Match the pin 1 mark to the connector drawing. 2.54 mm pitch.",
+      "note": "Inner GPMC socket. Pin 1 is at the top left. See Figures 12 and 14. 2.54 mm pitch.",
       "layout": "odd-even"
     },
     {
@@ -1332,7 +1340,10 @@
         }
       ],
       "note": "Manual section 2.7. Match the pin 1 mark to the connector drawing. Non-isolated port.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "J2",
@@ -1375,7 +1386,10 @@
         }
       ],
       "note": "Manual section 2.6. Match the pin 1 mark to the connector drawing. Non-isolated port.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "J3",
@@ -1454,7 +1468,10 @@
         }
       ],
       "note": "Manual section 2.3. Match the pin 1 mark to the connector drawing.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "reverse": true
+      }
     },
     {
       "id": "JTAG",
@@ -1532,7 +1549,11 @@
         }
       ],
       "note": "Manual section 2.4. Match the pin 1 mark to the connector drawing.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      }
     },
     {
       "id": "PWR",
@@ -1561,7 +1582,10 @@
         }
       ],
       "note": "Manual section 2.1. Match the pin 1 mark to the connector drawing.",
-      "layout": "single"
+      "layout": "single",
+      "view": {
+        "horizontal": true
+      }
     }
   ]
 }

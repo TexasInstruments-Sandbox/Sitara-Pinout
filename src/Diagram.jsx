@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { ChevronDown } from 'lucide-react'
-import { matchedField, modesFor, supports, types } from './pins'
+import { matchedField, modesFor, supports, primaryType, types } from './pins'
 import { screenRows } from './layout'
+import { SmallSocket } from './SmallSocket'
 import { Connector } from './Connector'
 import { SearchField } from './ui'
 
@@ -83,7 +84,7 @@ function PinSearch({ board, header, select }) {
 function Pin({ p, header, current, filter, select, matrix, right }) {
   const names = modesFor(p, filter)
   const filtered = !supports(p, filter)
-  const type = filter === 'All' || filtered ? p.type : filter
+  const type = filter === 'All' || filtered ? primaryType(p) : filter
   const label = names[0] || p.label
   const more = names.length > 1 ? ' +' + (names.length - 1) : ''
   const description = [
@@ -207,7 +208,8 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
           <strong>
             {active.count} {filter} {active.count === 1 ? 'pin' : 'pins'}
           </strong>
-          {!['Power', 'Ground', 'NC', 'Other', 'JTAG'].includes(filter) &&
+          {filter === 'PRU' && ' · Direct inputs and outputs, including alternate modes.'}
+          {!['Power', 'Ground', 'NC', 'Other', 'JTAG', 'PRU'].includes(filter) &&
             ' · Includes alternate functions. Check board routing.'}
         </div>
       )}
@@ -239,13 +241,28 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
               <span>J28 · 1–15</span>
               <span>J27 · 16–30</span>
             </div>
+          ) : style === 'mini-card' ? (
+            <div className={'mini-housing' + (header.view.reverse ? ' reversed' : '')} aria-hidden="true">
+              <span className="mini-opening" />
+              <span className="mini-key" />
+              <span className="mini-pin-one" />
+            </div>
+          ) : ['dc-terminal', 'micro-usb', 'micro-sd'].includes(style) ? (
+            <SmallSocket style={style} />
           ) : debug ? (
             <span className={'debug-housing' + (header.view.reverse ? ' reversed' : '')} aria-hidden="true" />
           ) : (
             style && <Connector {...{ board, header }} />
           )}
           {layout.map((r, row) => (
-            <div className="pin-row" key={r[0].n} style={{ '--offset-row': row - (layout.length - 1) / 2 }}>
+            <div
+              className={
+                'pin-row' +
+                (style === 'mini-card' && (header.view.reverse ? row === 18 : row === 8) ? ' after-key' : '')
+              }
+              key={r[0].n}
+              style={{ '--offset-row': row - (layout.length - 1) / 2 }}
+            >
               {r.map((p, i) => (
                 <Pin
                   key={p.n}

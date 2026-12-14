@@ -282,7 +282,11 @@
         }
       ],
       "note": "Follow the J401 numbering in the kit datasheet.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
     },
     {
       "id": "J700",
@@ -725,7 +729,11 @@
         }
       ],
       "note": "Follow the J101 numbering in the kit datasheet.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
     }
   ]
 }

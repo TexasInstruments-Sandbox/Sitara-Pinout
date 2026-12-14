@@ -11,10 +11,10 @@ import { Catalog } from './Catalog'
 import { Explorer } from './Explorer'
 
 function App() {
-  const [{ board, header, pin, pending, failed }, setRoute] = useState(route)
+  const [{ board, header, pin, pending, failed, deferred }, setRoute] = useState(route)
   const [vendor, setVendor] = useState('')
   const [query, setQuery] = useState('')
-  const [available, setAvailable] = useState(false)
+  const [showComingSoon, setShowComingSoon] = useState(false)
   const [choices, setChoices] = useState({})
   useEffect(() => {
     if (!pending) return
@@ -69,10 +69,22 @@ function App() {
           </button>
           <a href="#">All boards</a>
         </div>
+      ) : deferred ? (
+        <main className="empty catalog">
+          <h1>{[deferred.name, deferred.carrier, 'Coming soon'].filter(Boolean).join(' · ')}</h1>
+          <p>{deferred.reason || 'This pinout is still being verified.'}</p>
+          <p>
+            <a className="text-link" href="#">
+              Browse available boards
+            </a>
+          </p>
+        </main>
       ) : board ? (
-        <Explorer key={board.id} {...{ board, header, pin, select }} />
+        <Explorer key={board.id} {...{ board, header, pin, select, showComingSoon }} />
       ) : (
-        <Catalog {...{ vendor, setVendor, query, setQuery, available, setAvailable, choices, setChoices }} />
+        <Catalog
+          {...{ vendor, setVendor, query, setQuery, showComingSoon, setShowComingSoon, choices, setChoices }}
+        />
       )}
     </>
   )

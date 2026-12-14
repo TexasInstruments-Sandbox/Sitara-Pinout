@@ -1,0 +1,91 @@
+/* Scale the socket and button grid together, with the metal contacts directly
+   below the numbered buttons. The microSD latch shifts its contact row left. */
+.diagram-space.dc-terminal .diagram.across {
+  --pitch: min(17cqw, 13cqh, 83px);
+  --face-width: 4.8;
+  --face-height: 1.95;
+  --pin-depth: 1.13;
+}
+.diagram-space.micro-usb .diagram.across {
+  --pitch: min(7.3cqw, 7.1cqh, 43px);
+  --face-width: 13;
+  --face-height: 5.4;
+  --pin-depth: 2.17;
+}
+.diagram-space.micro-sd .diagram.across {
+  --pitch: min(6.62cqw, 10cqh, 46px);
+  --face-width: 14.5;
+  --face-height: 1.75;
+  --pin-depth: 0.79;
+}
+.micro-sd .across .pin-row {
+  padding-right: calc(2.9 * var(--pitch));
+}
+.diagram-space .diagram.across:has(.small-socket) {
+  --diameter: min(40px, calc(0.88 * var(--pitch)));
+  --bar: clamp(90px, 22cqh, 139px);
+  --row-height: calc(var(--bar) + var(--lead-length) + var(--diameter));
+  --gap: min(5cqh, 26px);
+  --center: calc(var(--gap) + var(--pin-depth) * var(--pitch));
+  --body: calc(var(--gap) + var(--pitch) * var(--face-height));
+  margin: max(44px, calc(46cqh - (var(--row-height) + var(--body)) / 2)) auto 0;
+  padding: 0 0 var(--body);
+  width: 100%;
+}
+.diagram.across:has(.small-socket)::before {
+  display: none;
+}
+.small-socket {
+  pointer-events: none;
+  position: absolute;
+  width: calc(var(--face-width) * var(--pitch));
+  left: 50%;
+  transform: translateX(-50%);
+  top: calc(var(--row-height) + var(--gap));
+  filter: drop-shadow(0 3px 4px #1b263435);
+}
+.small-socket + .pin-row .contact {
+  position: relative;
+}
+.small-socket + .pin-row .contact .terminal {
+  width: var(--diameter);
+  height: var(--diameter);
+  margin: 0;
+  font-size: min(1em, calc(0.54 * var(--pitch)));
+}
+.diagram.across .small-socket + .pin-row .contact .net {
+  max-width: 44px;
+  font-size: min(1em, calc(var(--pitch) * 0.7), calc((var(--bar) - 8px) * 1.56 / var(--length)));
+}
+.small-socket + .pin-row .contact::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  height: calc(var(--center) + 0.42 * var(--pitch));
+  background: linear-gradient(var(--tone), var(--tone)) center top / 1.5px var(--gap) no-repeat;
+}
+.small-socket + .pin-row .contact:is(:hover, [aria-pressed='true'])::after {
+  background-size: 2px calc(var(--center) - 0.285 * var(--pitch));
+  filter: drop-shadow(0 0 1px #fff);
+}
+.small-socket + .pin-row .contact:is(:hover, [aria-pressed='true'])::before {
+  content: '';
+  position: absolute;
+  top: calc(100% + var(--center));
+  transform: translateY(-50%);
+  width: calc(0.57 * var(--pitch));
+  aspect-ratio: 1;
+  border: 2px solid var(--tone);
+  box-shadow: 0 0 0 1px white;
+  border-radius: 4px;
+}
+@media print {
+  .diagram-space .diagram.across:has(.small-socket) {
+    --pitch: min(9mm, calc(136mm / var(--face-width)));
+    --bar: 28mm;
+    --lead-length: 6mm;
+    --gap: 5mm;
+    margin: 12mm auto 0;
+  }
+}

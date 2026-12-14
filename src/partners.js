@@ -27,6 +27,11 @@ export function listProducts(base, modules) {
   ]
 }
 
+export function visibleVariants(product, showComingSoon = false) {
+  const variants = product?.variants || []
+  return showComingSoon ? variants : variants.filter((variant) => variant.count)
+}
+
 export function variantName(product, variant) {
   return variant.carrier || (product.variants.length > 1 ? 'Module only' : product.name)
 }

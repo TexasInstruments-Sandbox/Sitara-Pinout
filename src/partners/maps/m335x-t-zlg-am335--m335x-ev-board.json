@@ -206,8 +206,11 @@
           "voltage": "0 V"
         }
       ],
-      "note": "See Figure 3 for orientation. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
-      "layout": "odd-even"
+      "note": "The two upper rows of IDC-A are J6. The board silkscreen puts pin 1 at the top left and 5 V at the top right. See Figure 1 and Table 5. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "J8",
@@ -307,8 +310,12 @@
           "gpio": "GPIO1_30"
         }
       ],
-      "note": "See Figure 3 for orientation. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
-      "layout": "single"
+      "note": "The lowest row of IDC-A is J8. Pin 1 (5 V) is at the right. See Figure 1 and Table 6. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
+      "layout": "single",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
     },
     {
       "id": "J7",
@@ -501,8 +508,11 @@
           "voltage": "5 V"
         }
       ],
-      "note": "See Figure 3 for orientation. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
-      "layout": "odd-even"
+      "note": "The board silkscreen puts pin 1 at the top left and ground at the top right. See Figure 1 and Table 7. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "J5",

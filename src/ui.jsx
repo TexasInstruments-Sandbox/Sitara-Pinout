@@ -149,11 +149,12 @@ export function Masthead({ shareURL }) {
         <Modal title="How to use" close={() => setHelp(false)}>
           <h3>Choose a board and header</h3>
           <p>
-            Search by board, processor or carrier. Available shows products with at least one pinout. Choose a
-            module or a carrier from the card menu, then open the board and choose a header. Coming soon marks
-            combinations that still need a verified pin map. Where available, a red outline locates the
-            connector. The diagram matches the top-down view. For angled photos, use the pin 1 note below the
-            diagram. Zoom in to see the markings.
+            Search by board, processor or carrier. The catalog opens with published pinouts. Select{' '}
+            <strong>Show coming soon</strong> to include pending boards and carrier options. Choose a module
+            or a carrier from the card menu, then open the board and choose a header. Coming soon marks
+            combinations that need a better connector view or more pin data. Where available, a red outline
+            locates the connector. The diagram matches the top-down view. For angled photos, use the pin 1
+            note below the diagram. Zoom in to see the markings.
           </p>
           <p>
             On boards with both photographs, Front and Back switch the view. The diagram follows the side with
@@ -179,7 +180,8 @@ export function Masthead({ shareURL }) {
             Select a colored badge under the pin number or choose a function like UART to highlight all
             matching contacts on this header. A plus sign shows how many other matches the pin has. Select a
             pin to see its modes. Search across the board by pin number, signal, GPIO, processor ball or
-            supply bank. Try J3.3 or UART4_TXD on SK-AM62B.
+            supply bank. Try J3.3 or UART4_TXD on SK-AM62B. Select PRU for direct programmable real-time unit
+            inputs and outputs, including GPI, GPO and R30/R31 functions.
           </p>
           <h3>Find a debug connector</h3>
           <p>

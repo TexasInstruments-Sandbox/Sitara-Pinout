@@ -1,0 +1,177 @@
+/* PICO-AM62 manual, sections 2.4.3 and 2.4.4. The opposing solder tails
+   are staggered by half a pitch. The key divides 8 and 18 contact pairs. */
+.mini-card .diagram.odd-even {
+  --pitch: clamp(16.5px, calc((100cqh - 20px) / 33), 36px);
+  --case-width: min(20cqw, calc(6 * var(--pitch)));
+  --reach: min(4cqw, 30px);
+  --key: calc(3.4 * var(--pitch));
+  --end: calc(1.8 * var(--pitch));
+  width: 99%;
+  padding-block: var(--end);
+  margin-top: max(0px, calc((100cqh - 33 * var(--pitch)) / 2));
+}
+.mini-card .diagram.odd-even::before {
+  display: none;
+}
+.mini-card .after-key {
+  margin-top: var(--key);
+}
+.mini-housing {
+  position: absolute;
+  width: var(--case-width);
+  inset-block: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, #e3ddc9, #fffef3 5%, #efece0 49%, #fffef4 88%, #c0baa5);
+  box-shadow:
+    0 2px 5px #20304424,
+    0 0 0 1px #a6a496,
+    inset 0 0 0 3px #fff9;
+  border-radius: 4px;
+  pointer-events: none;
+}
+.mini-housing.reversed {
+  transform: translateX(-50%) rotate(180deg);
+}
+.mini-housing::before,
+.mini-housing::after {
+  content: '';
+  position: absolute;
+  width: 90%;
+  left: 5%;
+  height: calc(var(--pitch) * 0.6);
+  border-radius: 3px;
+  background: linear-gradient(#c0bcae, #f2f0e3 16%, #fffefa 72%, #ddd8c3);
+  box-shadow: 0 1px 2px #645a4266;
+}
+.mini-housing::before {
+  top: 4px;
+}
+.mini-housing::after {
+  bottom: 4px;
+}
+.mini-opening {
+  position: absolute;
+  right: 9%;
+  width: 24%;
+  inset-block: calc(var(--end) - 8px);
+  border-radius: 2px;
+  background: repeating-linear-gradient(
+      to bottom,
+      #3b372d 0 18%,
+      #a68a4f 24%,
+      #efcd86 31%,
+      #b19a65 44%,
+      #474030 50%,
+      #2b271d 65% 100%
+    )
+    0 0 / 100% var(--pitch);
+  box-shadow:
+    inset 2px 0 4px #000c,
+    inset -3px 1px 2px #211e19c9,
+    0 0 0 2px #c4bc9f,
+    0 0 0 4px #fffdf0;
+}
+.mini-key {
+  position: absolute;
+  top: calc(var(--end) + var(--pitch) * 8 - 6px);
+  right: 3%;
+  height: var(--key);
+  width: 94%;
+  border-radius: 3px;
+  background: linear-gradient(#c5c1ad, #fffef2 7%, #e9e5d6 89%, #b2ab95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mini-key::before {
+  content: 'KEY';
+  color: #746d5d;
+  font-size: clamp(9px, 1.6cqw, 13px);
+  letter-spacing: 0.1em;
+  font-weight: 770;
+}
+.mini-pin-one {
+  position: absolute;
+  top: calc(var(--end) + var(--pitch) * 0.25 - 6px);
+  left: 10%;
+  transform: translateY(-50%);
+  width: 0;
+  height: 0;
+  border: solid transparent;
+  border-width: 5px 8px 5px 0;
+  border-right-color: #544b37;
+}
+.mini-card .diagram.odd-even .contact {
+  padding: 0;
+  padding-right: calc(var(--case-width) / 2);
+  height: var(--pitch);
+  transform: translateY(calc(var(--pitch) * -0.23));
+}
+.mini-card .diagram.odd-even .contact.right {
+  padding: 0 0 0 calc(var(--case-width) / 2);
+  transform: translateY(calc(var(--pitch) * 0.23));
+}
+.mini-card .diagram.odd-even .terminal {
+  height: 85%;
+  width: clamp(22px, calc(var(--pitch) * 1.4), 39px);
+  border-radius: 3px;
+  font-size: clamp(11px, calc(var(--pitch) * 0.6), 14px);
+  position: relative;
+  margin-right: min(2cqw, 14px);
+  box-shadow: inset 0 -1px 2px #0004;
+}
+.mini-card .diagram.odd-even .right .terminal {
+  margin: 0 0 0 min(2cqw, 14px);
+}
+.mini-card .terminal::after {
+  position: absolute;
+  content: '';
+  left: 100%;
+  height: 45%;
+  width: min(2cqw, 14px);
+  background: linear-gradient(#695732, #fbdf9e 20%, #e0b671 70%, #685c43);
+  box-shadow: 0 0 0 0.5px #897e64;
+}
+.mini-card .right .terminal::after {
+  left: auto;
+  right: 100%;
+}
+.mini-card .contact[aria-pressed='true'] .terminal {
+  outline: 2px solid var(--tone);
+  outline-offset: 1px;
+}
+.mini-card .diagram.odd-even .contact .net {
+  width: min(21cqw, calc(100% - var(--reach) - 55px - 7.2cqw));
+  font-size: min(1em, calc(29cqw / var(--length)));
+  padding-inline: 1cqw;
+  border-radius: 4px;
+}
+@media screen {
+  @container (max-width:569px) {
+    .mini-card .diagram.odd-even:not(.matrix) {
+      --pitch: 36px;
+      --reach: 1.6cqw;
+    }
+    .mini-card .diagram.odd-even .terminal {
+      width: clamp(22px, 7cqw, 34px);
+      font-size: 12px;
+      height: 68%;
+    }
+    .mini-card .diagram.odd-even .contact .net {
+      width: 100%;
+      font-size: min(14px, calc(39cqw / var(--length)));
+    }
+  }
+}
+@media print {
+  .mini-card .diagram.odd-even {
+    --pitch: 4.4mm;
+    --case-width: 22mm;
+    --reach: 3mm;
+    margin: 0;
+  }
+}
+.mini-housing.reversed .mini-key::before {
+  transform: rotate(180deg);
+}

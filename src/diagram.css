@@ -13,6 +13,11 @@
   --tint: #c6f0c4;
   --label: #125017;
 }
+[data-type='PRU'] {
+  --tone: #b01869;
+  --tint: #fbd3e9;
+  --label: #7b0649;
+}
 [data-type='I2C'] {
   --tone: #9134d7;
   --tint: #e9d6ff;

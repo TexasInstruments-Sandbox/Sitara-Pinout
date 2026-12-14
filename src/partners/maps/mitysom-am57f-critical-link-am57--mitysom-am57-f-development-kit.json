@@ -277,7 +277,11 @@
         }
       ],
       "note": "Use pin 1 on J5 as the reference. Check the processor and FPGA variant against the development kit datasheet.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
     },
     {
       "id": "J11",
@@ -546,7 +550,11 @@
         }
       ],
       "note": "Use pin 1 on J11 as the reference. Check the processor and FPGA variant against the development kit datasheet.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "reverse": true
+      }
     },
     {
       "id": "J18",
@@ -814,7 +822,11 @@
         }
       ],
       "note": "Use pin 1 on J18 as the reference. Check the processor and FPGA variant against the development kit datasheet.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      }
     },
     {
       "id": "J4",
@@ -892,7 +904,8 @@
         }
       ],
       "note": "Use pin 1 on J4 as the reference. Check the processor and FPGA variant against the development kit datasheet.",
-      "layout": "odd-even"
+      "layout": "odd-even",
+      "index": true
     }
   ]
 }

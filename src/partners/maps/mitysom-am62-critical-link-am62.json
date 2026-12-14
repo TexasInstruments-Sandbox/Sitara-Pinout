@@ -6,6 +6,10 @@
       "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62_Datasheet.pdf"
     },
     {
+      "title": "TI AM62x · N23 multiplexing for contact 148",
+      "url": "https://www.ti.com/lit/ds/symlink/am625.pdf#page=20"
+    },
+    {
       "title": "Reference image",
       "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-900x600-1.png"
     }
@@ -1704,15 +1708,24 @@
           "supply": "VDDSHV3",
           "ball": "N23",
           "alt": [
-            "PR0_PRU1_GPO",
+            "PR0_PRU1_GPO9",
             "PR0_PRU1_GPI9",
             "MCASP2_AXR5",
-            "PR0_PRU0_GPO",
+            "PR0_PRU0_GPO1",
             "PR0_PRU0_GPI1",
-            "TRC_CTL",
-            "GPIO0_16"
+            "TRC_CTL"
           ],
-          "gpio": "GPIO0_16"
+          "gpio": "GPIO0_16",
+          "mux": {
+            "GPMC0_AD1": 0,
+            "PR0_PRU1_GPO9": 1,
+            "PR0_PRU1_GPI9": 2,
+            "MCASP2_AXR5": 3,
+            "PR0_PRU0_GPO1": 4,
+            "PR0_PRU0_GPI1": 5,
+            "TRC_CTL": 6,
+            "GPIO0_16": 7
+          }
         },
         {
           "n": 149,

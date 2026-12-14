@@ -15,7 +15,9 @@
         "source": "https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit",
         "thumbnail": "carbonam62-ezurio-am62--generic-osm-evaluation-kit",
         "imageSource": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png",
-        "count": 14
+        "draftCount": 14,
+        "needs": "photo",
+        "reason": "The small angled view obscures the 14 header locations. Obtain a labeled overhead view of the evaluation kit."
       },
       {
         "id": "carbonam62-ezurio-am62",
@@ -41,7 +43,9 @@
         "source": "https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit",
         "thumbnail": "carbonam67-ezurio-am67--generic-osm-evaluation-kit",
         "imageSource": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png",
-        "count": 14
+        "draftCount": 14,
+        "needs": "photo",
+        "reason": "The small angled view obscures the 14 header locations. Obtain a labeled overhead view of the evaluation kit."
       },
       {
         "id": "carbonam67-ezurio-am67",
@@ -111,7 +115,9 @@
         "id": "m62xx-t-zlg-am62",
         "carrier": "",
         "source": "https://manual.zlg.cn/web/#/235/9168",
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "Only the component side is shown. A clear view of all four mapped module connectors is needed."
       },
       {
         "id": "m62xx-t-zlg-am62--m62xx-ev-board",
@@ -137,7 +143,9 @@
         "id": "m64xx-zlg-am64",
         "carrier": "",
         "source": "https://manual.zlg.cn/web/#/230/8873",
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "Only the component side is shown. A clear view of all four mapped module connectors is needed."
       },
       {
         "id": "m64xx-zlg-am64--m6442-ev-board",
@@ -163,7 +171,9 @@
         "id": "m65xx-zlg-am65",
         "carrier": "",
         "source": "https://www.zlg.cn/ipc/ipc/product/id/314.html",
-        "count": 5
+        "draftCount": 5,
+        "needs": "photo",
+        "reason": "The overlapping module views obscure connectors. A full connector-side view with identifiable banks is needed."
       },
       {
         "id": "m65xx-zlg-am65--epcm5300a-li",
@@ -189,7 +199,9 @@
         "id": "m335x-t-zlg-am335",
         "carrier": "",
         "source": "https://www.zlg.cn/ipc/ipc/product/id/87.html",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The overlapping module views obscure connectors. A full connector-side view with identifiable banks is needed."
       },
       {
         "id": "m335x-t-zlg-am335--m335x-ev-board",
@@ -246,14 +258,18 @@
         "source": "https://variscite.com/carrier-boards/symphony-board/",
         "thumbnail": "var-som-am62-variscite-am62--symphony-board-v2-1",
         "imageSource": "https://variscite.com/wp-content/uploads/2019/07/new_Symphony-Board_v2.webp",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The low-resolution carrier photo does not distinguish J16 from J18. A clearer view of the labeled headers is needed."
       },
       {
         "id": "var-som-am62-variscite-am62--symphony-board-v1-7",
         "carrier": "Symphony-Board V1.7",
         "source": "https://variscite.com/carrier-boards/symphony-board/",
         "modulePhoto": true,
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The image shows the module alone. A photo of the actual carrier and its mapped headers is needed."
       }
     ]
   },
@@ -279,14 +295,18 @@
         "source": "https://variscite.com/carrier-boards/symphony-board/",
         "thumbnail": "var-som-am62p-variscite-am62p--symphony-board-v2-1",
         "imageSource": "https://variscite.com/wp-content/uploads/2019/07/new_Symphony-Board_v2.webp",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The low-resolution carrier photo does not distinguish J16 from J18. A clearer view of the labeled headers is needed."
       },
       {
         "id": "var-som-am62p-variscite-am62p--symphony-board-v1-7",
         "carrier": "Symphony-Board V1.7",
         "source": "https://variscite.com/carrier-boards/symphony-board/",
         "modulePhoto": true,
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The image shows the module alone. A photo of the actual carrier and its mapped headers is needed."
       }
     ]
   },
@@ -416,13 +436,17 @@
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa65xx/MBa65xx.UM.0100.pdf",
         "thumbnail": "tqma65xx-tq-am65--mba65xx",
         "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa65xx/MBa65xx.UM.0100.pdf",
-        "count": 13
+        "draftCount": 13,
+        "needs": "photo",
+        "reason": "The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed."
       },
       {
         "id": "tqma65xx-tq-am65",
         "carrier": "",
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa65xx/TQMa65xx.UM.0100.pdf#page=12",
-        "count": 3
+        "draftCount": 3,
+        "needs": "photo",
+        "reason": "The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed."
       }
     ]
   },
@@ -442,13 +466,17 @@
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
         "thumbnail": "tqma243xl-tq-am243--mbax4xxl",
         "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
-        "count": 8
+        "draftCount": 8,
+        "needs": "photo",
+        "reason": "The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed."
       },
       {
         "id": "tqma243xl-tq-am243",
         "carrier": "",
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-LGA/TQMaX4XxL/TQMaX4XxL.UM.0100.pdf#page=28",
-        "count": 1
+        "draftCount": 1,
+        "needs": "photo",
+        "reason": "The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed."
       }
     ]
   },
@@ -468,13 +496,17 @@
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf",
         "thumbnail": "tqma62xx-tq-am62--mba62xx",
         "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf",
-        "count": 6
+        "draftCount": 6,
+        "needs": "photo",
+        "reason": "The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed."
       },
       {
         "id": "tqma62xx-tq-am62",
         "carrier": "",
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa62xx/TQMa62xx.UM.0102.pdf#page=24",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed."
       }
     ]
   },
@@ -494,13 +526,17 @@
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
         "thumbnail": "tqma64xxl-tq-am64--mbax4xxl",
         "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf",
-        "count": 8
+        "draftCount": 8,
+        "needs": "photo",
+        "reason": "The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed."
       },
       {
         "id": "tqma64xxl-tq-am64",
         "carrier": "",
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-LGA/TQMaX4XxL/TQMaX4XxL.UM.0100.pdf#page=28",
-        "count": 1
+        "draftCount": 1,
+        "needs": "photo",
+        "reason": "The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed."
       }
     ]
   },
@@ -520,13 +556,17 @@
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa335x/MBa335x.UM.0202.pdf",
         "thumbnail": "tqma335x-tq-am335--mba335x",
         "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa335x/MBa335x.UM.0202.pdf",
-        "count": 6
+        "draftCount": 6,
+        "needs": "photo",
+        "reason": "The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed."
       },
       {
         "id": "tqma335x-tq-am335",
         "carrier": "",
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa335x/TQMa335x.UM.0106.pdf#page=34",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed."
       }
     ]
   },
@@ -546,13 +586,17 @@
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa57xx/MBa57xx.UM.0101.pdf",
         "thumbnail": "tqma57xx-tq-am57--mba57xx",
         "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa57xx/MBa57xx.UM.0101.pdf",
-        "count": 14
+        "draftCount": 14,
+        "needs": "photo",
+        "reason": "The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed."
       },
       {
         "id": "tqma57xx-tq-am57",
         "carrier": "",
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa57xx/TQMa57xx.UM.0105.pdf#page=12",
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed."
       }
     ]
   },
@@ -578,7 +622,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/dahlia-carrier-board/",
         "thumbnail": "verdin-am62-toradex-am62--dahlia-carrier-board",
         "imageSource": "https://docs.toradex.com/107218-dahlia-carrier-board.jpg",
-        "count": 3
+        "draftCount": 3,
+        "needs": "photo",
+        "reason": "The mapped expansion headers are out of focus at the far edge. A closer view of X20 and X19 is needed."
       },
       {
         "id": "verdin-am62-toradex-am62--mallow-carrier-board",
@@ -610,7 +656,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/zinnia-carrier-board/",
         "thumbnail": "verdin-am62-toradex-am62--zinnia-carrier-board",
         "imageSource": "https://docs.toradex.com/118458-zinnia_front.jpg",
-        "count": 1
+        "draftCount": 1,
+        "needs": "photo",
+        "reason": "The field connector is visible from above, but a clear view of the contact face and pin 1 of J13 is needed."
       },
       {
         "id": "verdin-am62-toradex-am62--verdin-development-board",
@@ -618,7 +666,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/verdin-development-board/",
         "thumbnail": "verdin-am62-toradex-am62--verdin-development-board",
         "imageSource": "https://docs.toradex.com/107195-verdin-developement-board-slanding.jpg",
-        "count": 7
+        "draftCount": 7,
+        "needs": "photo",
+        "reason": "The angled image does not distinguish the three similar X3, X6 and X16 banks. A closer labeled view is needed."
       }
     ]
   },
@@ -644,7 +694,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/dahlia-carrier-board/",
         "thumbnail": "verdin-am62p-toradex-am62p--dahlia-carrier-board",
         "imageSource": "https://docs.toradex.com/107218-dahlia-carrier-board.jpg",
-        "count": 3
+        "draftCount": 3,
+        "needs": "photo",
+        "reason": "The mapped expansion headers are out of focus at the far edge. A closer view of X20 and X19 is needed."
       },
       {
         "id": "verdin-am62p-toradex-am62p--mallow-carrier-board",
@@ -676,7 +728,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/zinnia-carrier-board/",
         "thumbnail": "verdin-am62p-toradex-am62p--zinnia-carrier-board",
         "imageSource": "https://docs.toradex.com/118458-zinnia_front.jpg",
-        "count": 1
+        "draftCount": 1,
+        "needs": "photo",
+        "reason": "The field connector is visible from above, but a clear view of the contact face and pin 1 of J13 is needed."
       },
       {
         "id": "verdin-am62p-toradex-am62p--verdin-development-board",
@@ -684,7 +738,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/verdin-development-board/",
         "thumbnail": "verdin-am62p-toradex-am62p--verdin-development-board",
         "imageSource": "https://docs.toradex.com/107195-verdin-developement-board-slanding.jpg",
-        "count": 7
+        "draftCount": 7,
+        "needs": "photo",
+        "reason": "The angled image does not distinguish the three similar X3, X6 and X16 banks. A closer labeled view is needed."
       }
     ]
   },
@@ -702,7 +758,9 @@
         "id": "aquila-am69-toradex-am69",
         "carrier": "",
         "source": "https://developer.toradex.com/hardware/aquila-som-family/modules/aquila-am69/",
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed."
       },
       {
         "id": "aquila-am69-toradex-am69--clover-carrier-board",
@@ -710,7 +768,9 @@
         "source": "https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/clover-carrier-board/",
         "thumbnail": "aquila-am69-toradex-am69--clover-carrier-board",
         "imageSource": "https://docs.toradex.com/117194-clover-carrier-board.png",
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "Clover V1.0A shows the backs of two similar expansion rows without readable J22/J23 labels. A connector-side view of the mapped V1.1 carrier is needed."
       },
       {
         "id": "aquila-am69-toradex-am69--aquila-development-board",
@@ -827,8 +887,10 @@
         "source": "https://phytec.com/products/phyboard-am67x-development-kit",
         "thumbnail": "phycore-am67x-phytec-am67--phyboard-rigel-pba-c-36-a2",
         "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM67x_front_new.png?v=1795225559&width=1200",
-        "count": 1,
-        "partial": true
+        "partial": true,
+        "draftCount": 1,
+        "needs": "coverage",
+        "reason": "Only 5 positions on X37 are mapped. Complete the expansion pinout."
       },
       {
         "id": "phycore-am67x-phytec-am67",
@@ -853,8 +915,10 @@
         "source": "https://phytec.com/products/phyboard-am62ax-development-kit",
         "thumbnail": "phycore-am62a-phytec-am62a--phyboard-lyra-pba-c-24-a5",
         "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM62A_front_new.png?v=1795225559&width=1200",
-        "count": 1,
-        "partial": true
+        "partial": true,
+        "draftCount": 1,
+        "needs": "coverage",
+        "reason": "Only 9 positions on X17 are mapped. Complete the expansion pinout."
       },
       {
         "id": "phycore-am62a-phytec-am62a",
@@ -902,7 +966,9 @@
         "id": "phycore-am57x-phytec-am57",
         "carrier": "",
         "source": "https://www.phytec.com/product/phycore-am57x/",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed."
       },
       {
         "id": "phycore-am57x-phytec-am57--pcm-948-pcb-1435-2",
@@ -935,7 +1001,9 @@
         "id": "phycore-am335x-phytec-am335",
         "carrier": "",
         "source": "https://www.phytec.com/product/phycore-am335x/",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed."
       },
       {
         "id": "phycore-am335x-phytec-am335--pcm-953-pcb-1359-2",
@@ -1011,14 +1079,18 @@
         "id": "be-am6254-bytesatwork-am62",
         "carrier": "",
         "source": "https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteENGINE_AM62xx-3.pdf",
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "A connector-side photo showing X1 through X4 is needed."
       },
       {
         "id": "be-am6254-bytesatwork-am62--bytedevkit-am62xx",
         "carrier": "byteDEVKIT AM62xx",
         "source": "https://www.bytesatwork.io/wp-content/uploads/2022/06/Datasheet_byteDEVKIT_AM62xx.pdf",
         "modulePhoto": true,
-        "count": 7
+        "draftCount": 7,
+        "needs": "photo",
+        "reason": "The photo shows the module alone. Show the carrier and its expansion headers."
       }
     ]
   },
@@ -1111,7 +1183,9 @@
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf",
         "thumbnail": "mitysom-am62a-critical-link-am62a--mitysom-am62-development-kit",
         "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png",
-        "count": 1
+        "draftCount": 1,
+        "needs": "coverage",
+        "reason": "Only J9 JTAG is mapped. Document an expansion connector or the module interface."
       }
     ]
   },
@@ -1137,7 +1211,9 @@
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf",
         "thumbnail": "mitysom-am62p-critical-link-am62p--mitysom-am62-development-kit",
         "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png",
-        "count": 1
+        "draftCount": 1,
+        "needs": "coverage",
+        "reason": "Only J9 JTAG is mapped. Document an expansion connector or the module interface."
       }
     ]
   },
@@ -1259,7 +1335,9 @@
         "id": "g405-vantron-am64",
         "carrier": "",
         "source": "https://vt-website-service.s3.us-west-1.amazonaws.com/G405_Edge_Computing_Gateway_User_Manual_V1_4_64e0c7f657.pdf#page=19",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The oblique enclosure view does not show which terminal groups are COM1 and COM2. A clear view of the labeled terminal blocks is needed."
       }
     ]
   },
@@ -1339,7 +1417,9 @@
         "source": "https://www.ezurio.com/documentation/user-guide-generic-osm-evaluation-kit",
         "thumbnail": "carbonam62l-ezurio-am62l--generic-osm-evaluation-kit",
         "imageSource": "https://d2g2p0i8cc2bmh.cloudfront.net/fit-in/400x400/filters:fill(white)/filters:background_color(white)/2026-07/EZCBC-000-0000-00000-2-K2.png",
-        "count": 14
+        "draftCount": 14,
+        "needs": "photo",
+        "reason": "The small angled view obscures the 14 header locations. Obtain a labeled overhead view of the evaluation kit."
       },
       {
         "id": "carbonam62l-ezurio-am62l",
@@ -1403,7 +1483,9 @@
         "id": "myc-ym62x-myir-am62",
         "carrier": "",
         "source": "https://myirtech.com/down-load1.asp?id=1048",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "Only the shield is visible. A connector-side photo of the module is needed."
       },
       {
         "id": "myc-ym62x-myir-am62--myd-ym62x",
@@ -1430,13 +1512,17 @@
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/MBa67xx.UM.0100.pdf",
         "thumbnail": "tqma67xx-tq-am67--mba67xx",
         "imageSource": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/MBa67xx.UM.0100.pdf",
-        "count": 5
+        "draftCount": 5,
+        "needs": "photo",
+        "reason": "The angled carrier photo is too distant to distinguish the mapped headers. A closer view with readable connector references is needed."
       },
       {
         "id": "tqma67xx-tq-am67",
         "carrier": "",
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/TQMa67xx.UM.0100.pdf#page=24",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The module face shown does not expose the mapped board-to-board connectors. A connector-side image is needed."
       }
     ]
   },
@@ -1478,7 +1564,9 @@
         "id": "conga-stda4-congatec-tda4vm",
         "carrier": "",
         "source": "https://www.congatec.com/fileadmin/user_upload/Documents/Manual/conga-STDA4.pdf",
-        "count": 1
+        "draftCount": 1,
+        "needs": "coverage",
+        "reason": "Only the X1 serial console is mapped. Document the module interface or a full expansion connector."
       }
     ]
   },
@@ -1582,7 +1670,9 @@
         "id": "vosm62l-vantron-am62l",
         "carrier": "",
         "source": "https://vt-website-service.s3.us-west-1.amazonaws.com/VOSM_62_L_System_on_Module_Datasheet_V1_5_2e1e788ffc.pdf#page=4",
-        "count": 1
+        "draftCount": 1,
+        "needs": "photo",
+        "reason": "The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed."
       }
     ]
   },
@@ -1627,7 +1717,9 @@
         "source": "https://phytec.com/products/phyflex%C2%AE-am62p-fpsc%C2%AE-development-kit",
         "thumbnail": "phyflex-am62p-phytec-am62p--phyflex-libra",
         "imageSource": "https://phytec.com/cdn/shop/files/phyFLEX-AM62P_Libra-3_front_web.png?v=1792776654&width=1200",
-        "count": 1
+        "draftCount": 1,
+        "needs": "coverage",
+        "reason": "Only X10 JTAG is mapped. Document an expansion connector or the module interface."
       },
       {
         "id": "phyflex-am62p-phytec-am62p",
@@ -1650,7 +1742,9 @@
         "id": "tqma62lxxoa-s-tq-am62l",
         "carrier": "",
         "source": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/OSM/TQMa62LxxOA-S/TQMa62LxxOA-S.UM.0001.pdf#page=21",
-        "count": 1
+        "draftCount": 1,
+        "needs": "photo",
+        "reason": "The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed."
       }
     ]
   },
@@ -1669,7 +1763,9 @@
         "carrier": "DK AM62L DC OSM-S",
         "source": "https://docs.kontron-electronics.de/sw/ked/docs/docs/hw/am62l.html",
         "modulePhoto": true,
-        "count": 3
+        "draftCount": 3,
+        "needs": "photo",
+        "reason": "The current view shows the module. A photo of X1501, X1401 and X1402 on the carrier is needed."
       },
       {
         "id": "osm-s-am62l-kontron-am62l",
@@ -1862,14 +1958,18 @@
         "id": "osd62x-pm-octavo-am62",
         "carrier": "",
         "source": "https://octavosystems.com/wp-content/uploads/2025/07/OSD62x-PM-Pin-Mapping-V1.0.xlsx",
-        "count": 1
+        "draftCount": 1,
+        "needs": "photo",
+        "reason": "The module view hides the contact array. A contact-side photo or a labeled view of the pad layout is needed."
       },
       {
         "id": "osd62x-pm-octavo-am62--osd62-pm-brk",
         "carrier": "OSD62-PM-BRK",
         "source": "https://octavosystems.com/wp-content/uploads/2025/08/OSD62-PM-BRK-100mil-Expansion-Header-Info.xlsx",
         "modulePhoto": true,
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "The image shows the module alone. A photo of the actual carrier and its mapped headers is needed."
       }
     ]
   }

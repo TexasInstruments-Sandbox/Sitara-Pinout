@@ -252,3 +252,22 @@ test('Every board has a verified image for each side', () => {
     assert.ok(file[20] & 0x10, asset)
   }
 })
+
+test('PRU matches direct I/O on each pad, including older R30/R31 and unnumbered modes', () => {
+  const p2 = header('pocketbeagle2', 'P2')
+  const pin = p2.pins.find((p) => p.n === 2)
+  assert.deepEqual(modesFor(pin, 'PRU'), ['PR0_PRU1_GPO0', 'PR0_PRU1_GPI0', 'PR0_PRU0_GPO8', 'PR0_PRU0_GPI8'])
+  assert.ok(pinTypes(pin).includes('PRU'))
+  assert.equal(matchedField(pin, p2, 'PRU'), 'PR0_PRU1_GPO0')
+  assert.equal(p2.pins.filter((p) => supports(p, 'PRU')).length, 19)
+  assert.equal(header('tmds64evm', 'J2').pins.filter((p) => supports(p, 'PRU')).length, 40)
+  for (const signal of ['pr1_pru0_pru_r30_8', 'PR1_PRU1_PRU_R31_16', 'PRG0_PRU1GPO7', 'PR0_PRU0_GPI10']) {
+    assert.ok(supports({ alt: [signal] }, 'PRU'), signal)
+  }
+  assert.equal(supports(header('sk-am62-lp', 'J11').pins[6], 'PRU'), false)
+  assert.deepEqual(modesFor({ label: 'PRG0_PRU0_GPIO10' }, 'PRU'), ['PRG0_PRU0_GPIO10'])
+  assert.deepEqual(modesFor({ label: 'MCASP5_AA4 (PR2_PRU1_GPO4)' }, 'PRU'), ['PR2_PRU1_GPO4'])
+  for (const signal of ['PRU_DETECT', 'VCC3V3_PRU', 'PRU_RESETz', 'PRG1_PWM2_A', 'PR0_UART0_RXD']) {
+    assert.equal(supports({ label: signal, alt: [signal] }, 'PRU'), false, signal)
+  }
+})
