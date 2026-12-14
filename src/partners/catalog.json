@@ -688,9 +688,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/verdin-development-board/",
         "thumbnail": "verdin-am62-toradex-am62--verdin-development-board",
         "imageSource": "https://docs.toradex.com/107195-verdin-developement-board-slanding.jpg",
-        "draftCount": 7,
+        "draftCount": 4,
         "needs": "photo",
-        "reason": "The angled image does not distinguish the three similar X3, X6 and X16 banks. A closer labeled view is needed."
+        "reason": "Supply a closer image with X49, X8, X10 and X56 individually marked. Check the contact order on each connector."
       }
     ]
   },
@@ -768,9 +768,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/verdin-development-board/",
         "thumbnail": "verdin-am62p-toradex-am62p--verdin-development-board",
         "imageSource": "https://docs.toradex.com/107195-verdin-developement-board-slanding.jpg",
-        "draftCount": 7,
+        "draftCount": 4,
         "needs": "photo",
-        "reason": "The angled image does not distinguish the three similar X3, X6 and X16 banks. A closer labeled view is needed."
+        "reason": "Supply a closer image with X49, X8, X10 and X56 individually marked. Check the contact order on each connector."
       }
     ]
   },
@@ -808,9 +808,9 @@
         "source": "https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/aquila-development-board/",
         "thumbnail": "aquila-am69-toradex-am69--aquila-development-board",
         "imageSource": "https://docs.toradex.com/115452-aquila-development-board.png",
-        "draftCount": 14,
-        "needs": "diagram",
-        "reason": "Draw J7 and locate the nine unmarked connectors on the correct board face, including J13, J48 and J59–J61."
+        "draftCount": 9,
+        "needs": "photo",
+        "reason": "Supply a clear view with all nine signal connectors marked, including J13, J48 and J59–J61. Verify the diagrams against that board revision."
       },
       {
         "id": "aquila-am69-toradex-am69--lotus-carrier-board",
@@ -1148,7 +1148,7 @@
         "id": "fet6254-c-forlinx-am62--ok6254-c",
         "carrier": "OK6254-C",
         "source": "https://www.forlinx.net/single-board-computer/am6254-development-board-132.html",
-        "draftCount": 7,
+        "draftCount": 6,
         "needs": "thumbnail",
         "reason": "The board occupies too little of the thumbnail and full photo to see the headers clearly. Reframe both images and draw the P33 terminal block."
       },

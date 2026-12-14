@@ -57,6 +57,8 @@ Each original board has one JSON file named with its Armbian slug. Header layout
 
 ### Adding partner pinouts
 
+Include connectors intended for external signals or debugging. Exclude banks used primarily for routing or configuration jumpers, even if the schematic names signals on both sides. For an expansion header with shared jumper positions, keep the physical numbering intact and note which positions are shared. Check the designator against the specific carrier revision.
+
 1. Update [the partner catalog](src/partners/catalog.json). Use `boardId` to reuse an existing board. For a new product, list the module and each confirmed carrier as separate variants with stable IDs and source links. Leave `count` out while a map is pending and document the gap in `reason`.
 2. Add [a map](src/partners/maps) named after the variant ID and cite the exact source and revision. Set `draftCount` to the number of mapped connectors. Record the main blocker under `needs` (`coverage`, `diagram`, `photo` or `thumbnail`) and describe the remaining work in `reason`. Contact lists marked `index` stay in draft.
 3. Record photo credits and marker positions in [photos.json](src/partners/photos.json), thumbnail sources in the catalog and manufacturer artwork in [brands.json](src/partners/brands.json). Review each carrier separately. Check that the thumbnail reads clearly at card size and that the full photo shows the correct assembly and connector faces. Reject blurry, distant, heavily annotated or obscured views.

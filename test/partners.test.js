@@ -151,6 +151,27 @@ test('published thumbnails, board views and physical layouts match the visual re
   assert.deepEqual(current, reviewed, 'Review the changed visuals before updating test/reviewed-visuals.json')
 })
 
+test('configuration jumper banks stay out of draft and published connector lists', () => {
+  // Designators are local to the carrier. For example, X16 is an expansion socket on Mallow.
+  const excluded = {
+    'aquila-development-board': ['J1', 'J2', 'J7', 'J8', 'J9'],
+    'verdin-development-board': ['X3', 'X6', 'X16'],
+    'ok6254-c': ['P35'],
+  }
+  for (const { id, headers } of [...base, ...mapped.map(({ id }) => ({ id, ...load(id) }))]) {
+    const carrier = id.split('--')[1]
+    for (const h of headers) {
+      assert.doesNotMatch(h.name, /\bjumpers?\b/i, id + '/' + h.id)
+      assert.ok(!excluded[carrier]?.includes(h.id), id + '/' + h.id)
+    }
+  }
+  for (const soc of ['am62', 'am62p']) {
+    const module = 'verdin-' + soc + '-toradex-' + soc
+    assert.ok(load(module + '--mallow-carrier-board').headers.some((h) => h.id === 'X16'))
+  }
+  assert.ok(load('fet6254-c-forlinx-am62--ok6254-c').headers.some((h) => h.id === 'P36'))
+})
+
 test('published and draft maps are accounted for and every pending option is tracked', () => {
   assert.equal(new Set(variants.map((v) => v.id)).size, variants.length)
   for (const v of variants) {
