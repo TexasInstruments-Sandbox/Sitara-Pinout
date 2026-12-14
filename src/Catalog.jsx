@@ -15,7 +15,10 @@ const brands = {
 function ProductCard({ item, selected, choose, query, showComingSoon }) {
   const variants = visibleVariants(item, showComingSoon)
   const matched =
-    normalize(query) && variants.find((v) => normalize(v.carrier || '').includes(normalize(query)))
+    normalize(query) &&
+    variants.find((v) =>
+      normalize(v.version ? item.name + ' ' + v.version : v.carrier || '').includes(normalize(query)),
+    )
   const choice =
     variants.find((v) => v.id === selected) || matched || variants.find((v) => v.count) || variants[0]
   const multiple = variants.length > 1
@@ -61,7 +64,7 @@ function ProductCard({ item, selected, choose, query, showComingSoon }) {
           <select
             value={choice.id}
             title={variantName(item, choice)}
-            aria-label={'Carrier for ' + item.name}
+            aria-label={(choice.version ? 'Version of ' : 'Carrier for ') + item.name}
             onChange={(event) => choose(event.target.value)}
           >
             {variants.map((v) => (

@@ -53,6 +53,7 @@ export function matchedField(pin, header, query) {
     pin.supply,
     pin.voltage,
     ...(pin.alt || []),
+    ...(pin.phyFunctions || []),
     ...Object.keys(pin.mux || {}),
     ...Object.values(pin.pads || {}),
   ]
@@ -73,7 +74,8 @@ export function filterBoards(boards, vendor, query, showComingSoon = false) {
       b.vendor,
       b.soc,
       b.carrier || '',
-      ...variants.map((v) => v.carrier || ''),
+      b.version ? b.name + ' ' + b.version : '',
+      ...variants.map((v) => (v.version ? b.name + ' ' + v.version : v.carrier || '')),
       b.vendor === 'Texas Instruments' ? 'TI Sitara' : '',
     ].some((field) => normalize(field).includes(search))
   })
@@ -110,6 +112,7 @@ export function signalFunction(pin) {
 }
 
 export function modeLabel(pin, name) {
+  if (pin.phyFunctions?.includes(name)) return 'USB PHY'
   if (pin.mux?.[name] == null && !pin.pads?.[name]) return ''
   const modes = [pin.mux?.[name], pin.additionalModes?.[name]]
     .filter((mode) => mode != null)
@@ -131,6 +134,7 @@ export function modesFor(pin, type) {
   const names = new Set([
     ...Object.keys(pin.mux || {}),
     ...Object.keys(pin.pads || {}),
+    ...(pin.phyFunctions || []),
     ...Object.keys(pin.additionalModes || {}),
     // Some partner tables group both directions as PRU0_GPIO or give
     // the alternate signal in parentheses, without a numbered mux table.
@@ -139,7 +143,7 @@ export function modesFor(pin, type) {
     // Keep board aliases searchable, but never turn them into extra pad modes.
     ...(!pin.mux || type === 'Analog' ? pin.alt || [] : []),
   ])
-  return [...names].filter((name) => pattern.test(name.toUpperCase()))
+  return [...names].filter((name) => pattern.test(name.toUpperCase().replace(/ \([A-Z]+\d+\)$/, '')))
 }
 
 export function primaryType(pin) {

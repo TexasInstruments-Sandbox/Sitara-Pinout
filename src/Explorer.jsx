@@ -17,7 +17,9 @@ function Sources({ board, header }) {
     : [
         { title: 'Printable header map (SVG)', url: assetURL(asset, true) },
         ...board.sources,
-        { title: board.name + ' on Armbian', url: 'https://armbian.com/boards/' + board.id },
+        ...(board.armbian === false
+          ? []
+          : [{ title: board.name + ' on Armbian', url: 'https://armbian.com/boards/' + board.id }]),
         ...Object.entries(boardFaces(board.id)).map(([face, id]) => ({
           title:
             face +
@@ -48,7 +50,10 @@ function Sources({ board, header }) {
 function Inspector({ board, header, pin, step, open, filter, highlight }) {
   const aliases = pin.alt?.filter((value) => !(value in (pin.mux || {})))
   const matches = modesFor(pin, filter)
-  const count = Object.keys(pin.mux || {}).length + Object.keys(pin.additionalModes || {}).length
+  const count =
+    Object.keys(pin.mux || {}).length +
+    Object.keys(pin.additionalModes || {}).length +
+    (pin.phyFunctions?.length || 0)
   const signal = signalFunction(pin)
   const signalMode = signal ? modeLabel(pin, signal) : pin.fixed && 'Fixed'
   const details = [
@@ -219,12 +224,12 @@ export function Explorer({ board, header, pin, select, showComingSoon }) {
         </div>
         {variants.length > 1 && (
           <label className="variant-picker">
-            <span>Pinout</span>
+            <span>{board.version ? 'Version' : 'Pinout'}</span>
             <select
-              aria-label="Module or carrier"
+              aria-label={board.version ? 'Board version' : 'Module or carrier'}
               value={board.id}
               onChange={(e) => {
-                location.hash = e.target.value
+                location.hash = board.version ? boardLink({ id: e.target.value }, header, pin) : e.target.value
               }}
             >
               {variants.map((option) => (

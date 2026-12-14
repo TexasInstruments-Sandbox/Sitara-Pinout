@@ -164,10 +164,10 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
         ? 'matrix'
         : horizontal
           ? 'across'
-          : style === 'tagconnect'
+          : style === 'tagconnect' || style === 'staggered'
             ? 'odd-even'
             : header.layout
-  const debug = ['cti', 'tagconnect', 'soicbite'].includes(style)
+  const housing = ['cti', 'tagconnect', 'soicbite', 'staggered', 'plated'].includes(style)
   const leadsLeft = header.view?.leadsLeft
   const matrix = header.layout === 'matrix'
   const groups = types
@@ -278,9 +278,9 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
               <span className="mini-key" />
               <span className="mini-pin-one" />
             </div>
-          ) : ['dc-terminal', 'micro-usb', 'micro-sd'].includes(style) ? (
+          ) : ['dc-terminal', 'micro-usb', 'micro-sd', 'jst-zh'].includes(style) ? (
             <SmallSocket style={style} />
-          ) : debug ? (
+          ) : housing ? (
             <span className={'debug-housing' + (header.view.reverse ? ' reversed' : '')} aria-hidden="true" />
           ) : (
             style && <Connector {...{ board, header }} />
@@ -298,7 +298,9 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
                 <Pin
                   key={p.n}
                   {...{ p, header, select, matrix }}
-                  right={!leadsLeft && (i > 0 || header.layout === 'single')}
+                  right={
+                    style === 'staggered' ? row % 2 === 1 : !leadsLeft && (i > 0 || header.layout === 'single')
+                  }
                   current={p === pin}
                   filter={filter}
                 />

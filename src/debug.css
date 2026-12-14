@@ -220,3 +220,33 @@
     font-size: 8pt;
   }
 }
+/* PocketBeagle ships with open through-holes and seven staggered rear pads. */
+.plated .diagram.across:before,
+.staggered .diagram.odd-even:before {
+  border: 1px solid #1e2429;
+  background: #292e31;
+  box-shadow: inset 0 0 0 2px #ffffff1a, 0 2px 6px #0002;
+}
+.plated .diagram.across .terminal {
+  box-shadow: inset 0 0 0 2px #d8af60;
+}
+.plated .diagram.across [data-n='1'] .terminal {
+  border-radius: 12%;
+}
+.staggered .diagram.odd-even {
+  margin-top: max(0px, calc(48cqh - var(--pitch) * 3.5 - 25px));
+}
+.staggered .pin-row:nth-of-type(odd) {
+  justify-content: flex-start;
+}
+.staggered .pin-row:nth-of-type(even) {
+  justify-content: flex-end;
+}
+.staggered .diagram.odd-even .terminal {
+  color: transparent;
+  background: linear-gradient(135deg, #ffe9a6, #cb9847);
+  box-shadow: inset 0 0 0 2px #ffe7aa, 0 0 0 2px #13191e;
+}
+.staggered .diagram.odd-even [aria-pressed='true'] .terminal {
+  outline: 3px solid var(--tone);
+}

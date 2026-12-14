@@ -37,7 +37,7 @@ function App() {
   }, [])
   useEffect(() => {
     document.title = board
-      ? [board.name, board.carrier, header.id].filter(Boolean).join(' · ') +
+      ? [board.name, board.version, board.carrier, header.id].filter(Boolean).join(' · ') +
         ' pin ' +
         pin.n +
         ' | Sitara Pinout Explorer'

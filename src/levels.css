@@ -182,3 +182,17 @@
     }
   }
 }
+/* Keep the numbers and voltage ranges legible on long horizontal headers.
+   The selected contact scrolls into view on phones. */
+@media screen {
+  .diagram-space .diagram.across:has(.contact:nth-child(16)) {
+    --pitch: clamp(26px, calc(94cqw / var(--columns)), min(8cqh, 48px));
+    width: max(100%, calc((var(--columns) + 1) * var(--pitch)));
+    margin-block: max(54px, calc(44cqh - var(--row-height))) 46px;
+  }
+  .diagram.across:has(.contact:nth-child(16)) .level:not(:empty) {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 11px;
+  }
+}

@@ -210,6 +210,16 @@ dialog:has(.boot-config) {
   top: 0;
   left: 9px;
 }
+.dip[data-on='bottom'] .lever {
+  transform: rotate(180deg);
+}
+.dip[data-on='bottom'] .switch-index {
+  top: 0;
+  bottom: auto;
+}
+.dip[data-on='bottom'] .legend-on {
+  inset: auto 9px 0 auto;
+}
 .boot-readout,
 .boot-order {
   gap: 11px;

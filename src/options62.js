@@ -1,14 +1,14 @@
 import { decode62 } from './decode62.js'
 
 // EVM switch encodings in SPRUJ40F Table 2-21, SPRUJ51C Table 2-20,
-// SPRUJA1A Table 2-16, SPRUJA2B Table 2-19 and SPRUJG8B Table 2-6.
+// SPRUJA1A Table 2-16, SPRUJA2B Table 2-19, SPRUJ66D §2.2.6.15 and SPRUJG8B Table 2-6.
 // Only 25 MHz matches the oscillator fitted to these boards.
 const clocks = ['19.2 MHz', '20 MHz', '24 MHz', '25 MHz', '26 MHz', '27 MHz']
 const lsbFirst = (value, width) => [...value.toString(2).padStart(width, '0')].reverse().join('')
 
 export function options62(id, bits) {
   const am62l = id === 'tmds62levm'
-  if (!am62l && !['sk-am62b', 'sk-am62-sip', 'sk-am62-lp', 'sk-am62p'].includes(id)) return {}
+  if (!am62l && !['sk-am62b', 'sk-am62-sip', 'sk-am62-lp', 'sk-am62a', 'sk-am62p'].includes(id)) return {}
   const widths = am62l ? [8, 4, 4] : [8, 8]
   if (
     !Array.isArray(bits) ||
@@ -39,7 +39,7 @@ export function options62(id, bits) {
 
   const clock = []
   for (const [code, label] of clocks.entries()) {
-    if (id !== 'sk-am62p' && (code < 2 || code > 4)) continue
+    if (id !== 'sk-am62p' && id !== 'sk-am62a' && (code < 2 || code > 4)) continue
     const field = lsbFirst(code, 3)
     clock.push({
       label,

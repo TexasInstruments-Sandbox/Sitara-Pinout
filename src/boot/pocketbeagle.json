@@ -1,0 +1,26 @@
+{
+  "banks": [],
+  "clock": "24 MHz",
+  "presets": [
+    {
+      "name": "Normal boot",
+      "primary": "SPI0",
+      "backup": "microSD → USB0 → UART0"
+    }
+  ],
+  "note": "The AM3358 ROM checks SPI0 first. With no onboard SPI flash, the usual boot source is the microSD card on MMC0. USB0 and UART0 follow. The power button does not change the boot order.",
+  "sources": [
+    {
+      "name": "PocketBeagle Rev A2 · SYSBOOT resistors, power button and crystal on sheets 1, 4 and 5",
+      "url": "https://github.com/beagleboard/pocketbeagle/blob/d793a63f48dd3041e333362d5ec870377d255f89/PocketBeagle_sch.pdf#page=1"
+    },
+    {
+      "name": "TI AM335x · Table 26-7, SYSBOOT[4:0] = 11000",
+      "url": "https://www.ti.com/lit/ug/spruh73q/spruh73q.pdf#page=5035"
+    },
+    {
+      "name": "BeagleBoard · PocketBeagle boot modes and serial pins",
+      "url": "https://docs.beagleboard.org/boards/pocketbeagle/ch05.html#boot-modes"
+    }
+  ]
+}

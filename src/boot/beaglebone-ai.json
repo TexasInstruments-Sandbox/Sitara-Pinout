@@ -1,0 +1,22 @@
+{
+  "banks": [],
+  "clock": "20 MHz",
+  "presets": [
+    {
+      "name": "Normal boot",
+      "primary": "USB",
+      "backup": "microSD → eMMC"
+    }
+  ],
+  "note": "The Rev A2 boot straps select USB, then microSD, then eMMC. The power and reset buttons do not select a different boot order.",
+  "sources": [
+    {
+      "name": "Rev A2 · Boot order and SYSBOOT[5:0] straps, sheet 9",
+      "url": "https://github.com/beagleboard/beaglebone-ai/blob/819b6268c33ed85f1030205eea24a68261d30681/BeagleBone-AI_RevA2_sch.pdf#page=9"
+    },
+    {
+      "name": "Rev A2 · Oscillator and reset circuitry, sheet 5",
+      "url": "https://github.com/beagleboard/beaglebone-ai/blob/819b6268c33ed85f1030205eea24a68261d30681/BeagleBone-AI_RevA2_sch.pdf#page=5"
+    }
+  ]
+}

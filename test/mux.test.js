@@ -68,7 +68,7 @@ test('SK-AM68 lists the same SPI signal under both mux numbers', () => {
   ])
 })
 
-test('Every listed mux assignment has a unique slot per ball and mode', async () => {
+test('Mux assignments have unique slots except for the shared AM335x U16 mode', async () => {
   const { readdirSync } = await import('node:fs')
   const dir = new URL('../src/data/', import.meta.url)
   for (const file of readdirSync(dir)) {
@@ -79,7 +79,7 @@ test('Every listed mux assignment has a unique slot per ball and mode', async ()
         const name = board.id + '/' + header.id + '/' + pin.n
         const balls = pin.ball.split(' / ')
         assert.ok(pin.supply && pin.padVoltage, name)
-        const slots = new Set()
+        const slots = new Map()
         for (const [signal, mode] of [
           ...Object.entries(pin.mux),
           ...Object.entries(pin.additionalModes || {}),
@@ -88,8 +88,12 @@ test('Every listed mux assignment has a unique slot per ball and mode', async ()
           assert.ok(balls.includes(ball), name + ' ' + signal)
           assert.ok(Number.isInteger(mode) && mode >= 0 && mode <= 15, name)
           const key = ball + ' ' + mode
-          assert.ok(!slots.has(key), name + ' ' + key)
-          slots.add(key)
+          if (slots.has(key)) {
+            assert.equal(board.soc, 'AM3358', name)
+            assert.equal(key, 'U16 3', name)
+            assert.deepEqual([slots.get(key), signal].sort(), ['MMC2_DAT7', 'RMII2_CRS_DV'])
+          }
+          slots.set(key, signal)
         }
         if (balls.length > 1) {
           const { html } = table(pin)
@@ -115,4 +119,10 @@ test('An InHand board alias highlights its actual processor function unless filt
   assert.deepEqual(unfiltered.rows.find(([mode]) => mode === '11'), ['11', 'Header signal. SPI5_D1'])
   assert.match(table(pin, 'GPIO').html, /Matches GPIO filter/)
   assert.doesNotMatch(table(pin, 'GPIO').html, /Header signal\./)
+})
+
+test('USB1 can route UART3 independently of the PocketBeagle pad mux', () => {
+  const { rows } = table(contact('pocketbeagle', 'P1', 9), 'UART')
+  assert.deepEqual(rows[0], ['0', 'USB1_DM'])
+  assert.deepEqual(rows[1], ['USB PHY', 'Matches UART filter. UART3_RXDMatches UART filter. UART3_TXD'])
 })

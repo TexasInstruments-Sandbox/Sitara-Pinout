@@ -23,7 +23,10 @@ function muxRows(pin) {
       row.get(ball).push(name)
     }
   }
-  return [...rows].sort(([a], [b]) => a - b)
+  const sorted = [...rows].sort(([a], [b]) => a - b)
+  // USB_CTRL1 routes the AM3358 PHY independently of the pad mux number.
+  if (pin.phyFunctions) sorted.push(['USB PHY', new Map([[pin.ball, pin.phyFunctions]])])
+  return sorted
 }
 
 function Signals({ names, matches, filter, type }) {

@@ -133,6 +133,18 @@ test('Physical orientation keeps the axes of each top-down connector and the dia
       else assert.ok(height > w, board.id + ' ' + h.id)
     }
   const top = (slug, ref) => screenRows(header(slug, ref))[0].map((p) => p.n)
+  for (const [id, ref, last] of [
+    ['sk-am62a', 'J3', 40],
+    ['sk-am62a', 'J8', 28],
+    ['pocketbeagle', 'P1', 36],
+    ['pocketbeagle', 'P2', 36],
+  ]) {
+    assert.deepEqual(top(id, ref), Array.from({ length: last / 2 }, (_, i) => 2 * i + 2))
+  }
+  for (const ref of ['P8', 'P9']) {
+    assert.deepEqual(top('beaglebone-ai', ref), Array.from({ length: 23 }, (_, i) => 45 - i * 2))
+  }
+  assert.deepEqual(top('beaglebone-ai', 'J92'), [1, 2, 3])
   assert.deepEqual(top('pocketbeagle2', 'P2'), [2, 1])
   assert.deepEqual(top('beagley-ai', 'J14'), [1, 2])
   assert.deepEqual(top('beaglebone-ai64', 'P9'), ['E1', 'E2'])
@@ -221,10 +233,14 @@ test('All board and catalog images are WebP cutouts with an alpha channel', () =
 
 test('JTAG headers identify the target voltage, keyed positions and physical orientations', () => {
   const jt = boards.flatMap((b) => b.headers.filter((h) => h.name.includes('JTAG')))
-  assert.equal(jt.length, 19)
-  assert.equal(jt.flatMap((h) => h.pins).length, 284)
+  assert.equal(jt.length, 22)
+  assert.equal(jt.flatMap((h) => h.pins).length, 331)
   for (const h of jt) {
     assert.ok(h.pins.some((p) => p.type === 'JTAG'))
+    if (h.view.style === 'staggered') {
+      assert.ok(h.pins.every((p) => p.type === 'JTAG' && p.voltage === '3.3 V'))
+      continue
+    }
     assert.ok(h.pins.some((p) => p.type === 'Power' && ['1.8 V', '3.3 V'].includes(p.voltage)))
     if (h.view.style === 'cti') {
       assert.equal(h.pins[4].label, 'VTref')
@@ -233,6 +249,8 @@ test('JTAG headers identify the target voltage, keyed positions and physical ori
     }
   }
   for (const [board, ref, firstRow] of [
+    ['sk-am62a', 'J19', [19, 17, 15, 13, 11, 9, 7, 5, 3, 1]],
+    ['beaglebone-ai', 'P2', [1, 2]],
     ['sk-am62b', 'J17', [20, 19]],
     ['tmds62levm', 'J10', [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]],
     ['beagleplay', 'J19', [6, 5]],
@@ -278,4 +296,33 @@ test('PRU matches direct I/O on each pad, including older R30/R31 and unnumbered
   for (const signal of ['PRU_DETECT', 'VCC3V3_PRU', 'PRU_RESETz', 'PRG1_PWM2_A', 'PR0_UART0_RXD']) {
     assert.equal(supports({ label: signal, alt: [signal] }, 'PRU'), false, signal)
   }
+})
+
+test('SK-AM62A production links isolate unused routes and retain the alternate UART signals', () => {
+  const expansion = header('sk-am62a', 'J3').pins
+  const mcu = header('sk-am62a', 'J8').pins
+  assert.equal(expansion[29].type, 'NC')
+  assert.equal(expansion[29].mux, undefined)
+  assert.equal(mcu[4].ball, undefined)
+  assert.equal(mcu[9].ball, 'D7')
+  assert.equal(mcu[9].mux.MCU_GPIO0_15, 7)
+  assert.deepEqual(modesFor(expansion[37], 'UART'), ['UART1_RTSn', 'UART6_TXD'])
+  assert.deepEqual(modesFor(expansion[31], 'PRU'), [])
+})
+
+test('PocketBeagle USB1 routes and both AM5729 PRU pads are filterable', () => {
+  const p1 = header('pocketbeagle', 'P1')
+  for (const n of [9, 11]) {
+    const pin = p1.pins[n - 1]
+    assert.equal(matchedField(pin, p1, 'UART3_RXD'), 'UART3_RXD')
+    assert.deepEqual(modesFor(pin, 'UART').sort(), ['UART3_RXD', 'UART3_TXD'])
+  }
+  const shared = header('beaglebone-ai', 'P9').pins[10]
+  assert.equal(shared.ball, 'B19 / B8')
+  assert.deepEqual(modesFor(shared, 'PRU'), [
+    'PR2_PRU0_GPI14',
+    'PR2_PRU0_GPO14',
+    'PR2_PRU0_GPI14 (B8)',
+    'PR2_PRU0_GPO14 (B8)',
+  ])
 })

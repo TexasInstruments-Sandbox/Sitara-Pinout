@@ -1,5 +1,11 @@
 /* Scale the socket and button grid together, with the metal contacts directly
    below the numbered buttons. The microSD latch shifts its contact row left. */
+.diagram-space.jst-zh .diagram.across {
+  --pitch: min(18cqw, 12cqh, 72px);
+  --face-width: 4;
+  --face-height: 2.33;
+  --pin-depth: 0.87;
+}
 .diagram-space.dc-terminal .diagram.across {
   --pitch: min(17cqw, 13cqh, 83px);
   --face-width: 4.8;

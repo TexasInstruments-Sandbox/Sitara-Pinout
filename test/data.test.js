@@ -4,12 +4,15 @@ import test from 'node:test'
 
 const expected = {
   beaglebadge: { 'J28-J27': 30, 'J20-J21': 16, J6: 4, J7: 4, J25: 4, J29: 16 },
+  'beaglebone-ai': { P8: 46, P9: 46, J92: 3, P2: 20 },
   'beaglebone-ai64': { P8: 46, P9: 50, J10: 16, J2: 3, J3: 3, J11: 10 },
   beagleplay: { J21: 16, J7: 4, J18: 4, J6: 3, J19: 10, J11: 10 },
   'beagley-ai': { J14: 40, J13: 3, J18: 4, J3: 10 },
+  pocketbeagle: { P1: 36, P2: 36, JTAG: 7 },
   pocketbeagle2: { P1: 36, P2: 36, J4: 3, J1: 10 },
   'sk-am62-lp': { J3: 40, J10: 28, J11: 20, J19: 20 },
   'sk-am62-sip': { J3: 40, J9: 28, J10: 20, J17: 20 },
+  'sk-am62a': { J3: 40, J8: 28, J19: 20 },
   'sk-am62b': { J3: 40, J9: 28, J10: 20, J17: 20 },
   'sk-am62p': { J4: 40, J11: 28, J14: 20, J1: 3, J23: 20 },
   'sk-am64b': { J4: 40, J9: 28, J10: 54, J14: 20 },
@@ -22,17 +25,18 @@ const expected = {
 const dir = new URL('../src/data/', import.meta.url)
 const files = readdirSync(dir).filter((file) => file.endsWith('.json'))
 const load = (id) => JSON.parse(readFileSync(new URL(id + '.json', dir), 'utf8'))
-const types = new Set('Power Ground GPIO SPI I2C UART PWM Audio Analog CAN JTAG Other NC'.split(' '))
+const types = new Set('Power Ground GPIO PRU SPI I2C UART PWM Audio Analog CAN JTAG Other NC'.split(' '))
 const range = (length) => Array.from({ length }, (_, i) => i + 1)
 
 function positions(key, count) {
   if (key === 'tmds64evm/J2') return [...'ABCDE'].flatMap((row) => range(30).map((n) => row + n))
   if (key === 'tmds62levm/J11') return range(5).flatMap((n) => ['A0' + n, 'B0' + n])
   if (key === 'beaglebone-ai64/P9') return ['E1', 'E2', 'E3', 'E4', ...range(46)]
+  if (key === 'pocketbeagle/JTAG') return ['EMU1', 'EMU0', 'TCK', 'TMS', 'TRST', 'TDI', 'TDO']
   return range(count)
 }
 
-test('board files match the supported Armbian roster', () => {
+test('board files match the supported TI and BeagleBoard roster', () => {
   assert.deepEqual(
     files.sort(),
     Object.keys(expected)

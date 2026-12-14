@@ -3,7 +3,7 @@ import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 import test from 'node:test'
-import { listProducts, vendorOrder, visibleVariants } from '../src/partners.js'
+import { listProducts, vendorOrder, visibleVariants, withSharedPinout } from '../src/partners.js'
 import { filterBoards, supports, types } from '../src/pins.js'
 import { screenRows } from '../src/layout.js'
 import { withProcessor } from '../src/processor.js'
@@ -20,6 +20,7 @@ const active = variants.filter((v) => v.count)
 const mapped = variants.filter((v) => v.count || v.draftCount)
 const load = (id) => {
   const map = data('partners/maps/' + id)
+  if (map.sharedPinout) return withSharedPinout(map, load(map.sharedPinout))
   return map.processor ? withProcessor(map, data('processors/' + map.processor)) : map
 }
 const hash = (name) =>
@@ -28,10 +29,10 @@ const hash = (name) =>
     .digest('hex')
 
 test('SitaraSOM products share the five existing BeagleBoard maps', () => {
-  assert.equal(new Set(modules.map((m) => m.id)).size, 78)
+  assert.equal(new Set(modules.map((m) => m.id)).size, 77)
   assert.equal(new Set(modules.map((m) => m.vendor)).size, 28)
-  assert.equal(new Set(products.map((b) => b.id)).size, 88)
-  assert.equal(products.length, 88)
+  assert.equal(new Set(products.map((b) => b.id)).size, 90)
+  assert.equal(products.length, 90)
   for (const m of modules) {
     if (m.boardId) assert.equal(base.find((b) => b.id === m.boardId)?.name, m.name)
     else assert.ok(m.variants.length > 0)
@@ -57,14 +58,14 @@ test('featured firms precede the alphabetical tier groups, with local badge and 
 })
 
 test('published boards and carrier combinations are the default, including for filtered searches', () => {
-  assert.equal(filterBoards(products, '', '').length, 19)
-  assert.equal(filterBoards(products, '', '', true).length, 88)
+  assert.equal(filterBoards(products, '', '').length, 21)
+  assert.equal(filterBoards(products, '', '', true).length, 90)
   assert.equal(filterBoards(products, '', 'Mallow', true).length, 2)
   assert.equal(filterBoards(products, '', 'Mallow').length, 0)
   assert.equal(filterBoards(products, 'Toradex', 'Lotus', true).length, 1)
   assert.equal(filterBoards(products, 'Toradex', 'Lotus').length, 0)
   assert.equal(filterBoards(products, '', 'BeagleMod').length, 0)
-  assert.equal(filterBoards(products, 'BeagleBoard', 'black').length, 2)
+  assert.equal(filterBoards(products, 'BeagleBoard', 'black').length, 1)
   for (const m of products) {
     assert.deepEqual(
       visibleVariants(m),
@@ -72,6 +73,17 @@ test('published boards and carrier combinations are the default, including for f
     )
     assert.deepEqual(visibleVariants(m, true), m.variants)
   }
+})
+
+test('Black and Industrial share one pinout with version-specific photos and documentation', () => {
+  const [product] = filterBoards(products, 'BeagleBoard', 'BeagleBone Black Industrial')
+  assert.deepEqual(visibleVariants(product).map((v) => v.version), ['Standard', 'Industrial'])
+  const [standard, industrial] = product.variants.map((v) => load(v.id))
+  assert.deepEqual(industrial.headers, standard.headers)
+  assert.deepEqual(industrial.boot.presets, standard.boot.presets)
+  assert.notDeepEqual(industrial.sources, standard.sources)
+  assert.equal(industrial.boot.locator.asset, 'beaglebone-black-industrial')
+  assert.equal(standard.boot.locator.asset, 'beaglebone-black')
 })
 
 test('hold incomplete pinouts and configurations with poor visuals, independently of the carrier', () => {

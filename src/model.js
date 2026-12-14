@@ -1,10 +1,11 @@
 import modules from './partners/catalog.json'
-import { listProducts, vendorOrder } from './partners'
+import { listProducts, vendorOrder, withSharedPinout } from './partners'
 import { withProcessor } from './processor'
 const tables = import.meta.glob('./processors/*.json', { import: 'default' })
 const maps = import.meta.glob('./partners/maps/*.json', { import: 'default' })
 const files = import.meta.glob('./data/*.json', { eager: true, import: 'default' })
 const ids = [
+  'sk-am62a',
   'sk-am62b',
   'sk-am62-lp',
   'sk-am62-sip',
@@ -15,10 +16,12 @@ const ids = [
   'sk-tda4vm',
   'tmds62levm',
   'tmds64evm',
+  'beaglebone-ai',
   'beaglebone-ai64',
   'beagleplay',
   'beagley-ai',
   'beaglebadge',
+  'pocketbeagle',
   'pocketbeagle2',
 ]
 const base = ids.map((id) => files['./data/' + id + '.json'])
@@ -47,8 +50,10 @@ export const boards = vendors.flatMap((vendor) =>
 // Fetch only the selected manufacturer's map. Large packages can have
 // hundreds of contacts with many alternate signals each.
 const loaded = new Map()
+const readMap = (id) => maps['./partners/maps/' + id + '.json']()
 export async function loadMap(id) {
-  const map = await maps['./partners/maps/' + id + '.json']()
+  const variant = await readMap(id)
+  const map = variant.sharedPinout ? withSharedPinout(variant, await readMap(variant.sharedPinout)) : variant
   const data = map.processor
     ? withProcessor(map, await tables['./processors/' + map.processor + '.json']())
     : map

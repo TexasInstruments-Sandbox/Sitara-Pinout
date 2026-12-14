@@ -29,9 +29,9 @@ function check(id, ref, n, supply, padVoltage, voltage) {
 }
 
 test('AM62 starter kits distinguish processor banks from translated header levels', () => {
-  for (const id of ['sk-am62b', 'sk-am62-sip', 'sk-am62-lp', 'sk-am62p']) {
+  for (const id of ['sk-am62a', 'sk-am62b', 'sk-am62-sip', 'sk-am62-lp', 'sk-am62p']) {
     const user = id === 'sk-am62p' ? 'J4' : 'J3'
-    const mcu = { 'sk-am62p': 'J11', 'sk-am62-lp': 'J10' }[id] ?? 'J9'
+    const mcu = { 'sk-am62a': 'J8', 'sk-am62p': 'J11', 'sk-am62-lp': 'J10' }[id] ?? 'J9'
     check(id, user, 8, 'VDDSHV0', '3.3 V', '3.3 V')
     check(id, user, 13, 'VDDSHV3', '3.3 V', '3.3 V')
     check(id, user, 22, 'VDDSHV1', '1.8 V', '3.3 V')

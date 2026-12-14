@@ -191,19 +191,34 @@ test('Four-switch kits retain switch 4 and decode SK-AM69 revision-specific sett
   assert.equal(decodeBoot('sk-am68', ['1100']).primary, 'Unknown')
 })
 
-test('Four Beagle boards use boot buttons and BeagleY-AI has a fixed boot order', () => {
+test('SK-AM62A uses two reversed switch banks and the 0.75 V USB presets', () => {
+  const id = 'sk-am62a'
+  const { banks, presets } = configs[id]
+  assert.deepEqual(banks.map((b) => b.id), ['SW2', 'SW3'])
+  assert.ok(banks.every((b) => b.axis === 'horizontal' && b.reverse && b.on === 'bottom'))
+  const dfu = ['11001010', '01000000']
+  assert.equal(decodeBoot(id, dfu).primary, 'USB DFU')
+  assert.equal(decodeBoot(id, flipSwitch(dfu, 1, 0)).primary, 'USB MSC')
+  assert.match(decodeBoot(id, flipSwitch(dfu, 1, 1)).warning, /voltage/)
+  assert.equal(bootFields(id, presets, dfu).clock.length, 6)
+})
+
+test('BeagleBoard models distinguish boot buttons from fixed boot orders', () => {
   const expected = {
     beaglebadge: ['SW2 · SELECT', ['OSPI flash', 'UART'], ['microSD', 'USB DFU']],
     'beaglebone-ai64': ['SW1 · BOOT', ['eMMC', 'microSD'], ['microSD', 'microSD']],
     beagleplay: ['SW3 · USR', ['eMMC', 'UART'], ['microSD', 'USB DFU']],
     pocketbeagle2: ['SW1 · USER', ['microSD', 'USB DFU'], ['microSD', 'UART']],
+    pocketbeagle: [undefined, ['SPI0', 'microSD → USB0 → UART0']],
+    'beaglebone-ai': [undefined, ['USB', 'microSD → eMMC']],
     'beagley-ai': [undefined, ['microSD', 'Ethernet']],
   }
   for (const [id, [button, ...orders]] of Object.entries(expected)) {
     const config = configs[id]
     assert.deepEqual(config.banks, [], id)
     assert.equal(config.button, button, id)
-    assert.equal(config.clock, id === 'beaglebone-ai64' ? '19.2 MHz' : '25 MHz', id)
+    const clocks = { 'beaglebone-ai64': '19.2 MHz', 'beaglebone-ai': '20 MHz', pocketbeagle: '24 MHz' }
+    assert.equal(config.clock, clocks[id] || '25 MHz', id)
     assert.ok(
       config.presets.every((p) => !p.bits),
       id,

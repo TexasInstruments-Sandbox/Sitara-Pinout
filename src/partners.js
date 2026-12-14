@@ -33,5 +33,11 @@ export function visibleVariants(product, showComingSoon = false) {
 }
 
 export function variantName(product, variant) {
-  return variant.carrier || (product.variants.length > 1 ? 'Module only' : product.name)
+  return variant.version || variant.carrier || (product.variants.length > 1 ? 'Module only' : product.name)
+}
+
+// Standard and Industrial use the same schematic. The assembly documentation
+// and location of S2 in the board photograph belong to the selected version.
+export function withSharedPinout(variant, base) {
+  return { ...base, sources: variant.sources, boot: { ...base.boot, locator: variant.bootLocator } }
 }

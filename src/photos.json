@@ -764,5 +764,130 @@
         0.692
       ]
     }
+  },
+  "pocketbeagle": {
+    "url": "https://www.beagleboard.org/app/uploads/2022/10/PocketBeagle_Front_BW_colorsticker.jpg",
+    "sourceSize": [
+      5228,
+      3310
+    ],
+    "sourceSHA256": "651c837d125a938b9680dc9f49ca8c468c424ca96725591c24849075fac99e2e",
+    "width": 1600,
+    "height": 1005,
+    "sha256": "5918815540276f64476341c11f2da4b89d09dd501e1893b8e7df5715360f9cee",
+    "markers": {
+      "P1": [
+        0.104,
+        0.794,
+        0.913,
+        0.928
+      ],
+      "P2": [
+        0.104,
+        0.075,
+        0.913,
+        0.222
+      ]
+    }
+  },
+  "pocketbeagle-rear": {
+    "url": "https://docs.beagleboard.org/_images/PocketBeagle_Back_BW.webp",
+    "sourceSize": [
+      5600,
+      3626
+    ],
+    "sourceSHA256": "dd0b61f268bdd2101f97ae9d2ae55f5bedff9d0635394b7c1357cd888dac8cc2",
+    "width": 1600,
+    "height": 1030,
+    "sha256": "03ff7eec41a6ad64e5a6d6b67703af016a4551c439f505c0a9004a01cdf92a47",
+    "markers": {
+      "JTAG": [
+        0.057,
+        0.375,
+        0.119,
+        0.628
+      ]
+    }
+  },
+  "beaglebone-ai": {
+    "url": "https://docs.beagleboard.org/_images/BB_AI_Front.jpg",
+    "sourceSize": [
+      640,
+      520
+    ],
+    "sourceSHA256": "d3934ffa809c3aa7d7bd6d4df0955adf3af8a30d7a8b68938b149e571cbdd362",
+    "width": 606,
+    "height": 372,
+    "sha256": "fc9229b4b97ee5894b7ee74c2e10d4b57ea81a1bf7fe561b06ae77c3a4ef8306",
+    "markers": {
+      "P9": [
+        0.11,
+        0.014,
+        0.741,
+        0.105
+      ],
+      "P8": [
+        0.113,
+        0.856,
+        0.766,
+        0.958
+      ],
+      "J92": [
+        0.79,
+        0.04,
+        0.857,
+        0.12
+      ]
+    }
+  },
+  "beaglebone-ai-rear": {
+    "url": "https://docs.beagleboard.org/_images/BB_AI_Back.jpg",
+    "sourceSize": [
+      640,
+      477
+    ],
+    "sourceSHA256": "40c890721b19fd35d153e0ac151f374513672ebfaffe77bdca879c42ddf2e644",
+    "width": 593,
+    "height": 358,
+    "sha256": "89bccafe4f482ffd62f7e87be26a3beeca7f9f5df84ea1b667057772f8c4e36d",
+    "markers": {
+      "P2": [
+        0.833,
+        0.048,
+        0.924,
+        0.268
+      ]
+    }
+  },
+  "sk-am62a": {
+    "url": "https://dam.ti.com/transform/c81e7aea-05e6-4a72-95a9-aa276384d88f/SK-AM62A-LP-top",
+    "sourceSize": [
+      2000,
+      1125
+    ],
+    "sourceSHA256": "1f195232f79c8ded78fd8cde3f17a6840424f2d776750a32034bb5a15fd476e1",
+    "width": 599,
+    "height": 979,
+    "sha256": "488ffd240dbdfe4ea66e4b0297367e1f10704d392556c8ac294266d318890a3c",
+    "markers": {
+      "J3": [
+        0.104,
+        0.156,
+        0.659,
+        0.195
+      ],
+      "J8": [
+        0.164,
+        0.589,
+        0.551,
+        0.627
+      ],
+      "J19": [
+        0.367,
+        0.925,
+        0.51,
+        0.981
+      ]
+    }
   }
 }

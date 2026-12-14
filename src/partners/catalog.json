@@ -1933,7 +1933,7 @@
     "id": "beaglebone-black-beagleboard-am335",
     "name": "BeagleBone Black",
     "vendor": "BeagleBoard",
-    "soc": "AM335",
+    "soc": "AM3358",
     "tier": "Preferred",
     "url": "https://www.ti.com/tool/BEAGL-BONE-BLACK",
     "thumbnail": "beaglebone-black-beagleboard-am335",
@@ -1943,25 +1943,17 @@
         "id": "beaglebone-black",
         "carrier": "",
         "source": "https://www.beagleboard.org/boards/beaglebone-black",
-        "count": 4
-      }
-    ]
-  },
-  {
-    "id": "beaglebone-black-industrial-beagleboard-am335",
-    "name": "BeagleBone Black Industrial",
-    "vendor": "BeagleBoard",
-    "soc": "AM335",
-    "tier": "Preferred",
-    "url": "https://www.beagleboard.org/boards/beaglebone-black-industrial",
-    "thumbnail": "beaglebone-black-industrial-beagleboard-am335",
-    "imageSource": "https://raw.githubusercontent.com/beagleboard/beaglebone-black/c7bbdb9676c0cacc8dd9a2f656ee2dab34d98fca/images/bbb-industrial/DSC00486.png",
-    "variants": [
+        "count": 4,
+        "version": "Standard"
+      },
       {
         "id": "beaglebone-black-industrial",
         "carrier": "",
         "source": "https://www.beagleboard.org/boards/beaglebone-black-industrial",
-        "count": 4
+        "count": 4,
+        "version": "Industrial",
+        "thumbnail": "beaglebone-black-industrial-beagleboard-am335",
+        "imageSource": "https://raw.githubusercontent.com/beagleboard/beaglebone-black/c7bbdb9676c0cacc8dd9a2f656ee2dab34d98fca/images/bbb-industrial/DSC00486.png"
       }
     ]
   },

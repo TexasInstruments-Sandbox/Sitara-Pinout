@@ -53,6 +53,17 @@
   width: 104px;
   height: 58px;
 }
+/* The InHand artwork is centered in a wide, opaque white canvas. */
+.board-group[aria-label='InHand'] h2 a {
+  width: 50px;
+  justify-content: center;
+  overflow: hidden;
+  mix-blend-mode: multiply;
+}
+.board-group[aria-label='InHand'] h2 img.partner-logo {
+  flex: none;
+  max-width: none;
+}
 /* The TI badge files have 52 transparent pixels on each side. Fit the
    visible 536 px to the right edge of the manufacturer rule. */
 .board-group h2 img.tier-badge {
@@ -343,7 +354,7 @@
   .partner-side + .pinout .diagram.across .contact .net {
     font-size: min(1em, calc((var(--bar) - 14px) * 1.46 / var(--length)), calc(var(--pitch) * 0.6));
   }
-  .partner-side + .pinout .diagram.across .level:not(:empty) {
+  .partner-side + .pinout .diagram.across:not(:has(.contact:nth-child(16))) .level:not(:empty) {
     font-size: min(12px, calc(var(--pitch) * 0.33));
   }
   .partner-side + .pinout .diagram-space:has(.across) {
@@ -368,7 +379,7 @@
     flex: auto;
     width: 100%;
   }
-  .partner-side + .pinout .diagram.across .level:not(:empty) {
+  .partner-side + .pinout .diagram.across:not(:has(.contact:nth-child(16))) .level:not(:empty) {
     font-size: 11px;
   }
 }
@@ -388,15 +399,4 @@
 }
 .boot-config > .boot-field + .switch-panel {
   margin-top: 14px;
-}
-@media screen {
-  .partner-side + .pinout .diagram.across:has(.contact:nth-child(16)) .level:not(:empty) {
-    writing-mode: vertical-rl;
-    transform: rotate(180deg);
-    font-size: 11px;
-  }
-  .partner-side + .pinout .diagram.across:has(.contact:nth-child(16)) {
-    margin-top: max(54px, calc(44cqh - var(--row-height)));
-    margin-bottom: 46px;
-  }
 }

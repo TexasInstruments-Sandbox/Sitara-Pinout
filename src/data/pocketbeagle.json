@@ -1,0 +1,1905 @@
+{
+  "id": "pocketbeagle",
+  "name": "PocketBeagle",
+  "vendor": "BeagleBoard",
+  "soc": "AM3358",
+  "description": "Original PocketBeagle with the Octavo OSD3358-512M-BSM. Ball numbers refer to the AM3358 ZCZ package. Contact identifies the corresponding SiP connection.",
+  "sources": [
+    {
+      "title": "PocketBeagle · P1 and P2 expansion tables",
+      "url": "https://docs.beagleboard.org/boards/pocketbeagle/ch07.html"
+    },
+    {
+      "title": "PocketBeagle · power, UART and JTAG",
+      "url": "https://docs.beagleboard.org/boards/pocketbeagle/ch05.html"
+    },
+    {
+      "title": "PocketBeagle · hardware design and JTAG pads",
+      "url": "https://docs.beagleboard.org/boards/pocketbeagle/ch06.html#jtag-pads"
+    },
+    {
+      "title": "PocketBeagle · analog input ranges",
+      "url": "https://docs.beagleboard.org/boards/pocketbeagle/ch04.html"
+    },
+    {
+      "title": "Schematic · expansion, analog and debug circuits, sheets 3–6",
+      "url": "https://github.com/beagleboard/pocketbeagle/blob/d793a63f48dd3041e333362d5ec870377d255f89/PocketBeagle_sch.pdf#page=3"
+    },
+    {
+      "title": "EAGLE board · connector locations and signal routing",
+      "url": "https://github.com/beagleboard/pocketbeagle/blob/d793a63f48dd3041e333362d5ec870377d255f89/EAGLE/PocketBeagle.brd"
+    },
+    {
+      "title": "Octavo · OSD335x-SM to AM335x ball assignments",
+      "url": "https://octavosystems.com/app_notes/osd335x-family-pin-assignments/"
+    },
+    {
+      "title": "TI AM3358 · ZCZ ball functions and supplies, table 4-2",
+      "url": "https://www.ti.com/lit/ds/symlink/am3358.pdf#page=19"
+    },
+    {
+      "title": "TI TPS65217 · power inputs and analog multiplexer, table 11",
+      "url": "https://www.ti.com/lit/ds/symlink/tps65217.pdf"
+    },
+    {
+      "title": "Octavo · OSD335x power path and battery operation",
+      "url": "https://octavosystems.com/app_notes/am335x-battery-applications-with-osd335x-sip/"
+    },
+    {
+      "title": "TI AM335x · USB PHY routing to UART3, section 16.1.4",
+      "url": "https://www.ti.com/lit/ug/spruh73q/spruh73q.pdf#page=2564"
+    }
+  ],
+  "headers": [
+    {
+      "id": "P1",
+      "name": "Expansion header",
+      "layout": "odd-even",
+      "note": "Front view with micro-USB on the left. Pin 1 is at the lower left. Odd pins run along the bottom row. Digital I/O is 3.3 V. Check each analog input for its range.",
+      "view": {
+        "horizontal": true,
+        "swap": true,
+        "style": "plated"
+      },
+      "pins": [
+        {
+          "n": 1,
+          "label": "5 V in",
+          "type": "Power",
+          "signal": "VIN",
+          "voltage": "5 V",
+          "supply": "VIN",
+          "note": "Main 5 V input to the power management IC (PMIC)."
+        },
+        {
+          "n": 2,
+          "label": "AIN6",
+          "type": "Analog",
+          "signal": "AIN6/GPIO87",
+          "contact": "SiP C9 / F2",
+          "ball": "A8 / R5",
+          "gpio": "GPIO2_23",
+          "alt": [
+            "LCD_HSYNC",
+            "GPMC_A9",
+            "GPMC_A2",
+            "PR1_EDIO_DATA_IN3",
+            "PR1_EDIO_DATA_OUT3",
+            "PR1_PRU1_PRU_R30_9",
+            "PR1_PRU1_PRU_R31_9"
+          ],
+          "mux": {
+            "AIN6": 0,
+            "LCD_HSYNC": 0,
+            "GPMC_A9": 1,
+            "GPMC_A2": 2,
+            "PR1_EDIO_DATA_IN3": 3,
+            "PR1_EDIO_DATA_OUT3": 4,
+            "PR1_PRU1_PRU_R30_9": 5,
+            "PR1_PRU1_PRU_R31_9": 6,
+            "GPIO2_23": 7
+          },
+          "pads": {
+            "AIN6": "A8",
+            "LCD_HSYNC": "R5",
+            "GPMC_A9": "R5",
+            "GPMC_A2": "R5",
+            "PR1_EDIO_DATA_IN3": "R5",
+            "PR1_EDIO_DATA_OUT3": "R5",
+            "PR1_PRU1_PRU_R30_9": "R5",
+            "PR1_PRU1_PRU_R31_9": "R5",
+            "GPIO2_23": "R5"
+          },
+          "note": "R5 divides the header voltage by two before it reaches AIN6. The GPIO2_23 pad connects directly to the header. For analog measurements, set the digital pad to input and disable its pulls.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDA_ADC / VDDSHV6",
+          "padVoltage": "1.8 V / 3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "USB1_DRVVBUS",
+          "type": "Other",
+          "signal": "USB1.DRVVBUS",
+          "contact": "SiP M14",
+          "ball": "F15",
+          "gpio": "GPIO3_13",
+          "mux": {
+            "USB1_DRVVBUS": 0,
+            "GPIO3_13": 7
+          },
+          "note": "Logic output for an external USB1 VBUS power switch.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "GPIO2_25",
+          "type": "GPIO",
+          "signal": "GPIO89",
+          "contact": "SiP E1",
+          "ball": "R6",
+          "gpio": "GPIO2_25",
+          "alt": [
+            "LCD_AC_BIAS_EN",
+            "GPMC_A11",
+            "PR1_MII1_CRS",
+            "PR1_EDIO_DATA_IN5",
+            "PR1_EDIO_DATA_OUT5",
+            "PR1_PRU1_PRU_R30_11",
+            "PR1_PRU1_PRU_R31_11"
+          ],
+          "mux": {
+            "LCD_AC_BIAS_EN": 0,
+            "GPMC_A11": 1,
+            "PR1_MII1_CRS": 2,
+            "PR1_EDIO_DATA_IN5": 3,
+            "PR1_EDIO_DATA_OUT5": 4,
+            "PR1_PRU1_PRU_R30_11": 5,
+            "PR1_PRU1_PRU_R31_11": 6,
+            "GPIO2_25": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 5,
+          "label": "USB1_VBUS",
+          "type": "Other",
+          "signal": "USB1.VBUS",
+          "contact": "SiP M15",
+          "ball": "T18",
+          "mux": {
+            "USB1_VBUS": 0
+          },
+          "note": "USB1 VBUS sense input. The board does not source USB power through this contact.",
+          "voltage": "5 V sense",
+          "supply": "VDDA1P8V_USB1 + VDDA3P3V_USB1",
+          "padVoltage": "1.8 V + 3.3 V"
+        },
+        {
+          "n": 6,
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "signal": "SPI0.CS",
+          "contact": "SiP A14",
+          "ball": "A16",
+          "gpio": "GPIO0_5",
+          "alt": [
+            "MMC2_SDWP",
+            "I2C1_SCL",
+            "EHRPWM0_SYNCI",
+            "PR1_UART0_TXD",
+            "PR1_EDIO_DATA_IN1",
+            "PR1_EDIO_DATA_OUT1"
+          ],
+          "mux": {
+            "SPI0_CS0": 0,
+            "MMC2_SDWP": 1,
+            "I2C1_SCL": 2,
+            "EHRPWM0_SYNCI": 3,
+            "PR1_UART0_TXD": 4,
+            "PR1_EDIO_DATA_IN1": 5,
+            "PR1_EDIO_DATA_OUT1": 6,
+            "GPIO0_5": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 7,
+          "label": "USB 5 V",
+          "type": "Power",
+          "signal": "VIN.USB",
+          "voltage": "5 V",
+          "supply": "VIN.USB",
+          "note": "Shared with the micro-USB power input. Avoid connecting two supplies to this net."
+        },
+        {
+          "n": 8,
+          "label": "SPI0_SCLK",
+          "type": "SPI",
+          "signal": "SPI0.CLK",
+          "contact": "SiP A13",
+          "ball": "A17",
+          "gpio": "GPIO0_2",
+          "alt": [
+            "UART2_RXD",
+            "I2C2_SDA",
+            "EHRPWM0A",
+            "PR1_UART0_CTS_N",
+            "PR1_EDIO_SOF",
+            "EMU2"
+          ],
+          "mux": {
+            "SPI0_SCLK": 0,
+            "UART2_RXD": 1,
+            "I2C2_SDA": 2,
+            "EHRPWM0A": 3,
+            "PR1_UART0_CTS_N": 4,
+            "PR1_EDIO_SOF": 5,
+            "EMU2": 6,
+            "GPIO0_2": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 9,
+          "label": "USB1_DM",
+          "type": "Other",
+          "signal": "USB1.D-",
+          "contact": "SiP L16",
+          "ball": "R18",
+          "mux": {
+            "USB1_DM": 0
+          },
+          "note": "USB1 data pair on P1.9 and P1.11. With USB_CTRL1.GPIOMODE enabled, this pin carries UART3_RXD when GPIO_SIG_CROSS is clear and UART3_TXD when set. Both pins switch together.",
+          "voltage": "USB data",
+          "supply": "VDDA1P8V_USB1 + VDDA3P3V_USB1",
+          "padVoltage": "1.8 V + 3.3 V",
+          "phyFunctions": [
+            "UART3_RXD",
+            "UART3_TXD"
+          ]
+        },
+        {
+          "n": 10,
+          "label": "SPI0_MISO",
+          "type": "SPI",
+          "signal": "SPI0.MISO",
+          "contact": "SiP B13",
+          "ball": "B17",
+          "gpio": "GPIO0_3",
+          "muxSignal": "SPI0_D0",
+          "alt": [
+            "UART2_TXD",
+            "I2C2_SCL",
+            "EHRPWM0B",
+            "PR1_UART0_RTS_N",
+            "PR1_EDIO_LATCH_IN",
+            "EMU3"
+          ],
+          "mux": {
+            "SPI0_D0": 0,
+            "UART2_TXD": 1,
+            "I2C2_SCL": 2,
+            "EHRPWM0B": 3,
+            "PR1_UART0_RTS_N": 4,
+            "PR1_EDIO_LATCH_IN": 5,
+            "EMU3": 6,
+            "GPIO0_3": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 11,
+          "label": "USB1_DP",
+          "type": "Other",
+          "signal": "USB1.D+",
+          "contact": "SiP L15",
+          "ball": "R17",
+          "mux": {
+            "USB1_DP": 0
+          },
+          "note": "USB1 data pair on P1.9 and P1.11. With USB_CTRL1.GPIOMODE enabled, this pin carries UART3_TXD when GPIO_SIG_CROSS is clear and UART3_RXD when set. Both pins switch together.",
+          "voltage": "USB data",
+          "supply": "VDDA1P8V_USB1 + VDDA3P3V_USB1",
+          "padVoltage": "1.8 V + 3.3 V",
+          "phyFunctions": [
+            "UART3_TXD",
+            "UART3_RXD"
+          ]
+        },
+        {
+          "n": 12,
+          "label": "SPI0_MOSI",
+          "type": "SPI",
+          "signal": "SPI0.MOSI",
+          "contact": "SiP B14",
+          "ball": "B16",
+          "gpio": "GPIO0_4",
+          "muxSignal": "SPI0_D1",
+          "alt": [
+            "MMC1_SDWP",
+            "I2C1_SDA",
+            "EHRPWM0_TRIPZONE_INPUT",
+            "PR1_UART0_RXD",
+            "PR1_EDIO_DATA_IN0",
+            "PR1_EDIO_DATA_OUT0"
+          ],
+          "mux": {
+            "SPI0_D1": 0,
+            "MMC1_SDWP": 1,
+            "I2C1_SDA": 2,
+            "EHRPWM0_TRIPZONE_INPUT": 3,
+            "PR1_UART0_RXD": 4,
+            "PR1_EDIO_DATA_IN0": 5,
+            "PR1_EDIO_DATA_OUT0": 6,
+            "GPIO0_4": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 13,
+          "label": "USB1_ID",
+          "type": "Other",
+          "signal": "USB1.ID",
+          "contact": "SiP L14",
+          "ball": "P17",
+          "mux": {
+            "USB1_ID": 0
+          },
+          "note": "USB1 identification input. Ground for host operation or leave open for peripheral operation. Do not apply an external voltage.",
+          "voltage": "OTG ID",
+          "supply": "VDDA1P8V_USB1 + VDDA3P3V_USB1",
+          "padVoltage": "1.8 V + 3.3 V"
+        },
+        {
+          "n": 14,
+          "label": "3.3 V out",
+          "type": "Power",
+          "signal": "3.3V",
+          "voltage": "3.3 V",
+          "supply": "3.3V",
+          "note": "Regulated output shared by P1.14 and P2.23."
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 17,
+          "label": "VREFN",
+          "type": "Analog",
+          "signal": "AIN.VREF-",
+          "contact": "SiP B9",
+          "ball": "A9",
+          "mux": {
+            "VREFN": 0
+          },
+          "note": "ADC negative reference tied to analog ground.",
+          "voltage": "0 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V"
+        },
+        {
+          "n": 18,
+          "label": "VREFP",
+          "type": "Analog",
+          "signal": "AIN.VREF+",
+          "contact": "SiP B7",
+          "ball": "B9",
+          "mux": {
+            "VREFP": 0
+          },
+          "note": "ADC positive reference tied to the 1.8 V analog supply. Reserve this pin for the reference.",
+          "voltage": "1.8 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V"
+        },
+        {
+          "n": 19,
+          "label": "AIN0",
+          "type": "Analog",
+          "signal": "AIN0(1.8V)",
+          "contact": "SiP A8",
+          "ball": "B6",
+          "mux": {
+            "AIN0": 0
+          },
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V"
+        },
+        {
+          "n": 20,
+          "label": "GPIO0_20",
+          "type": "GPIO",
+          "signal": "GPIO20",
+          "contact": "SiP B4",
+          "ball": "D14",
+          "gpio": "GPIO0_20",
+          "alt": [
+            "XDMA_EVENT_INTR1",
+            "TCLKIN",
+            "CLKOUT2",
+            "TIMER7",
+            "PR1_PRU0_PRU_R31_16",
+            "EMU3"
+          ],
+          "mux": {
+            "XDMA_EVENT_INTR1": 0,
+            "TCLKIN": 2,
+            "CLKOUT2": 3,
+            "TIMER7": 4,
+            "PR1_PRU0_PRU_R31_16": 5,
+            "EMU3": 6,
+            "GPIO0_20": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 21,
+          "label": "AIN1",
+          "type": "Analog",
+          "signal": "AIN1(1.8V)",
+          "contact": "SiP B8",
+          "ball": "C7",
+          "mux": {
+            "AIN1": 0
+          },
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V"
+        },
+        {
+          "n": 22,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 23,
+          "label": "AIN2",
+          "type": "Analog",
+          "signal": "AIN2(1.8V)",
+          "contact": "SiP B6",
+          "ball": "B7",
+          "mux": {
+            "AIN2": 0
+          },
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V"
+        },
+        {
+          "n": 24,
+          "label": "VOUT",
+          "type": "Power",
+          "signal": "VOUT",
+          "voltage": "5 V nominal",
+          "supply": "VOUT",
+          "note": "System output shared by P1.24 and P2.13. Voltage follows the selected input and drops on battery power."
+        },
+        {
+          "n": 25,
+          "label": "AIN3",
+          "type": "Analog",
+          "signal": "AIN3(1.8V)",
+          "contact": "SiP C6",
+          "ball": "A7",
+          "mux": {
+            "AIN3": 0
+          },
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V"
+        },
+        {
+          "n": 26,
+          "label": "I2C2_SDA",
+          "type": "I2C",
+          "signal": "I2C2.SDA",
+          "contact": "SiP B10",
+          "ball": "D18",
+          "gpio": "GPIO0_12",
+          "alt": [
+            "UART1_CTSN",
+            "TIMER6",
+            "DCAN0_TX",
+            "SPI1_CS0",
+            "PR1_UART0_CTS_N",
+            "PR1_EDC_LATCH0_IN"
+          ],
+          "mux": {
+            "UART1_CTSN": 0,
+            "TIMER6": 1,
+            "DCAN0_TX": 2,
+            "I2C2_SDA": 3,
+            "SPI1_CS0": 4,
+            "PR1_UART0_CTS_N": 5,
+            "PR1_EDC_LATCH0_IN": 6,
+            "GPIO0_12": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 27,
+          "label": "AIN4",
+          "type": "Analog",
+          "signal": "AIN4(1.8V)",
+          "contact": "SiP C7",
+          "ball": "C8",
+          "mux": {
+            "AIN4": 0
+          },
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V"
+        },
+        {
+          "n": 28,
+          "label": "I2C2_SCL",
+          "type": "I2C",
+          "signal": "I2C2.SCL",
+          "contact": "SiP A10",
+          "ball": "D17",
+          "gpio": "GPIO0_13",
+          "alt": [
+            "UART1_RTSN",
+            "TIMER5",
+            "DCAN0_RX",
+            "SPI1_CS1",
+            "PR1_UART0_RTS_N",
+            "PR1_EDC_LATCH1_IN"
+          ],
+          "mux": {
+            "UART1_RTSN": 0,
+            "TIMER5": 1,
+            "DCAN0_RX": 2,
+            "I2C2_SCL": 3,
+            "SPI1_CS1": 4,
+            "PR1_UART0_RTS_N": 5,
+            "PR1_EDC_LATCH1_IN": 6,
+            "GPIO0_13": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 29,
+          "label": "PRU0.7",
+          "type": "PRU",
+          "signal": "PRU0.7",
+          "contact": "SiP C4",
+          "ball": "A14",
+          "gpio": "GPIO3_21",
+          "alt": [
+            "MCASP0_AHCLKX",
+            "EQEP0_STROBE",
+            "MCASP0_AXR3",
+            "MCASP1_AXR1",
+            "EMU4",
+            "PR1_PRU0_PRU_R30_7",
+            "PR1_PRU0_PRU_R31_7"
+          ],
+          "mux": {
+            "MCASP0_AHCLKX": 0,
+            "EQEP0_STROBE": 1,
+            "MCASP0_AXR3": 2,
+            "MCASP1_AXR1": 3,
+            "EMU4": 4,
+            "PR1_PRU0_PRU_R30_7": 5,
+            "PR1_PRU0_PRU_R31_7": 6,
+            "GPIO3_21": 7
+          },
+          "note": "PRU0 bit 7 is an R30 output in mode 5 or an R31 input in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 30,
+          "label": "UART0_TXD",
+          "type": "UART",
+          "signal": "UART0.TX",
+          "contact": "SiP B12",
+          "ball": "E16",
+          "gpio": "GPIO1_11",
+          "alt": [
+            "SPI1_CS1",
+            "DCAN0_RX",
+            "I2C2_SCL",
+            "ECAP1_IN_PWM1_OUT",
+            "PR1_PRU1_PRU_R30_15",
+            "PR1_PRU1_PRU_R31_15"
+          ],
+          "mux": {
+            "UART0_TXD": 0,
+            "SPI1_CS1": 1,
+            "DCAN0_RX": 2,
+            "I2C2_SCL": 3,
+            "ECAP1_IN_PWM1_OUT": 4,
+            "PR1_PRU1_PRU_R30_15": 5,
+            "PR1_PRU1_PRU_R31_15": 6,
+            "GPIO1_11": 7
+          },
+          "note": "UART0 debug console transmit. Use a 3.3 V logic-level serial adapter.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 31,
+          "label": "PRU0.4",
+          "type": "PRU",
+          "signal": "PRU0.4",
+          "contact": "SiP A3",
+          "ball": "B12",
+          "gpio": "GPIO3_18",
+          "alt": [
+            "MCASP0_ACLKR",
+            "EQEP0A_IN",
+            "MCASP0_AXR2",
+            "MCASP1_ACLKX",
+            "MMC0_SDWP",
+            "PR1_PRU0_PRU_R30_4",
+            "PR1_PRU0_PRU_R31_4"
+          ],
+          "mux": {
+            "MCASP0_ACLKR": 0,
+            "EQEP0A_IN": 1,
+            "MCASP0_AXR2": 2,
+            "MCASP1_ACLKX": 3,
+            "MMC0_SDWP": 4,
+            "PR1_PRU0_PRU_R30_4": 5,
+            "PR1_PRU0_PRU_R31_4": 6,
+            "GPIO3_18": 7
+          },
+          "note": "PRU0 bit 4 is an R30 output in mode 5 or an R31 input in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 32,
+          "label": "UART0_RXD",
+          "type": "UART",
+          "signal": "UART0.RX",
+          "contact": "SiP A12",
+          "ball": "E15",
+          "gpio": "GPIO1_10",
+          "alt": [
+            "SPI1_CS0",
+            "DCAN0_TX",
+            "I2C2_SDA",
+            "ECAP2_IN_PWM2_OUT",
+            "PR1_PRU1_PRU_R30_14",
+            "PR1_PRU1_PRU_R31_14"
+          ],
+          "mux": {
+            "UART0_RXD": 0,
+            "SPI1_CS0": 1,
+            "DCAN0_TX": 2,
+            "I2C2_SDA": 3,
+            "ECAP2_IN_PWM2_OUT": 4,
+            "PR1_PRU1_PRU_R30_14": 5,
+            "PR1_PRU1_PRU_R31_14": 6,
+            "GPIO1_10": 7
+          },
+          "note": "UART0 debug console receive. Use a 3.3 V logic-level serial adapter.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 33,
+          "label": "PRU0.1",
+          "type": "PRU",
+          "signal": "PRU0.1",
+          "contact": "SiP A2",
+          "ball": "B13",
+          "gpio": "GPIO3_15",
+          "alt": [
+            "MCASP0_FSX",
+            "EHRPWM0B",
+            "SPI1_D0",
+            "MMC1_SDCD",
+            "PR1_PRU0_PRU_R30_1",
+            "PR1_PRU0_PRU_R31_1"
+          ],
+          "mux": {
+            "MCASP0_FSX": 0,
+            "EHRPWM0B": 1,
+            "SPI1_D0": 3,
+            "MMC1_SDCD": 4,
+            "PR1_PRU0_PRU_R30_1": 5,
+            "PR1_PRU0_PRU_R31_1": 6,
+            "GPIO3_15": 7
+          },
+          "note": "PRU0 bit 1 is an R30 output in mode 5 or an R31 input in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 34,
+          "label": "GPIO0_26",
+          "type": "GPIO",
+          "signal": "GPIO26",
+          "contact": "SiP R5",
+          "ball": "T11",
+          "gpio": "GPIO0_26",
+          "alt": [
+            "GPMC_AD10",
+            "LCD_DATA21",
+            "MMC1_DAT2",
+            "MMC2_DAT6",
+            "EHRPWM2_TRIPZONE_INPUT",
+            "PR1_MII0_TXEN"
+          ],
+          "mux": {
+            "GPMC_AD10": 0,
+            "LCD_DATA21": 1,
+            "MMC1_DAT2": 2,
+            "MMC2_DAT6": 3,
+            "EHRPWM2_TRIPZONE_INPUT": 4,
+            "PR1_MII0_TXEN": 5,
+            "GPIO0_26": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 35,
+          "label": "PRU1.10",
+          "type": "PRU",
+          "signal": "PRU1.10",
+          "contact": "SiP F1",
+          "ball": "V5",
+          "gpio": "GPIO2_24",
+          "alt": [
+            "LCD_PCLK",
+            "GPMC_A10",
+            "PR1_MII0_CRS",
+            "PR1_EDIO_DATA_IN4",
+            "PR1_EDIO_DATA_OUT4",
+            "PR1_PRU1_PRU_R30_10",
+            "PR1_PRU1_PRU_R31_10"
+          ],
+          "mux": {
+            "LCD_PCLK": 0,
+            "GPMC_A10": 1,
+            "PR1_MII0_CRS": 2,
+            "PR1_EDIO_DATA_IN4": 3,
+            "PR1_EDIO_DATA_OUT4": 4,
+            "PR1_PRU1_PRU_R30_10": 5,
+            "PR1_PRU1_PRU_R31_10": 6,
+            "GPIO2_24": 7
+          },
+          "note": "PRU1 bit 10 is an R30 output in mode 5 or an R31 input in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 36,
+          "label": "EHRPWM0A",
+          "type": "PWM",
+          "signal": "PWM0A",
+          "contact": "SiP A1",
+          "ball": "A13",
+          "gpio": "GPIO3_14",
+          "alt": [
+            "MCASP0_ACLKX",
+            "SPI1_SCLK",
+            "MMC0_SDCD",
+            "PR1_PRU0_PRU_R30_0",
+            "PR1_PRU0_PRU_R31_0"
+          ],
+          "mux": {
+            "MCASP0_ACLKX": 0,
+            "EHRPWM0A": 1,
+            "SPI1_SCLK": 3,
+            "MMC0_SDCD": 4,
+            "PR1_PRU0_PRU_R30_0": 5,
+            "PR1_PRU0_PRU_R31_0": 6,
+            "GPIO3_14": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        }
+      ]
+    },
+    {
+      "id": "P2",
+      "name": "Expansion header",
+      "layout": "odd-even",
+      "note": "Front view with micro-USB on the left. Pin 1 is at the lower left. Odd pins run along the bottom row. Digital I/O is 3.3 V. Check each analog input for its range.",
+      "view": {
+        "horizontal": true,
+        "swap": true,
+        "style": "plated"
+      },
+      "pins": [
+        {
+          "n": 1,
+          "label": "EHRPWM1A",
+          "type": "PWM",
+          "signal": "PWM1A",
+          "contact": "SiP P12",
+          "ball": "U14",
+          "gpio": "GPIO1_18",
+          "alt": [
+            "GPMC_A2",
+            "GMII2_TXD3",
+            "RGMII2_TD3",
+            "MMC2_DAT1",
+            "GPMC_A18",
+            "PR1_MII1_TXD2"
+          ],
+          "mux": {
+            "GPMC_A2": 0,
+            "GMII2_TXD3": 1,
+            "RGMII2_TD3": 2,
+            "MMC2_DAT1": 3,
+            "GPMC_A18": 4,
+            "PR1_MII1_TXD2": 5,
+            "EHRPWM1A": 6,
+            "GPIO1_18": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "GPIO1_27",
+          "type": "GPIO",
+          "signal": "GPIO59",
+          "contact": "SiP T16",
+          "ball": "V17",
+          "gpio": "GPIO1_27",
+          "alt": [
+            "GPMC_A11",
+            "GMII2_RXD0",
+            "RGMII2_RD0",
+            "RMII2_RXD0",
+            "GPMC_A27",
+            "PR1_MII1_RXER",
+            "MCASP0_AXR1"
+          ],
+          "mux": {
+            "GPMC_A11": 0,
+            "GMII2_RXD0": 1,
+            "RGMII2_RD0": 2,
+            "RMII2_RXD0": 3,
+            "GPMC_A27": 4,
+            "PR1_MII1_RXER": 5,
+            "MCASP0_AXR1": 6,
+            "GPIO1_27": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "GPIO0_23",
+          "type": "GPIO",
+          "signal": "GPIO23",
+          "contact": "SiP P5",
+          "ball": "T10",
+          "gpio": "GPIO0_23",
+          "alt": [
+            "GPMC_AD9",
+            "LCD_DATA22",
+            "MMC1_DAT1",
+            "MMC2_DAT5",
+            "EHRPWM2B",
+            "PR1_MII0_COL"
+          ],
+          "mux": {
+            "GPMC_AD9": 0,
+            "LCD_DATA22": 1,
+            "MMC1_DAT1": 2,
+            "MMC2_DAT5": 3,
+            "EHRPWM2B": 4,
+            "PR1_MII0_COL": 5,
+            "GPIO0_23": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "GPIO1_26",
+          "type": "GPIO",
+          "signal": "GPIO58",
+          "contact": "SiP R15",
+          "ball": "T16",
+          "gpio": "GPIO1_26",
+          "alt": [
+            "GPMC_A10",
+            "GMII2_RXD1",
+            "RGMII2_RD1",
+            "RMII2_RXD1",
+            "GPMC_A26",
+            "PR1_MII1_RXDV",
+            "MCASP0_AXR0"
+          ],
+          "mux": {
+            "GPMC_A10": 0,
+            "GMII2_RXD1": 1,
+            "RGMII2_RD1": 2,
+            "RMII2_RXD1": 3,
+            "GPMC_A26": 4,
+            "PR1_MII1_RXDV": 5,
+            "MCASP0_AXR0": 6,
+            "GPIO1_26": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 5,
+          "label": "UART4_RXD",
+          "type": "UART",
+          "signal": "UART4.RX",
+          "contact": "SiP P15",
+          "ball": "T17",
+          "gpio": "GPIO0_30",
+          "alt": [
+            "GPMC_WAIT0",
+            "GMII2_CRS",
+            "GPMC_CSN4",
+            "RMII2_CRS_DV",
+            "MMC1_SDCD",
+            "PR1_MII1_COL"
+          ],
+          "mux": {
+            "GPMC_WAIT0": 0,
+            "GMII2_CRS": 1,
+            "GPMC_CSN4": 2,
+            "RMII2_CRS_DV": 3,
+            "MMC1_SDCD": 4,
+            "PR1_MII1_COL": 5,
+            "UART4_RXD": 6,
+            "GPIO0_30": 7
+          },
+          "note": "The U4 RX pin uses AM3358 UART4_RXD in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 6,
+          "label": "GPIO1_25",
+          "type": "GPIO",
+          "signal": "GPIO57",
+          "contact": "SiP T15",
+          "ball": "U16",
+          "gpio": "GPIO1_25",
+          "alt": [
+            "GPMC_A9",
+            "GMII2_RXD2",
+            "RGMII2_RD2",
+            "MMC2_DAT7",
+            "RMII2_CRS_DV",
+            "GPMC_A25",
+            "PR1_MII_MR1_CLK",
+            "MCASP0_FSX"
+          ],
+          "mux": {
+            "GPMC_A9": 0,
+            "GMII2_RXD2": 1,
+            "RGMII2_RD2": 2,
+            "MMC2_DAT7": 3,
+            "RMII2_CRS_DV": 3,
+            "GPMC_A25": 4,
+            "PR1_MII_MR1_CLK": 5,
+            "MCASP0_FSX": 6,
+            "GPIO1_25": 7
+          },
+          "note": "Mode 3 can route MMC2_DAT7 or RMII2_CRS_DV. On silicon revision 2.0 and later, SMA2[0] selects the route.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 7,
+          "label": "UART4_TXD",
+          "type": "UART",
+          "signal": "UART4.TX",
+          "contact": "SiP R16",
+          "ball": "U17",
+          "gpio": "GPIO0_31",
+          "alt": [
+            "GPMC_WPN",
+            "GMII2_RXERR",
+            "GPMC_CSN5",
+            "RMII2_RXERR",
+            "MMC2_SDCD",
+            "PR1_MII1_TXEN"
+          ],
+          "mux": {
+            "GPMC_WPN": 0,
+            "GMII2_RXERR": 1,
+            "GPMC_CSN5": 2,
+            "RMII2_RXERR": 3,
+            "MMC2_SDCD": 4,
+            "PR1_MII1_TXEN": 5,
+            "UART4_TXD": 6,
+            "GPIO0_31": 7
+          },
+          "note": "The U4 TX pin uses AM3358 UART4_TXD in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 8,
+          "label": "GPIO1_28",
+          "type": "GPIO",
+          "signal": "GPIO60",
+          "contact": "SiP N14",
+          "ball": "U18",
+          "gpio": "GPIO1_28",
+          "alt": [
+            "GPMC_BE1N",
+            "GMII2_COL",
+            "GPMC_CSN6",
+            "MMC2_DAT3",
+            "GPMC_DIR",
+            "PR1_MII1_RXLINK",
+            "MCASP0_ACLKR"
+          ],
+          "mux": {
+            "GPMC_BE1N": 0,
+            "GMII2_COL": 1,
+            "GPMC_CSN6": 2,
+            "MMC2_DAT3": 3,
+            "GPMC_DIR": 4,
+            "PR1_MII1_RXLINK": 5,
+            "MCASP0_ACLKR": 6,
+            "GPIO1_28": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 9,
+          "label": "I2C1_SCL",
+          "type": "I2C",
+          "signal": "I2C1.SCL",
+          "contact": "SiP B11",
+          "ball": "D15",
+          "gpio": "GPIO0_15",
+          "alt": [
+            "UART1_TXD",
+            "MMC2_SDWP",
+            "DCAN1_RX",
+            "PR1_UART0_TXD",
+            "PR1_PRU0_PRU_R31_16"
+          ],
+          "mux": {
+            "UART1_TXD": 0,
+            "MMC2_SDWP": 1,
+            "DCAN1_RX": 2,
+            "I2C1_SCL": 3,
+            "PR1_UART0_TXD": 5,
+            "PR1_PRU0_PRU_R31_16": 6,
+            "GPIO0_15": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 10,
+          "label": "GPIO1_20",
+          "type": "GPIO",
+          "signal": "GPIO52",
+          "contact": "SiP R13",
+          "ball": "R14",
+          "gpio": "GPIO1_20",
+          "alt": [
+            "GPMC_A4",
+            "GMII2_TXD1",
+            "RGMII2_TD1",
+            "RMII2_TXD1",
+            "GPMC_A20",
+            "PR1_MII1_TXD0",
+            "EQEP1A_IN"
+          ],
+          "mux": {
+            "GPMC_A4": 0,
+            "GMII2_TXD1": 1,
+            "RGMII2_TD1": 2,
+            "RMII2_TXD1": 3,
+            "GPMC_A20": 4,
+            "PR1_MII1_TXD0": 5,
+            "EQEP1A_IN": 6,
+            "GPIO1_20": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 11,
+          "label": "I2C1_SDA",
+          "type": "I2C",
+          "signal": "I2C1.SDA",
+          "contact": "SiP A11",
+          "ball": "D16",
+          "gpio": "GPIO0_14",
+          "alt": [
+            "UART1_RXD",
+            "MMC1_SDWP",
+            "DCAN1_TX",
+            "PR1_UART0_RXD",
+            "PR1_PRU1_PRU_R31_16"
+          ],
+          "mux": {
+            "UART1_RXD": 0,
+            "MMC1_SDWP": 1,
+            "DCAN1_TX": 2,
+            "I2C1_SDA": 3,
+            "PR1_UART0_RXD": 5,
+            "PR1_PRU1_PRU_R31_16": 6,
+            "GPIO0_14": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 12,
+          "label": "Power button",
+          "type": "Other",
+          "signal": "PWR.BTN",
+          "voltage": "PMIC pull-up",
+          "supply": "PMIC PB_IN",
+          "contact": "SiP T11",
+          "note": "Shares the power button input. Use a momentary switch to ground."
+        },
+        {
+          "n": 13,
+          "label": "VOUT",
+          "type": "Power",
+          "signal": "VOUT",
+          "voltage": "5 V nominal",
+          "supply": "VOUT",
+          "note": "System output shared by P1.24 and P2.13. Voltage follows the selected input and drops on battery power."
+        },
+        {
+          "n": 14,
+          "label": "BAT+",
+          "type": "Power",
+          "signal": "BAT.VIN",
+          "voltage": "3.7 V nominal",
+          "supply": "PMIC BAT",
+          "note": "Positive terminal of a single-cell lithium-ion battery. Ground is the battery return."
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 16,
+          "label": "BAT temp",
+          "type": "Other",
+          "signal": "BAT.TEMP",
+          "voltage": "NTC sense",
+          "supply": "PMIC TS",
+          "contact": "SiP N6",
+          "note": "Battery thermistor input, marked BAT− or BAT T depending on the revision. Use ground for the battery return."
+        },
+        {
+          "n": 17,
+          "label": "GPIO2_1",
+          "type": "GPIO",
+          "signal": "GPIO65",
+          "contact": "SiP T7",
+          "ball": "V12",
+          "gpio": "GPIO2_1",
+          "alt": [
+            "GPMC_CLK",
+            "LCD_MEMORY_CLK",
+            "GPMC_WAIT1",
+            "MMC2_CLK",
+            "PR1_MII1_CRS",
+            "PR1_MDIO_MDCLK",
+            "MCASP0_FSR"
+          ],
+          "mux": {
+            "GPMC_CLK": 0,
+            "LCD_MEMORY_CLK": 1,
+            "GPMC_WAIT1": 2,
+            "MMC2_CLK": 3,
+            "PR1_MII1_CRS": 4,
+            "PR1_MDIO_MDCLK": 5,
+            "MCASP0_FSR": 6,
+            "GPIO2_1": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 18,
+          "label": "GPIO1_15",
+          "type": "GPIO",
+          "signal": "GPIO47",
+          "contact": "SiP P7",
+          "ball": "U13",
+          "gpio": "GPIO1_15",
+          "alt": [
+            "GPMC_AD15",
+            "LCD_DATA16",
+            "MMC1_DAT7",
+            "MMC2_DAT3",
+            "EQEP2_STROBE",
+            "PR1_ECAP0_ECAP_CAPIN_APWM_O",
+            "PR1_PRU0_PRU_R31_15"
+          ],
+          "mux": {
+            "GPMC_AD15": 0,
+            "LCD_DATA16": 1,
+            "MMC1_DAT7": 2,
+            "MMC2_DAT3": 3,
+            "EQEP2_STROBE": 4,
+            "PR1_ECAP0_ECAP_CAPIN_APWM_O": 5,
+            "PR1_PRU0_PRU_R31_15": 6,
+            "GPIO1_15": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 19,
+          "label": "GPIO0_27",
+          "type": "GPIO",
+          "signal": "GPIO27",
+          "contact": "SiP T5",
+          "ball": "U12",
+          "gpio": "GPIO0_27",
+          "alt": [
+            "GPMC_AD11",
+            "LCD_DATA20",
+            "MMC1_DAT3",
+            "MMC2_DAT7",
+            "EHRPWM0_SYNCO",
+            "PR1_MII0_TXD3"
+          ],
+          "mux": {
+            "GPMC_AD11": 0,
+            "LCD_DATA20": 1,
+            "MMC1_DAT3": 2,
+            "MMC2_DAT7": 3,
+            "EHRPWM0_SYNCO": 4,
+            "PR1_MII0_TXD3": 5,
+            "GPIO0_27": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 20,
+          "label": "GPIO2_0",
+          "type": "GPIO",
+          "signal": "GPIO64",
+          "contact": "SiP R7",
+          "ball": "T13",
+          "gpio": "GPIO2_0",
+          "alt": [
+            "GPMC_CSN3",
+            "GPMC_A3",
+            "RMII2_CRS_DV",
+            "MMC2_CMD",
+            "PR1_MII0_CRS",
+            "PR1_MDIO_DATA",
+            "EMU4"
+          ],
+          "mux": {
+            "GPMC_CSN3": 0,
+            "GPMC_A3": 1,
+            "RMII2_CRS_DV": 2,
+            "MMC2_CMD": 3,
+            "PR1_MII0_CRS": 4,
+            "PR1_MDIO_DATA": 5,
+            "EMU4": 6,
+            "GPIO2_0": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 21,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 22,
+          "label": "GPIO1_14",
+          "type": "GPIO",
+          "signal": "GPIO46",
+          "contact": "SiP T6",
+          "ball": "V13",
+          "gpio": "GPIO1_14",
+          "alt": [
+            "GPMC_AD14",
+            "LCD_DATA17",
+            "MMC1_DAT6",
+            "MMC2_DAT2",
+            "EQEP2_INDEX",
+            "PR1_MII0_TXD0",
+            "PR1_PRU0_PRU_R31_14"
+          ],
+          "mux": {
+            "GPMC_AD14": 0,
+            "LCD_DATA17": 1,
+            "MMC1_DAT6": 2,
+            "MMC2_DAT2": 3,
+            "EQEP2_INDEX": 4,
+            "PR1_MII0_TXD0": 5,
+            "PR1_PRU0_PRU_R31_14": 6,
+            "GPIO1_14": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 23,
+          "label": "3.3 V out",
+          "type": "Power",
+          "signal": "3.3V",
+          "voltage": "3.3 V",
+          "supply": "3.3V",
+          "note": "Regulated output shared by P1.14 and P2.23."
+        },
+        {
+          "n": 24,
+          "label": "GPIO1_12",
+          "type": "GPIO",
+          "signal": "GPIO44",
+          "contact": "SiP P6",
+          "ball": "T12",
+          "gpio": "GPIO1_12",
+          "alt": [
+            "GPMC_AD12",
+            "LCD_DATA19",
+            "MMC1_DAT4",
+            "MMC2_DAT0",
+            "EQEP2A_IN",
+            "PR1_MII0_TXD2",
+            "PR1_PRU0_PRU_R30_14"
+          ],
+          "mux": {
+            "GPMC_AD12": 0,
+            "LCD_DATA19": 1,
+            "MMC1_DAT4": 2,
+            "MMC2_DAT0": 3,
+            "EQEP2A_IN": 4,
+            "PR1_MII0_TXD2": 5,
+            "PR1_PRU0_PRU_R30_14": 6,
+            "GPIO1_12": 7
+          },
+          "note": "Some boards are marked 48 here. The schematic and T12 ball assignment identify GPIO1_12 (GPIO44).",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 25,
+          "label": "SPI1_MOSI",
+          "type": "SPI",
+          "signal": "SPI1.MOSI",
+          "contact": "SiP C13",
+          "ball": "E17",
+          "gpio": "GPIO1_9",
+          "muxSignal": "SPI1_D1",
+          "alt": [
+            "UART0_RTSN",
+            "UART4_TXD",
+            "DCAN1_RX",
+            "I2C1_SCL",
+            "SPI1_CS0",
+            "PR1_EDC_SYNC1_OUT"
+          ],
+          "mux": {
+            "UART0_RTSN": 0,
+            "UART4_TXD": 1,
+            "DCAN1_RX": 2,
+            "I2C1_SCL": 3,
+            "SPI1_D1": 4,
+            "SPI1_CS0": 5,
+            "PR1_EDC_SYNC1_OUT": 6,
+            "GPIO1_9": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 26,
+          "label": "nRESETIN_OUT",
+          "type": "Other",
+          "signal": "RESET#",
+          "contact": "SiP R11",
+          "ball": "A10",
+          "mux": {
+            "NRESETIN_OUT": 0
+          },
+          "note": "Active-low warm reset. Pull low to reset the processor.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 27,
+          "label": "SPI1_MISO",
+          "type": "SPI",
+          "signal": "SPI1.MISO",
+          "contact": "SiP C12",
+          "ball": "E18",
+          "gpio": "GPIO1_8",
+          "muxSignal": "SPI1_D0",
+          "alt": [
+            "UART0_CTSN",
+            "UART4_RXD",
+            "DCAN1_TX",
+            "I2C1_SDA",
+            "TIMER7",
+            "PR1_EDC_SYNC0_OUT"
+          ],
+          "mux": {
+            "UART0_CTSN": 0,
+            "UART4_RXD": 1,
+            "DCAN1_TX": 2,
+            "I2C1_SDA": 3,
+            "SPI1_D0": 4,
+            "TIMER7": 5,
+            "PR1_EDC_SYNC0_OUT": 6,
+            "GPIO1_8": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 28,
+          "label": "PRU0.6",
+          "type": "PRU",
+          "signal": "PRU0.6",
+          "contact": "SiP C3",
+          "ball": "D13",
+          "gpio": "GPIO3_20",
+          "alt": [
+            "MCASP0_AXR1",
+            "EQEP0_INDEX",
+            "MCASP1_AXR0",
+            "EMU3",
+            "PR1_PRU0_PRU_R30_6",
+            "PR1_PRU0_PRU_R31_6"
+          ],
+          "mux": {
+            "MCASP0_AXR1": 0,
+            "EQEP0_INDEX": 1,
+            "MCASP1_AXR0": 3,
+            "EMU3": 4,
+            "PR1_PRU0_PRU_R30_6": 5,
+            "PR1_PRU0_PRU_R31_6": 6,
+            "GPIO3_20": 7
+          },
+          "note": "PRU0 bit 6 is an R30 output in mode 5 or an R31 input in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 29,
+          "label": "SPI1_SCLK",
+          "type": "SPI",
+          "signal": "SPI1.CLK",
+          "contact": "SiP C5",
+          "ball": "C18",
+          "gpio": "GPIO0_7",
+          "alt": [
+            "ECAP0_IN_PWM0_OUT",
+            "UART3_TXD",
+            "SPI1_CS1",
+            "PR1_ECAP0_ECAP_CAPIN_APWM_O",
+            "MMC0_SDWP",
+            "XDMA_EVENT_INTR2"
+          ],
+          "mux": {
+            "ECAP0_IN_PWM0_OUT": 0,
+            "UART3_TXD": 1,
+            "SPI1_CS1": 2,
+            "PR1_ECAP0_ECAP_CAPIN_APWM_O": 3,
+            "SPI1_SCLK": 4,
+            "MMC0_SDWP": 5,
+            "XDMA_EVENT_INTR2": 6,
+            "GPIO0_7": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 30,
+          "label": "PRU0.3",
+          "type": "PRU",
+          "signal": "PRU0.3",
+          "contact": "SiP B1",
+          "ball": "C12",
+          "gpio": "GPIO3_17",
+          "alt": [
+            "MCASP0_AHCLKR",
+            "EHRPWM0_SYNCI",
+            "MCASP0_AXR2",
+            "SPI1_CS0",
+            "ECAP2_IN_PWM2_OUT",
+            "PR1_PRU0_PRU_R30_3",
+            "PR1_PRU0_PRU_R31_3"
+          ],
+          "mux": {
+            "MCASP0_AHCLKR": 0,
+            "EHRPWM0_SYNCI": 1,
+            "MCASP0_AXR2": 2,
+            "SPI1_CS0": 3,
+            "ECAP2_IN_PWM2_OUT": 4,
+            "PR1_PRU0_PRU_R30_3": 5,
+            "PR1_PRU0_PRU_R31_3": 6,
+            "GPIO3_17": 7
+          },
+          "note": "PRU0 bit 3 is an R30 output in mode 5 or an R31 input in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 31,
+          "label": "SPI1_CS1",
+          "type": "SPI",
+          "signal": "SPI1.CS",
+          "contact": "SiP A4",
+          "ball": "A15",
+          "gpio": "GPIO0_19",
+          "alt": [
+            "XDMA_EVENT_INTR0",
+            "TIMER4",
+            "CLKOUT1",
+            "PR1_PRU1_PRU_R31_16",
+            "EMU2"
+          ],
+          "mux": {
+            "XDMA_EVENT_INTR0": 0,
+            "TIMER4": 2,
+            "CLKOUT1": 3,
+            "SPI1_CS1": 4,
+            "PR1_PRU1_PRU_R31_16": 5,
+            "EMU2": 6,
+            "GPIO0_19": 7
+          },
+          "note": "The SPI1 chip select on this pin is CS1 in mode 4.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 32,
+          "label": "PRU0.2",
+          "type": "PRU",
+          "signal": "PRU0.2",
+          "contact": "SiP B2",
+          "ball": "D12",
+          "gpio": "GPIO3_16",
+          "alt": [
+            "MCASP0_AXR0",
+            "EHRPWM0_TRIPZONE_INPUT",
+            "SPI1_D1",
+            "MMC2_SDCD",
+            "PR1_PRU0_PRU_R30_2",
+            "PR1_PRU0_PRU_R31_2"
+          ],
+          "mux": {
+            "MCASP0_AXR0": 0,
+            "EHRPWM0_TRIPZONE_INPUT": 1,
+            "SPI1_D1": 3,
+            "MMC2_SDCD": 4,
+            "PR1_PRU0_PRU_R30_2": 5,
+            "PR1_PRU0_PRU_R31_2": 6,
+            "GPIO3_16": 7
+          },
+          "note": "PRU0 bit 2 is an R30 output in mode 5 or an R31 input in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 33,
+          "label": "GPIO1_13",
+          "type": "GPIO",
+          "signal": "GPIO45",
+          "contact": "SiP R6",
+          "ball": "R12",
+          "gpio": "GPIO1_13",
+          "alt": [
+            "GPMC_AD13",
+            "LCD_DATA18",
+            "MMC1_DAT5",
+            "MMC2_DAT1",
+            "EQEP2B_IN",
+            "PR1_MII0_TXD1",
+            "PR1_PRU0_PRU_R30_15"
+          ],
+          "mux": {
+            "GPMC_AD13": 0,
+            "LCD_DATA18": 1,
+            "MMC1_DAT5": 2,
+            "MMC2_DAT1": 3,
+            "EQEP2B_IN": 4,
+            "PR1_MII0_TXD1": 5,
+            "PR1_PRU0_PRU_R30_15": 6,
+            "GPIO1_13": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 34,
+          "label": "PRU0.5",
+          "type": "PRU",
+          "signal": "PRU0.5",
+          "contact": "SiP B3",
+          "ball": "C13",
+          "gpio": "GPIO3_19",
+          "alt": [
+            "MCASP0_FSR",
+            "EQEP0B_IN",
+            "MCASP0_AXR3",
+            "MCASP1_FSX",
+            "EMU2",
+            "PR1_PRU0_PRU_R30_5",
+            "PR1_PRU0_PRU_R31_5"
+          ],
+          "mux": {
+            "MCASP0_FSR": 0,
+            "EQEP0B_IN": 1,
+            "MCASP0_AXR3": 2,
+            "MCASP1_FSX": 3,
+            "EMU2": 4,
+            "PR1_PRU0_PRU_R30_5": 5,
+            "PR1_PRU0_PRU_R31_5": 6,
+            "GPIO3_19": 7
+          },
+          "note": "PRU0 bit 5 is an R30 output in mode 5 or an R31 input in mode 6.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 35,
+          "label": "AIN5",
+          "type": "Analog",
+          "signal": "AIN5(3.3V)",
+          "contact": "SiP C8 / F3",
+          "ball": "B8 / U5",
+          "gpio": "GPIO2_22",
+          "alt": [
+            "LCD_VSYNC",
+            "GPMC_A8",
+            "GPMC_A1",
+            "PR1_EDIO_DATA_IN2",
+            "PR1_EDIO_DATA_OUT2",
+            "PR1_PRU1_PRU_R30_8",
+            "PR1_PRU1_PRU_R31_8"
+          ],
+          "mux": {
+            "AIN5": 0,
+            "LCD_VSYNC": 0,
+            "GPMC_A8": 1,
+            "GPMC_A1": 2,
+            "PR1_EDIO_DATA_IN2": 3,
+            "PR1_EDIO_DATA_OUT2": 4,
+            "PR1_PRU1_PRU_R30_8": 5,
+            "PR1_PRU1_PRU_R31_8": 6,
+            "GPIO2_22": 7
+          },
+          "pads": {
+            "AIN5": "B8",
+            "LCD_VSYNC": "U5",
+            "GPMC_A8": "U5",
+            "GPMC_A1": "U5",
+            "PR1_EDIO_DATA_IN2": "U5",
+            "PR1_EDIO_DATA_OUT2": "U5",
+            "PR1_PRU1_PRU_R30_8": "U5",
+            "PR1_PRU1_PRU_R31_8": "U5",
+            "GPIO2_22": "U5"
+          },
+          "note": "R5 divides the header voltage by two before it reaches AIN5. The GPIO2_22 pad connects directly to the header. For analog measurements, set the digital pad to input and disable its pulls.",
+          "voltage": "0–3.3 V",
+          "supply": "VDDA_ADC / VDDSHV6",
+          "padVoltage": "1.8 V / 3.3 V"
+        },
+        {
+          "n": 36,
+          "label": "AIN7",
+          "type": "Analog",
+          "signal": "AIN7(1.8V)",
+          "contact": "SiP N13",
+          "ball": "C9",
+          "mux": {
+            "AIN7": 0
+          },
+          "note": "This input reaches the TPS65217C via SiP N13. Set MUXCTRL bits 2–0 to 101 to route MUX_IN through SiP D6 and D7 to AIN7. The path is disconnected when the PMIC multiplexer is disabled.",
+          "voltage": "0–1.8 V",
+          "supply": "VDDA_ADC",
+          "padVoltage": "1.8 V"
+        }
+      ]
+    },
+    {
+      "id": "JTAG",
+      "name": "JTAG pads",
+      "layout": "single",
+      "view": {
+        "style": "staggered"
+      },
+      "note": "Back view with micro-USB on the right. The pads run from EMU1 at upper left to TDO at lower left. Use the expansion headers for 3.3 V reference and ground.",
+      "pins": [
+        {
+          "n": "EMU1",
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "JTAG_EMU1",
+          "contact": "SiP E3",
+          "ball": "B14",
+          "gpio": "GPIO3_8",
+          "mux": {
+            "EMU1": 0,
+            "GPIO3_8": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": "EMU0",
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "JTAG_EMU0",
+          "contact": "SiP E2",
+          "ball": "C14",
+          "gpio": "GPIO3_7",
+          "mux": {
+            "EMU0": 0,
+            "GPIO3_7": 7
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": "TCK",
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "JTAG_TCK",
+          "contact": "SiP D1",
+          "ball": "A12",
+          "mux": {
+            "TCK": 0
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": "TMS",
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "JTAG_TMS",
+          "contact": "SiP D2",
+          "ball": "C11",
+          "mux": {
+            "TMS": 0
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": "TRST",
+          "label": "nTRST",
+          "type": "JTAG",
+          "signal": "JTAG_TRST#",
+          "contact": "SiP D3",
+          "ball": "B10",
+          "mux": {
+            "NTRST": 0
+          },
+          "note": "Active-low test reset with a 10 kΩ pull-down at R12.",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": "TDI",
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "JTAG_TDI",
+          "contact": "SiP C1",
+          "ball": "B11",
+          "mux": {
+            "TDI": 0
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": "TDO",
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "JTAG_TDO",
+          "contact": "SiP C2",
+          "ball": "A11",
+          "mux": {
+            "TDO": 0
+          },
+          "voltage": "3.3 V",
+          "supply": "VDDSHV6",
+          "padVoltage": "3.3 V"
+        }
+      ]
+    }
+  ],
+  "armbian": false
+}

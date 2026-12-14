@@ -1,0 +1,137 @@
+{
+  "locator": {
+    "asset": "sk-am62a",
+    "rect": [
+      0.354,
+      0.791,
+      0.634,
+      0.841
+    ]
+  },
+  "banks": [
+    {
+      "id": "SW2",
+      "axis": "horizontal",
+      "reverse": true,
+      "on": "bottom",
+      "count": 8
+    },
+    {
+      "id": "SW3",
+      "axis": "horizontal",
+      "reverse": true,
+      "on": "bottom",
+      "count": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "microSD",
+      "bits": [
+        "11000010",
+        "01000000"
+      ],
+      "primary": "microSD",
+      "backup": "None"
+    },
+    {
+      "name": "eMMC · U-Boot",
+      "bits": [
+        "11010010",
+        "00000000"
+      ],
+      "primary": "eMMC",
+      "backup": "None"
+    },
+    {
+      "name": "eMMC · MCU+",
+      "bits": [
+        "11010011",
+        "00000000"
+      ],
+      "primary": "eMMC",
+      "backup": "None"
+    },
+    {
+      "name": "OSPI NAND",
+      "bits": [
+        "11000000",
+        "00000000"
+      ],
+      "primary": "Serial NAND",
+      "backup": "None"
+    },
+    {
+      "name": "UART",
+      "bits": [
+        "11011100",
+        "00000000"
+      ],
+      "primary": "UART",
+      "backup": "None"
+    },
+    {
+      "name": "USB DFU",
+      "bits": [
+        "11001010",
+        "01000000"
+      ],
+      "primary": "USB DFU",
+      "backup": "None"
+    },
+    {
+      "name": "USB MSC",
+      "bits": [
+        "11001010",
+        "11000000"
+      ],
+      "primary": "USB MSC",
+      "backup": "None"
+    },
+    {
+      "name": "Ethernet",
+      "bits": [
+        "11000100",
+        "00110000"
+      ],
+      "primary": "Ethernet RGMII",
+      "backup": "UART"
+    },
+    {
+      "name": "No boot",
+      "bits": [
+        "11011111",
+        "00000000"
+      ],
+      "primary": "No boot",
+      "backup": "None"
+    }
+  ],
+  "note": "Disconnect power before changing switches. Read each bank from right to left, starting at 1. ON is down. USB presets assume the default 0.75 V core. Set SW3.2 to OFF for a 0.85 V core. The fitted flash is serial NAND.",
+  "sources": [
+    {
+      "name": "TI SPRUJ66D · boot switches and settings, tables 2-17 to 2-22",
+      "url": "https://www.ti.com/lit/ug/spruj66d/spruj66d.pdf#page=48"
+    },
+    {
+      "name": "TI SPRUJ66D · default core voltage",
+      "url": "https://www.ti.com/lit/ug/spruj66d/spruj66d.pdf#page=47"
+    },
+    {
+      "name": "TI SPRUJ66D · OSPI flash",
+      "url": "https://www.ti.com/lit/ug/spruj66d/spruj66d.pdf#page=32"
+    },
+    {
+      "name": "TI SPRR491B · PROC135A schematic sheet 26 and PCB netlist (ZIP)",
+      "url": "https://www.ti.com/lit/zip/SPRR491"
+    },
+    {
+      "name": "TI MCU+ SDK · AM62Ax boot modes",
+      "url": "https://software-dl.ti.com/mcu-plus-sdk/esd/AM62AX/latest/exports/docs/api_guide_am62ax/EVM_SETUP_PAGE.html"
+    },
+    {
+      "name": "U-Boot AM62A · eMMC and Ethernet switch settings",
+      "url": "https://docs.u-boot.org/en/latest/board/ti/am62ax_sk.html#switch-setting-for-boot-mode"
+    }
+  ]
+}

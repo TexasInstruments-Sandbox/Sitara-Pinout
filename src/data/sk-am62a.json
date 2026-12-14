@@ -1,0 +1,1305 @@
+{
+  "id": "sk-am62a",
+  "name": "SK-AM62A-LP",
+  "soc": "AM62A7",
+  "vendor": "Texas Instruments",
+  "description": "AM62A low-power starter kit, production revision PROC135A. The expansion and MCU headers use 3.3 V logic. Some signals pass through switches or level translators.",
+  "sources": [
+    {
+      "title": "TI · SK-AM62A-LP starter kit",
+      "url": "https://www.ti.com/tool/SK-AM62A-LP"
+    },
+    {
+      "title": "User guide · Expansion and MCU headers, tables 2-24 and 2-25",
+      "url": "https://www.ti.com/lit/ug/spruj66d/spruj66d.pdf#page=51"
+    },
+    {
+      "title": "User guide · J19 debug connector, table 2-9",
+      "url": "https://www.ti.com/lit/ug/spruj66d/spruj66d.pdf#page=26"
+    },
+    {
+      "title": "PROC135A · Schematic sheets 14, 29, 31–33, 36, 37 and 41, production BOM and layout",
+      "url": "https://www.ti.com/lit/zip/SPRR491"
+    },
+    {
+      "title": "AM62A7 · Package balls, mux modes and supplies",
+      "url": "https://www.ti.com/lit/ds/symlink/am62a7.pdf#page=14"
+    }
+  ],
+  "headers": [
+    {
+      "id": "J3",
+      "name": "User expansion",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      },
+      "note": "Pin 1 is at the lower left. Odd pins run along the bottom row. The 3.3 V and 5 V rails are outputs. Do not power the kit through this header.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC3V3_EXP",
+          "note": "Switched 3.3 V output. The expansion rail supplies up to 500 mA in total.",
+          "voltage": "3.3 V",
+          "supply": "VCC3V3_EXP"
+        },
+        {
+          "n": 2,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC5V0_EXP",
+          "note": "Switched 5 V output. The expansion rail supplies up to 155 mA in total.",
+          "voltage": "5 V",
+          "supply": "VCC5V0_EXP"
+        },
+        {
+          "n": 3,
+          "label": "I2C2_SDA",
+          "type": "I2C",
+          "signal": "EXP_I2C2_SDA",
+          "ball": "M20",
+          "mux": {
+            "GPMC0_CSn3": 0,
+            "I2C2_SDA": 1,
+            "GPMC0_A20": 2,
+            "UART4_TXD": 3,
+            "MCASP1_AXR5": 4,
+            "TRC_DATA18": 6,
+            "GPIO0_44": 7,
+            "MCASP1_ACLKR": 8
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO0_44",
+          "voltage": "3.3 V",
+          "note": "I2C2 reaches J3 through U5, channel 0, at address 0x71. The switch is shared with the camera bus and may block other pad functions."
+        },
+        {
+          "n": 4,
+          "label": "5 V",
+          "type": "Power",
+          "signal": "VCC5V0_EXP",
+          "note": "Switched 5 V output. The expansion rail supplies up to 155 mA in total.",
+          "voltage": "5 V",
+          "supply": "VCC5V0_EXP"
+        },
+        {
+          "n": 5,
+          "label": "I2C2_SCL",
+          "type": "I2C",
+          "signal": "EXP_I2C2_SCL",
+          "ball": "M22",
+          "mux": {
+            "GPMC0_CSn2": 0,
+            "I2C2_SCL": 1,
+            "MCASP1_AXR4": 2,
+            "UART4_RXD": 3,
+            "TRC_DATA17": 6,
+            "GPIO0_43": 7,
+            "MCASP1_AFSR": 8
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO0_43",
+          "voltage": "3.3 V",
+          "note": "I2C2 reaches J3 through U5, channel 0, at address 0x71. The switch is shared with the camera bus and may block other pad functions."
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 7,
+          "label": "CLKOUT0",
+          "type": "Other",
+          "signal": "EXP_CLKOUT0",
+          "ball": "B16",
+          "mux": {
+            "EXT_REFCLK1": 0,
+            "SYNC1_OUT": 1,
+            "SPI2_CS3": 2,
+            "SYSCLKOUT0": 3,
+            "TIMER_IO4": 4,
+            "CLKOUT0": 5,
+            "CP_GEMAC_CPTS0_RFT_CLK": 6,
+            "GPIO1_30": 7,
+            "ECAP0_IN_APWM_OUT": 8
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_30",
+          "voltage": "3.3 V",
+          "muxSignal": "SYSCLKOUT0"
+        },
+        {
+          "n": 8,
+          "label": "UART5_TXD",
+          "type": "UART",
+          "signal": "EXP_UART5_TXD",
+          "ball": "C18",
+          "mux": {
+            "MCAN0_RX": 0,
+            "UART5_TXD": 1,
+            "TIMER_IO3": 2,
+            "SYNC3_OUT": 3,
+            "UART1_RIn": 4,
+            "EQEP2_S": 5,
+            "GPIO1_25": 7,
+            "MCASP2_AXR1": 8,
+            "EHRPWM_TZn_IN4": 9
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_25",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 10,
+          "label": "UART5_RXD",
+          "type": "UART",
+          "signal": "EXP_UART5_RXD",
+          "ball": "B17",
+          "mux": {
+            "MCAN0_TX": 0,
+            "UART5_RXD": 1,
+            "TIMER_IO2": 2,
+            "SYNC2_OUT": 3,
+            "UART1_DTRn": 4,
+            "EQEP2_I": 5,
+            "GPIO1_24": 7,
+            "MCASP2_AXR0": 8,
+            "EHRPWM_TZn_IN3": 9
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_24",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 11,
+          "label": "SPI2_CS1",
+          "type": "SPI",
+          "signal": "EXP_SPI2_CS1",
+          "ball": "A19",
+          "mux": {
+            "MCASP0_ACLKX": 0,
+            "SPI2_CS1": 1,
+            "ECAP2_IN_APWM_OUT": 2,
+            "GPIO1_11": 7,
+            "EQEP1_A": 8
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_11",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 12,
+          "label": "SPI2_CLK",
+          "type": "SPI",
+          "signal": "EXP_SPI2_CLK",
+          "ball": "A21",
+          "mux": {
+            "MCASP0_ACLKR": 0,
+            "SPI2_CLK": 1,
+            "UART1_TXD": 2,
+            "EHRPWM0_B": 6,
+            "GPIO1_14": 7,
+            "EQEP1_I": 8
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_14",
+          "voltage": "3.3 V",
+          "note": "U95 defaults to the FT4232 bridge. For J3, set UART1_FET_SEL low and UART1_FET_BUF_EN high."
+        },
+        {
+          "n": 13,
+          "label": "GPIO0_42",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_42",
+          "ball": "M21",
+          "mux": {
+            "GPMC0_CSn1": 0,
+            "MCASP2_AXR15": 3,
+            "TRC_DATA16": 6,
+            "GPIO0_42": 7
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO0_42",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 14,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 15,
+          "label": "GPIO1_22",
+          "type": "GPIO",
+          "signal": "EXP_GPIO1_22",
+          "ball": "F14",
+          "mux": {
+            "UART0_CTSn": 0,
+            "SPI0_CS2": 1,
+            "I2C3_SCL": 2,
+            "UART2_RXD": 3,
+            "TIMER_IO6": 4,
+            "AUDIO_EXT_REFCLK0": 5,
+            "GPIO1_22": 7,
+            "MCASP2_AFSX": 8,
+            "MMC2_SDCD": 9
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_22",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 16,
+          "label": "GPIO0_38",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_38",
+          "ball": "R17",
+          "mux": {
+            "GPMC0_WAIT1": 0,
+            "VOUT0_EXTPCLKIN": 1,
+            "GPMC0_A21": 2,
+            "UART6_RXD": 3,
+            "GPIO0_38": 7,
+            "EQEP2_I": 8
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO0_38",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 17,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC3V3_EXP",
+          "note": "Switched 3.3 V output. The expansion rail supplies up to 500 mA in total.",
+          "voltage": "3.3 V",
+          "supply": "VCC3V3_EXP"
+        },
+        {
+          "n": 18,
+          "label": "GPIO0_39",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_39",
+          "ball": "K17",
+          "mux": {
+            "GPMC0_WPn": 0,
+            "AUDIO_EXT_REFCLK1": 1,
+            "GPMC0_A22": 2,
+            "UART6_TXD": 3,
+            "TRC_DATA13": 6,
+            "GPIO0_39": 7
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO0_39",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 19,
+          "label": "SPI0_D0",
+          "type": "SPI",
+          "signal": "EXP_SPI0_D0",
+          "ball": "B15",
+          "mux": {
+            "SPI0_D0": 0,
+            "CP_GEMAC_CPTS0_HW1TSPUSH": 1,
+            "EHRPWM1_B": 2,
+            "GPIO1_18": 7
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_18",
+          "voltage": "3.3 V",
+          "note": "U55 selects the expansion header by default with SPI0_FET_SEL and SPI0_FET_OE low."
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 21,
+          "label": "SPI0_D1",
+          "type": "SPI",
+          "signal": "EXP_SPI0_D1",
+          "ball": "E15",
+          "mux": {
+            "SPI0_D1": 0,
+            "CP_GEMAC_CPTS0_HW2TSPUSH": 1,
+            "EHRPWM_TZn_IN0": 2,
+            "GPIO1_19": 7
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_19",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 22,
+          "label": "GPIO0_14",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_14",
+          "ball": "G20",
+          "mux": {
+            "OSPI0_CSn3": 0,
+            "OSPI0_RESET_OUT0": 1,
+            "OSPI0_ECC_FAIL": 2,
+            "MCASP1_ACLKR": 3,
+            "MCASP1_AXR3": 4,
+            "UART5_TXD": 5,
+            "GPIO0_14": 7
+          },
+          "supply": "VDDSHV1",
+          "padVoltage": "1.8 V",
+          "gpio": "GPIO0_14",
+          "voltage": "3.3 V",
+          "voltageNote": "U10 translates the 1.8 V processor pad to 3.3 V at J3."
+        },
+        {
+          "n": 23,
+          "label": "SPI0_CLK",
+          "type": "SPI",
+          "signal": "EXP_SPI0_CLK",
+          "ball": "A17",
+          "mux": {
+            "SPI0_CLK": 0,
+            "CP_GEMAC_CPTS0_TS_SYNC": 1,
+            "EHRPWM1_A": 2,
+            "GPIO1_17": 7
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_17",
+          "voltage": "3.3 V",
+          "note": "U55 selects the expansion header by default with SPI0_FET_SEL and SPI0_FET_OE low."
+        },
+        {
+          "n": 24,
+          "label": "SPI0_CS0",
+          "type": "SPI",
+          "signal": "EXP_SPI0_CS0",
+          "ball": "D16",
+          "mux": {
+            "SPI0_CS0": 0,
+            "EHRPWM0_A": 2,
+            "GPIO1_15": 7
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_15",
+          "voltage": "3.3 V",
+          "note": "U55 selects the expansion header by default with SPI0_FET_SEL and SPI0_FET_OE low."
+        },
+        {
+          "n": 25,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 26,
+          "label": "SPI0_CS1",
+          "type": "SPI",
+          "signal": "EXP_SPI0_CS1",
+          "ball": "C16",
+          "mux": {
+            "SPI0_CS1": 0,
+            "CP_GEMAC_CPTS0_TS_COMP": 1,
+            "EHRPWM0_B": 2,
+            "ECAP0_IN_APWM_OUT": 3,
+            "GPIO1_16": 7,
+            "EHRPWM_TZn_IN5": 9
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_16",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 27,
+          "label": "I2C0_SDA",
+          "type": "I2C",
+          "signal": "SOC_I2C0_SDA",
+          "ball": "E16",
+          "mux": {
+            "I2C0_SDA": 0,
+            "SPI2_CS2": 2,
+            "TIMER_IO5": 3,
+            "UART1_DSRn": 4,
+            "EQEP2_B": 5,
+            "EHRPWM_SOCB": 6,
+            "GPIO1_27": 7,
+            "ECAP2_IN_APWM_OUT": 8
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_27",
+          "voltage": "3.3 V",
+          "note": "I2C0 is shared with onboard devices. Check the address map before connecting another device."
+        },
+        {
+          "n": 28,
+          "label": "I2C0_SCL",
+          "type": "I2C",
+          "signal": "SOC_I2C0_SCL",
+          "ball": "D17",
+          "mux": {
+            "I2C0_SCL": 0,
+            "SYNC0_OUT": 2,
+            "OBSCLK1": 3,
+            "UART1_DCDn": 4,
+            "EQEP2_A": 5,
+            "EHRPWM_SOCA": 6,
+            "GPIO1_26": 7,
+            "ECAP1_IN_APWM_OUT": 8,
+            "SPI2_CS0": 9
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_26",
+          "voltage": "3.3 V",
+          "note": "I2C0 is shared with onboard devices. Check the address map before connecting another device."
+        },
+        {
+          "n": 29,
+          "label": "GPIO0_36",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_36",
+          "ball": "M18",
+          "mux": {
+            "GPMC0_BE1n": 0,
+            "MCASP2_AXR12": 3,
+            "TRC_DATA11": 6,
+            "GPIO0_36": 7
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO0_36",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 30,
+          "label": "NC",
+          "type": "NC",
+          "signal": "EXP_GPIO0_32",
+          "note": "R52 is unpopulated on PROC135A. The net is labeled EXP_GPIO0_32, but ball L18 is routed to McASP1 through R51 instead. This contact is not ground.",
+          "voltage": "NC"
+        },
+        {
+          "n": 31,
+          "label": "GPIO0_33",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_33",
+          "ball": "L17",
+          "mux": {
+            "GPMC0_OEn_REn": 0,
+            "MCASP1_AXR1": 2,
+            "TRC_DATA8": 6,
+            "GPIO0_33": 7
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO0_33",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 32,
+          "label": "GPIO0_40",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_40/PR0_ECAP0_IN_APWM_OUT",
+          "ball": "K18",
+          "mux": {
+            "GPMC0_DIR": 0,
+            "MCASP2_AXR13": 3,
+            "TRC_DATA14": 6,
+            "GPIO0_40": 7,
+            "EQEP2_S": 8
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO0_40",
+          "voltage": "3.3 V",
+          "note": "The schematic net includes a PR0_ECAP alias. AM62A7 ball K18 does not offer that mode."
+        },
+        {
+          "n": 33,
+          "label": "EHRPWM1_B",
+          "type": "PWM",
+          "signal": "EXP_EHRPWM1_B",
+          "ball": "B20",
+          "mux": {
+            "MCASP0_AXR0": 0,
+            "AUDIO_EXT_REFCLK0": 2,
+            "EHRPWM1_B": 6,
+            "GPIO1_10": 7,
+            "EQEP0_I": 8
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_10",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 34,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 35,
+          "label": "SPI2_CS0",
+          "type": "SPI",
+          "signal": "EXP_SPI2_CS0/EHRPWM0_A",
+          "ball": "B21",
+          "mux": {
+            "MCASP0_AFSR": 0,
+            "SPI2_CS0": 1,
+            "UART1_RXD": 2,
+            "EHRPWM0_A": 6,
+            "GPIO1_13": 7,
+            "EQEP1_S": 8
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_13",
+          "voltage": "3.3 V",
+          "note": "U95 defaults to the FT4232 bridge. For J3, set UART1_FET_SEL low and UART1_FET_BUF_EN high."
+        },
+        {
+          "n": 36,
+          "label": "SPI2_CS2",
+          "type": "SPI",
+          "signal": "EXP_SPI2_CS2",
+          "ball": "B18",
+          "mux": {
+            "MCASP0_AXR1": 0,
+            "SPI2_CS2": 1,
+            "ECAP1_IN_APWM_OUT": 2,
+            "EHRPWM1_A": 6,
+            "GPIO1_9": 7,
+            "EQEP0_S": 8
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_9",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 37,
+          "label": "GPIO0_41",
+          "type": "GPIO",
+          "signal": "EXP_GPIO0_41",
+          "ball": "M19",
+          "mux": {
+            "GPMC0_CSn0": 0,
+            "MCASP2_AXR14": 3,
+            "TRC_DATA15": 6,
+            "GPIO0_41": 7
+          },
+          "supply": "VDDSHV3",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO0_41",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 38,
+          "label": "SPI2_D1",
+          "type": "SPI",
+          "signal": "EXP_SPI2_D1/ECAP2_IN_APWM_OUT",
+          "ball": "B19",
+          "mux": {
+            "MCASP0_AXR2": 0,
+            "SPI2_D1": 1,
+            "UART1_RTSn": 2,
+            "UART6_TXD": 3,
+            "ECAP2_IN_APWM_OUT": 5,
+            "GPIO1_8": 7,
+            "EQEP0_B": 8
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_8",
+          "voltage": "3.3 V",
+          "note": "U95 defaults to the FT4232 bridge. For J3, set UART1_FET_SEL low and UART1_FET_BUF_EN high."
+        },
+        {
+          "n": 39,
+          "label": "HAT_DETECT",
+          "type": "Other",
+          "signal": "EXP_HAT_DETECT",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS",
+          "note": "Active-low HAT detect input to I/O expander U92, pulled up by R172. This contact is not ground."
+        },
+        {
+          "n": 40,
+          "label": "SPI2_D0",
+          "type": "SPI",
+          "signal": "EXP_SPI2_D0",
+          "ball": "C19",
+          "mux": {
+            "MCASP0_AXR3": 0,
+            "SPI2_D0": 1,
+            "UART1_CTSn": 2,
+            "UART6_RXD": 3,
+            "ECAP1_IN_APWM_OUT": 5,
+            "GPIO1_7": 7,
+            "EQEP0_A": 8
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "gpio": "GPIO1_7",
+          "voltage": "3.3 V",
+          "note": "U95 defaults to the FT4232 bridge. For J3, set UART1_FET_SEL low and UART1_FET_BUF_EN high."
+        }
+      ]
+    },
+    {
+      "id": "J8",
+      "name": "MCU header",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "swap": true
+      },
+      "note": "Pin 1 is at the lower left. Odd pins run along the bottom row. The 3.3 V supply is limited to 100 mA. Fit J10 to route MCU UART0 to this header.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "3.3 V",
+          "type": "Power",
+          "signal": "VCC_3V3_SYS",
+          "note": "3.3 V system supply, limited to 100 mA on this header.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 2,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 4,
+          "label": "MCU_SPI0_D1",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D1",
+          "ball": "B12",
+          "mux": {
+            "MCU_SPI0_D1": 0,
+            "MCU_GPIO0_4": 7
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_4",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 5,
+          "label": "CAN_WKUP_INH",
+          "type": "CAN",
+          "signal": "CAN_FD_WKUP_HDR_INH",
+          "voltage": "3.3 V",
+          "supply": "CAN_IO_3V3",
+          "note": "Wake-up inhibit from the board circuit. R88 is unpopulated, so this contact does not reach D7. Do not drive this line externally."
+        },
+        {
+          "n": 6,
+          "label": "MCU_SPI0_D0",
+          "type": "SPI",
+          "signal": "MCU_SPI0_D0",
+          "ball": "A15",
+          "mux": {
+            "MCU_SPI0_D0": 0,
+            "MCU_GPIO0_3": 7
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_3",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 7,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 8,
+          "label": "MCU_SPI0_CS1",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CS1",
+          "ball": "C11",
+          "mux": {
+            "MCU_SPI0_CS1": 0,
+            "MCU_OBSCLK0": 1,
+            "MCU_SYSCLKOUT0": 2,
+            "MCU_EXT_REFCLK0": 3,
+            "MCU_TIMER_IO1": 4,
+            "MCU_GPIO0_1": 7
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_1",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 9,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 10,
+          "label": "MCU_GPIO0_15",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_15",
+          "ball": "D7",
+          "mux": {
+            "MCU_MCAN1_TX": 0,
+            "MCU_TIMER_IO2": 1,
+            "MCU_SPI1_CS1": 3,
+            "MCU_EXT_REFCLK0": 4,
+            "MCU_GPIO0_15": 7
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_15",
+          "voltage": "3.3 V",
+          "note": "R89 connects this contact to D7. The link from D7 to pin 5 is unpopulated."
+        },
+        {
+          "n": 11,
+          "label": "MCU_GPIO0_16",
+          "type": "GPIO",
+          "signal": "MCU_GPIO0_16",
+          "ball": "B9",
+          "mux": {
+            "MCU_MCAN1_RX": 0,
+            "MCU_TIMER_IO3": 1,
+            "MCU_SPI0_CS2": 2,
+            "MCU_SPI1_CS2": 3,
+            "MCU_SPI1_CLK": 4,
+            "MCU_GPIO0_16": 7
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_16",
+          "voltage": "3.3 V",
+          "note": "Connected through R573. The interrupt link R572 is unpopulated."
+        },
+        {
+          "n": 12,
+          "label": "MCU_UART0_CTSn",
+          "type": "UART",
+          "signal": "MCU_UART0_CTS_CONN",
+          "ball": "B11",
+          "mux": {
+            "MCU_UART0_CTSn": 0,
+            "MCU_TIMER_IO0": 1,
+            "MCU_SPI1_D0": 3,
+            "MCU_GPIO0_7": 7
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_7",
+          "voltage": "3.3 V",
+          "note": "U33 selects the FT4232 bridge with J10 open. Close J10 to route MCU UART0 to J8."
+        },
+        {
+          "n": 13,
+          "label": "MCU_UART0_RXD",
+          "type": "UART",
+          "signal": "MCU_UART0_RXD_CONN",
+          "ball": "D8",
+          "mux": {
+            "MCU_UART0_RXD": 0,
+            "MCU_GPIO0_5": 7
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_5",
+          "voltage": "3.3 V",
+          "note": "U33 selects the FT4232 bridge with J10 open. Close J10 to route MCU UART0 to J8."
+        },
+        {
+          "n": 14,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 15,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 16,
+          "label": "MCU_MCAN0_TX",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_TX",
+          "ball": "C7",
+          "mux": {
+            "MCU_MCAN0_TX": 0,
+            "WKUP_TIMER_IO0": 1,
+            "MCU_SPI0_CS3": 2,
+            "MCU_GPIO0_13": 7
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_13",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 17,
+          "label": "MCU_UART0_RTSn",
+          "type": "UART",
+          "signal": "MCU_UART0_RTS_CONN",
+          "ball": "D10",
+          "mux": {
+            "MCU_UART0_RTSn": 0,
+            "MCU_TIMER_IO1": 1,
+            "MCU_SPI1_D1": 3,
+            "MCU_GPIO0_8": 7
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_8",
+          "voltage": "3.3 V",
+          "note": "U33 selects the FT4232 bridge with J10 open. Close J10 to route MCU UART0 to J8."
+        },
+        {
+          "n": 18,
+          "label": "MCU_SPI0_CLK",
+          "type": "SPI",
+          "signal": "MCU_SPI0_CLK",
+          "ball": "B13",
+          "mux": {
+            "MCU_SPI0_CLK": 0,
+            "MCU_GPIO0_2": 7
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_2",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 19,
+          "label": "MCU_UART0_TXD",
+          "type": "UART",
+          "signal": "MCU_UART0_TXD_CONN",
+          "ball": "F8",
+          "mux": {
+            "MCU_UART0_TXD": 0,
+            "MCU_GPIO0_6": 7
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_6",
+          "voltage": "3.3 V",
+          "note": "U33 selects the FT4232 bridge with J10 open. Close J10 to route MCU UART0 to J8."
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 21,
+          "label": "MCU_I2C0_SDA",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SDA",
+          "ball": "D9",
+          "mux": {
+            "MCU_I2C0_SDA": 0,
+            "MCU_GPIO0_18": 7
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_18",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 22,
+          "label": "MCU_MCAN0_RX",
+          "type": "CAN",
+          "signal": "MCU_MCAN0_RX",
+          "ball": "E8",
+          "mux": {
+            "MCU_MCAN0_RX": 0,
+            "MCU_TIMER_IO0": 1,
+            "MCU_SPI1_CS3": 2,
+            "MCU_GPIO0_14": 7
+          },
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_14",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 23,
+          "label": "MCU_RESETSTATz",
+          "type": "Other",
+          "signal": "MCU_RESETSTATZ",
+          "ball": "D14",
+          "mux": {
+            "MCU_RESETSTATz": 0,
+            "MCU_GPIO0_21": 7
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_21",
+          "voltage": "3.3 V",
+          "note": "Active-low reset status output."
+        },
+        {
+          "n": 24,
+          "label": "MCU_I2C0_SCL",
+          "type": "I2C",
+          "signal": "MCU_I2C0_SCL",
+          "ball": "E12",
+          "mux": {
+            "MCU_I2C0_SCL": 0,
+            "MCU_GPIO0_17": 7
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "gpio": "MCU_GPIO0_17",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 25,
+          "label": "MCU_RESETz",
+          "type": "Other",
+          "signal": "CONN_MCU_RESETZ",
+          "ball": "C12",
+          "mux": {
+            "MCU_RESETz": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V",
+          "note": "Active-low MCU warm reset input, pulled up to 3.3 V by R390."
+        },
+        {
+          "n": 26,
+          "label": "MCU_ERRORn",
+          "type": "Other",
+          "signal": "MCU_SAFETY_ERRORZ_3V3",
+          "ball": "B8",
+          "mux": {
+            "MCU_ERRORn": 0
+          },
+          "supply": "VDDS_OSC0",
+          "padVoltage": "1.8 V",
+          "voltage": "3.3 V",
+          "voltageNote": "U10 translates the 1.8 V MCU error signal to 3.3 V at J8."
+        },
+        {
+          "n": 27,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 28,
+          "label": "MCU_PORz",
+          "type": "Other",
+          "signal": "CONN_MCU_PORZ",
+          "ball": "A7",
+          "mux": {
+            "MCU_PORz": 0
+          },
+          "supply": "VDDS_OSC0",
+          "padVoltage": "1.8 V",
+          "voltage": "3.3 V",
+          "voltageNote": "R465 pulls the header input up to 3.3 V. U96 drives the 1.8 V MCU_PORz input."
+        }
+      ]
+    },
+    {
+      "id": "J19",
+      "name": "JTAG · cTI 20-pin",
+      "layout": "odd-even",
+      "view": {
+        "style": "cti",
+        "horizontal": true,
+        "reverse": true
+      },
+      "note": "Pin 1 is at the upper right. Odd pins run left along the top row. Position 6 is the key. The cTI probe selects external debug in place of the onboard XDS110.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "JTAG_TMS",
+          "ball": "B14",
+          "mux": {
+            "TMS": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V",
+          "note": "Test mode select input from the probe."
+        },
+        {
+          "n": 2,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "JTAG_TRST#",
+          "ball": "F15",
+          "mux": {
+            "TRSTn": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V",
+          "note": "Active-low reset for the JTAG test logic."
+        },
+        {
+          "n": 3,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "JTAG_TDI",
+          "ball": "A16",
+          "mux": {
+            "TDI": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V",
+          "note": "Serial test data from the probe to the processor."
+        },
+        {
+          "n": 4,
+          "label": "TDIS",
+          "type": "JTAG",
+          "signal": "JTAG_TDIS",
+          "voltage": "0 V",
+          "note": "Target disconnect sense. R567 ties TDIS to digital ground through a 0 Ω link.",
+          "supply": "DGND"
+        },
+        {
+          "n": 5,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VCC_3V3_SYS",
+          "note": "Target voltage reference for the probe. Do not supply power through this contact.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 6,
+          "label": "KEY",
+          "type": "NC",
+          "signal": "NC",
+          "note": "Missing post for cable alignment.",
+          "voltage": "NC"
+        },
+        {
+          "n": 7,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "JTAG_TDO",
+          "ball": "C14",
+          "mux": {
+            "TDO": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V",
+          "note": "Serial test data from the processor to the probe."
+        },
+        {
+          "n": 8,
+          "label": "CABLE_DET",
+          "type": "JTAG",
+          "signal": "SEL_XDS110_INV",
+          "voltage": "3.3 V",
+          "note": "The probe grounds this contact to select external JTAG. A pull-up selects the onboard XDS110 when disconnected.",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 9,
+          "label": "RTCK",
+          "type": "JTAG",
+          "signal": "JTAG_CTI_RTCK",
+          "voltage": "3.3 V",
+          "note": "U117 returns a buffered copy of TCK to the probe.",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 11,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "JTAG_CTI_TCK",
+          "ball": "A14",
+          "mux": {
+            "TCK": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V",
+          "note": "Test clock input from the probe."
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 13,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "JTAG_EMU0",
+          "ball": "C13",
+          "mux": {
+            "EMU0": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V",
+          "note": "Emulation signal 0. Its state is also sampled at reset."
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "JTAG_EMU1",
+          "ball": "E10",
+          "mux": {
+            "EMU1": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V",
+          "note": "Emulation signal 1. Its state is also sampled at reset."
+        },
+        {
+          "n": 15,
+          "label": "EMU_RSTn",
+          "type": "JTAG",
+          "signal": "JTAG_EMU_RSTN",
+          "ball": "A7",
+          "mux": {
+            "MCU_PORz": 0
+          },
+          "supply": "VDDS_OSC0",
+          "padVoltage": "1.8 V",
+          "voltage": "3.3 V",
+          "note": "Active-low system reset request from the probe. Use an open-drain output.",
+          "muxSignal": "MCU_PORz",
+          "voltageNote": "R552 pulls the probe reset up to 3.3 V. U116 and U96 route it to the 1.8 V MCU_PORz input."
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "signal": "N/C",
+          "voltage": "NC"
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "type": "NC",
+          "signal": "N/C",
+          "voltage": "NC"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "signal": "N/C",
+          "voltage": "NC"
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        }
+      ]
+    }
+  ],
+  "armbian": false
+}

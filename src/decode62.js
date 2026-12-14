@@ -15,10 +15,12 @@ const reduced = {
 }
 
 // Field definitions in SPRUJ40F §2.1.6.16, SPRUJ51C §2.19, SPRUJA1A §2.20,
-// SPRUJA2B §2.22 and SPRUJG8B §2.4. Bank strings start at switch 1 (LSB).
+// SPRUJA2B §2.22, SPRUJ66D §2.2.6.15 and SPRUJG8B §2.4.
+// Bank strings start at switch 1 (LSB).
 export function decode62(id, bits) {
   const am62l = id === 'tmds62levm'
-  const lowPower = id === 'sk-am62-lp'
+  const am62a = id === 'sk-am62a'
+  const lowPower = id === 'sk-am62-lp' || am62a
   const sip = id === 'sk-am62-sip'
   const am62p = id === 'sk-am62p'
   const widths = am62l ? [8, 4, 4] : [8, 8]
@@ -83,7 +85,7 @@ export function decode62(id, bits) {
 
   // Reserved bits in the three primary options. Keep both documented eMMC
   // settings and both AM62L GPMC NAND timing examples valid.
-  const spiMask = am62l || am62p ? 6 : 4
+  const spiMask = am62l || am62p || am62a ? 6 : 4
   const mask = [
     4,
     spiMask,

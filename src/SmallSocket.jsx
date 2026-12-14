@@ -107,7 +107,32 @@ function MicroSd({ metal, gold, cavity }) {
   )
 }
 
+// B3B-ZR top entry, as viewed from the front of BeagleBone AI. The pin row
+// is 1.3 mm from the upper edge of the 6 × 3.5 mm shroud.
+function JstZh({ metal }) {
+  return (
+    <>
+      <rect x="2" y="2" width="396" height="229" rx="9" fill="#fff9ea" stroke="#aba38e" strokeWidth="3" />
+      <path d="M22 26H378V207H22Z" fill="#c1b597" stroke="#94876e" strokeWidth="3" />
+      <path d="M22 26L42 48H358L378 26Z" fill="#8c7d62" />
+      <path d="M42 48H358V187H42Z" fill="#ded4bf" />
+      <path d="M22 207L42 187H358L378 207Z" fill="#f1e8d4" />
+      <path d="M3 65H38V109H3M397 65H362V109H397" fill="#ece3ce" stroke="#b3a789" strokeWidth="3" />
+      <path d="M99 205H301V226H99Z" fill="#e2d8c1" stroke="#b3a789" strokeWidth="2" />
+      <path d="M88 8H112L100 21Z" fill="#857963" />
+      {[100, 200, 300].map((x) => (
+        <g key={x} transform={`translate(${x} 87)`}>
+          <path d="M-25 -23H25V20L14 34H-15L-25 20Z" fill="#887b66" />
+          <rect x="-17" y="-17" width="34" height="34" rx="3" fill={metal} stroke="#585549" strokeWidth="3" />
+          <path d="M-13 10V-13H13" fill="none" stroke="white" strokeWidth="3" />
+        </g>
+      ))}
+    </>
+  )
+}
+
 const faces = {
+  'jst-zh': [JstZh, 400, 233],
   'dc-terminal': [Power, 480, 195],
   'micro-usb': [Usb, 1300, 540],
   'micro-sd': [MicroSd, 1450, 175],

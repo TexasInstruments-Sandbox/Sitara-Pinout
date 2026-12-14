@@ -119,5 +119,17 @@
     "height": 2043,
     "sha256": "c33c3f49ddc33c1870536090102cd5fd2d0a05130f18a5013c613a6b6545b1c9",
     "illustration": "Bottom assembly · PROC154E2"
+  },
+  "sk-am62a-rear": {
+    "url": "https://dam.ti.com/transform/2de1db45-750f-4bfc-a530-d3d6930811e8/SK-AM62A-LP-bottom",
+    "sourceSize": [
+      2000,
+      1125
+    ],
+    "sourceSHA256": "d91e86244072afef04f02dfec100732d0c9ea12238aae5839a50b31f63f640f4",
+    "width": 600,
+    "height": 988,
+    "sha256": "98568a824158cb98b2b80921da66366e5c4d0e476720d79850a29ddf04737699",
+    "markers": {}
   }
 }

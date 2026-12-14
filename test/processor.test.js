@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import test from 'node:test'
+import { withSharedPinout } from '../src/partners.js'
 import { withProcessor } from '../src/processor.js'
 import { matchedField, modesFor, pinTypes, signalFunction, supports } from '../src/pins.js'
 
@@ -14,7 +15,10 @@ const partners = data('partners/catalog').flatMap((product) =>
   (product.variants || [])
     .filter((variant) => variant.count || variant.draftCount)
     .map((variant) => {
-      const map = data('partners/maps/' + variant.id)
+      const source = data('partners/maps/' + variant.id)
+      const map = source.sharedPinout
+        ? withSharedPinout(source, data('partners/maps/' + source.sharedPinout))
+        : source
       const resolved = map.processor ? withProcessor(map, tables[map.processor]) : map
       return { ...variant, soc: product.soc, ...resolved }
     }),
@@ -24,6 +28,9 @@ const drafts = partners.filter((b) => b.draftCount)
 const contacts = (board) => board.headers.flatMap((h) => h.pins)
 const signal = (pin) => !['NC', 'Ground', 'Power'].includes(pin.type)
 const keys = {
+  AM3358: 'am335',
+  AM5729: 'am57',
+  AM62A7: 'am62a',
   AM6254: 'am62',
   AM625SIP: 'am62',
   AM62P54: 'am62p',
@@ -80,6 +87,9 @@ test('Numbered assignments agree with the device and package for every mapped ba
 // These signals are on other devices, conditioned nets or external circuits.
 // Re-review each new exception before publishing a connector.
 const boardSignals = {
+  pocketbeagle: 'P2.12 P2.16',
+  'sk-am62a': 'J3.39 J8.5 J19.4 J19.8 J19.9',
+  'beaglebone-ai': 'P9.9 P9.10 P9.33 P9.35 P9.36 P9.37 P9.38 P9.39 P9.40 P2.4',
   beaglebadge: 'J29.10',
   'beaglebone-ai64': 'P9.E1 P9.E2 P9.9 P9.10',
   beagleplay: 'J11.2 J11.4 J11.6 J11.8 J11.10',
