@@ -1,0 +1,37 @@
+{
+  "banks": [],
+  "clock": "25 MHz",
+  "button": "SW2 · SELECT",
+  "locator": {
+    "asset": "beaglebadge",
+    "rect": [
+      0.8127,
+      0.7669,
+      0.8554,
+      0.8185
+    ]
+  },
+  "presets": [
+    {
+      "name": "Normal boot",
+      "primary": "OSPI flash",
+      "backup": "UART"
+    },
+    {
+      "name": "Hold SELECT",
+      "primary": "microSD",
+      "backup": "USB DFU"
+    }
+  ],
+  "note": "Hold SELECT while powering on to boot directly from microSD. For USB DFU, remove the card first and keep SELECT held while connecting USB-C until the host detects the device.",
+  "sources": [
+    {
+      "name": "TI AM62L SDK · Booting BeagleBadge",
+      "url": "https://software-dl.ti.com/processor-sdk-linux/esd/AM62LX/latest/exports/docs/boards/beagle/BeagleBadge/linux/Getting_Started.html#booting-beaglebadge"
+    },
+    {
+      "name": "v1.0 schematic · sheets 11 and 20",
+      "url": "https://github.com/beagleboard/BeagleBadge/blob/913d7402e97a5b6f7b6fb2332bcc9b7b52c6a5e1/design/BeagleBadge_V1.0_SCH_260728.pdf#page=11"
+    }
+  ]
+}

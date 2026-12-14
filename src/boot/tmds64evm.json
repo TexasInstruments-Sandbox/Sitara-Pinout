@@ -1,0 +1,151 @@
+{
+  "banks": [
+    {
+      "id": "SW2",
+      "axis": "vertical",
+      "reverse": false,
+      "on": "right",
+      "count": 8
+    },
+    {
+      "id": "SW3",
+      "axis": "vertical",
+      "reverse": false,
+      "on": "right",
+      "count": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "microSD",
+      "bits": [
+        "11000010",
+        "01000000"
+      ],
+      "primary": "microSD",
+      "backup": "None"
+    },
+    {
+      "name": "microSD · raw (MCU+)",
+      "bits": [
+        "11000011",
+        "01101100"
+      ],
+      "primary": "microSD (raw)",
+      "backup": "microSD"
+    },
+    {
+      "name": "eMMC · boot partition",
+      "bits": [
+        "11010010",
+        "00000000"
+      ],
+      "primary": "eMMC",
+      "backup": "None"
+    },
+    {
+      "name": "eMMC · user area",
+      "bits": [
+        "11000010",
+        "00000000"
+      ],
+      "primary": "eMMC (user area)",
+      "backup": "None"
+    },
+    {
+      "name": "OSPI flash · SFDP",
+      "bits": [
+        "11001110",
+        "01000000"
+      ],
+      "primary": "xSPI (SFDP)",
+      "backup": "None"
+    },
+    {
+      "name": "UART",
+      "bits": [
+        "11011100",
+        "00000000"
+      ],
+      "primary": "UART",
+      "backup": "None"
+    },
+    {
+      "name": "USB DFU",
+      "bits": [
+        "11001010",
+        "00000000"
+      ],
+      "primary": "USB DFU",
+      "backup": "None"
+    },
+    {
+      "name": "USB host",
+      "bits": [
+        "11001010",
+        "10000000"
+      ],
+      "primary": "USB host",
+      "backup": "None"
+    },
+    {
+      "name": "PCIe",
+      "bits": [
+        "11010110",
+        "00000000"
+      ],
+      "primary": "PCIe",
+      "backup": "None"
+    },
+    {
+      "name": "Development",
+      "bits": [
+        "11011110",
+        "00000000"
+      ],
+      "primary": "Development",
+      "backup": "None"
+    },
+    {
+      "name": "No boot",
+      "bits": [
+        "11011111",
+        "00000000"
+      ],
+      "primary": "No boot",
+      "backup": "None"
+    }
+  ],
+  "note": "Power off before changing SW2 (upper) and SW3 (lower). Switch 1 is at the top of each bank. SW2.1 selects BOOTMODE0. SW3.3–5 select the backup source.",
+  "sources": [
+    {
+      "name": "TMDS64EVM guide SPRUJ63D · Tables 2-8 to 2-13",
+      "url": "https://www.ti.com/lit/ug/spruj63d/spruj63d.pdf#page=19"
+    },
+    {
+      "name": "PROC101C/D schematics · Sheet 20 (ZIP)",
+      "url": "https://www.ti.com/lit/zip/SPRR462"
+    },
+    {
+      "name": "U-Boot · AM64x boot switch settings",
+      "url": "https://docs.u-boot.org/en/latest/board/ti/am64x_evm.html#switch-setting-for-boot-mode"
+    },
+    {
+      "name": "TI MCU+ SDK · AM64x boot modes",
+      "url": "https://software-dl.ti.com/mcu-plus-sdk/esd/AM64X/latest/exports/docs/api_guide_am64x/EVM_SETUP_PAGE.html#BOOTMODE_UART"
+    },
+    {
+      "name": "AM64x technical reference manual · Sections 4.3–4.4",
+      "url": "https://www.ti.com/lit/ug/spruim2k/spruim2k.pdf#page=94"
+    }
+  ],
+  "locator": {
+    "asset": "tmds64evm",
+    "rect": [
+      0.451,
+      0.79,
+      0.618,
+      0.863
+    ]
+  }
+}

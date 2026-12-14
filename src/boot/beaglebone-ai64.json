@@ -1,0 +1,37 @@
+{
+  "banks": [],
+  "clock": "19.2 MHz",
+  "button": "SW1 · BOOT",
+  "locator": {
+    "asset": "beaglebone-ai64",
+    "rect": [
+      0.9487,
+      0.1405,
+      0.9931,
+      0.1828
+    ]
+  },
+  "presets": [
+    {
+      "name": "Normal boot",
+      "primary": "eMMC",
+      "backup": "microSD"
+    },
+    {
+      "name": "Hold BOOT",
+      "primary": "microSD",
+      "backup": "microSD"
+    }
+  ],
+  "note": "Disconnect power, hold BOOT and reapply power. RESET alone keeps the current selection. With BOOT held, the Rev B1 hardware selects the same microSD slot for both attempts.",
+  "sources": [
+    {
+      "name": "BeagleBone AI-64 · Boot modes and power cycling",
+      "url": "https://docs.beagleboard.org/boards/beaglebone/ai-64/03-design-and-specifications.html#boot-modes"
+    },
+    {
+      "name": "Rev B1 schematic · sheet 19",
+      "url": "https://github.com/beagleboard/beaglebone-ai-64/blob/7313ca3cca8a7035bd077dc51d4a9b3a40e4c1a3/hw/BeagleBone_AI-64_Rev_B1_SCH_220602.pdf#page=19"
+    }
+  ]
+}

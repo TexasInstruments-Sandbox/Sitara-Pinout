@@ -1,0 +1,138 @@
+{
+  "locator": {
+    "asset": "sk-am62b",
+    "rect": [
+      0.1462,
+      0.3526,
+      0.2094,
+      0.6402
+    ]
+  },
+  "banks": [
+    {
+      "id": "SW1",
+      "axis": "vertical",
+      "reverse": true,
+      "on": "left",
+      "count": 8
+    },
+    {
+      "id": "SW2",
+      "axis": "vertical",
+      "reverse": true,
+      "on": "left",
+      "count": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "microSD",
+      "bits": [
+        "11000010",
+        "01000000"
+      ],
+      "primary": "microSD",
+      "backup": "None"
+    },
+    {
+      "name": "microSD · Ethernet backup",
+      "bits": [
+        "11000010",
+        "01001000"
+      ],
+      "primary": "microSD",
+      "backup": "Ethernet"
+    },
+    {
+      "name": "eMMC · U-Boot",
+      "bits": [
+        "11010010",
+        "00000000"
+      ],
+      "primary": "eMMC",
+      "backup": "None"
+    },
+    {
+      "name": "eMMC · MCU+",
+      "bits": [
+        "11010011",
+        "00000000"
+      ],
+      "primary": "eMMC",
+      "backup": "None"
+    },
+    {
+      "name": "OSPI NOR · U-Boot",
+      "bits": [
+        "11001110",
+        "00000000"
+      ],
+      "primary": "xSPI",
+      "backup": "None"
+    },
+    {
+      "name": "OSPI NOR · MCU+",
+      "bits": [
+        "11001110",
+        "01000000"
+      ],
+      "primary": "xSPI",
+      "backup": "None"
+    },
+    {
+      "name": "UART",
+      "bits": [
+        "11011100",
+        "00000000"
+      ],
+      "primary": "UART",
+      "backup": "None"
+    },
+    {
+      "name": "USB DFU",
+      "bits": [
+        "11001010",
+        "00000000"
+      ],
+      "primary": "USB DFU",
+      "backup": "None"
+    },
+    {
+      "name": "Ethernet",
+      "bits": [
+        "11000100",
+        "00110000"
+      ],
+      "primary": "Ethernet RGMII",
+      "backup": "UART"
+    },
+    {
+      "name": "No boot",
+      "bits": [
+        "11011111",
+        "00000000"
+      ],
+      "primary": "No boot",
+      "backup": "None"
+    }
+  ],
+  "note": "Set the switches with power disconnected. ON is 1. The switch layout follows E2 and later boards. On E1, follow the printed switch numbers.",
+  "sources": [
+    {
+      "name": "TI User guide SPRUJ40F · Tables 2-20–2-25",
+      "url": "https://www.ti.com/lit/ug/spruj40f/spruj40f.pdf#page=52"
+    },
+    {
+      "name": "TI SPRUJ40F · microSD with Ethernet backup, Figure 2-9",
+      "url": "https://www.ti.com/lit/ug/spruj40f/spruj40f.pdf#page=15"
+    },
+    {
+      "name": "U-Boot AM62X · Boot switches",
+      "url": "https://docs.u-boot.org/en/latest/board/ti/am62x_sk.html#switch-setting-for-boot-mode"
+    },
+    {
+      "name": "TI MCU+ SDK · AM62X boot modes",
+      "url": "https://software-dl.ti.com/mcu-plus-sdk/esd/AM62X/latest/exports/docs/api_guide_am62x/getting_started/am62x_evm_setup.html#boot-mode"
+    }
+  ]
+}

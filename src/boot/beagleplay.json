@@ -1,0 +1,37 @@
+{
+  "banks": [],
+  "clock": "25 MHz",
+  "button": "SW3 · USR",
+  "locator": {
+    "asset": "beagleplay",
+    "rect": [
+      0.9526,
+      0.1531,
+      0.9973,
+      0.2169
+    ]
+  },
+  "presets": [
+    {
+      "name": "Normal boot",
+      "primary": "eMMC",
+      "backup": "UART"
+    },
+    {
+      "name": "Hold USR",
+      "primary": "microSD",
+      "backup": "USB DFU"
+    }
+  ],
+  "note": "Hold USR beside the microSD slot while applying power to start directly from the card. In normal mode, U-Boot on eMMC can still load Linux from microSD.",
+  "sources": [
+    {
+      "name": "BeagleBone Cookbook · BeaglePlay boot sequence",
+      "url": "https://docs.beagleboard.org/books/beaglebone-cookbook/11misc/misc.html#the-play-s-boot-sequence"
+    },
+    {
+      "name": "v1.0 schematic · sheets 14 and 21",
+      "url": "https://github.com/beagleboard/Beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_sch.pdf#page=14"
+    }
+  ]
+}

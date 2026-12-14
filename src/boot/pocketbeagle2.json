@@ -1,0 +1,37 @@
+{
+  "banks": [],
+  "clock": "25 MHz",
+  "button": "SW1 · USER",
+  "locator": {
+    "asset": "pocketbeagle2-front",
+    "rect": [
+      0.1787,
+      0.657,
+      0.2437,
+      0.787
+    ]
+  },
+  "presets": [
+    {
+      "name": "Normal boot",
+      "primary": "microSD",
+      "backup": "USB DFU"
+    },
+    {
+      "name": "Hold USER",
+      "primary": "microSD",
+      "backup": "UART"
+    }
+  ],
+  "note": "The production board always tries microSD first. To use UART boot, remove the card and hold USER while powering on. Leave USER released for USB DFU.",
+  "sources": [
+    {
+      "name": "PocketBeagle 2 · Boot modes",
+      "url": "https://docs.beagleboard.org/boards/pocketbeagle-2/03-design-and-specifications.html#boot-modes"
+    },
+    {
+      "name": "PocketBeagle 2 schematic · sheets 11 and 15",
+      "url": "https://github.com/beagleboard/pocketbeagle-2/blob/be5f0a4a84b8279968722a813887cf7cae3e22ff/pocketbeagle2_sch.pdf#page=11"
+    }
+  ]
+}

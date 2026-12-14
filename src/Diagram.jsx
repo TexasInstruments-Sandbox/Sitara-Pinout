@@ -103,15 +103,17 @@ function Pin({ p, header, current, filter, select, matrix, right }) {
         {p.n}
       </span>
       {!matrix && <span className="lead" />}
-      <span className="net" style={{ '--length': Math.max(9, label.length + more.length) }}>
-        {label}
-        {more && <small>{more}</small>}
-      </span>
-      {!matrix && (
-        <span className="level">
-          {/^(?:0–)?[1-5](?:[.]\d)? V$/.test(p.voltage) && p.type !== 'Power' && p.voltage}
+      <span className="pin-caption">
+        <span className="net" style={{ '--length': Math.max(9, label.length + more.length) }}>
+          {label}
+          {more && <small>{more}</small>}
         </span>
-      )}
+        <span className="level">
+          {/^(?:0–)?[1-5](?:[.]\d)? V$/.test(p.voltage) &&
+            (p.type !== 'Power' || !p.label.includes(p.voltage)) &&
+            p.voltage}
+        </span>
+      </span>
     </button>
   )
 }
@@ -218,8 +220,8 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
           ) : (
             style && <Connector {...{ board, header }} />
           )}
-          {layout.map((r) => (
-            <div className="pin-row" key={r[0].n}>
+          {layout.map((r, row) => (
+            <div className="pin-row" key={r[0].n} style={{ '--offset-row': row - (layout.length - 1) / 2 }}>
               {r.map((p, i) => (
                 <Pin
                   key={p.n}

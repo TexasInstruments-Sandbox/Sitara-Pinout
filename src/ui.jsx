@@ -146,6 +146,20 @@ export function Masthead({ shareURL }) {
             The red outline locates the connector. The diagram matches the top-down view. For angled photos,
             use the pin 1 note below the diagram. Zoom in to see the markings.
           </p>
+          <p>
+            Front and Back switch the board view. The diagram follows the side with the connector. Use the
+            locator link to return to that side.
+          </p>
+          <h3>Check boot modes</h3>
+          <p>
+            Open Boot modes to choose a primary device, backup and clock, or flip the switches. A full preset
+            sets every switch. The clock selector shows the setting the processor expects. It does not change
+            the fitted oscillator. Check the board revision and disconnect power before changing hardware.
+          </p>
+          <p>
+            On boards with a boot button, compare normal startup with holding the button at power-on. Fixed
+            settings are read-only.
+          </p>
           <h3>Find a pin</h3>
           <p>
             Select a colored badge under the pin number or choose a function like UART to highlight all

@@ -1,0 +1,22 @@
+{
+  "banks": [],
+  "clock": "25 MHz",
+  "presets": [
+    {
+      "name": "Normal boot",
+      "primary": "microSD",
+      "backup": "Ethernet"
+    }
+  ],
+  "note": "The boot order is fixed. With no microSD card, the ROM tries Ethernet. To use NVMe for Linux, start U-Boot from microSD first.",
+  "sources": [
+    {
+      "name": "BeagleY-AI · Boot modes",
+      "url": "https://docs.beagleboard.org/boards/beagley/ai/03-design.html#boot-modes"
+    },
+    {
+      "name": "Rev A schematic · sheet 16",
+      "url": "https://github.com/beagleboard/BeagleY-AI/blob/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/BeagleY-AI_SCH.pdf#page=16"
+    }
+  ]
+}

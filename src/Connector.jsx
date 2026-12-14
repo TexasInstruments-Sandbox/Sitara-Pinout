@@ -1,4 +1,4 @@
-import { assetFor, assetURL } from './BoardView'
+import { assetFor, assetURL } from './assets'
 import { photoStyle } from './layout'
 import photos from './photos.json'
 

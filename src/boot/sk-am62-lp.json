@@ -1,0 +1,120 @@
+{
+  "locator": {
+    "asset": "sk-am62-lp",
+    "rect": [
+      0.1466,
+      0.3432,
+      0.212,
+      0.6394
+    ]
+  },
+  "banks": [
+    {
+      "id": "SW3",
+      "axis": "vertical",
+      "reverse": true,
+      "on": "left",
+      "count": 8
+    },
+    {
+      "id": "SW4",
+      "axis": "vertical",
+      "reverse": true,
+      "on": "left",
+      "count": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "microSD",
+      "bits": [
+        "11000010",
+        "01000000"
+      ],
+      "primary": "microSD",
+      "backup": "None"
+    },
+    {
+      "name": "eMMC · U-Boot",
+      "bits": [
+        "11010010",
+        "00000000"
+      ],
+      "primary": "eMMC",
+      "backup": "None"
+    },
+    {
+      "name": "eMMC · MCU+",
+      "bits": [
+        "11010011",
+        "00000000"
+      ],
+      "primary": "eMMC",
+      "backup": "None"
+    },
+    {
+      "name": "OSPI NAND",
+      "bits": [
+        "11000000",
+        "00000000"
+      ],
+      "primary": "Serial NAND",
+      "backup": "None"
+    },
+    {
+      "name": "UART",
+      "bits": [
+        "11011100",
+        "00000000"
+      ],
+      "primary": "UART",
+      "backup": "None"
+    },
+    {
+      "name": "USB DFU",
+      "bits": [
+        "11001010",
+        "01000000"
+      ],
+      "primary": "USB DFU",
+      "backup": "None"
+    },
+    {
+      "name": "Ethernet",
+      "bits": [
+        "11000100",
+        "00110000"
+      ],
+      "primary": "Ethernet RGMII",
+      "backup": "UART"
+    },
+    {
+      "name": "No boot",
+      "bits": [
+        "11011111",
+        "00000000"
+      ],
+      "primary": "No boot",
+      "backup": "None"
+    }
+  ],
+  "note": "Set the switches with power disconnected. ON is 1. USB DFU assumes the factory 0.75 V core setting. For 0.85 V, set SW4.2 to OFF. The onboard flash is serial NAND.",
+  "sources": [
+    {
+      "name": "TI User guide SPRUJ51C · Tables 2-19–2-24",
+      "url": "https://www.ti.com/lit/ug/spruj51c/spruj51c.pdf#page=37"
+    },
+    {
+      "name": "U-Boot AM62X · Boot switches",
+      "url": "https://docs.u-boot.org/en/latest/board/ti/am62x_sk.html#switch-setting-for-boot-mode"
+    },
+    {
+      "name": "TI MCU+ SDK · AM62X boot modes",
+      "url": "https://software-dl.ti.com/mcu-plus-sdk/esd/AM62X/latest/exports/docs/api_guide_am62x/getting_started/am62x_evm_setup.html#boot-mode"
+    },
+    {
+      "name": "TI low-power SK · Core voltage",
+      "url": "https://www.ti.com/lit/ug/spruj51c/spruj51c.pdf#page=14"
+    }
+  ]
+}

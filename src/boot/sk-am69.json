@@ -1,0 +1,97 @@
+{
+  "banks": [
+    {
+      "id": "SW2",
+      "axis": "horizontal",
+      "reverse": false,
+      "on": "top",
+      "count": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "microSD · J32",
+      "bits": [
+        "0000"
+      ],
+      "primary": "microSD"
+    },
+    {
+      "name": "eMMC",
+      "bits": [
+        "0110"
+      ],
+      "primary": "eMMC"
+    },
+    {
+      "name": "Flash · xSPI 1S",
+      "bits": [
+        "0010"
+      ],
+      "primary": "xSPI (1S)"
+    },
+    {
+      "name": "Flash · xSPI SFDP",
+      "bits": [
+        "1110"
+      ],
+      "primary": "xSPI (SFDP)"
+    },
+    {
+      "name": "Ethernet · J10",
+      "bits": [
+        "0100"
+      ],
+      "primary": "Ethernet"
+    },
+    {
+      "name": "USB",
+      "bits": [
+        "1100"
+      ],
+      "primary": "USB"
+    },
+    {
+      "name": "UART flashing · J6",
+      "bits": [
+        "1010"
+      ],
+      "primary": "UART"
+    },
+    {
+      "name": "No boot · JTAG",
+      "bits": [
+        "1000"
+      ],
+      "primary": "No boot"
+    }
+  ],
+  "note": "SW2.1–3 select the boot source. Check the PROC154 revision printed on your board. Three settings differ between E4 and E2B. Press SW3 for a cold reset after changes.",
+  "sources": [
+    {
+      "name": "SK-AM69 guide SPRUJ70B · Table 2-3",
+      "url": "https://www.ti.com/lit/ug/spruj70b/spruj70b.pdf#page=6"
+    },
+    {
+      "name": "PROC154E4 and E2B schematics · Sheets 17 and 27 (ZIP)",
+      "url": "https://www.ti.com/lit/zip/SPRR466"
+    }
+  ],
+  "locator": {
+    "asset": "sk-am69",
+    "rect": [
+      0.279,
+      0.648,
+      0.32,
+      0.705
+    ]
+  },
+  "revisions": {
+    "E4": {},
+    "E2B": {
+      "110": "USB1 DFU",
+      "010": "USB0 DFU",
+      "011": "PCIe"
+    }
+  }
+}

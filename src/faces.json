@@ -1,0 +1,160 @@
+{
+  "sk-am62b-rear": {
+    "url": "https://dam.ti.com/transform/a888df26-7da2-49d1-a877-af5ba6d8fc42/sk-am62b-bottom-png",
+    "sourceSize": [
+      2000,
+      1333
+    ],
+    "sourceSHA256": "489524ca3578e663259c65cf7f194046c5de856b48fd0bf1e16f6561a1c00cff",
+    "width": 1600,
+    "height": 961,
+    "sha256": "2ab09df5ce401f04427ae63f803279cc6e730d5d6e16755b8641c1ca8aae324c"
+  },
+  "sk-am62-lp-rear": {
+    "url": "https://dam.ti.com/transform/a2c7d372-2f73-48c2-baa3-ef596550ab58/SK-AM62-LP-bottom",
+    "sourceSize": [
+      2000,
+      1125
+    ],
+    "sourceSHA256": "c8c119610ef677f9056659a53f550011472fde7c327a8f8a7b54c130602b6a75",
+    "width": 572,
+    "height": 952,
+    "sha256": "a15b369e5e306b60bd21964cb58046a8fe09752a0e9f26f020ffc1192bb0772d",
+    "turn": -90
+  },
+  "sk-am62p-rear": {
+    "url": "https://dam.ti.com/transform/c746f8cc-4562-4eb3-9c32-0a8b779b4655/SK-AM62-LP-bottom",
+    "sourceSize": [
+      2000,
+      1334
+    ],
+    "sourceSHA256": "5b458622ae06b516085a85d862181b2cc048200b8997ccc2752676190c3f7efa",
+    "width": 1600,
+    "height": 955,
+    "sha256": "e013b2ff49d18347ebe81539401b8bdbb9aeb68504f7e145995e62442e967994"
+  },
+  "sk-am62-sip-rear": {
+    "url": "https://dam.ti.com/transform/49dc4b21-5855-4bbd-9c9a-0481ca700b8b/sk-am62-sip-bottom-png",
+    "sourceSize": [
+      2000,
+      1334
+    ],
+    "sourceSHA256": "a508337503b0a9013dbae71e529e7a214817664f342925951952229c2a141145",
+    "width": 1600,
+    "height": 954,
+    "sha256": "34465f01531fd7c8ec6d01d0c60030b4a5b352268da6d05f780631aed2ff5c5c"
+  },
+  "sk-am64b-rear": {
+    "url": "https://dam.ti.com/transform/c13e33d1-4b07-4402-aeda-a1fbac18d103/sk-am64b-bottom-png",
+    "sourceSize": [
+      2000,
+      1333
+    ],
+    "sourceSHA256": "2a86cb24b4b7f18dd264b61bd7238a9b4d170cc454bd82e29eab2e5a24329565",
+    "width": 1549,
+    "height": 1071,
+    "sha256": "2768ef6f5d2df9ce36ef8a0e7de6a90c51f3b313b5ab626ff3376e42414fe8d4"
+  },
+  "sk-tda4vm-rear": {
+    "url": "https://dam.ti.com/transform/9c1b22cc-4cfc-4191-b7f4-665bc2cd705c/j721exskg01evm-bottom-png",
+    "sourceSize": [
+      2000,
+      1333
+    ],
+    "sourceSHA256": "7b52e4f2a6423da87cf9d58df36e081ebc78ea96372d436a99e5e036127ed32e",
+    "width": 1439,
+    "height": 1202,
+    "sha256": "35729d890782b19d6f80f5b8d7d0675006e3da96f30eaa8435ad04f817768fd9",
+    "turn": -90
+  },
+  "tmds64evm-rear": {
+    "url": "https://dam.ti.com/transform/3843b6b9-e604-42dd-b818-82c18c09c27f/tmds64evm-bottom-png",
+    "sourceSize": [
+      2000,
+      1333
+    ],
+    "sourceSHA256": "9d8fd786cecb1cebf3c58b1bc4d2337818f74a3f2cceb41555e3fc3a45252ea8",
+    "width": 1572,
+    "height": 1148,
+    "sha256": "2c15b724e002499a7f88122e17bc06da79b50541bad8c23c322a29aea6072370",
+    "turn": -90
+  },
+  "beagley-ai-rear": {
+    "url": "https://raw.githubusercontent.com/beagleboard/beagley-ai/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/images/beagley-ai-board-back.png",
+    "sourceSize": [
+      2665,
+      1723
+    ],
+    "sourceSHA256": "ba773d5e6b0a0e79e55b1d939857c919a3eba3a1c0e1aab8dbeb30fe7e5a96a2",
+    "width": 1600,
+    "height": 1035,
+    "sha256": "b70597537c79e4dc0681be02022e74c32c643863070bacec5b7bcc0052a49040",
+    "turn": -90
+  },
+  "tmds62levm-rear": {
+    "url": "https://dam.ti.com/transform/44c11b2b-7633-49ef-bb78-5f0d5a878951/TMDS62LEVM-bottom",
+    "sourceSize": [
+      2000,
+      1125
+    ],
+    "sourceSHA256": "0f93b4f77e5dbb75435bf4207a106e839304a68a5e6384364fbf1c159cafc83a",
+    "width": 998,
+    "height": 949,
+    "sha256": "c014148537ee39da1fe9c1b4f6548179dbe36eb81f121e7a8b99a1c5b64742cf",
+    "turn": 90
+  },
+  "beaglebone-ai64-rear": {
+    "url": "https://raw.githubusercontent.com/beagleboard/beaglebone-ai-64/7313ca3cca8a7035bd077dc51d4a9b3a40e4c1a3/doc/SRM/images/back.png",
+    "sourceSize": [
+      2185,
+      1752
+    ],
+    "sourceSHA256": "5942b0ba4a913a4bd17f9b3d35905733bd2f73d003ee84067cba9e42d5fbbbf3",
+    "width": 1600,
+    "height": 1283,
+    "sha256": "7ce2a7fbd8187b5a8c2d440ba42973cbf8a28adcbec8ae3fd53a538cf1a74da7",
+    "turn": -90
+  },
+  "pocketbeagle2-front": {
+    "url": "https://raw.githubusercontent.com/beagleboard/pocketbeagle-2/be5f0a4a84b8279968722a813887cf7cae3e22ff/images/pocketbeagle2-front.jpg",
+    "sourceSize": [
+      3184,
+      2388
+    ],
+    "sourceSHA256": "02e76244e040a826c4ac04f60da73fa1c2c25f917b41ce5863e1ef00045b42b0",
+    "width": 1600,
+    "height": 1000,
+    "sha256": "145bb9bacf82bfc1d3fdcf82667b32f787ad739d0a78da3ca5e317849f329ca1",
+    "turn": -90
+  },
+  "beagleplay-rear": {
+    "url": "https://www.beagleboard.org/app/uploads/2023/03/back.png-1.webp",
+    "sourceSize": [
+      1516,
+      1553
+    ],
+    "sourceSHA256": "96facbac63776964692a6facc875d9c259f6ff3eefa7227a7f6374ed1f3bd235",
+    "width": 1516,
+    "height": 1553,
+    "sha256": "6fd15aeef6304fbcde9717605ccbe0315099fc8448e1f8ae98e7deb66afe4011",
+    "turn": -90
+  },
+  "sk-am68-rear": {
+    "url": "https://www.ti.com/lit/zip/SPRR463",
+    "source": "PROC125E2_ASSY.pdf · page 2",
+    "sourceSHA256": "f25bc5bbf38a50c3b83a5c39e7c9708577e5752c9c0504d84b916da38168f78e",
+    "width": 2120,
+    "height": 1759,
+    "sha256": "14d39b9002cff20b2af4d441d56ad62108fcbd27ff13fbdd8621659db5a89c16",
+    "illustration": "Bottom assembly · PROC125E2"
+  },
+  "sk-am69-rear": {
+    "url": "https://www.ti.com/lit/zip/SPRR466",
+    "source": "PROC154E2_ASSY.pdf · page 2",
+    "sourceSHA256": "0d92c78f1fc5b41c2fa91ea4e29347f9f06871554dd7f40a58ac31089949d580",
+    "width": 2120,
+    "height": 2043,
+    "sha256": "c33c3f49ddc33c1870536090102cd5fd2d0a05130f18a5013c613a6b6545b1c9",
+    "illustration": "Bottom assembly · PROC154E2"
+  }
+}

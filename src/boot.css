@@ -1,0 +1,437 @@
+dialog:has(.boot-config) {
+  width: min(94vw, 600px);
+  max-height: 94dvh;
+}
+.boot-config {
+  font-size: 15px;
+  line-height: 1.43;
+}
+.boot-config p {
+  font-size: inherit;
+  line-height: inherit;
+  margin: 0;
+  color: var(--gray);
+}
+.boot-picker,
+.boot-key,
+.fixed-boot,
+.boot-key > div,
+.bank-strings > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.boot-picker label,
+.boot-key > strong,
+.fixed-boot {
+  font-weight: 630;
+  letter-spacing: -0.015em;
+}
+
+.boot-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+.boot-config .boot-top p {
+  font-size: inherit;
+}
+.boot-config .boot-key {
+  margin-bottom: 14px;
+}
+.boot-picker {
+  margin-top: 14px;
+}
+.boot-config select {
+  height: 38px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #b7c1cc;
+  color: var(--ink);
+  font: inherit;
+  font-weight: 560;
+  cursor: pointer;
+  padding-inline: 9px;
+  min-width: 0;
+  max-width: 100%;
+}
+.boot-picker select {
+  flex: 1;
+}
+.boot-config select:hover {
+  border-color: #7c8896;
+}
+.boot-config select:focus-visible {
+  outline: 2px solid #286ac4;
+  outline-offset: 2px;
+}
+.boot-field {
+  display: grid;
+  gap: 4px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.boot-field span,
+.read-only span {
+  color: var(--gray);
+  font-size: 14px;
+  display: block;
+}
+.read-only strong {
+  font-size: 19px;
+  letter-spacing: -0.03em;
+  display: block;
+}
+.fixed-boot svg,
+.boot-warning svg {
+  width: 18px;
+  height: 18px;
+}
+.switch-layout {
+  display: grid;
+  grid-template-columns: 0.87fr minmax(0, 1.13fr);
+  gap: 22px;
+  align-items: start;
+}
+.switch-panel,
+.boot-readout,
+.boot-order,
+.switch-bank,
+.dip {
+  display: flex;
+  flex-direction: column;
+}
+.switch-panel,
+.boot-photo {
+  border-radius: 12px;
+  align-items: center;
+  justify-content: center;
+}
+.switch-panel {
+  gap: 10px;
+  padding: 12px 0 15px;
+}
+.switch-bank {
+  align-items: center;
+  font-size: 14px;
+  font-weight: 650;
+  gap: 4px;
+}
+.dip {
+  --pitch: clamp(24px, 2.86vh, 31px);
+  --length: calc(var(--pitch) * 2.8);
+  --margin: calc(var(--pitch) * 0.96);
+  position: relative;
+  background: linear-gradient(135deg, #4a4c50, #292a2e 48%, #343639);
+  border: 1px solid #17181a;
+  box-shadow:
+    inset 0 0 0 2px #ffffff25,
+    inset 0 -3px 3px #0004,
+    0 3px 5px #10152442;
+  border-radius: 5px;
+  color: white;
+  padding: calc(0.27 * var(--pitch)) 0;
+}
+.dip.horizontal {
+  flex-direction: row;
+  padding: 0 calc(0.27 * var(--pitch));
+}
+.dip button {
+  position: relative;
+  width: calc(var(--length) + 2 * var(--margin));
+  height: var(--pitch);
+}
+.dip.horizontal button {
+  width: var(--pitch);
+  height: calc(var(--length) + 2 * var(--margin));
+}
+.dip button:hover {
+  background: #ffffff2e;
+}
+.dip button:focus-visible {
+  outline: 2px solid #34c6ff;
+  outline-offset: 0;
+}
+.dip .lever {
+  position: absolute;
+  height: var(--length);
+  width: calc(var(--length) * 32 / 120);
+  background: url('/dip-off.svg') center / contain no-repeat;
+}
+.dip button[aria-checked='true'] .lever {
+  background-image: url('/dip-on.svg');
+}
+.dip[data-on='left'] .lever {
+  transform: rotate(-90deg);
+}
+.dip[data-on='right'] .lever {
+  transform: rotate(90deg);
+}
+.dip .switch-index,
+.legend-on {
+  position: absolute;
+  font-weight: 690;
+  line-height: 1;
+  font-size: calc(var(--pitch) * 0.55);
+  display: grid;
+  place-items: center;
+}
+.dip.vertical .switch-index,
+.dip.vertical .legend-on {
+  width: var(--margin);
+}
+.dip[data-on='left'] .switch-index,
+.dip[data-on='right'] .legend-on {
+  right: 0;
+}
+.dip[data-on='right'] .switch-index,
+.dip[data-on='left'] .legend-on {
+  left: 0;
+}
+.dip.vertical .legend-on {
+  writing-mode: vertical-rl;
+  top: 8px;
+}
+.dip[data-on='left'] .legend-on {
+  transform: rotate(180deg);
+  top: auto;
+  bottom: 8px;
+}
+.dip.horizontal .switch-index,
+.dip.horizontal .legend-on {
+  height: var(--margin);
+}
+.dip.horizontal .switch-index {
+  bottom: 0;
+}
+.dip.horizontal .legend-on {
+  top: 0;
+  left: 9px;
+}
+.boot-readout,
+.boot-order {
+  gap: 11px;
+}
+.boot-order span,
+.bank-strings > span {
+  display: block;
+  color: var(--gray);
+  font-size: 14px;
+}
+.boot-order strong {
+  font-size: 22px;
+  line-height: 1.24;
+  display: block;
+  overflow-wrap: anywhere;
+}
+.boot-config .boot-warning {
+  border-radius: 8px;
+  background: #fff5dd;
+  padding: 10px;
+  font-size: 14px;
+  color: #6b4306;
+}
+.boot-config .boot-warning {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+.boot-warning svg {
+  align-self: flex-start;
+  margin-top: 1px;
+}
+.bank-strings {
+  border-top: 1px solid var(--line);
+  padding-top: 11px;
+}
+.bank-strings > div {
+  margin-top: 6px;
+  gap: 12px;
+}
+.bank-strings strong {
+  min-width: 2.6em;
+  font-weight: 640;
+}
+.bank-strings code {
+  letter-spacing: 0.09em;
+  font-size: 17px;
+  font-family: var(--mono);
+  font-weight: 650;
+}
+.boot-photo {
+  height: 140px;
+  display: flex;
+  container-type: size;
+}
+.boot-photo > div {
+  position: relative;
+  width: min(80cqw, calc(80cqh * var(--ratio)));
+  aspect-ratio: var(--ratio);
+}
+.boot-photo img {
+  filter: drop-shadow(0 3px 2px #25344542);
+}
+.boot-photo span {
+  position: absolute;
+  outline: 3px solid var(--red);
+  outline-offset: 2px;
+  box-shadow:
+    0 0 0 2px white,
+    0 0 0 6px white;
+  border-radius: 2px;
+}
+.boot-config .boot-note {
+  margin-top: 16px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.boot-config details {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.boot-config summary {
+  cursor: pointer;
+  color: var(--red);
+  font-weight: 570;
+}
+.boot-config .links {
+  margin-top: 10px;
+  gap: 9px;
+  align-items: start;
+}
+.boot-config .links a {
+  justify-content: start;
+  text-align: left;
+}
+.single-bank .switch-panel {
+  padding-block: 22px;
+}
+.single-bank .dip {
+  --pitch: clamp(28px, 5.6vw, 39px);
+}
+.single-bank .dip.horizontal {
+  --length: calc(var(--pitch) * 2.35);
+}
+.single-bank .boot-photo {
+  height: 120px;
+}
+.boot-key {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.boot-key > div {
+  background: #eff1f4;
+  gap: 3px;
+  padding: 3px;
+  border-radius: 9px;
+}
+.boot-key button {
+  border-radius: 7px;
+  padding: 9px 12px;
+  font-size: 14px;
+  font-weight: 580;
+}
+.boot-key button[aria-pressed='true'] {
+  background: white;
+  color: var(--red);
+  box-shadow: 0 1px 3px #0c22312c;
+}
+.fixed-boot {
+  color: var(--gray);
+}
+.button-layout {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-top: 20px;
+}
+.button-layout .boot-photo {
+  width: 55%;
+  height: 206px;
+}
+.button-layout .boot-order:only-child {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1em 2em;
+  margin-block: 5px 10px;
+}
+@media (max-width: 570px) {
+  .switch-layout {
+    gap: 13px;
+    grid-template-columns: minmax(124px, 0.9fr) minmax(0, 1.1fr);
+  }
+  .boot-order strong {
+    font-size: 18px;
+  }
+  .boot-order span,
+  .bank-strings > span {
+    font-size: 13px;
+  }
+  .boot-config .boot-note {
+    font-size: 13px;
+  }
+  .boot-picker {
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .boot-picker label {
+    width: 100%;
+    font-size: 14px;
+  }
+  .boot-config select {
+    height: 36px;
+    font-size: 14px;
+    padding-inline: 5px;
+  }
+  .boot-config .boot-top,
+  .boot-field span,
+  .read-only span {
+    font-size: 13px;
+  }
+  .read-only strong {
+    font-size: 17px;
+  }
+  .dip {
+    --pitch: clamp(24px, 6.2vw, 30px);
+    --length: calc(var(--pitch) * 2.55);
+  }
+  .single-bank .dip {
+    --pitch: clamp(24px, 6.4vw, 31px);
+  }
+  .bank-strings > div {
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 14px;
+  }
+  .bank-strings code {
+    font-size: 14px;
+    letter-spacing: 0.05em;
+  }
+  .boot-readout,
+  .boot-order {
+    gap: 10px;
+  }
+  .boot-photo {
+    height: 125px;
+  }
+  .button-layout {
+    gap: 14px;
+  }
+  .button-layout .boot-photo {
+    height: 152px;
+  }
+  .boot-key button {
+    font-size: 13px;
+    padding: 9px 11px;
+  }
+  .boot-config .boot-warning {
+    display: block;
+    font-size: 13px;
+  }
+  .boot-warning svg {
+    margin: 0 4px -3px 0;
+  }
+}

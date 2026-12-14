@@ -1,0 +1,245 @@
+{
+  "locator": {
+    "asset": "tmds62levm",
+    "rect": [
+      0.0377,
+      0.5958,
+      0.2371,
+      0.673
+    ]
+  },
+  "banks": [
+    {
+      "id": "SW4",
+      "axis": "vertical",
+      "reverse": true,
+      "on": "left",
+      "count": 8
+    },
+    {
+      "id": "SW3",
+      "axis": "vertical",
+      "reverse": true,
+      "on": "left",
+      "count": 4
+    },
+    {
+      "id": "SW2",
+      "axis": "vertical",
+      "reverse": true,
+      "on": "left",
+      "count": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "microSD · UART backup",
+      "bits": [
+        "11000010",
+        "0000",
+        "0111"
+      ],
+      "primary": "microSD",
+      "backup": "UART"
+    },
+    {
+      "name": "microSD only",
+      "bits": [
+        "11000010",
+        "0000",
+        "0100"
+      ],
+      "primary": "microSD",
+      "backup": "None"
+    },
+    {
+      "name": "eMMC · microSD backup",
+      "bits": [
+        "11010010",
+        "1100",
+        "0010"
+      ],
+      "primary": "eMMC",
+      "backup": "microSD"
+    },
+    {
+      "name": "OSPI NOR · UART backup",
+      "bits": [
+        "11001110",
+        "0000",
+        "0111"
+      ],
+      "primary": "xSPI",
+      "backup": "UART"
+    },
+    {
+      "name": "USB DFU",
+      "bits": [
+        "11001010",
+        "0000",
+        "0000"
+      ],
+      "primary": "USB DFU",
+      "backup": "None"
+    },
+    {
+      "name": "UART",
+      "bits": [
+        "11011100",
+        "0000",
+        "0000"
+      ],
+      "primary": "UART",
+      "backup": "None"
+    },
+    {
+      "name": "GPMC NAND · USB backup",
+      "bits": [
+        "11011011",
+        "0000",
+        "0010"
+      ],
+      "primary": "GPMC NAND",
+      "backup": "USB DFU"
+    },
+    {
+      "name": "GPMC NAND · UART backup",
+      "bits": [
+        "11011011",
+        "0000",
+        "0011"
+      ],
+      "primary": "GPMC NAND",
+      "backup": "UART"
+    },
+    {
+      "name": "No boot",
+      "bits": [
+        "11011111",
+        "0000",
+        "0000"
+      ],
+      "primary": "No boot",
+      "backup": "None"
+    },
+    {
+      "name": "4-pin · Development boot",
+      "bits": [
+        "00000000",
+        "0110",
+        "0000"
+      ],
+      "primary": "Development boot",
+      "backup": "None"
+    },
+    {
+      "name": "4-pin · USB MSC → UART",
+      "bits": [
+        "00000000",
+        "1110",
+        "0000"
+      ],
+      "primary": "USB MSC",
+      "backup": "UART"
+    },
+    {
+      "name": "4-pin · eMMC → USB DFU",
+      "bits": [
+        "00000000",
+        "0001",
+        "0000"
+      ],
+      "primary": "eMMC",
+      "backup": "USB DFU"
+    },
+    {
+      "name": "4-pin · QSPI → UART",
+      "bits": [
+        "00000000",
+        "1001",
+        "0000"
+      ],
+      "primary": "QSPI",
+      "backup": "UART"
+    },
+    {
+      "name": "4-pin · microSD → UART",
+      "bits": [
+        "00000000",
+        "0101",
+        "0000"
+      ],
+      "primary": "microSD",
+      "backup": "UART"
+    },
+    {
+      "name": "4-pin · eMMC → microSD",
+      "bits": [
+        "00000000",
+        "1101",
+        "0000"
+      ],
+      "primary": "eMMC",
+      "backup": "microSD"
+    },
+    {
+      "name": "4-pin · Serial NAND → UART",
+      "bits": [
+        "00000000",
+        "0011",
+        "0000"
+      ],
+      "primary": "Serial NAND",
+      "backup": "UART"
+    },
+    {
+      "name": "4-pin · xSPI → UART",
+      "bits": [
+        "00000000",
+        "1011",
+        "0000"
+      ],
+      "primary": "xSPI",
+      "backup": "UART"
+    },
+    {
+      "name": "4-pin · UART → microSD",
+      "bits": [
+        "00000000",
+        "0111",
+        "0000"
+      ],
+      "primary": "UART",
+      "backup": "microSD"
+    },
+    {
+      "name": "4-pin · USB DFU → microSD",
+      "bits": [
+        "00000000",
+        "1111",
+        "0000"
+      ],
+      "primary": "USB DFU",
+      "backup": "microSD"
+    }
+  ],
+  "note": "Disconnect power before changing switches. ON is 1. Four-pin mode uses only SW3. Where the EVM guide differs, these settings follow the ROM values in TI Table 5-7. Development boot and USB MSC assume default eFuses. GPMC NAND requires external hardware.",
+  "sources": [
+    {
+      "name": "TI AM62L technical reference manual · Four-pin ROM settings, Table 5-7",
+      "url": "https://www.ti.com/lit/ug/sprujb4a/sprujb4a.pdf#page=159"
+    },
+    {
+      "name": "TI User guide SPRUJG8B · Tables 2-3–2-17 and Figures 2-4–2-10",
+      "url": "https://www.ti.com/lit/ug/sprujg8b/sprujg8b.pdf#page=9"
+    },
+    {
+      "name": "TI Zephyr SDK · USB DFU and SD settings",
+      "url": "https://software-dl.ti.com/zephyr-sdk/esd/AM62L/01_00_00_02/exports/ti-zephyr/am62l/getting_started/am62l/board_setup.html"
+    },
+    {
+      "name": "TI EVM schematic and PCB nets · Boot switches (ZIP)",
+      "url": "https://www.ti.com/lit/zip/SPRCAL6"
+    }
+  ]
+}

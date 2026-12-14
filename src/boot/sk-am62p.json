@@ -1,0 +1,134 @@
+{
+  "locator": {
+    "asset": "sk-am62p",
+    "rect": [
+      0.1469,
+      0.3409,
+      0.2106,
+      0.6322
+    ]
+  },
+  "banks": [
+    {
+      "id": "SW4",
+      "axis": "vertical",
+      "reverse": true,
+      "on": "left",
+      "count": 8
+    },
+    {
+      "id": "SW5",
+      "axis": "vertical",
+      "reverse": true,
+      "on": "left",
+      "count": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "microSD",
+      "bits": [
+        "11000010",
+        "01000000"
+      ],
+      "primary": "microSD",
+      "backup": "None"
+    },
+    {
+      "name": "eMMC · U-Boot",
+      "bits": [
+        "11010010",
+        "00000000"
+      ],
+      "primary": "eMMC",
+      "backup": "None"
+    },
+    {
+      "name": "eMMC · MCU+",
+      "bits": [
+        "11010011",
+        "00000000"
+      ],
+      "primary": "eMMC",
+      "backup": "None"
+    },
+    {
+      "name": "OSPI NOR · U-Boot",
+      "bits": [
+        "11001110",
+        "00000000"
+      ],
+      "primary": "xSPI",
+      "backup": "None"
+    },
+    {
+      "name": "OSPI NOR · MCU+",
+      "bits": [
+        "11001110",
+        "01000000"
+      ],
+      "primary": "xSPI",
+      "backup": "None"
+    },
+    {
+      "name": "UART",
+      "bits": [
+        "11011100",
+        "00000000"
+      ],
+      "primary": "UART",
+      "backup": "None"
+    },
+    {
+      "name": "USB DFU",
+      "bits": [
+        "11001010",
+        "00000000"
+      ],
+      "primary": "USB DFU",
+      "backup": "None"
+    },
+    {
+      "name": "Ethernet",
+      "bits": [
+        "11000100",
+        "00110000"
+      ],
+      "primary": "Ethernet RGMII",
+      "backup": "UART"
+    },
+    {
+      "name": "GPMC NAND · J14",
+      "bits": [
+        "11011010",
+        "00000000"
+      ],
+      "primary": "GPMC NAND",
+      "backup": "None"
+    },
+    {
+      "name": "No boot",
+      "bits": [
+        "11011111",
+        "00000000"
+      ],
+      "primary": "No boot",
+      "backup": "None"
+    }
+  ],
+  "note": "Set the switches with power disconnected. ON is 1. GPMC NAND needs an external x8 NAND card on J14. The onboard flash is OSPI NOR.",
+  "sources": [
+    {
+      "name": "TI User guide SPRUJA2B · Tables 2-18–2-23",
+      "url": "https://www.ti.com/lit/ug/spruja2b/spruja2b.pdf#page=45"
+    },
+    {
+      "name": "U-Boot AM62PX · Boot switches",
+      "url": "https://docs.u-boot.org/en/latest/board/ti/am62px_sk.html#switch-setting-for-boot-mode"
+    },
+    {
+      "name": "TI MCU+ SDK · AM62PX boot modes",
+      "url": "https://software-dl.ti.com/mcu-plus-sdk/esd/AM62PX/latest/exports/docs/api_guide_am62px/getting_started/am62px_evm_setup.html#boot-mode"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "banks": [
+    {
+      "id": "SW1",
+      "axis": "horizontal",
+      "reverse": false,
+      "on": "top",
+      "count": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "microSD · J19",
+      "bits": [
+        "0000"
+      ],
+      "primary": "microSD"
+    },
+    {
+      "name": "Flash · xSPI 1S",
+      "bits": [
+        "0010"
+      ],
+      "primary": "xSPI (1S)"
+    },
+    {
+      "name": "Flash · xSPI SFDP",
+      "bits": [
+        "1110"
+      ],
+      "primary": "xSPI (SFDP)"
+    },
+    {
+      "name": "Ethernet · J8",
+      "bits": [
+        "0100"
+      ],
+      "primary": "Ethernet"
+    },
+    {
+      "name": "UART flashing · J4",
+      "bits": [
+        "1010"
+      ],
+      "primary": "UART"
+    },
+    {
+      "name": "No boot · JTAG",
+      "bits": [
+        "1000"
+      ],
+      "primary": "No boot"
+    }
+  ],
+  "note": "SW1.1–3 select the boot source. Presets leave SW1.4 off. Apply the setting at power-up or press SW2 for a cold reset.",
+  "sources": [
+    {
+      "name": "SK-AM68 guide SPRUJ68A · Table 2-3",
+      "url": "https://www.ti.com/lit/ug/spruj68a/spruj68a.pdf#page=6"
+    },
+    {
+      "name": "PROC125E2 sheet 9 and PROC131E2 sheet 12 (ZIP)",
+      "url": "https://www.ti.com/lit/zip/SPRR463"
+    }
+  ],
+  "locator": {
+    "asset": "sk-am68",
+    "rect": [
+      0.056,
+      0.274,
+      0.106,
+      0.317
+    ]
+  }
+}

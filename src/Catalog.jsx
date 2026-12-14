@@ -53,10 +53,7 @@ export function Catalog({ query, setQuery, vendor, setVendor }) {
   return (
     <main className="catalog">
       <div className="catalog-head">
-        <div>
-          <h1>Select a board</h1>
-          <p>Explore pinouts for Sitara and BeagleBoard hardware.</p>
-        </div>
+        <h1>Explore pinouts for evaluation modules from Texas Instruments and partners</h1>
         <SearchField label="Search boards or processors" value={query} setValue={setQuery} />
       </div>
       <div className="vendors" role="group" aria-label="Board vendor">

@@ -1,31 +1,19 @@
 import { useRef, useState } from 'react'
-import { Maximize, Minus, Plus, RotateCcw } from 'lucide-react'
+import { Maximize, Minus, Plus, RotateCcw, SlidersHorizontal, LocateFixed } from 'lucide-react'
 import { photoStyle, rotateRect } from './layout'
-import photos from './photos.json'
+import { images, assetURL, boardFaces, assetFor } from './assets'
 import { Modal } from './ui'
 
-export function assetFor(board, header) {
-  return photos[board.id].markers[header.id] ? board.id : board.id + '-rear'
-}
-
-// Keep the calibrated view, close-up and printable map on the same photo
-// revision, even when Pages has cached a previous asset at this path.
-export function assetURL(asset, guide = false) {
-  const path = guide ? './guides/' + asset + '.svg' : './boards/' + asset + '.webp'
-  return path + '?v=' + photos[asset].sha256.slice(0, 12)
-}
-
 const initial = { z: 1, x: 0, y: 0 }
-function Stage({ board, header, onHeader, expand }) {
-  const asset = assetFor(board, header)
-  const { width, height, markers } = photos[asset]
+function Stage({ board, header, onHeader, expand, asset, face, showFace, connectorFace, openBoot }) {
+  const { width, height, markers = {}, turn: angle = 0, illustration } = images[asset]
+  const located = !!markers[header.id]
   const area = useRef(null)
   const drag = useRef(null)
   const [view, setView] = useState(initial)
-  const angle = photos[asset].turn || 0
   const transpose = Math.abs(angle) === 90
-  const [l, t, r, b] = rotateRect(markers[header.id], angle)
-  const group = board.id === 'sk-am68' && header.id !== 'J3'
+  const [l, t, r, b] = rotateRect(markers[header.id] || [0, 0, 1, 1], angle)
+  const group = located && board.id === 'sk-am68' && header.id !== 'J3'
   function clamp(z, x, y) {
     const bounds = area.current.getBoundingClientRect()
     const maxX = (bounds.width * (z - 1)) / 2,
@@ -78,69 +66,105 @@ function Stage({ board, header, onHeader, expand }) {
   const below = t <= 0.075 && b < 0.63
   const tagStyle = { left: 50 * (l + r) + '%', top: (below ? b : t) * 100 + '%' }
   return (
-    <div className={'stage dots' + (view.z > 1 ? ' zoomed' : '')} ref={area}>
-      <div
-        className="pan"
-        onPointerDown={start}
-        onPointerMove={move}
-        onLostPointerCapture={() => (drag.current = null)}
-        onPointerUp={() => (drag.current = null)}
-      >
+    <>
+      <div className="board-tools">
+        <div className="faces" role="group" aria-label="Board side">
+          {['Front', 'Back'].map((side) => (
+            <button key={side} aria-pressed={face === side} onClick={() => showFace(side)}>
+              {side}
+            </button>
+          ))}
+        </div>
+        {openBoot && (
+          <button className="boot-button" onClick={openBoot}>
+            <SlidersHorizontal /> Boot modes
+          </button>
+        )}
+        {!openBoot && !located && (
+          <button className="text-link" onClick={() => showFace(connectorFace)}>
+            <LocateFixed /> Show {header.id}
+          </button>
+        )}
+      </div>
+      <div className={'stage dots' + (view.z > 1 ? ' zoomed' : '')} ref={area}>
         <div
-          className="photo"
-          style={{
-            '--ratio': transpose ? height / width : width / height,
-            transform: 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.z + ')',
-          }}
+          className="pan"
+          onPointerDown={start}
+          onPointerMove={move}
+          onLostPointerCapture={() => (drag.current = null)}
+          onPointerUp={() => (drag.current = null)}
         >
-          <img
-            src={assetURL(asset)}
-            alt={board.name + ' with ' + header.id + ' highlighted'}
-            style={photoStyle(width / height, angle)}
-            draggable={false}
-          />
-          {spots}
-          {view.z === 1 && (
-            <span className={'tag' + (below ? ' below' : '')} style={tagStyle}>
-              {group ? 'CAN' : header.id}
-            </span>
+          <div
+            className="photo"
+            style={{
+              '--ratio': transpose ? height / width : width / height,
+              transform: 'translate(' + view.x + 'px,' + view.y + 'px) scale(' + view.z + ')',
+            }}
+          >
+            <img
+              src={assetURL(asset)}
+              alt={
+                board.name +
+                (located ? ' with ' + header.id + ' highlighted' : ' · ' + face) +
+                (illustration ? ' · ' + illustration : '')
+              }
+              style={photoStyle(width / height, angle)}
+              draggable={false}
+            />
+            {spots}
+            {located && view.z === 1 && (
+              <span className={'tag' + (below ? ' below' : '')} style={tagStyle}>
+                {group ? 'CAN' : header.id}
+              </span>
+            )}
+          </div>
+        </div>
+        {['sk-am68', 'sk-am69'].includes(asset) && <small className="side-label">Angled view</small>}
+        {asset === 'beaglebadge-rear' && <small className="side-label">PCB layout</small>}
+        {illustration && <small className="side-label">{illustration}</small>}
+        <div className="zoom-tools">
+          <button aria-label="Zoom out" disabled={view.z === 1} onClick={() => zoom(view.z - 1)}>
+            <Minus />
+          </button>
+          <button aria-label="Zoom in" disabled={view.z === 5} onClick={() => zoom(view.z + 1)}>
+            <Plus />
+          </button>
+          {view.z > 1 && (
+            <button aria-label="Reset zoom" onClick={() => setView(initial)}>
+              <RotateCcw />
+            </button>
+          )}
+          {expand && (
+            <button aria-label="Expand board" onClick={expand}>
+              <Maximize />
+            </button>
           )}
         </div>
       </div>
-      {['sk-am68', 'sk-am69'].includes(asset) && <small className="side-label">Angled view</small>}
-      {asset.endsWith('-rear') && <small className="side-label">Rear · PCB layout</small>}
-      {asset === 'pocketbeagle2' && <small className="side-label">Back of board</small>}
-      <div className="zoom-tools">
-        <button aria-label="Zoom out" disabled={view.z === 1} onClick={() => zoom(view.z - 1)}>
-          <Minus />
+      {!located && expand && (
+        <button className="locate-side text-link" onClick={() => showFace(connectorFace)}>
+          <LocateFixed /> Show {header.id} on the {connectorFace.toLowerCase()}
         </button>
-        <button aria-label="Zoom in" disabled={view.z === 5} onClick={() => zoom(view.z + 1)}>
-          <Plus />
-        </button>
-        {view.z > 1 && (
-          <button aria-label="Reset zoom" onClick={() => setView(initial)}>
-            <RotateCcw />
-          </button>
-        )}
-        {expand && (
-          <button aria-label="Expand board" onClick={expand}>
-            <Maximize />
-          </button>
-        )}
-      </div>
-    </div>
+      )}
+    </>
   )
 }
 
 export function BoardView(props) {
   const [large, setLarge] = useState(false)
+  const faces = boardFaces(props.board.id)
+  const connectorFace = faces.Front === assetFor(props.board, props.header) ? 'Front' : 'Back'
+  const [face, showFace] = useState(connectorFace)
+  const asset = faces[face]
+  const stage = { ...props, asset, face, showFace, connectorFace }
+  const key = asset + '/' + props.header.id
   return (
     <>
-      <Stage key={props.header.id} {...props} expand={() => setLarge(true)} />
+      <Stage key={key} {...stage} expand={() => setLarge(true)} />
       {large && (
         <Modal wide title={props.board.name + ' · ' + props.header.id} close={() => setLarge(false)}>
-          <Stage key={props.header.id} {...props} />
-          <p>{props.header.note}</p>
+          <Stage key={key} {...stage} openBoot={undefined} />
+          {face === connectorFace && <p>{props.header.note}</p>}
         </Modal>
       )}
     </>

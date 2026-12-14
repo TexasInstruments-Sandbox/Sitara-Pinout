@@ -5,6 +5,9 @@
 ## Using the explorer
 
 * All boards groups the catalog by vendor, with Texas Instruments first and BeagleBoard second. Filter by vendor or search by board name or SoC. Armbian calls the SK-AM62P-LP the SK-AM62P.
+* Use **Front** and **Back** to flip the board without losing the selected pin. The pin diagram follows the connector side. The locator returns to that side. PocketBeagle 2 opens on the back for P1 and P2. The SK-AM68 and SK-AM69 backs use the TI bottom assembly drawings.
+* Select **Boot modes** to set the primary source, backup and clock independently, or toggle the physical switches. The bit strings begin at switch 1. A full preset changes the entire bank configuration. The clock field shows the ROM setting, not an adjustable oscillator. Nonmatching settings show a warning. Compare the PCB revision with the linked sources before making changes with power disconnected.
+* On SK-AM69 choose the PROC154 E4 or E2B revision. On TMDS62LEVM, four-pin mode selects a complete boot configuration from SW3, assuming default eFuses. The Beagle boards show the effect of holding their designated button at power-on, or the fixed order on BeagleY-AI. These controls simulate hardware and cannot read or program it.
 * Use the header menu to switch connectors. The red outline locates the connector on the board. Zoom for a closer look and drag to pan. Some headers on the SK-AM68 are hidden by the fan, so the photograph marks the CAN group.
 * Board orientation stays fixed when switching connectors. Each diagram follows the contact layout in the top-down view. The angled SK-AM68 and SK-AM69 views retain their original orientation. Read the pin 1 note for these two boards. The BeagleBadge GPIO bank runs left to right across the top edge, with J28 occupying positions 1–15 and J27 occupying 16–30. On smaller screens scroll horizontally to follow the row. Earlier J27 and J28 links still resolve to the corresponding contact.
 * Select a signal family to show matching functions on the header, including alternate modes on either processor ball. The badges below the selected pin list its primary family first, followed by its alternate families. Selecting a badge applies the same filter to the diagram. The header menu shows how many contacts match on each header. A plus sign on a signal label counts the other matches on that pin. Selecting UART on SK-AM62B J3 highlights 16 candidate contacts, including UART4_TXD on pin 3. A switch can prevent this function from reaching the connector.
@@ -36,6 +39,8 @@ npm run preview
 
 The site has relative asset paths and hash routes, so it works under a GitHub Pages project path or at the root of a Pages host. The [workflow](.github/workflows/pages.yml) builds and tests pushes to main, then deploys only `dist/` using GitHub Pages. The deployment environment records the current URL.
 
+The boot maps in [src/boot](src/boot) list sources for the switch mappings and button behavior. Presets use strings in printed switch order. The decoder tests cover preset values, primary, backup and clock independence, reversed wiring and fixed source selections.
+
 The source of truth for each board is one JSON file named with its Armbian slug. Header layouts are `odd-even` (consecutive pairs), `sequential` (down one side and up the other), `single` or `matrix`. Pin identifiers are numbers or literal contact IDs. An optional `contact` preserves the original schematic identifier in a combined bank. Photo `turn` sets one fixed rotation in degrees for the entire face. Header `view` describes row order, axis and connector style. The `mux` and `additionalModes` maps hold numbered assignments. The `pads` map associates each function with its package ball, including fixed analog and input-only signals. Shared voltage and supply values are listed once, with distinct values separated by slashes in ball order. Update [the catalog order](src/model.js), the board data tests and the image records when adding hardware.
 
 ## Graphics and credits
@@ -51,6 +56,8 @@ node ../Sitara-Graphics-Skill/skills/sitara-product-photography/scripts/render_p
 ```
 
 The site uses that PNG resized proportionally to 1,600 pixels wide with Sharp and encoded as WebP at quality 91. When replacing a photo, verify the marker positions, update its hash in `src/photos.json` and regenerate the guides.
+
+[Opposite-side images](src/faces.json) use the same vendor references and transparency where available. For PocketBeagle 2, use the [front image](https://raw.githubusercontent.com/beagleboard/pocketbeagle-2/be5f0a4a84b8279968722a813887cf7cae3e22ff/images/pocketbeagle2-front.jpg), `--outline scripts/pocketbeagle2-front.path` and `--detail 562,598,1908,1192` in the command above. The interactive DIP sliders use the [EVM graphics renderer](https://github.com/TexasInstruments-Sandbox/Sitara-Graphics-Skill/tree/dfe7347568ab868f2486ed2b38b88b0e846c5c35/skills/evm-graphics). Regenerate the two states with `python3 scripts/switches.py ../Sitara-Graphics-Skill`.
 
 Board maps and the chip mark use [Sitara Graphics Skill](https://github.com/TexasInstruments-Sandbox/Sitara-Graphics-Skill/tree/dfe7347568ab868f2486ed2b38b88b0e846c5c35/skills/sitara-board-explorer). To regenerate the standalone SVGs, install Python 3.11+ and libwebp's `dwebp`, then run the following with the skill repository checkout.
 

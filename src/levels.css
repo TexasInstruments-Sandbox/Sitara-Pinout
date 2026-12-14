@@ -1,0 +1,184 @@
+.pin-caption {
+  display: contents;
+}
+@media screen {
+  .diagram .level:not(:empty) {
+    display: block;
+    white-space: nowrap;
+    color: #505966;
+    letter-spacing: -0.03em;
+    font-size: clamp(11px, 1.7cqw, 14px);
+    font-weight: 500;
+    flex: none;
+    line-height: 1.1;
+  }
+  .diagram.single .level,
+  .diagram.sequential .level {
+    margin-inline: 1cqw;
+  }
+  .single:has(.connector) .contact .net {
+    flex: none;
+    width: calc(100% - var(--pitch) - var(--reach) - max(44px, 9cqw));
+    font-size: min(1em, calc(44cqw / var(--length)));
+  }
+  .mikro .sequential .contact .net {
+    width: calc(100% - var(--pitch) - var(--reach) - 9.1cqw);
+    font-size: min(1em, calc(21.4cqw / var(--length)));
+    padding-inline: 0.8cqw;
+  }
+  .diagram.across .contact {
+    position: relative;
+  }
+  .diagram.across .level:not(:empty) {
+    position: absolute;
+    bottom: calc(100% + 5px);
+    line-height: 1;
+    font-size: clamp(10px, calc(0.33 * var(--pitch)), 14px);
+  }
+  .diagram.across .pin-row + .pin-row .level:not(:empty) {
+    top: calc(100% + 5px);
+    bottom: auto;
+  }
+  .diagram-space:has(.across) {
+    padding-block: 12px 24px;
+  }
+  .diagram.matrix {
+    --pitch: 80px;
+  }
+  .matrix .level:not(:empty) {
+    font-size: 11px;
+  }
+  .matrix .net {
+    flex: none;
+  }
+  .matrix .contact {
+    gap: 2px;
+  }
+  .diagram .level:empty {
+    display: none;
+  }
+  .diagram.horizontal .level:not(:empty) {
+    font-size: clamp(10px, 1.65cqw, 14px);
+    line-height: 22px;
+  }
+  @container (max-width:710px) {
+    /* Space the captions more widely than the sockets while keeping the
+       contact centers registered to the photograph. */
+    .mikro .diagram.sequential {
+      --pitch: min(4.55cqw, 31px);
+      --reach: 5cqw;
+      --step: 39px;
+      padding-block: 8px;
+      margin-top: max(0px, calc(46cqh - 4 * var(--step)));
+    }
+    .mikro .sequential .pin-row {
+      height: var(--step);
+      --dy: calc((var(--pitch) - var(--step)) * var(--offset-row));
+    }
+    .mikro .sequential .connector {
+      top: calc(50% - 4 * var(--pitch));
+    }
+    .mikro .sequential .contact:is(.left, .right) {
+      clip-path: none;
+      pointer-events: none;
+    }
+    .mikro .sequential .terminal {
+      transform: translateY(var(--dy));
+      pointer-events: auto;
+    }
+    .mikro .sequential .lead {
+      transform-origin: left;
+    }
+    .mikro .sequential .right .lead {
+      transform-origin: right;
+    }
+    .mikro .sequential .pin-caption {
+      display: flex;
+      align-items: stretch;
+      flex: 1;
+      flex-direction: column;
+      min-width: 0;
+      gap: 2px;
+      pointer-events: auto;
+    }
+    .mikro .sequential .contact .net {
+      width: 100%;
+      padding: 0 3px;
+      height: 20px;
+      font-size: min(1em, calc(30cqw / var(--length)));
+    }
+    .mikro .sequential .level {
+      margin-inline: 3px;
+      text-align: right;
+    }
+    .mikro .sequential .right .level {
+      text-align: left;
+    }
+  }
+  @container (max-width:569px) {
+    .single:has(.connector) .contact .net {
+      font-size: min(1em, calc(36cqw / var(--length)));
+      padding-inline: 3px;
+    }
+    .diagram.matrix {
+      --pitch: 92px;
+    }
+    .diagram.across .level:not(:empty) {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      font-size: 11px;
+    }
+    .diagram-space .diagram.across {
+      margin-top: max(46px, calc(42cqh - (var(--rows) * var(--row-height) + var(--separation)) * 0.5));
+      margin-bottom: 40px;
+    }
+    .diagram-space .diagram.across:has(.connector):not(:has(.pin-row + .pin-row)) {
+      margin-top: 46px;
+      margin-bottom: 4px;
+    }
+  }
+}
+@media screen {
+  @container (max-width:710px) {
+    .mikro .sequential .contact:has(.level:not(:empty)) {
+      --caption-offset: 7px;
+    }
+    .mikro .sequential .lead {
+      --end: var(--caption-offset, 0px);
+      transform: translateY(calc(-1 * var(--end))) skewY(atan2(calc(var(--dy) + var(--end)), var(--reach)));
+    }
+    .mikro .sequential .right .lead {
+      transform: translateY(calc(-1 * var(--end)))
+        skewY(atan2(calc(-1 * (var(--dy) + var(--end))), var(--reach)));
+    }
+  }
+  @container (max-width:569px) {
+    .diagram.odd-even:not(.matrix) {
+      --pitch: 38px;
+      --reach: 3.6cqw;
+      --rail: 76px;
+      width: 99%;
+    }
+    .diagram.odd-even .pin-caption {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+      flex: 1;
+      min-width: 0;
+    }
+    .diagram.odd-even .net {
+      width: 100%;
+      padding-inline: 4px;
+      height: 22px;
+      font-size: min(1em, calc((76cqw - 99px) / var(--length)));
+    }
+    .diagram.odd-even .level:not(:empty) {
+      font-size: 11px;
+      text-align: right;
+      padding-inline: 4px;
+    }
+    .diagram.odd-even .right .level:not(:empty) {
+      text-align: left;
+    }
+  }
+}

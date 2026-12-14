@@ -1,0 +1,89 @@
+{
+  "banks": [
+    {
+      "id": "SW1",
+      "axis": "vertical",
+      "reverse": false,
+      "on": "right",
+      "count": 4
+    }
+  ],
+  "presets": [
+    {
+      "name": "microSD · J23",
+      "bits": [
+        "0000"
+      ],
+      "primary": "microSD"
+    },
+    {
+      "name": "Flash · xSPI 1S",
+      "bits": [
+        "0010"
+      ],
+      "primary": "xSPI (1S)"
+    },
+    {
+      "name": "Flash · xSPI SFDP",
+      "bits": [
+        "1110"
+      ],
+      "primary": "xSPI (SFDP)"
+    },
+    {
+      "name": "USB Type-A",
+      "bits": [
+        "1100"
+      ],
+      "primary": "USB Type-A"
+    },
+    {
+      "name": "USB Type-C · J12",
+      "bits": [
+        "0100"
+      ],
+      "primary": "USB Type-C"
+    },
+    {
+      "name": "M.2 Key M · J22",
+      "bits": [
+        "0110"
+      ],
+      "primary": "M.2 (PCIe)"
+    },
+    {
+      "name": "UART flashing · J4",
+      "bits": [
+        "1010"
+      ],
+      "primary": "UART"
+    },
+    {
+      "name": "No boot · JTAG",
+      "bits": [
+        "1000"
+      ],
+      "primary": "No boot"
+    }
+  ],
+  "note": "SW1.1–3 select the boot source. SW1.4 sets the USB-C role. Leave it off for host (DFP) and Type-C boot, or turn it on for device (UFP). Power cycle after changes.",
+  "sources": [
+    {
+      "name": "SK-TDA4VM guide SPRUJ21E · Tables 2-3 and 2-4",
+      "url": "https://www.ti.com/lit/ug/spruj21e/spruj21e.pdf#page=6"
+    },
+    {
+      "name": "PROC112A1/B schematics · Sheets 13 and 22 (ZIP)",
+      "url": "https://www.ti.com/lit/zip/SPRR438"
+    }
+  ],
+  "locator": {
+    "asset": "sk-tda4vm",
+    "rect": [
+      0.838,
+      0.81,
+      0.9,
+      0.901
+    ]
+  }
+}

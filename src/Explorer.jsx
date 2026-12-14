@@ -1,12 +1,13 @@
 import { useState } from 'react'
 import { BookOpen, ArrowUpRight, ChevronDown, ChevronLeft, ChevronRight, Check, ListTree } from 'lucide-react'
 import { boards, boardLink } from './model'
-import { BoardView, assetFor, assetURL } from './BoardView'
+import { BoardView } from './BoardView'
+import { assetFor, assetURL, images, boardFaces } from './assets'
+import { BootModes } from './BootModes'
 import { Diagram } from './Diagram'
 import { Modal, CopyButton } from './ui'
 import { supports, modesFor, pinTypes } from './pins'
 import { Mux } from './Mux'
-import photos from './photos.json'
 
 function Sources({ board, header }) {
   const asset = assetFor(board, header)
@@ -14,7 +15,12 @@ function Sources({ board, header }) {
     { title: 'Printable header map (SVG)', url: assetURL(asset, true) },
     ...board.sources,
     { title: board.name + ' on Armbian', url: 'https://armbian.com/boards/' + board.id },
-    { title: asset.endsWith('-rear') ? 'PCB artwork source' : 'Board photograph', url: photos[asset].url },
+    ...Object.entries(boardFaces(board.id)).map(([face, id]) => ({
+      title:
+        face +
+        (images[id].illustration || id === 'beaglebadge-rear' ? ' · PCB artwork' : ' · Board photograph'),
+      url: images[id].url,
+    })),
   ]
   return (
     <>
@@ -155,9 +161,11 @@ export function Explorer({ board, header, pin, select }) {
     location.hash.split('/').length === 3 && window.matchMedia('(max-width: 820px)').matches ? 'details' : '',
   )
   const [filter, setFilter] = useState('All')
+  const [boot, setBoot] = useState(null)
   const close = () => open('')
   const title = {
-    board: 'Select a board',
+    boot: board.name + ' · Boot modes',
+    board: 'Change board',
     header: 'Select a header',
     mux: header.id + ' · Pin ' + pin.n + ' mux modes',
     docs: board.name + ' documentation',
@@ -198,7 +206,12 @@ export function Explorer({ board, header, pin, select }) {
             {board.vendor} <i>·</i> {board.soc}
           </p>
         </div>
-        <BoardView {...{ board, header }} onHeader={pick} />
+        <BoardView
+          key={assetFor(board, header)}
+          {...{ board, header }}
+          onHeader={pick}
+          openBoot={() => open('boot')}
+        />
         {inspector}
       </section>
       <Diagram
@@ -237,6 +250,7 @@ export function Explorer({ board, header, pin, select }) {
               ))}
             </div>
           )}
+          {modal === 'boot' && <BootModes board={board} value={boot} change={setBoot} />}
           {modal === 'mux' && <Mux {...{ pin, filter }} />}
           {modal === 'docs' && <Sources {...{ board, header }} />}
           {modal === 'details' && inspector}
