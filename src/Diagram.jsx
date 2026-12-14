@@ -121,6 +121,32 @@ function Pin({ p, header, current, filter, select, matrix, right }) {
   )
 }
 
+// The SK-AM68 fan obscures this bank in the photo. PROC125E2_ASSY, sheet 1,
+// gives the positions between SW1 and J3, with Ethernet on the right.
+function CanLocator({ board, header, select }) {
+  return (
+    <div className="can-locator" role="group" aria-label="CAN headers, top view">
+      <div>
+        <strong>CAN headers</strong>
+        <span>Top view</span>
+      </div>
+      <div className="can-grid">
+        {board.canHeaders.map((id) => (
+          <button
+            key={id}
+            aria-pressed={header.id === id}
+            aria-label={'Select CAN header ' + id}
+            onClick={() => select(board.headers.find((h) => h.id === id))}
+          >
+            {id}
+            <span aria-hidden="true" />
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+}
+
 export function Diagram({ board, header, pin, chooseHeader, select, filter, setFilter }) {
   const indexed = header.index
   const layout = indexed ? header.pins.map((p) => [p]) : screenRows(header)
@@ -213,6 +239,7 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
             ' · Includes alternate functions. Check board routing.'}
         </div>
       )}
+      {board.canHeaders?.includes(header.id) && <CanLocator {...{ board, header, select }} />}
       {indexed && (
         <div className="index-key">
           <span>Contact</span>

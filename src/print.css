@@ -87,6 +87,12 @@
   .diagram.single {
     --rail: 12mm;
   }
+  .can-locator + .diagram-space .diagram.across {
+    --bar: 26mm;
+    --lead-length: 7mm;
+    padding: 0;
+    margin-top: 20mm;
+  }
   .diagram .contact .net {
     font-size: min(10pt, calc(50mm / var(--length)));
     padding-inline: 2mm;

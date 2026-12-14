@@ -151,9 +151,9 @@ export function Masthead({ shareURL }) {
           <p>
             Search by board, processor or carrier. The catalog opens with published pinouts. Select{' '}
             <strong>Show coming soon</strong> to include pending boards and carrier options. Choose a module
-            or a carrier from the card menu, then open the board and choose a header. Coming soon marks
-            combinations that need a better connector view or more pin data. Where available, a red outline
-            locates the connector. The diagram matches the top-down view. For angled photos, use the pin 1
+            or a carrier from the card menu when available. Coming soon marks combinations that need
+            clearer images, connector diagrams or more pin data. Open a board and select a header to
+            see its location in red. The diagram matches the top-down view. For angled photos, use the pin 1
             note below the diagram. Zoom in to see the markings.
           </p>
           <p>
@@ -161,9 +161,8 @@ export function Masthead({ shareURL }) {
             the connector. Use the locator link to return to that side.
           </p>
           <p>
-            Some manufacturers publish contact numbers without a physical diagram. Use the contact list with
-            the connector drawing linked under Board documentation. An empty voltage means the level needs
-            verification for the exact module and carrier.
+            Use Board documentation to check the reference drawings. An empty voltage means the level
+            needs verification for the exact module and carrier.
           </p>
           <h3>Check boot modes</h3>
           <p>

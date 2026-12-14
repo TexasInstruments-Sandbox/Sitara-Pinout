@@ -53,9 +53,10 @@ test('featured firms precede the alphabetical tier groups, with local badge and 
 })
 
 test('published boards and carrier combinations are the default, including for filtered searches', () => {
-  assert.equal(filterBoards(products, '', '').length, 42)
+  assert.equal(filterBoards(products, '', '').length, 19)
   assert.equal(filterBoards(products, '', '', true).length, 88)
-  assert.equal(filterBoards(products, '', 'Mallow').length, 2)
+  assert.equal(filterBoards(products, '', 'Mallow', true).length, 2)
+  assert.equal(filterBoards(products, '', 'Mallow').length, 0)
   assert.equal(filterBoards(products, 'Toradex', 'Lotus', true).length, 1)
   assert.equal(filterBoards(products, 'Toradex', 'Lotus').length, 0)
   assert.equal(filterBoards(products, '', 'BeagleMod').length, 0)
@@ -69,27 +70,85 @@ test('published boards and carrier combinations are the default, including for f
   }
 })
 
-test('hold maps lacking a helpful connector photo or useful coverage, independently of the carrier', () => {
+test('hold incomplete pinouts and configurations with poor visuals, independently of the carrier', () => {
   const tq = modules.find((m) => m.id === 'tqma65xx-tq-am65')
   assert.equal(visibleVariants(tq).length, 0)
   assert.ok(tq.variants.every((v) => v.needs === 'photo'))
   for (const v of mapped) {
     if (v.draftCount) {
-      assert.ok(!v.count && v.reason && ['photo', 'coverage'].includes(v.needs), v.id)
+      assert.ok(!v.count && v.reason && ['photo', 'thumbnail', 'diagram', 'coverage'].includes(v.needs), v.id)
     } else {
       const { headers } = load(v.id)
-      assert.ok(!v.needs && !v.partial && photos[v.id], v.id)
+      assert.ok(!v.needs && !v.partial && !v.reason && photos[v.id], v.id)
       assert.ok(
-        headers.some((h) => !/JTAG|Serial console|Debug UART/i.test(h.name)),
+        headers.some(
+          (h) =>
+            !/JTAG|console|debug/i.test(h.name) &&
+            h.pins.some((p) => !['NC', 'Power', 'Ground', 'JTAG', 'UART'].includes(p.type)),
+        ),
         v.id,
       )
     }
   }
   assert.ok(!active.some((v) => v.id === 'conga-stda4-congatec-tda4vm'))
-  assert.deepEqual(
-    visibleVariants(modules.find((m) => m.name === 'MITYSOM-AM62A')).map((v) => v.carrier),
-    [''],
-  )
+  for (const query of ['Lyra', 'Electra', 'Lynx', 'PCM-953', 'PICO-AM62', 'MITYSOM-AM62A', 'OK6254-C']) {
+    assert.ok(filterBoards(products, '', query, true).length, query)
+    assert.equal(filterBoards(products, '', query).length, 0, query)
+  }
+})
+
+test('all published connectors have physical diagrams and individual locations on the board', () => {
+  const images = { ...data('photos'), ...data('faces'), ...photos }
+  for (const product of products) {
+    for (const variant of visibleVariants(product)) {
+      const { id } = variant
+      const board = product.headers ? product : load(id)
+      const faces = [images[id], images[id + '-front'], images[id + '-rear']].filter(Boolean)
+      const locations = new Set()
+      for (const h of board.headers) {
+        const key = id + '/' + h.id
+        assert.ok(!h.index, key + ' is only a contact list')
+        assert.equal(screenRows(h).flat().length, h.pins.length, key)
+        const face = faces.find((image) => image.markers?.[h.id])
+        assert.ok(face, key + ' has no board locator')
+        const rect = face.markers[h.id]
+        const location = faces.indexOf(face) + '/' + rect.join()
+        if (locations.has(location)) assert.ok(board.canHeaders?.includes(h.id), key + ' shares a locator')
+        locations.add(location)
+        if (product.headers) continue // Original board orientations are checked in explorer.test.js.
+        assert.ok(h.view, key + ' needs an explicit orientation')
+        const [l, t, r, b] = rect
+        const horizontal = (r - l) * face.width > (b - t) * face.height
+        assert.equal(Boolean(h.view.horizontal), horizontal, key + ' is rotated relative to the photo')
+      }
+    }
+  }
+})
+
+test('published thumbnails, board views and physical layouts match the visual review', () => {
+  const reviewed = JSON.parse(readFileSync(path('test/reviewed-visuals.json')))
+  const images = { ...data('photos'), ...data('faces'), ...photos }
+  const current = {}
+  for (const product of products) {
+    for (const variant of visibleVariants(product)) {
+      const { id } = variant
+      const thumb = variant.thumbnail || product.thumbnail
+      assert.ok(thumb && (!variant.carrier || variant.thumbnail), id + ' needs its own thumbnail')
+      const board = product.headers ? product : load(id)
+      const faces = [id, id + '-front', id + '-rear'].filter((key) => images[key])
+      const visual = {
+        thumbnail: hash('public/catalog/' + thumb + '.webp'),
+        faces: faces.map((key) => {
+          const { file, width, height, turn, markers, markerAngles } = images[key]
+          return [hash('public/boards/' + (file || key) + '.webp'), width, height, turn, markers, markerAngles]
+        }),
+        canHeaders: board.canHeaders,
+        diagrams: board.headers.map((h) => [h.id, h.layout, h.view, h.pins.map((p) => p.n)]),
+      }
+      current[id] = createHash('sha256').update(JSON.stringify(visual)).digest('hex')
+    }
+  }
+  assert.deepEqual(current, reviewed, 'Review the changed visuals before updating test/reviewed-visuals.json')
 })
 
 test('published and draft maps are accounted for and every pending option is tracked', () => {

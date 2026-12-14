@@ -23,7 +23,7 @@
         "id": "carbonam62-ezurio-am62",
         "carrier": "",
         "source": "https://www.ezurio.com/system-on-module/osm-som/carbon-am62-osm-mf-som",
-        "reason": "Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts."
+        "reason": "Module land assignments need verification against a manufacturer pin table."
       }
     ]
   },
@@ -51,7 +51,7 @@
         "id": "carbonam67-ezurio-am67",
         "carrier": "",
         "source": "https://www.ezurio.com/system-on-module/osm-som/carbon-am67-som",
-        "reason": "Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts."
+        "reason": "Module land assignments need verification against a manufacturer pin table."
       }
     ]
   },
@@ -125,7 +125,9 @@
         "source": "https://manual.zlg.cn/web/#/235/9169",
         "thumbnail": "m62xx-t-zlg-am62--m62xx-ev-board",
         "imageSource": "https://manual.zlg.cn/server/index.php?s=/api/attachment/visitFile/sign/d4e2f7db8de9c90f77c2fb3e00aa1b46",
-        "count": 10
+        "draftCount": 10,
+        "needs": "photo",
+        "reason": "Callouts cover the photo and overwhelm the thumbnail. Add an unobstructed board view, a CSI locator and physical diagrams for CSI and LVDS."
       }
     ]
   },
@@ -153,7 +155,9 @@
         "source": "https://manual.zlg.cn/web/#/230/8874",
         "thumbnail": "m64xx-zlg-am64--m6442-ev-board",
         "imageSource": "https://manual.zlg.cn/server/index.php?s=/api/attachment/visitFile/sign/d4617951c1721c12003b0a5e24c85870",
-        "count": 10
+        "draftCount": 10,
+        "needs": "photo",
+        "reason": "Red annotation lines cross the headers and make the thumbnail hard to read. Supply a clean carrier photo and thumbnail and show the terminal blocks in the diagrams."
       }
     ]
   },
@@ -181,7 +185,9 @@
         "source": "https://www.zlg.cn/ipc/ipc/product/id/315.html",
         "thumbnail": "m65xx-zlg-am65--epcm5300a-li",
         "imageSource": "https://manual.zlg.cn/Public/Uploads/2021-07-14/60eea128c9b7d.png",
-        "count": 4
+        "draftCount": 4,
+        "needs": "diagram",
+        "reason": "LVDS, COM1 and COM2 are contact lists. Draw the keyed connector faces and confirm the unused serial positions."
       }
     ]
   },
@@ -209,7 +215,9 @@
         "source": "https://www.zlg.cn/data/upload/software/Public/Industrial_Internet.pdf",
         "thumbnail": "m335x-t-zlg-am335--m335x-ev-board",
         "imageSource": "https://manual.zlg.cn/Public/Uploads/2021-03-25/605c42160a25d.png",
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "The annotated board image makes the thumbnail hard to read. Supply a clean view and a physical diagram for J5."
       }
     ]
   },
@@ -227,7 +235,9 @@
         "id": "wtc-am6254s-weathink-am62",
         "carrier": "",
         "source": "https://www.weathink.cn/uploadfile/2025/0802/1754104690197726.pdf#page=11",
-        "count": 1
+        "draftCount": 1,
+        "needs": "diagram",
+        "reason": "The 202 contacts are listed without a placement diagram or locator. Show the banks around the module perimeter and identify pin 1."
       },
       {
         "id": "wtc-am6254s-weathink-am62--am6254-industrial-evaluation-kit",
@@ -250,7 +260,9 @@
         "id": "var-som-am62-variscite-am62",
         "carrier": "",
         "source": "https://variscite.com/system-on-module-som/ti-sitara-am62x/var-som-am62/",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The 303 × 251 image lacks contact detail. Supply a closer photo and draw both faces and the key of the 200-contact J1 edge."
       },
       {
         "id": "var-som-am62-variscite-am62--symphony-board-v2-1",
@@ -287,7 +299,9 @@
         "id": "var-som-am62p-variscite-am62p",
         "carrier": "",
         "source": "https://variscite.com/system-on-module-som/ti-sitara-am62/ti-sitara-am62px/var-som-am62p/",
-        "count": 2
+        "draftCount": 2,
+        "needs": "photo",
+        "reason": "The 303 × 251 image lacks contact detail. Supply a closer photo and draw both faces and the key of the 200-contact J1 edge."
       },
       {
         "id": "var-som-am62p-variscite-am62p--symphony-board-v2-1",
@@ -614,7 +628,9 @@
         "id": "verdin-am62-toradex-am62",
         "carrier": "",
         "source": "https://developer.toradex.com/hardware/verdin-som-family/modules/verdin-am62/",
-        "count": 1
+        "draftCount": 1,
+        "needs": "diagram",
+        "reason": "X1 is a list of 260 contacts. Show the key and both faces of the module edge with their contact numbering."
       },
       {
         "id": "verdin-am62-toradex-am62--dahlia-carrier-board",
@@ -632,7 +648,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/mallow-carrier-board/",
         "thumbnail": "verdin-am62-toradex-am62--mallow-carrier-board",
         "imageSource": "https://docs.toradex.com/112709-mallow-carrier-board.png",
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "The image shows solder pads instead of the extension sockets. Supply the connector-side view and draw the X16 contact layout."
       },
       {
         "id": "verdin-am62-toradex-am62--yavia-carrier-board",
@@ -640,7 +658,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/yavia/",
         "thumbnail": "verdin-am62-toradex-am62--yavia-carrier-board",
         "imageSource": "https://docs.toradex.com/111723-yavia-v1.0a-with-verdin-imx8mp-som-front.png",
-        "count": 3
+        "draftCount": 3,
+        "needs": "diagram",
+        "reason": "J4 has a contact list only. Confirm the contact arrangement and pin 1 on the carrier and draw both rows."
       },
       {
         "id": "verdin-am62-toradex-am62--ivy-carrier-board",
@@ -648,7 +668,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/ivy-carrier-board/",
         "thumbnail": "verdin-am62-toradex-am62--ivy-carrier-board",
         "imageSource": "https://docs.toradex.com/115981-ivy-carrier-board.png",
-        "count": 3
+        "draftCount": 3,
+        "needs": "photo",
+        "reason": "The image does not locate J5 or J6. Show and individually mark both connectors on the correct face."
       },
       {
         "id": "verdin-am62-toradex-am62--zinnia-carrier-board",
@@ -686,7 +708,9 @@
         "id": "verdin-am62p-toradex-am62p",
         "carrier": "",
         "source": "https://developer.toradex.com/hardware/verdin-som-family/modules/verdin-am62p/",
-        "count": 1
+        "draftCount": 1,
+        "needs": "diagram",
+        "reason": "X1 is a list of 260 contacts. Show the key and both faces of the module edge with their contact numbering."
       },
       {
         "id": "verdin-am62p-toradex-am62p--dahlia-carrier-board",
@@ -704,7 +728,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/mallow-carrier-board/",
         "thumbnail": "verdin-am62p-toradex-am62p--mallow-carrier-board",
         "imageSource": "https://docs.toradex.com/112709-mallow-carrier-board.png",
-        "count": 4
+        "draftCount": 4,
+        "needs": "photo",
+        "reason": "The image shows solder pads instead of the extension sockets. Supply the connector-side view and draw the X16 contact layout."
       },
       {
         "id": "verdin-am62p-toradex-am62p--yavia-carrier-board",
@@ -712,7 +738,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/yavia/",
         "thumbnail": "verdin-am62p-toradex-am62p--yavia-carrier-board",
         "imageSource": "https://docs.toradex.com/111723-yavia-v1.0a-with-verdin-imx8mp-som-front.png",
-        "count": 3
+        "draftCount": 3,
+        "needs": "diagram",
+        "reason": "J4 has a contact list only. Confirm the contact arrangement and pin 1 on the carrier and draw both rows."
       },
       {
         "id": "verdin-am62p-toradex-am62p--ivy-carrier-board",
@@ -720,7 +748,9 @@
         "source": "https://developer.toradex.com/hardware/verdin-som-family/carrier-boards/ivy-carrier-board/",
         "thumbnail": "verdin-am62p-toradex-am62p--ivy-carrier-board",
         "imageSource": "https://docs.toradex.com/115981-ivy-carrier-board.png",
-        "count": 3
+        "draftCount": 3,
+        "needs": "photo",
+        "reason": "The image does not locate J5 or J6. Show and individually mark both connectors on the correct face."
       },
       {
         "id": "verdin-am62p-toradex-am62p--zinnia-carrier-board",
@@ -778,7 +808,9 @@
         "source": "https://developer.toradex.com/hardware/aquila-som-family/carrier-boards/aquila-development-board/",
         "thumbnail": "aquila-am69-toradex-am69--aquila-development-board",
         "imageSource": "https://docs.toradex.com/115452-aquila-development-board.png",
-        "count": 14
+        "draftCount": 14,
+        "needs": "diagram",
+        "reason": "Draw J7 and locate the nine unmarked connectors on the correct board face, including J13, J48 and J59–J61."
       },
       {
         "id": "aquila-am69-toradex-am69--lotus-carrier-board",
@@ -845,7 +877,9 @@
         "source": "https://phytec.com/products/phyboard-am62x-development-kit",
         "thumbnail": "phycore-am62x-phytec-am62--phyboard-lyra-pba-c-24-a5",
         "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM62x_front_new.png?v=1795225559&width=1200",
-        "count": 1
+        "draftCount": 1,
+        "needs": "diagram",
+        "reason": "X17 is a list of 60 contacts. Draw the physical connector with its row order and pin 1 aligned to the Lyra photo."
       },
       {
         "id": "phycore-am62x-phytec-am62",
@@ -943,7 +977,9 @@
         "source": "https://phytec.com/products/phyboard-am64x-development-kit",
         "thumbnail": "phycore-am64x-phytec-am64--phyboard-electra-pba-c-25-a2",
         "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM64x_front_new.png?v=1795225559&width=1200",
-        "count": 2
+        "draftCount": 2,
+        "needs": "diagram",
+        "reason": "X27 and X28 are contact lists. Draw the 60- and 80-contact headers in their respective orientations on Electra."
       },
       {
         "id": "phycore-am64x-phytec-am64",
@@ -976,7 +1012,9 @@
         "source": "https://www.phytec.de/fileadmin/legacy/downloads/Manuals/L-815e_4.pdf",
         "thumbnail": "phycore-am57x-phytec-am57--pcm-948-pcb-1435-2",
         "imageSource": "https://www.phytec.de/fileadmin/legacy/downloads/Manuals/L-815e_4.pdf#page=50",
-        "count": 6
+        "draftCount": 6,
+        "needs": "photo",
+        "reason": "The pale assembly drawing is illegible at thumbnail size. Supply a carrier photo and thumbnail and add a diagram and locator for PCM-957."
       },
       {
         "id": "phycore-am57x-phytec-am57--pcm-948-a6",
@@ -1011,7 +1049,9 @@
         "source": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf",
         "thumbnail": "phycore-am335x-phytec-am335--pcm-953-pcb-1359-2",
         "imageSource": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf#page=73",
-        "count": 3
+        "draftCount": 3,
+        "needs": "photo",
+        "reason": "The assembly drawing is illegible at thumbnail size. Supply a carrier photo and thumbnail and align X4, X31 and X40 with their horizontal footprints."
       },
       {
         "id": "phycore-am335x-phytec-am335--pcm-953-a3",
@@ -1108,7 +1148,9 @@
         "id": "fet6254-c-forlinx-am62--ok6254-c",
         "carrier": "OK6254-C",
         "source": "https://www.forlinx.net/single-board-computer/am6254-development-board-132.html",
-        "count": 7
+        "draftCount": 7,
+        "needs": "thumbnail",
+        "reason": "The board occupies too little of the thumbnail and full photo to see the headers clearly. Reframe both images and draw the P33 terminal block."
       },
       {
         "id": "fet6254-c-forlinx-am62",
@@ -1149,7 +1191,9 @@
         "id": "mitysom-am62-critical-link-am62",
         "carrier": "",
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62_Datasheet.pdf",
-        "count": 1
+        "draftCount": 1,
+        "needs": "diagram",
+        "reason": "The 260-contact DIMM interface is a list. Draw the keyed module edge with the correct numbering on each face."
       },
       {
         "id": "mitysom-am62-critical-link-am62--mitysom-am62-development-kit",
@@ -1157,7 +1201,9 @@
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62-Development-Kit-data-sheet.pdf",
         "thumbnail": "mitysom-am62-critical-link-am62--mitysom-am62-development-kit",
         "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png",
-        "count": 3
+        "draftCount": 3,
+        "needs": "diagram",
+        "reason": "J15 OLDI/LCD is a contact list. Draw the 40-contact connector with pin 1 aligned to the kit photo."
       }
     ]
   },
@@ -1175,7 +1221,9 @@
         "id": "mitysom-am62a-critical-link-am62a",
         "carrier": "",
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62A_Datasheet.pdf",
-        "count": 1
+        "draftCount": 1,
+        "needs": "diagram",
+        "reason": "The 260-contact DIMM interface is a list. Draw the keyed module edge with the correct numbering on each face."
       },
       {
         "id": "mitysom-am62a-critical-link-am62a--mitysom-am62-development-kit",
@@ -1203,7 +1251,9 @@
         "id": "mitysom-am62p-critical-link-am62p",
         "carrier": "",
         "source": "https://www.criticallink.com/wp-content/uploads/60-000092_MitySOM-AM62P_Datasheet.pdf",
-        "count": 1
+        "draftCount": 1,
+        "needs": "diagram",
+        "reason": "The 260-contact DIMM interface is a list. Draw the keyed module edge with the correct numbering on each face."
       },
       {
         "id": "mitysom-am62p-critical-link-am62p--mitysom-am62-development-kit",
@@ -1231,7 +1281,9 @@
         "id": "mitysom-am57x-critical-link-am57",
         "carrier": "",
         "source": "https://www.criticallink.com/wp-content/uploads/60-000055-MitySOM-AM57_datasheet.pdf",
-        "count": 3
+        "draftCount": 3,
+        "needs": "diagram",
+        "reason": "Add a view of the underside with J3 marked. Draw the keyed J1 edge and the physical contact layout for J3."
       },
       {
         "id": "mitysom-am57x-critical-link-am57--mitysom-am57-f-development-kit",
@@ -1239,7 +1291,9 @@
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-DevKit-datasheet.pdf",
         "thumbnail": "mitysom-am57x-critical-link-am57--mitysom-am57-f-development-kit",
         "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Development-Kit-900x600-1.png",
-        "count": 4
+        "draftCount": 4,
+        "needs": "diagram",
+        "reason": "J4 I²C expansion has a contact list only. Verify and draw its ten positions relative to the carrier photo."
       }
     ]
   },
@@ -1317,7 +1371,9 @@
         "id": "pico-am62-aaeon-am62",
         "carrier": "",
         "source": "https://www.aaeon.com/en/product/detail/gateway-boardexpansion-board-pico-am62/specification",
-        "count": 14
+        "draftCount": 14,
+        "needs": "diagram",
+        "reason": "CN26 and CN94 appear vertical in the photo and horizontal in the diagrams. Verify pin 1 and each socket orientation against the board. Enlarge the board in the thumbnail."
       }
     ]
   },
@@ -1425,7 +1481,7 @@
         "id": "carbonam62l-ezurio-am62l",
         "carrier": "",
         "source": "https://www.ezurio.com/product/carbon-am62l-osm-sf-som",
-        "reason": "Module land assignment not verified. Choose the OSM evaluation kit to view carrier contacts."
+        "reason": "Module land assignments need verification against a manufacturer pin table."
       }
     ]
   },
@@ -1692,7 +1748,9 @@
         "source": "https://phytec.com/products/phyboard-am62px-development-kit",
         "thumbnail": "phycore-am62p-phytec-am62p--phyboard-lynx-pba-c-37-a1",
         "imageSource": "https://phytec.com/cdn/shop/files/phyBOARD_AM62P_front_new.png?v=1795225559&width=1200",
-        "count": 1
+        "draftCount": 1,
+        "needs": "diagram",
+        "reason": "X28 is a list of 60 contacts. Draw the physical connector with its row order and pin 1 aligned to the Lynx photo."
       },
       {
         "id": "phycore-am62p-phytec-am62p",
@@ -1789,7 +1847,9 @@
         "id": "mitysom-335x-critical-link-am335",
         "carrier": "",
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x_Datasheet.pdf",
-        "count": 1
+        "draftCount": 1,
+        "needs": "diagram",
+        "reason": "J1 is a list of 204 contacts. Draw the keyed module edge and show the numbering on both faces."
       },
       {
         "id": "mitysom-335x-critical-link-am335--mitysom-335x-development-kit",
@@ -1797,7 +1857,9 @@
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-335X-Development-Kit.pdf",
         "thumbnail": "mitysom-335x-critical-link-am335--mitysom-335x-development-kit",
         "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x-Development-Kit-900x600-1.png",
-        "count": 3
+        "draftCount": 3,
+        "needs": "diagram",
+        "reason": "J700 is a contact list with no visible locator. Add the underside view, mark J700 and draw its physical layout."
       }
     ]
   },
@@ -1815,7 +1877,9 @@
         "id": "mitysom-am57f-critical-link-am57",
         "carrier": "",
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Data-Sheet.pdf",
-        "count": 3
+        "draftCount": 3,
+        "needs": "diagram",
+        "reason": "Add a view of the underside with J3 marked. Draw the keyed J1 edge and the physical contact layout for J2 and J3."
       },
       {
         "id": "mitysom-am57f-critical-link-am57--mitysom-am57-f-development-kit",
@@ -1823,7 +1887,9 @@
         "source": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-DevKit-datasheet.pdf",
         "thumbnail": "mitysom-am57f-critical-link-am57--mitysom-am57-f-development-kit",
         "imageSource": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Development-Kit-900x600-1.png",
-        "count": 4
+        "draftCount": 4,
+        "needs": "diagram",
+        "reason": "J4 I²C expansion has a contact list only. Verify and draw its ten positions relative to the carrier photo."
       }
     ]
   },

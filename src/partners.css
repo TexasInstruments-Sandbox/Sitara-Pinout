@@ -329,12 +329,11 @@
     display: none;
   }
 }
-.product.partner .thumbnail img {
-  transform: scale(0.7);
-  mix-blend-mode: multiply;
+.product.partner:not(.pending) .thumbnail img {
+  transform: scale(0.9);
 }
-.product.partner:not(.pending) .thumbnail:hover img {
-  transform: scale(0.76);
+.product.partner:not(.pending) .board:hover .thumbnail img {
+  transform: scale(0.96);
 }
 @media screen {
   .partner-side + .pinout .diagram.across {
@@ -365,9 +364,6 @@
   }
 }
 @media (max-width: 820px) {
-  .product.partner .thumbnail img {
-    transform: scale(0.8);
-  }
   .partner-side + .pinout .find {
     flex: auto;
     width: 100%;

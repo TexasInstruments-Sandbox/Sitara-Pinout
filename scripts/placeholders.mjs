@@ -3,11 +3,18 @@ import { vendorOrder } from '../src/partners.js'
 
 const catalog = JSON.parse(readFileSync(new URL('../src/partners/catalog.json', import.meta.url)))
 const path = new URL('../PLACEHOLDERS.md', import.meta.url)
+const needs = {
+  photo: 'Board photo',
+  thumbnail: 'Thumbnail',
+  diagram: 'Connector diagram',
+  coverage: 'Pinout coverage',
+}
 const groups = vendorOrder(catalog).flatMap((vendor) =>
   catalog.filter((m) => m.vendor === vendor && m.variants).sort((a, b) => a.name.localeCompare(b.name, 'en')),
 )
 
 function section(title, rows) {
+  if (!rows.length) return []
   return [
     '## ' + title,
     '',
@@ -18,7 +25,7 @@ function section(title, rows) {
         .filter((v) => !v.count)
         .map((v) => {
           const name = v.carrier || (m.variants.length > 1 ? 'Module only' : 'Board or module')
-          const need = v.needs === 'photo' ? 'Photo' : v.needs === 'coverage' ? 'Pinout coverage' : 'Pin data'
+          const need = needs[v.needs] || 'Pin data'
           const note =
             v.reason ||
             (v.carrier
@@ -45,12 +52,11 @@ const result = [
   '',
   'Generated from [the product catalog](src/partners/catalog.json) with `npm run placeholders`. Update the catalog first. The tests check that this list stays in sync.',
   '',
-  only.length +
-    ' products have only “Coming soon” entries. Another ' +
-    partial.length +
-    ' have a working pinout alongside a pending module or carrier option. Each link opens a starting reference for verification.',
+  only.length + ' products have only “Coming soon” entries.' +
+    (partial.length ? ' Another ' + partial.length + ' have both published and pending configurations.' : '') +
+    ' Each link opens a starting reference for verification.',
   '',
-  'A published option needs a useful view of its main connectors and substantial documented pin coverage. A debug port, a console or a few isolated contacts alone do not qualify. Draft maps stay in the repository until the gaps below are resolved.',
+  'Review the thumbnail at card size and the full board photo independently. Each mapped connector needs a visible locator and a physical diagram with the correct contact order and orientation. Contact lists, console-only maps and sparse pinouts stay in draft. The table lists the main blocker for each option. Recheck all criteria before publishing.',
   '',
   ...section('Products with no published maps', only),
   ...section('Pending options on supported products', partial),

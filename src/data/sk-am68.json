@@ -10,7 +10,7 @@
       "url": "https://www.ti.com/lit/ug/spruj68a/spruj68a.pdf#page=10"
     },
     {
-      "title": "PROC125E2 sheets 7, 9–10 and 22 · PROC131E2 sheets 11, 13, 15 and 20 (ZIP)",
+      "title": "PROC125E2 assembly, page 1 (CAN locations) and schematic sheets 7, 9–10 and 22 · PROC131E2 sheets 11, 13, 15 and 20 (ZIP)",
       "url": "https://www.ti.com/lit/zip/SPRR463"
     },
     {
@@ -881,7 +881,10 @@
           "supply": "VSYS_5V0",
           "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
-      ]
+      ],
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "J2",
@@ -914,7 +917,10 @@
           "supply": "VSYS_5V0",
           "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
-      ]
+      ],
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "J5",
@@ -947,7 +953,10 @@
           "supply": "VSYS_5V0",
           "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
-      ]
+      ],
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "J6",
@@ -980,7 +989,10 @@
           "supply": "VSYS_5V0",
           "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
-      ]
+      ],
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "J13",
@@ -1314,5 +1326,11 @@
         }
       ]
     }
+  ],
+  "canHeaders": [
+    "J1",
+    "J2",
+    "J5",
+    "J6"
   ]
 }

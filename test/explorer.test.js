@@ -144,6 +144,14 @@ test('Physical orientation keeps the axes of each top-down connector and the dia
   assert.deepEqual(top('tmds64evm', 'J2').slice(0, 3), ['E30', 'E29', 'E28'])
 })
 
+test('SK-AM68 CAN locator follows the PROC125E2 assembly with each pin 1 on the left', () => {
+  const board = boards.find((b) => b.id === 'sk-am68')
+  assert.deepEqual(board.canHeaders, ['J1', 'J2', 'J5', 'J6'])
+  for (const ref of board.canHeaders) {
+    assert.deepEqual(screenRows(header(board.id, ref)).map((row) => row.map((pin) => pin.n)), [[1, 2, 3]])
+  }
+})
+
 test('TMDS64EVM stays in landscape with Ethernet on the left', () => {
   assert.equal(photos.tmds64evm.turn || 0, 0)
   const range = (n, start = 1, step = 1) => Array.from({ length: n }, (_, i) => start + step * i)

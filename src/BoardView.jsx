@@ -14,7 +14,7 @@ function Stage({ board, header, onHeader, expand, asset, face, showFace, connect
   const [view, setView] = useState(initial)
   const transpose = Math.abs(angle) === 90
   const [l, t, r, b] = rotateRect(markers[header.id] || [0, 0, 1, 1], angle)
-  const canGroup = (id) => board.id === 'sk-am68' && ['J1', 'J2', 'J5', 'J6'].includes(id)
+  const canGroup = (id) => board.canHeaders?.includes(id) ?? false
   const group = located && canGroup(header.id)
   function clamp(z, x, y) {
     const bounds = area.current.getBoundingClientRect()
