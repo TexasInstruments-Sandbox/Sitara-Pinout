@@ -1,5 +1,5 @@
 import { Fragment } from 'react'
-import { modesFor } from './pins'
+import { modesFor, primaryType, signalFunction } from './pins'
 import { CopyButton } from './ui'
 import './mux.css'
 
@@ -16,29 +16,38 @@ function muxRows(pin) {
     for (const mode of [pin.mux?.[name] ?? fixed, pin.additionalModes?.[name]]) {
       if (mode == null) continue
       if (!rows.has(mode)) rows.set(mode, new Map())
-      rows.get(mode).set(pin.pads?.[name] ?? pin.ball, name)
+      // AM335x U16 can select two different signals at mode 3 via SMA2.
+      const ball = pin.pads?.[name] ?? pin.ball
+      const row = rows.get(mode)
+      if (!row.has(ball)) row.set(ball, [])
+      row.get(ball).push(name)
     }
   }
   return [...rows].sort(([a], [b]) => a - b)
 }
 
-function Signal({ name, match }) {
-  if (!name) return <td className="mux-empty">—</td>
+function Signals({ names, matches, filter, type }) {
+  if (!names) return <td className="mux-empty">—</td>
+  const match = names.some((name) => matches.includes(name))
   return (
-    <td className={match ? 'mux-match' : undefined} data-type={match || undefined}>
-      <div className="mux-signal">
-        {match && <span className="sr-only">Matches {match} filter. </span>}
-        <code>
-          {name.split('_').map((part, i) => (
-            <Fragment key={i}>
-              {i > 0 && '_'}
-              {i > 0 && <wbr />}
-              {part}
-            </Fragment>
-          ))}
-        </code>
-        <CopyButton value={name} />
-      </div>
+    <td className={match ? 'mux-match' : undefined} data-type={match ? type : undefined}>
+      {names.map((name) => (
+        <div className="mux-signal" key={name}>
+          {matches.includes(name) && (
+            <span className="sr-only">{filter ? 'Matches ' + filter + ' filter. ' : 'Header signal. '}</span>
+          )}
+          <code>
+            {name.split('_').map((part, i) => (
+              <Fragment key={i}>
+                {i > 0 && '_'}
+                {i > 0 && <wbr />}
+                {part}
+              </Fragment>
+            ))}
+          </code>
+          <CopyButton value={name} />
+        </div>
+      ))}
     </td>
   )
 }
@@ -46,7 +55,8 @@ function Signal({ name, match }) {
 export function Mux({ pin, filter = 'All' }) {
   const balls = pin.ball?.split(' / ') || [undefined]
   const gpios = pin.gpio?.split(' / ') ?? []
-  const matches = modesFor(pin, filter)
+  const signal = filter === 'All' && signalFunction(pin)
+  const matches = signal ? [signal] : modesFor(pin, filter)
   return (
     <>
       <p className="mux-context">
@@ -74,16 +84,22 @@ export function Mux({ pin, filter = 'All' }) {
           {muxRows(pin).map(([mode, signals]) => (
             <tr key={mode}>
               <th scope="row">{mode === -2 ? 'Input only' : mode === -1 ? 'Fixed' : mode}</th>
-              {balls.map((ball) => {
-                const name = signals.get(ball)
-                return <Signal key={ball || 'signal'} name={name} match={matches.includes(name) && filter} />
-              })}
+              {balls.map((ball) => (
+                <Signals
+                  key={ball || 'signal'}
+                  names={signals.get(ball)}
+                  matches={matches}
+                  filter={signal ? null : filter}
+                  type={signal ? primaryType(pin) : filter}
+                />
+              ))}
             </tr>
           ))}
         </tbody>
       </table>
       <p className="mux-footnote">
-        Board routing, switches and device tree settings can limit which functions reach this connector.
+        {signal && <>The highlighted function corresponds to the header label. </>}
+        These are SoC options. Board routing, switches and software determine which functions reach the connector.
       </p>
     </>
   )

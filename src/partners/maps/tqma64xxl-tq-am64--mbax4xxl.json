@@ -1,4 +1,5 @@
 {
+  "processor": "am64",
   "description": "Headers follow the carrier manual. Check the silkscreen for orientation and verify the voltage of any unlabeled signal.",
   "sources": [
     {
@@ -12,6 +13,10 @@
     {
       "title": "Reference image",
       "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBaX4XxL/MBaX4XxL.UM.0100.pdf"
+    },
+    {
+      "title": "TQMaX4XxL user manual · Module pad assignments",
+      "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-LGA/TQMaX4XxL/TQMaX4XxL.UM.0100.pdf#page=28"
     }
   ],
   "headers": [
@@ -52,7 +57,8 @@
           "label": "MCU_UART1_RXD",
           "type": "UART",
           "signal": "MCU_UART1_RXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "C9"
         },
         {
           "n": 6,
@@ -66,70 +72,80 @@
           "label": "MCU_UART1_TXD",
           "type": "UART",
           "signal": "MCU_UART1_TXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "D9"
         },
         {
           "n": 8,
           "label": "MCU_SPI0_D0",
           "type": "SPI",
           "signal": "MCU_SPI0_D0",
-          "voltage": null
+          "voltage": null,
+          "ball": "E7"
         },
         {
           "n": 9,
           "label": "MCU_UART1_CTS#",
           "type": "UART",
           "signal": "MCU_UART1_CTS#",
-          "voltage": null
+          "voltage": null,
+          "ball": "B8"
         },
         {
           "n": 10,
           "label": "MCU_SPI0_D1",
           "type": "SPI",
           "signal": "MCU_SPI0_D1",
-          "voltage": null
+          "voltage": null,
+          "ball": "B6"
         },
         {
           "n": 11,
           "label": "MCU_UART1_RTS#",
           "type": "UART",
           "signal": "MCU_UART1_RTS#",
-          "voltage": null
+          "voltage": null,
+          "ball": "B9"
         },
         {
           "n": 12,
           "label": "MCU_SPI0_CS0",
           "type": "SPI",
           "signal": "MCU_SPI0_CS0",
-          "voltage": null
+          "voltage": null,
+          "ball": "D6"
         },
         {
           "n": 13,
           "label": "MCU_I2C0_SCL",
           "type": "I2C",
           "signal": "MCU_I2C0_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "E9"
         },
         {
           "n": 14,
           "label": "MCU_SPI0_CS1",
           "type": "SPI",
           "signal": "MCU_SPI0_CS1",
-          "voltage": null
+          "voltage": null,
+          "ball": "C6"
         },
         {
           "n": 15,
           "label": "MCU_I2C0_SDA",
           "type": "I2C",
           "signal": "MCU_I2C0_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "A10"
         },
         {
           "n": 16,
           "label": "MCU_GPIO0_1",
           "type": "GPIO",
           "signal": "MCU_GPIO0_1",
-          "voltage": null
+          "voltage": null,
+          "ball": "D8"
         },
         {
           "n": 17,
@@ -143,21 +159,24 @@
           "label": "MCU_GPIO0_0",
           "type": "GPIO",
           "signal": "MCU_GPIO0_0",
-          "voltage": null
+          "voltage": null,
+          "ball": "E8"
         },
         {
           "n": 19,
           "label": "EHRPWM5_B",
           "type": "PWM",
           "signal": "EHRPWM5_B",
-          "voltage": null
+          "voltage": null,
+          "ball": "W19"
         },
         {
           "n": 20,
           "label": "MCU_GPIO0_20",
           "type": "GPIO",
           "signal": "MCU_GPIO0_20",
-          "voltage": null
+          "voltage": null,
+          "ball": "A11"
         },
         {
           "n": 21,
@@ -171,7 +190,8 @@
           "label": "MCU_GPIO0_21",
           "type": "GPIO",
           "signal": "MCU_GPIO0_21",
-          "voltage": null
+          "voltage": null,
+          "ball": "B10"
         },
         {
           "n": 23,
@@ -185,7 +205,8 @@
           "label": "MCU_GPIO0_6",
           "type": "GPIO",
           "signal": "MCU_GPIO0_6",
-          "voltage": null
+          "voltage": null,
+          "ball": "B7"
         },
         {
           "n": 25,
@@ -242,126 +263,144 @@
           "label": "PRG0_MDIO0_MDC",
           "type": "Other",
           "signal": "PRG0_MDIO0_MDC",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "P3"
         },
         {
           "n": 6,
           "label": "PRG0_MDIO0_MDIO",
           "type": "Other",
           "signal": "PRG0_MDIO0_MDIO",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "P2"
         },
         {
           "n": 7,
           "label": "PRG0_PRU0_GPO0",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO0",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "Y1"
         },
         {
           "n": 8,
           "label": "PRG0_PRU1_GPO0",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO0",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "Y2"
         },
         {
           "n": 9,
           "label": "PRG0_PRU0_GPO1",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO1",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "R4"
         },
         {
           "n": 10,
           "label": "PRG0_PRU1_GPO1",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO1",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "W2"
         },
         {
           "n": 11,
           "label": "PRG0_PRU0_GPO2",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO2",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "U2"
         },
         {
           "n": 12,
           "label": "PRG0_PRU1_GPO2",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO2",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "V3"
         },
         {
           "n": 13,
           "label": "PRG0_PRU0_GPO3",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO3",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "V2"
         },
         {
           "n": 14,
           "label": "PRG0_PRU1_GPO3",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO3",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "T4"
         },
         {
           "n": 15,
           "label": "PRG0_PRU0_GPO4",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO4",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "AA2"
         },
         {
           "n": 16,
           "label": "PRG0_PRU1_GPO4",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO4",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "W3"
         },
         {
           "n": 17,
           "label": "PRG0_PRU0_GPO5",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO5",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "R3"
         },
         {
           "n": 18,
           "label": "PRG0_PRU1_GPO5",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO5",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "P4"
         },
         {
           "n": 19,
           "label": "PRG0_PRU0_GPO6",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO6",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "T3"
         },
         {
           "n": 20,
           "label": "PRG0_PRU1_GPO6",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO6",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "R5"
         },
         {
           "n": 21,
           "label": "PRG0_PRU0_GPO7",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO7",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "T1"
         },
         {
           "n": 22,
           "label": "PRG0_PRU1_GPO7_SW",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO7_SW",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "W5"
         },
         {
           "n": 23,
@@ -382,14 +421,16 @@
           "label": "PRG0_PRU0_GPO8",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO8",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "T2"
         },
         {
           "n": 26,
           "label": "PRG0_PRU1_GPO8",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO8",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "R1"
         }
       ],
       "note": "PDF page 25. Follow the pin 1 mark on X41. ",
@@ -404,42 +445,48 @@
           "label": "PRG0_PRU0_GPO09_SW",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO09_SW",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "W6"
         },
         {
           "n": 2,
           "label": "PRG0_PRU1_GPO09_SW",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO09_SW",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "Y5"
         },
         {
           "n": 3,
           "label": "PRG0_PRU0_GPO10_SW",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO10_SW",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "AA5"
         },
         {
           "n": 4,
           "label": "PRG0_PRU1_GPO10_SW",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO10_SW",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "V6"
         },
         {
           "n": 5,
           "label": "PRG0_PRU0_GPO11",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO11",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "Y3"
         },
         {
           "n": 6,
           "label": "PRG0_PRU1_GPO11",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO11",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "W4"
         },
         {
           "n": 7,
@@ -460,56 +507,64 @@
           "label": "PRG0_PRU0_GPO12",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO12",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "AA3"
         },
         {
           "n": 10,
           "label": "PRG0_PRU1_GPO12",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO12",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "Y4"
         },
         {
           "n": 11,
           "label": "PRG0_PRU0_GPO13",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO13",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "R6"
         },
         {
           "n": 12,
           "label": "PRG0_PRU1_GPO13",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO13",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "T6"
         },
         {
           "n": 13,
           "label": "PRG0_PRU0_GPO14",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO14",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "V4"
         },
         {
           "n": 14,
           "label": "PRG0_PRU1_GPO14",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO14",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "U6"
         },
         {
           "n": 15,
           "label": "PRG0_PRU0_GPO15",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO15",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "T5"
         },
         {
           "n": 16,
           "label": "PRG0_PRU1_GPO15",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO15",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "U5"
         },
         {
           "n": 17,
@@ -530,56 +585,64 @@
           "label": "PRG0_PRU0_GPO16",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO16",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "U4"
         },
         {
           "n": 20,
           "label": "PRG0_PRU1_GPO16",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO16",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "AA4"
         },
         {
           "n": 21,
           "label": "PRG0_PRU0_GPO17",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO17",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "U1"
         },
         {
           "n": 22,
           "label": "PRG0_PRU1_GPO17_SW",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO17_SW",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "V5"
         },
         {
           "n": 23,
           "label": "PRG0_PRU0_GPO18",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO18",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "V1"
         },
         {
           "n": 24,
           "label": "PRG0_PRU1_GPO18_SW",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO18_SW",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "P5"
         },
         {
           "n": 25,
           "label": "PRG0_PRU0_GPO19",
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPO19",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "W1"
         },
         {
           "n": 26,
           "label": "PRG0_PRU1_GPO19_SW",
           "type": "GPIO",
           "signal": "PRG0_PRU1_GPO19_SW",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "R2"
         }
       ],
       "note": "PDF page 26. Follow the pin 1 mark on X42. ",
@@ -694,7 +757,8 @@
           "label": "MCU_SAFETY_ERROR#",
           "type": "Other",
           "signal": "MCU_SAFETY_ERROR#",
-          "voltage": null
+          "voltage": null,
+          "ball": "A20"
         },
         {
           "n": 5,
@@ -715,7 +779,8 @@
           "label": "MCU_RESETz",
           "type": "Other",
           "signal": "MCU_RESETz",
-          "voltage": null
+          "voltage": null,
+          "ball": "B12"
         },
         {
           "n": 8,
@@ -729,7 +794,8 @@
           "label": "RESET_REQz",
           "type": "Other",
           "signal": "RESET_REQz",
-          "voltage": null
+          "voltage": null,
+          "ball": "E18"
         },
         {
           "n": 10,
@@ -757,7 +823,8 @@
           "label": "MCU_RESETSTATz",
           "type": "Other",
           "signal": "MCU_RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "B13"
         },
         {
           "n": 14,
@@ -771,14 +838,16 @@
           "label": "RESETSTATz",
           "type": "Other",
           "signal": "RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "F16"
         },
         {
           "n": 16,
           "label": "I2C0_SCL",
           "type": "I2C",
           "signal": "I2C0_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "A18"
         },
         {
           "n": 17,
@@ -792,7 +861,8 @@
           "label": "I2C0_SDA",
           "type": "I2C",
           "signal": "I2C0_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "B18"
         },
         {
           "n": 19,
@@ -822,28 +892,32 @@
           "label": "TMS",
           "type": "JTAG",
           "signal": "TMS",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "C12"
         },
         {
           "n": 2,
           "label": "TRST#",
           "type": "JTAG",
           "signal": "TRST#",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "D11"
         },
         {
           "n": 3,
           "label": "TDI",
           "type": "JTAG",
           "signal": "TDI",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "C11"
         },
         {
           "n": 4,
           "label": "TCK",
           "type": "JTAG",
           "signal": "TCK",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "B11"
         },
         {
           "n": 5,
@@ -864,7 +938,8 @@
           "label": "TDO",
           "type": "JTAG",
           "signal": "TDO",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "A12"
         },
         {
           "n": 8,
@@ -892,7 +967,8 @@
           "label": "TCK",
           "type": "JTAG",
           "signal": "TCK",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "B11"
         },
         {
           "n": 12,
@@ -906,14 +982,16 @@
           "label": "EMU0",
           "type": "JTAG",
           "signal": "EMU0",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "D10"
         },
         {
           "n": 14,
           "label": "EMU1",
           "type": "JTAG",
           "signal": "EMU1",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "E10"
         },
         {
           "n": 15,

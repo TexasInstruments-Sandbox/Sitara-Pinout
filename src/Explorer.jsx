@@ -7,7 +7,7 @@ import { assetFor, assetURL, images, boardFaces, thumbnailURL } from './assets'
 import { BootModes } from './BootModes'
 import { Diagram } from './Diagram'
 import { Modal, CopyButton, SearchField } from './ui'
-import { supports, modesFor, pinTypes, filterBoards } from './pins'
+import { supports, modesFor, pinTypes, filterBoards, modeLabel, signalFunction } from './pins'
 import { Mux } from './Mux'
 
 function Sources({ board, header }) {
@@ -49,18 +49,8 @@ function Inspector({ board, header, pin, step, open, filter, highlight }) {
   const aliases = pin.alt?.filter((value) => !(value in (pin.mux || {})))
   const matches = modesFor(pin, filter)
   const count = Object.keys(pin.mux || {}).length + Object.keys(pin.additionalModes || {}).length
-  function modeLabel(name) {
-    const modes = [pin.mux?.[name], pin.additionalModes?.[name]]
-      .filter((mode) => mode != null)
-      .sort((a, b) => a - b)
-    return [
-      pin.pads?.[name],
-      pin.inputOnly?.includes(name) && 'Input only',
-      modes.length > 0 && (modes.length === 1 ? 'Mode ' : 'Modes ') + modes.join(', '),
-    ]
-      .filter(Boolean)
-      .join(' · ')
-  }
+  const signal = signalFunction(pin)
+  const signalMode = signal ? modeLabel(pin, signal) : pin.fixed && 'Fixed'
   const details = [
     ['Signal', pin.label],
     ['Contact', pin.contact],
@@ -117,7 +107,7 @@ function Inspector({ board, header, pin, step, open, filter, highlight }) {
           {matches.map((name) => (
             <div key={name}>
               <strong>{name}</strong>
-              <span>{modeLabel(name)}</span>
+              <span>{modeLabel(pin, name)}</span>
             </div>
           ))}
         </div>
@@ -129,6 +119,14 @@ function Inspector({ board, header, pin, step, open, filter, highlight }) {
             <div key={k}>
               <dt>{k}</dt>
               <dd>
+                {k === 'Signal' && signalMode && (
+                  <span
+                    className="signal-mode"
+                    title={signal ? 'SoC mux setting for ' + signal : 'Dedicated processor connection'}
+                  >
+                    {signalMode}
+                  </span>
+                )}
                 {v}
                 {k === 'Signal' && <CopyButton key={v} value={v} />}
               </dd>

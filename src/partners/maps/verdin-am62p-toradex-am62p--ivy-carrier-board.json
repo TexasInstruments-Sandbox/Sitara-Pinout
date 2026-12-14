@@ -1,4 +1,5 @@
 {
+  "processor": "am62p",
   "description": "The J2 footprint provides 1.8 V expansion signals when fitted.",
   "sources": [
     {
@@ -89,10 +90,7 @@
           "voltage": "1.8 V",
           "contact": "X1.208 · MCU_SPI0_CLK",
           "ball": "C10",
-          "gpio": "MCU_GPIO0_2",
-          "alt": [
-            "MCU_SPI0_CLK"
-          ]
+          "gpio": "MCU_GPIO0_2"
         },
         {
           "n": 9,
@@ -109,14 +107,7 @@
           "voltage": "1.8 V",
           "contact": "X1.206 · MCU_SPI0_CS1",
           "ball": "E10",
-          "gpio": "MCU_GPIO0_1",
-          "alt": [
-            "MCU_SPI0_CS1",
-            "MCU_OBSCLK0",
-            "MCU_SYSCLKOUT0",
-            "MCU_EXT_REFCLK0",
-            "MCU_TIMER_IO1"
-          ]
+          "gpio": "MCU_GPIO0_1"
         },
         {
           "n": 11,

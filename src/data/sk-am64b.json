@@ -2636,7 +2636,8 @@
           },
           "supply": "VDDS_OSC",
           "padVoltage": "1.8 V",
-          "voltageNote": "R199 pulls the connector to 3.3 V. The reset gates drive the 1.8 V MCU_PORz pad."
+          "voltageNote": "R199 pulls the connector to 3.3 V. The reset gates drive the 1.8 V MCU_PORz pad.",
+          "muxSignal": "MCU_PORz"
         },
         {
           "n": 16,

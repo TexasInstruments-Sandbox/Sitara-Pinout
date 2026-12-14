@@ -1,4 +1,5 @@
 {
+  "processor": "am57",
   "description": "MitySOM-AM57F with MitySOM-AM57(F) Development Kit. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {
@@ -8,6 +9,10 @@
     {
       "title": "Reference image",
       "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Development-Kit-900x600-1.png"
+    },
+    {
+      "title": "Critical Link · AM57F module datasheet",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM57F-Data-Sheet.pdf"
     }
   ],
   "headers": [
@@ -56,7 +61,8 @@
           "label": "EXT_WAKE",
           "signal": "EXT_WAKE",
           "type": "Other",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "AC17"
         },
         {
           "n": 7,
@@ -337,7 +343,8 @@
           "signal": "GPIO4_1",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "F4"
+          "ball": "F2",
+          "note": "The source lists F4. The named signal maps to F2 in the TI package table. Confirm the route against the schematic."
         },
         {
           "n": 8,
@@ -837,7 +844,8 @@
           "label": "I2C5_SCL_1v8",
           "signal": "I2C5_SCL_1v8",
           "type": "I2C",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "P6"
         },
         {
           "n": 2,
@@ -851,7 +859,8 @@
           "label": "I2C5_SDA_1v8",
           "signal": "I2C5_SDA_1v8",
           "type": "I2C",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "R9"
         },
         {
           "n": 4,

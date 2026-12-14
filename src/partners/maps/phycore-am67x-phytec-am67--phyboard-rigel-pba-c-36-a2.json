@@ -1,4 +1,5 @@
 {
+  "processor": "am67",
   "description": "Partial pinout. Unlisted contacts have no verified assignment. Check I/O levels before connecting peripherals.",
   "sources": [
     {
@@ -36,7 +37,9 @@
           "type": "UART",
           "signal": "Cable RXD",
           "voltage": null,
-          "note": "PHYTEC identifies this contact by the USB-to-TTL cable’s RXD lead. Direction is relative to the cable."
+          "note": "The cable label is from the adapter’s perspective. The processor end is WKUP_UART0_TXD.",
+          "ball": "C8",
+          "muxSignal": "WKUP_UART0_TXD"
         },
         {
           "n": "15",
@@ -44,7 +47,9 @@
           "type": "UART",
           "signal": "Cable TXD",
           "voltage": null,
-          "note": "PHYTEC identifies this contact by the USB-to-TTL cable’s TXD lead. Direction is relative to the cable."
+          "note": "The cable label is from the adapter’s perspective. The processor end is WKUP_UART0_RXD.",
+          "ball": "B3",
+          "muxSignal": "WKUP_UART0_RXD"
         },
         {
           "n": "34",

@@ -50,7 +50,7 @@ test('BeagleBone AI-64 keeps the dedicated ADC off the digital pad and out of mo
   assert.match(headings[1], /Ball K24.*WKUP_GPIO0_72.*VDDA_ADC0.*1.8 V/)
   assert.match(headings[2], /Ball AC28.*GPIO0_50.*VDDSHV1.*3.3 V/)
   assert.deepEqual(rows[0], ['Input only', 'WKUP_GPIO0_72', '—'])
-  assert.deepEqual(rows[1], ['Fixed', 'MCU_ADC0_AIN4', '—'])
+  assert.deepEqual(rows[1], ['Fixed', 'Header signal. MCU_ADC0_AIN4', '—'])
   assert.deepEqual(rows[2], ['6', '—', 'MCAN9_TX'])
 })
 
@@ -62,8 +62,8 @@ test('A shared supply applies to both balls', () => {
 test('SK-AM68 lists the same SPI signal under both mux numbers', () => {
   const { rows } = table(contact('sk-am68', 'J3', 19))
   assert.deepEqual(rows, [
-    ['0', 'MCU_SPI1_D0'],
-    ['1', 'MCU_SPI1_D0'],
+    ['0', 'Header signal. MCU_SPI1_D0'],
+    ['1', 'Header signal. MCU_SPI1_D0'],
     ['7', 'WKUP_GPIO0_1'],
   ])
 })
@@ -98,4 +98,21 @@ test('Every listed mux assignment has a unique slot per ball and mode', async ()
         }
       }
   }
+})
+
+test('AM335x U16 shows both hardware choices for the same numbered mode', () => {
+  const data = JSON.parse(readFileSync(new URL('../src/processors/am335.json', import.meta.url)))
+  const { html } = table({ ball: 'U16', label: 'GPMC_A9', mux: data.balls.U16 })
+  const mode = html.match(/<tr><th scope="row">3<\/th>(.*?)<\/tr>/)[1]
+  assert.match(mode, /aria-label="Copy mmc2_dat7"/)
+  assert.match(mode, /aria-label="Copy rmii2_crs_dv"/)
+})
+
+test('An InHand board alias highlights its actual processor function unless filtered', () => {
+  const board = JSON.parse(readFileSync(new URL('../src/partners/maps/mo-68a-inhand-am68.json', import.meta.url)))
+  const pin = board.headers[0].pins.find((p) => p.label === 'SPI5_MISO')
+  const unfiltered = table(pin)
+  assert.deepEqual(unfiltered.rows.find(([mode]) => mode === '11'), ['11', 'Header signal. SPI5_D1'])
+  assert.match(table(pin, 'GPIO').html, /Matches GPIO filter/)
+  assert.doesNotMatch(table(pin, 'GPIO').html, /Header signal\./)
 })

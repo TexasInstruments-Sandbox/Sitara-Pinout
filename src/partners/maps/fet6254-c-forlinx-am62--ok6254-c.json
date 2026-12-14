@@ -44,6 +44,14 @@
     {
       "title": "Reference image",
       "url": "https://www.forlinx.com/file.php?f=product/product_13934.png&t=png&o=product&s=&v=1743573478"
+    },
+    {
+      "title": "Forlinx · MCU LED and key assignments, §3.1.3",
+      "url": "https://forlinx-book.yuque.com/wl9002/ligiet/xbi9cqpey07czzfh#wkHlR"
+    },
+    {
+      "title": "Forlinx · camera and GPIO wiring, §7.1",
+      "url": "https://forlinx-book.yuque.com/wl9002/ligiet/hyxv6aeapsttx6nh"
     }
   ],
   "headers": [
@@ -783,7 +791,12 @@
           "type": "GPIO",
           "voltage": "3.3 V",
           "signal": "MCU_USER_KEY2",
-          "note": "K6 pulls this line low when pressed."
+          "note": "K6 pulls this line low when pressed.",
+          "ball": "D4",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "muxSignal": "MCU_GPIO0_16",
+          "contact": "P2/3"
         },
         {
           "n": 8,
@@ -806,7 +819,12 @@
           "type": "GPIO",
           "voltage": "3.3 V",
           "signal": "MCU_USER_LED3",
-          "note": "Carrier LED D11."
+          "note": "Carrier LED D11.",
+          "ball": "C6",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "muxSignal": "MCU_GPIO0_11",
+          "contact": "P2/10"
         },
         {
           "n": 10,
@@ -814,7 +832,12 @@
           "type": "GPIO",
           "voltage": "3.3 V",
           "signal": "MCU_USER_LED1",
-          "note": "Carrier LED D9."
+          "note": "Carrier LED D9.",
+          "ball": "A6",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "muxSignal": "MCU_GPIO0_7",
+          "contact": "P2/13"
         },
         {
           "n": 11,
@@ -822,7 +845,12 @@
           "type": "GPIO",
           "voltage": "3.3 V",
           "signal": "MCU_USER_LED4",
-          "note": "Carrier LED D12."
+          "note": "Carrier LED D12.",
+          "ball": "A4",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "muxSignal": "MCU_GPIO0_12",
+          "contact": "P2/12"
         },
         {
           "n": 12,
@@ -830,7 +858,12 @@
           "type": "GPIO",
           "voltage": "3.3 V",
           "signal": "MCU_USER_LED2",
-          "note": "Carrier LED D10."
+          "note": "Carrier LED D10.",
+          "ball": "B6",
+          "supply": "VDDSHV_CANUART",
+          "padVoltage": "3.3 V",
+          "muxSignal": "MCU_GPIO0_8",
+          "contact": "P2/15"
         },
         {
           "n": 13,
@@ -868,7 +901,12 @@
           "label": "CONN_MCU_PORz",
           "type": "Other",
           "voltage": "3.3 V",
-          "signal": "CONN_MCU_PORz"
+          "signal": "CONN_MCU_PORz",
+          "ball": "D2",
+          "supply": "VDDS_OSC0",
+          "padVoltage": "1.8 V",
+          "note": "The reset circuit connects this line to MCU_PORz. It is shared between P12 and P36.",
+          "contact": "P2/35"
         },
         {
           "n": 17,
@@ -1180,7 +1218,11 @@
           "type": "JTAG",
           "voltage": "3.3 V",
           "signal": "JTAG_EMU_RSTn",
-          "note": "Active-low reset."
+          "note": "The reset circuit connects this line to MCU_PORz. It is shared between P12 and P36.",
+          "ball": "D2",
+          "supply": "VDDS_OSC0",
+          "padVoltage": "1.8 V",
+          "contact": "P2/49"
         },
         {
           "n": 16,
@@ -1718,15 +1760,25 @@
           "n": 3,
           "label": "CSI_PWDN",
           "type": "GPIO",
-          "voltage": null,
-          "signal": "CSI_PWDN"
+          "voltage": "1.8 V",
+          "signal": "CSI_PWDN",
+          "ball": "B23",
+          "supply": "VDDSHV6",
+          "padVoltage": "1.8 V",
+          "muxSignal": "GPIO0_72",
+          "contact": "P4/40"
         },
         {
           "n": 4,
           "label": "CSI_RESET",
           "type": "GPIO",
-          "voltage": null,
-          "signal": "CSI_RESET"
+          "voltage": "1.8 V",
+          "signal": "CSI_RESET",
+          "ball": "G21",
+          "supply": "VDDSHV1",
+          "padVoltage": "1.8 V",
+          "muxSignal": "GPIO0_12",
+          "contact": "P4/5"
         },
         {
           "n": 5,
@@ -1986,5 +2038,6 @@
       "on": "up",
       "axis": "horizontal"
     }
-  }
+  },
+  "processor": "am62"
 }

@@ -2843,7 +2843,8 @@
           },
           "voltage": "3.3 V",
           "supply": "VDDSHV1_MCU",
-          "padVoltage": "3.3 V"
+          "padVoltage": "3.3 V",
+          "muxSignal": "WKUP_GPIO0_37"
         },
         {
           "n": 4,
@@ -2865,7 +2866,8 @@
           },
           "voltage": "3.3 V",
           "supply": "VDDSHV1_MCU",
-          "padVoltage": "3.3 V"
+          "padVoltage": "3.3 V",
+          "muxSignal": "WKUP_GPIO0_35"
         },
         {
           "n": 5,

@@ -1,5 +1,6 @@
 {
-  "description": "X1 is split into four columns for reading. Signal availability depends on SoM options and pin multiplexing.",
+  "processor": "am69",
+  "description": "X1 is split into four columns for reading. Signal availability depends on SoM options and pin multiplexing. Mux assignments cover the AM69A version.",
   "sources": [
     {
       "title": "Aquila AM69/TDA4 preliminary datasheet · tables 3–5",
@@ -26,7 +27,8 @@
           "type": "Other",
           "signal": "SD_1_CD#",
           "voltage": null,
-          "contact": "TIMER_IO0"
+          "contact": "TIMER_IO0",
+          "ball": "AR38"
         },
         {
           "n": "A2",
@@ -34,7 +36,8 @@
           "type": "Other",
           "signal": "SD_1_D1",
           "voltage": null,
-          "contact": "MMC1_DAT1"
+          "contact": "MMC1_DAT1",
+          "ball": "AB34"
         },
         {
           "n": "A3",
@@ -42,7 +45,8 @@
           "type": "Other",
           "signal": "SD_1_D0",
           "voltage": null,
-          "contact": "MMC1_DAT0"
+          "contact": "MMC1_DAT0",
+          "ball": "AA33"
         },
         {
           "n": "A4",
@@ -57,7 +61,8 @@
           "type": "Other",
           "signal": "SD_1_CLK",
           "voltage": null,
-          "contact": "MMC1_CLK"
+          "contact": "MMC1_CLK",
+          "ball": "AB38"
         },
         {
           "n": "A6",
@@ -65,7 +70,8 @@
           "type": "Other",
           "signal": "SD_1_PWR_EN",
           "voltage": null,
-          "contact": "SPI0_CS1"
+          "contact": "SPI0_CS1",
+          "ball": "AP38"
         },
         {
           "n": "A7",
@@ -73,7 +79,8 @@
           "type": "Other",
           "signal": "SD_1_CMD",
           "voltage": null,
-          "contact": "MMC1_CMD"
+          "contact": "MMC1_CMD",
+          "ball": "AB36"
         },
         {
           "n": "A8",
@@ -81,7 +88,8 @@
           "type": "Other",
           "signal": "SD_1_D3",
           "voltage": null,
-          "contact": "MMC1_DAT3"
+          "contact": "MMC1_DAT3",
+          "ball": "AC38"
         },
         {
           "n": "A9",
@@ -96,7 +104,8 @@
           "type": "Other",
           "signal": "SD_1_D2",
           "voltage": null,
-          "contact": "MMC1_DAT2"
+          "contact": "MMC1_DAT2",
+          "ball": "AA32"
         },
         {
           "n": "A11",
@@ -104,7 +113,8 @@
           "type": "GPIO",
           "signal": "GPIO_11_CSI_1",
           "voltage": "1.8 V",
-          "contact": "MCASP1_AFSX"
+          "contact": "MCASP1_AFSX",
+          "ball": "AD33"
         },
         {
           "n": "A12",
@@ -112,7 +122,8 @@
           "type": "I2C",
           "signal": "I2C_4_CSI1_SDA",
           "voltage": "1.8 V",
-          "contact": "MCAN16_TX"
+          "contact": "MCAN16_TX",
+          "ball": "AH34"
         },
         {
           "n": "A13",
@@ -945,7 +956,8 @@
           "type": "GPIO",
           "signal": "GPIO_12_CSI_1",
           "voltage": "1.8 V",
-          "contact": "MCASP1_AXR0"
+          "contact": "MCASP1_AXR0",
+          "ball": "AD38"
         },
         {
           "n": "B20",
@@ -953,7 +965,8 @@
           "type": "Audio",
           "signal": "I2S_1_BCLK",
           "voltage": "1.8 V",
-          "contact": "EXT_REFCLK1"
+          "contact": "EXT_REFCLK1",
+          "ball": "AJ32"
         },
         {
           "n": "B21",
@@ -961,7 +974,8 @@
           "type": "Audio",
           "signal": "I2S_1_SYNC",
           "voltage": "1.8 V",
-          "contact": "MCAN1_TX"
+          "contact": "MCAN1_TX",
+          "ball": "AJ37"
         },
         {
           "n": "B22",
@@ -969,7 +983,8 @@
           "type": "Audio",
           "signal": "I2S_1_D_OUT",
           "voltage": "1.8 V",
-          "contact": "MCAN0_RX"
+          "contact": "MCAN0_RX",
+          "ball": "AE38"
         },
         {
           "n": "B23",
@@ -985,7 +1000,8 @@
           "type": "Audio",
           "signal": "I2S_1_MCLK",
           "voltage": "1.8 V",
-          "contact": "MCAN2_RX"
+          "contact": "MCAN2_RX",
+          "ball": "AH37"
         },
         {
           "n": "B25",
@@ -1039,7 +1055,8 @@
           "type": "UART",
           "signal": "UART_2_RXD",
           "voltage": "1.8 V",
-          "contact": "WKUP_UART0_RXD"
+          "contact": "WKUP_UART0_RXD",
+          "ball": "K35"
         },
         {
           "n": "B32",
@@ -1047,7 +1064,8 @@
           "type": "UART",
           "signal": "UART_2_CTS",
           "voltage": "1.8 V",
-          "contact": "WKUP_GPIO0_6"
+          "contact": "WKUP_GPIO0_6",
+          "ball": "L37"
         },
         {
           "n": "B33",
@@ -1055,7 +1073,8 @@
           "type": "UART",
           "signal": "UART_2_TXD",
           "voltage": "1.8 V",
-          "contact": "WKUP_UART0_TXD"
+          "contact": "WKUP_UART0_TXD",
+          "ball": "K34"
         },
         {
           "n": "B34",
@@ -1063,7 +1082,8 @@
           "type": "UART",
           "signal": "UART_2_RTS",
           "voltage": "1.8 V",
-          "contact": "WKUP_GPIO0_7"
+          "contact": "WKUP_GPIO0_7",
+          "ball": "L36"
         },
         {
           "n": "B35",
@@ -1071,7 +1091,8 @@
           "type": "UART",
           "signal": "UART_1_RXD",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR7"
+          "contact": "MCASP0_AXR7",
+          "ball": "AE35"
         },
         {
           "n": "B36",
@@ -1079,7 +1100,8 @@
           "type": "UART",
           "signal": "UART_1_CTS",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR9"
+          "contact": "MCASP0_AXR9",
+          "ball": "AG35"
         },
         {
           "n": "B37",
@@ -1087,7 +1109,8 @@
           "type": "UART",
           "signal": "UART_1_TXD",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR8"
+          "contact": "MCASP0_AXR8",
+          "ball": "AC35"
         },
         {
           "n": "B38",
@@ -1095,7 +1118,8 @@
           "type": "UART",
           "signal": "UART_1_RTS",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR10"
+          "contact": "MCASP0_AXR10",
+          "ball": "AH36"
         },
         {
           "n": "B39",
@@ -1110,7 +1134,8 @@
           "type": "I2C",
           "signal": "I2C_3_DSI1_SDA",
           "voltage": "1.8 V",
-          "contact": "I2C0_SDA"
+          "contact": "I2C0_SDA",
+          "ball": "AP37"
         },
         {
           "n": "B41",
@@ -1118,7 +1143,8 @@
           "type": "I2C",
           "signal": "I2C_3_DSI1_SCL",
           "voltage": "1.8 V",
-          "contact": "I2C0_SCL"
+          "contact": "I2C0_SCL",
+          "ball": "AN36"
         },
         {
           "n": "B42",
@@ -1126,7 +1152,8 @@
           "type": "GPIO",
           "signal": "GPIO_17_DSI_1",
           "voltage": "1.8 V",
-          "contact": "GPIO0_12"
+          "contact": "GPIO0_12",
+          "ball": "AK37"
         },
         {
           "n": "B43",
@@ -1134,7 +1161,8 @@
           "type": "GPIO",
           "signal": "GPIO_18_DSI_1",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR3"
+          "contact": "MCASP0_AXR3",
+          "ball": "AJ38"
         },
         {
           "n": "B44",
@@ -1150,7 +1178,8 @@
           "type": "GPIO",
           "signal": "GPIO_20_DSI_1",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR2"
+          "contact": "MCASP0_AXR2",
+          "ball": "AK33"
         },
         {
           "n": "B46",
@@ -1158,7 +1187,8 @@
           "type": "PWM",
           "signal": "PWM_3_DSI",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR5"
+          "contact": "MCASP0_AXR5",
+          "ball": "AG38"
         },
         {
           "n": "B47",
@@ -1173,7 +1203,8 @@
           "type": "CAN",
           "signal": "CAN_1_TX",
           "voltage": "1.8 V",
-          "contact": "MCASP1_AXR4"
+          "contact": "MCASP1_AXR4",
+          "ball": "AL34"
         },
         {
           "n": "B49",
@@ -1181,7 +1212,8 @@
           "type": "CAN",
           "signal": "CAN_1_RX",
           "voltage": "1.8 V",
-          "contact": "MCASP1_ACLKX"
+          "contact": "MCASP1_ACLKX",
+          "ball": "AC34"
         },
         {
           "n": "B50",
@@ -1189,7 +1221,8 @@
           "type": "CAN",
           "signal": "CAN_2_TX",
           "voltage": "1.8 V",
-          "contact": "MCU_MCAN0_TX"
+          "contact": "MCU_MCAN0_TX",
+          "ball": "K33"
         },
         {
           "n": "B51",
@@ -1197,7 +1230,8 @@
           "type": "CAN",
           "signal": "CAN_2_RX",
           "voltage": "1.8 V",
-          "contact": "MCU_MCAN0_RX"
+          "contact": "MCU_MCAN0_RX",
+          "ball": "F38"
         },
         {
           "n": "B52",
@@ -1228,7 +1262,8 @@
           "type": "CAN",
           "signal": "CAN_4_TX",
           "voltage": "1.8 V",
-          "contact": "WKUP_GPIO0_4"
+          "contact": "WKUP_GPIO0_4",
+          "ball": "H35"
         },
         {
           "n": "B56",
@@ -1236,7 +1271,8 @@
           "type": "CAN",
           "signal": "CAN_4_RX",
           "voltage": "1.8 V",
-          "contact": "WKUP_GPIO0_5"
+          "contact": "WKUP_GPIO0_5",
+          "ball": "K36"
         },
         {
           "n": "B57",
@@ -1244,7 +1280,8 @@
           "type": "GPIO",
           "signal": "GPIO_21_DP",
           "voltage": "1.8 V",
-          "contact": "MCASP2_ACLKX"
+          "contact": "MCASP2_ACLKX",
+          "ball": "AD37"
         },
         {
           "n": "B58",
@@ -1252,7 +1289,8 @@
           "type": "PWM",
           "signal": "PWM_4_DP",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR0"
+          "contact": "MCASP0_AXR0",
+          "ball": "AF37"
         },
         {
           "n": "B59",
@@ -1268,7 +1306,8 @@
           "type": "SPI",
           "signal": "QSPI_1_IO3",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI0_D3"
+          "contact": "MCU_OSPI0_D3",
+          "ball": "C35"
         },
         {
           "n": "B61",
@@ -1276,7 +1315,8 @@
           "type": "SPI",
           "signal": "QSPI_1_IO2",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI0_D2"
+          "contact": "MCU_OSPI0_D2",
+          "ball": "C33"
         },
         {
           "n": "B62",
@@ -1284,7 +1324,8 @@
           "type": "SPI",
           "signal": "QSPI_1_CS2#",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI0_CSn1"
+          "contact": "MCU_OSPI0_CSn1",
+          "ball": "A33"
         },
         {
           "n": "B63",
@@ -1292,7 +1333,8 @@
           "type": "SPI",
           "signal": "QSPI_1_DQS",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI0_DQS"
+          "contact": "MCU_OSPI0_DQS",
+          "ball": "C34"
         },
         {
           "n": "B64",
@@ -1307,7 +1349,8 @@
           "type": "SPI",
           "signal": "QSPI_1_SCK",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI0_CLK"
+          "contact": "MCU_OSPI0_CLK",
+          "ball": "E32"
         },
         {
           "n": "B66",
@@ -1315,7 +1358,8 @@
           "type": "SPI",
           "signal": "QSPI_1_CS1#",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI0_CSn0"
+          "contact": "MCU_OSPI0_CSn0",
+          "ball": "A32"
         },
         {
           "n": "B67",
@@ -1323,7 +1367,8 @@
           "type": "SPI",
           "signal": "QSPI_1_IO1",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI0_D1"
+          "contact": "MCU_OSPI0_D1",
+          "ball": "B32"
         },
         {
           "n": "B68",
@@ -1331,7 +1376,8 @@
           "type": "SPI",
           "signal": "QSPI_1_IO0",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI0_D0"
+          "contact": "MCU_OSPI0_D0",
+          "ball": "B33"
         },
         {
           "n": "B69",
@@ -1346,7 +1392,8 @@
           "type": "SPI",
           "signal": "OSPI_1_IO4",
           "voltage": null,
-          "contact": "MCU_OSPI0_D4"
+          "contact": "MCU_OSPI0_D4",
+          "ball": "D33"
         },
         {
           "n": "B71",
@@ -1354,7 +1401,8 @@
           "type": "SPI",
           "signal": "OSPI_1_IO5",
           "voltage": null,
-          "contact": "MCU_OSPI0_D5"
+          "contact": "MCU_OSPI0_D5",
+          "ball": "D34"
         },
         {
           "n": "B72",
@@ -1362,7 +1410,8 @@
           "type": "SPI",
           "signal": "OSPI_1_IO6",
           "voltage": null,
-          "contact": "MCU_OSPI0_D6"
+          "contact": "MCU_OSPI0_D6",
+          "ball": "E34"
         },
         {
           "n": "B73",
@@ -1370,7 +1419,8 @@
           "type": "SPI",
           "signal": "OSPI_1_IO7",
           "voltage": null,
-          "contact": "MCU_OSPI0_D7"
+          "contact": "MCU_OSPI0_D7",
+          "ball": "E33"
         },
         {
           "n": "B74",
@@ -1386,7 +1436,8 @@
           "type": "Other",
           "signal": "USB_1_OC#",
           "voltage": null,
-          "contact": "MCAN16_RX"
+          "contact": "MCAN16_RX",
+          "ball": "AE33"
         },
         {
           "n": "B76",
@@ -1402,7 +1453,8 @@
           "type": "Other",
           "signal": "USB_1_EN",
           "voltage": null,
-          "contact": "GPIO0_11"
+          "contact": "GPIO0_11",
+          "ball": "AL32"
         },
         {
           "n": "B78",
@@ -1435,7 +1487,8 @@
           "type": "Other",
           "signal": "ETH_2_XGMII_INT#",
           "voltage": null,
-          "contact": "MCASP1_AXR3"
+          "contact": "MCASP1_AXR3",
+          "ball": "AL33"
         },
         {
           "n": "B82",
@@ -1496,7 +1549,8 @@
           "type": "Other",
           "signal": "ETH_2_XGMII_MDIO",
           "voltage": null,
-          "contact": "MCASP2_AXR0"
+          "contact": "MCASP2_AXR0",
+          "ball": "AC36"
         },
         {
           "n": "B90",
@@ -1504,7 +1558,8 @@
           "type": "Other",
           "signal": "ETH_2_XGMII_MDC",
           "voltage": null,
-          "contact": "MCASP2_AFSX"
+          "contact": "MCASP2_AFSX",
+          "ball": "AE37"
         },
         {
           "n": "B91",
@@ -1597,7 +1652,8 @@
           "type": "GPIO",
           "signal": "GPIO_13_CSI_2",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI1_LBCLKO"
+          "contact": "MCU_OSPI1_LBCLKO",
+          "ball": "C31"
         },
         {
           "n": "C2",
@@ -1605,7 +1661,8 @@
           "type": "GPIO",
           "signal": "GPIO_14_CSI_2",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI1_DQS"
+          "contact": "MCU_OSPI1_DQS",
+          "ball": "F31"
         },
         {
           "n": "C3",
@@ -1613,7 +1670,8 @@
           "type": "GPIO",
           "signal": "GPIO_15_CSI_2",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI1_D3"
+          "contact": "MCU_OSPI1_D3",
+          "ball": "F33"
         },
         {
           "n": "C4",
@@ -1621,7 +1679,8 @@
           "type": "GPIO",
           "signal": "GPIO_16_CSI_2",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI1_CSn1"
+          "contact": "MCU_OSPI1_CSn1",
+          "ball": "G33"
         },
         {
           "n": "C5",
@@ -1629,7 +1688,8 @@
           "type": "I2C",
           "signal": "I2C_5_CSI2_SDA",
           "voltage": "1.8 V",
-          "contact": "MCASP1_AXR2"
+          "contact": "MCASP1_AXR2",
+          "ball": "AC37"
         },
         {
           "n": "C6",
@@ -1637,7 +1697,8 @@
           "type": "I2C",
           "signal": "I2C_5_CSI2_SCL",
           "voltage": "1.8 V",
-          "contact": "MCASP1_AXR1"
+          "contact": "MCASP1_AXR1",
+          "ball": "AC32"
         },
         {
           "n": "C7",
@@ -1645,7 +1706,8 @@
           "type": "JTAG",
           "signal": "JTAG_1_TRST#",
           "voltage": "1.8 V",
-          "contact": "TRSTn"
+          "contact": "TRSTn",
+          "ball": "G37"
         },
         {
           "n": "C8",
@@ -1653,7 +1715,8 @@
           "type": "JTAG",
           "signal": "JTAG_1_TDI",
           "voltage": "1.8 V",
-          "contact": "TDI"
+          "contact": "TDI",
+          "ball": "AL37"
         },
         {
           "n": "C9",
@@ -1668,7 +1731,8 @@
           "type": "JTAG",
           "signal": "JTAG_1_TDO",
           "voltage": "1.8 V",
-          "contact": "TDO"
+          "contact": "TDO",
+          "ball": "AL35"
         },
         {
           "n": "C11",
@@ -1676,7 +1740,8 @@
           "type": "JTAG",
           "signal": "JTAG_1_TCK",
           "voltage": "1.8 V",
-          "contact": "TCK"
+          "contact": "TCK",
+          "ball": "G35"
         },
         {
           "n": "C12",
@@ -1692,7 +1757,8 @@
           "type": "JTAG",
           "signal": "JTAG_1_TMS",
           "voltage": "1.8 V",
-          "contact": "TMS"
+          "contact": "TMS",
+          "ball": "AL36"
         },
         {
           "n": "C14",
@@ -1718,7 +1784,8 @@
           "type": "I2C",
           "signal": "I2C_2_SDA",
           "voltage": "1.8 V",
-          "contact": "WKUP_GPIO0_9"
+          "contact": "WKUP_GPIO0_9",
+          "ball": "L34"
         },
         {
           "n": "C17",
@@ -1726,7 +1793,8 @@
           "type": "I2C",
           "signal": "I2C_2_SCL",
           "voltage": "1.8 V",
-          "contact": "WKUP_GPIO0_8"
+          "contact": "WKUP_GPIO0_8",
+          "ball": "L35"
         },
         {
           "n": "C18",
@@ -1750,7 +1818,8 @@
           "type": "GPIO",
           "signal": "GPIO_04",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI0_LBCLKO"
+          "contact": "MCU_OSPI0_LBCLKO",
+          "ball": "D32"
         },
         {
           "n": "C21",
@@ -1774,7 +1843,8 @@
           "type": "GPIO",
           "signal": "GPIO_07",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI1_CLK"
+          "contact": "MCU_OSPI1_CLK",
+          "ball": "F32"
         },
         {
           "n": "C24",
@@ -1782,7 +1852,8 @@
           "type": "GPIO",
           "signal": "GPIO_08",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI1_CSn0"
+          "contact": "MCU_OSPI1_CSn0",
+          "ball": "G32"
         },
         {
           "n": "C25",
@@ -1790,7 +1861,8 @@
           "type": "PWM",
           "signal": "PWM_1",
           "voltage": "1.8 V",
-          "contact": "MCAN0_TX"
+          "contact": "MCAN0_TX",
+          "ball": "AF38"
         },
         {
           "n": "C26",
@@ -1798,7 +1870,8 @@
           "type": "PWM",
           "signal": "PWM_2",
           "voltage": "1.8 V",
-          "contact": "MCASP2_AXR1"
+          "contact": "MCASP2_AXR1",
+          "ball": "AE36"
         },
         {
           "n": "C27",
@@ -1867,7 +1940,8 @@
           "type": "Other",
           "signal": "PCIE_2_RESET#",
           "voltage": null,
-          "contact": "MCASP0_AXR13"
+          "contact": "MCASP0_AXR13",
+          "ball": "AJ36"
         },
         {
           "n": "C36",
@@ -1875,7 +1949,8 @@
           "type": "Other",
           "signal": "PCIE_WAKE#",
           "voltage": null,
-          "contact": "MCU_ADC1_AIN1"
+          "contact": "MCU_ADC1_AIN1",
+          "ball": "Y34"
         },
         {
           "n": "C37",
@@ -1891,7 +1966,8 @@
           "type": "Other",
           "signal": "PCIE_1_RESET#",
           "voltage": null,
-          "contact": "MCASP0_AXR4"
+          "contact": "MCASP0_AXR4",
+          "ball": "AK34"
         },
         {
           "n": "C39",
@@ -2021,7 +2097,8 @@
           "type": "Other",
           "signal": "MSP_4_RX_P",
           "voltage": null,
-          "contact": "MCU_ADC0_AIN6"
+          "contact": "MCU_ADC0_AIN6",
+          "ball": "R33"
         },
         {
           "n": "C56",
@@ -2029,7 +2106,8 @@
           "type": "Other",
           "signal": "MSP_4_RX_N",
           "voltage": null,
-          "contact": "MCU_ADC0_AIN7"
+          "contact": "MCU_ADC0_AIN7",
+          "ball": "V38"
         },
         {
           "n": "C57",
@@ -2380,7 +2458,8 @@
           "type": "Analog",
           "signal": "ADC_1",
           "voltage": "0–1.8 V",
-          "contact": "MCU_ADC0_AIN0"
+          "contact": "MCU_ADC0_AIN0",
+          "ball": "P36"
         },
         {
           "n": "D2",
@@ -2388,7 +2467,8 @@
           "type": "Analog",
           "signal": "ADC_2",
           "voltage": "0–1.8 V",
-          "contact": "MCU_ADC0_AIN1"
+          "contact": "MCU_ADC0_AIN1",
+          "ball": "V36"
         },
         {
           "n": "D3",
@@ -2396,7 +2476,8 @@
           "type": "Analog",
           "signal": "ADC_3",
           "voltage": "0–1.8 V",
-          "contact": "MCU_ADC0_AIN2"
+          "contact": "MCU_ADC0_AIN2",
+          "ball": "T34"
         },
         {
           "n": "D4",
@@ -2404,7 +2485,8 @@
           "type": "Analog",
           "signal": "ADC_4",
           "voltage": "0–1.8 V",
-          "contact": "MCU_ADC0_AIN3"
+          "contact": "MCU_ADC0_AIN3",
+          "ball": "T36"
         },
         {
           "n": "D5",
@@ -2420,7 +2502,8 @@
           "type": "Other",
           "signal": "CTRL_WAKE1_MICO#",
           "voltage": null,
-          "contact": "WKUP_GPIO0_49"
+          "contact": "WKUP_GPIO0_49",
+          "ball": "M33"
         },
         {
           "n": "D7",
@@ -2428,7 +2511,8 @@
           "type": "I2C",
           "signal": "I2C_1_SDA",
           "voltage": "1.8 V",
-          "contact": "MCU_I2C0_SDA"
+          "contact": "MCU_I2C0_SDA",
+          "ball": "G34"
         },
         {
           "n": "D8",
@@ -2436,7 +2520,8 @@
           "type": "I2C",
           "signal": "I2C_1_SCL",
           "voltage": "1.8 V",
-          "contact": "MCU_I2C0_SCL"
+          "contact": "MCU_I2C0_SCL",
+          "ball": "M35"
         },
         {
           "n": "D9",
@@ -2444,7 +2529,8 @@
           "type": "SPI",
           "signal": "SPI_1_CS",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR11"
+          "contact": "MCASP0_AXR11",
+          "ball": "AF35"
         },
         {
           "n": "D10",
@@ -2452,7 +2538,8 @@
           "type": "SPI",
           "signal": "SPI_1_MISO",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR14"
+          "contact": "MCASP0_AXR14",
+          "ball": "AF34"
         },
         {
           "n": "D11",
@@ -2460,7 +2547,8 @@
           "type": "SPI",
           "signal": "SPI_1_MOSI",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR15"
+          "contact": "MCASP0_AXR15",
+          "ball": "AE34"
         },
         {
           "n": "D12",
@@ -2468,7 +2556,8 @@
           "type": "SPI",
           "signal": "SPI_1_CLK",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR12"
+          "contact": "MCASP0_AXR12",
+          "ball": "AD34"
         },
         {
           "n": "D13",
@@ -2483,7 +2572,8 @@
           "type": "SPI",
           "signal": "SPI_2_CLK",
           "voltage": "1.8 V",
-          "contact": "SPI0_CLK"
+          "contact": "SPI0_CLK",
+          "ball": "AN38"
         },
         {
           "n": "D15",
@@ -2491,7 +2581,8 @@
           "type": "SPI",
           "signal": "SPI_2_MISO",
           "voltage": "1.8 V",
-          "contact": "SPI0_D0"
+          "contact": "SPI0_D0",
+          "ball": "AM35"
         },
         {
           "n": "D16",
@@ -2499,7 +2590,8 @@
           "type": "SPI",
           "signal": "SPI_2_CS",
           "voltage": "1.8 V",
-          "contact": "SPI0_CS0"
+          "contact": "SPI0_CS0",
+          "ball": "AM37"
         },
         {
           "n": "D17",
@@ -2507,7 +2599,8 @@
           "type": "SPI",
           "signal": "SPI_2_MOSI",
           "voltage": "1.8 V",
-          "contact": "SPI0_D1"
+          "contact": "SPI0_D1",
+          "ball": "AM36"
         },
         {
           "n": "D18",
@@ -2522,7 +2615,8 @@
           "type": "UART",
           "signal": "UART_3_RXD",
           "voltage": "1.8 V",
-          "contact": "MCASP0_ACLKX"
+          "contact": "MCASP0_ACLKX",
+          "ball": "AK35"
         },
         {
           "n": "D20",
@@ -2530,7 +2624,8 @@
           "type": "UART",
           "signal": "UART_3_TXD",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AFSX"
+          "contact": "MCASP0_AFSX",
+          "ball": "AK38"
         },
         {
           "n": "D21",
@@ -2538,7 +2633,8 @@
           "type": "UART",
           "signal": "UART_4_RXD",
           "voltage": "1.8 V",
-          "contact": "MCU_OSPI1_D1"
+          "contact": "MCU_OSPI1_D1",
+          "ball": "D31"
         },
         {
           "n": "D22",
@@ -2546,7 +2642,8 @@
           "type": "UART",
           "signal": "UART_4_TXD",
           "voltage": "1.8 V",
-          "contact": "WKUP_GPIO0_10"
+          "contact": "WKUP_GPIO0_10",
+          "ball": "L33"
         },
         {
           "n": "D23",
@@ -2554,7 +2651,8 @@
           "type": "GPIO",
           "signal": "GPIO_01",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR6"
+          "contact": "MCASP0_AXR6",
+          "ball": "AF36"
         },
         {
           "n": "D24",
@@ -2562,7 +2660,8 @@
           "type": "GPIO",
           "signal": "GPIO_02",
           "voltage": "1.8 V",
-          "contact": "MCASP0_AXR1"
+          "contact": "MCASP0_AXR1",
+          "ball": "AG37"
         },
         {
           "n": "D25",
@@ -2570,7 +2669,8 @@
           "type": "GPIO",
           "signal": "GPIO_03",
           "voltage": "1.8 V",
-          "contact": "MCAN2_TX"
+          "contact": "MCAN2_TX",
+          "ball": "AC33"
         },
         {
           "n": "D26",
@@ -2792,7 +2892,8 @@
           "type": "Other",
           "signal": "MSP_4_TX_P",
           "voltage": null,
-          "contact": "MCU_ADC0_AIN4"
+          "contact": "MCU_ADC0_AIN4",
+          "ball": "P34"
         },
         {
           "n": "D55",
@@ -2800,7 +2901,8 @@
           "type": "Other",
           "signal": "MSP_4_TX_N",
           "voltage": null,
-          "contact": "MCU_ADC0_AIN5"
+          "contact": "MCU_ADC0_AIN5",
+          "ball": "R37"
         },
         {
           "n": "D56",

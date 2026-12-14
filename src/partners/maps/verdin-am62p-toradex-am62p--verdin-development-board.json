@@ -1,4 +1,5 @@
 {
+  "processor": "am62p",
   "description": "Verdin Development Board V1.1 with analog inputs, GPIO expander headers and a JTAG connector.",
   "sources": [
     {
@@ -262,10 +263,7 @@
           "signal": "JTAG_1_TMS",
           "voltage": "1.8 V",
           "contact": "X1.13 · TMS",
-          "ball": "E14",
-          "alt": [
-            "TMS"
-          ]
+          "ball": "E14"
         },
         {
           "n": 3,
@@ -281,10 +279,7 @@
           "signal": "JTAG_1_TCK",
           "voltage": "1.8 V",
           "contact": "X1.9 · TCK",
-          "ball": "C13",
-          "alt": [
-            "TCK"
-          ]
+          "ball": "C13"
         },
         {
           "n": 5,
@@ -300,10 +295,7 @@
           "signal": "JTAG_1_TDO",
           "voltage": "1.8 V",
           "contact": "X1.5 · TDO",
-          "ball": "C14",
-          "alt": [
-            "TDO"
-          ]
+          "ball": "C14"
         },
         {
           "n": 7,
@@ -319,10 +311,7 @@
           "signal": "JTAG_1_TDI",
           "voltage": "1.8 V",
           "contact": "X1.1 · TDI",
-          "ball": "E13",
-          "alt": [
-            "TDI"
-          ]
+          "ball": "E13"
         },
         {
           "n": 9,
@@ -338,10 +327,7 @@
           "signal": "JTAG_1_TRST#",
           "voltage": "1.8 V",
           "contact": "X1.3 · TRSTn",
-          "ball": "B13",
-          "alt": [
-            "TRSTn"
-          ]
+          "ball": "B13"
         }
       ],
       "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. 1.27 mm Cortex debug interface. Remove jumpers X67A–X67F before using an external debugger."

@@ -1,5 +1,6 @@
 {
-  "description": "Carrier net names. Availability and pin multiplexing depend on the module assembly. Confirm shared signals before use.",
+  "processor": "am62",
+  "description": "Carrier net names. Availability and pin multiplexing depend on the module assembly. Confirm shared signals before use. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "Symphony-Board V1.7 · tables 2-24 and 2-25",
@@ -20,6 +21,10 @@
     {
       "title": "Reference image",
       "url": "https://variscite.com/wp-content/uploads/2025/08/new_VAR-SOM-AM62.webp"
+    },
+    {
+      "title": "Variscite · Symphony V1.7D schematic, sheets 2 and 12",
+      "url": "https://variscite.com/wp-content/uploads/2019/07/Symphony-Board-Schematics.pdf#page=2"
     }
   ],
   "headers": [
@@ -33,70 +38,95 @@
           "label": "SAI#A_RXFS_PCIE#A_RESET_B",
           "type": "Audio",
           "signal": "SAI#A_RXFS_PCIE#A_RESET_B",
-          "voltage": null
+          "voltage": null,
+          "ball": "U25",
+          "contact": "J1.23",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 2,
           "label": "SPI#A_SCK",
           "type": "SPI",
           "signal": "SPI#A_SCK",
-          "voltage": null
+          "voltage": null,
+          "ball": "A20",
+          "contact": "J1.43"
         },
         {
           "n": 3,
           "label": "SAI#A_TXC",
           "type": "Audio",
           "signal": "SAI#A_TXC",
-          "voltage": null
+          "voltage": null,
+          "ball": "T24",
+          "contact": "J1.25",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 4,
           "label": "SPI#A_CS0",
           "type": "SPI",
           "signal": "SPI#A_CS0",
-          "voltage": null
+          "voltage": null,
+          "ball": "E19",
+          "contact": "J1.39"
         },
         {
           "n": 5,
           "label": "SAI#A_RXD",
           "type": "Audio",
           "signal": "SAI#A_RXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "T25",
+          "contact": "J1.21",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 6,
           "label": "SPI#A_SDI",
           "type": "SPI",
           "signal": "SPI#A_SDI",
-          "voltage": null
+          "voltage": null,
+          "ball": "A19",
+          "contact": "J1.41"
         },
         {
           "n": 7,
           "label": "SAI#A_TXD",
           "type": "Audio",
           "signal": "SAI#A_TXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "R21",
+          "contact": "J1.26",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 8,
           "label": "SPI#A_SDO",
           "type": "SPI",
           "signal": "SPI#A_SDO",
-          "voltage": null
+          "voltage": null,
+          "ball": "B19",
+          "contact": "J1.45"
         },
         {
           "n": 9,
           "label": "SAI#A_TXFS",
           "type": "Audio",
           "signal": "SAI#A_TXFS",
-          "voltage": null
+          "voltage": null,
+          "ball": "T22",
+          "contact": "J1.24",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 10,
           "label": "I2C#B_SCL",
           "type": "I2C",
           "signal": "I2C#B_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "K22",
+          "contact": "J1.174"
         },
         {
           "n": 11,
@@ -104,42 +134,54 @@
           "type": "Audio",
           "signal": "SAI#A_RXC_USDHC1_RESET_B",
           "voltage": null,
-          "note": "Also used for SD card power control."
+          "note": "Also used for SD card power control. Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises.",
+          "ball": "U24",
+          "contact": "J1.22"
         },
         {
           "n": 12,
           "label": "I2C#B_SDA",
           "type": "I2C",
           "signal": "I2C#B_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "K24",
+          "contact": "J1.176"
         },
         {
           "n": 13,
           "label": "I2C#C_SCL",
           "type": "I2C",
           "signal": "I2C#C_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "B17",
+          "contact": "J1.92"
         },
         {
           "n": 14,
           "label": "I2C#A_SCL",
           "type": "I2C",
           "signal": "I2C#A_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "B16",
+          "contact": "J1.88"
         },
         {
           "n": 15,
           "label": "I2C#C_SDA",
           "type": "I2C",
           "signal": "I2C#C_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "A17",
+          "contact": "J1.90"
         },
         {
           "n": 16,
           "label": "I2C#A_SDA",
           "type": "I2C",
           "signal": "I2C#A_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "A16",
+          "contact": "J1.87"
         },
         {
           "n": 17,
@@ -147,7 +189,9 @@
           "type": "GPIO",
           "signal": "J1.72-USB3_INTB",
           "voltage": null,
-          "note": "Shared with a USB interrupt function."
+          "note": "Shared with a USB interrupt function.",
+          "ball": "D20",
+          "contact": "J1.72"
         },
         {
           "n": 18,
@@ -184,70 +228,94 @@
           "label": "PWM#B_CPT_INT",
           "type": "PWM",
           "signal": "PWM#B_CPT_INT",
-          "voltage": null
+          "voltage": null,
+          "ball": "C13",
+          "contact": "J1.68"
         },
         {
           "n": 2,
           "label": "PWM#C",
           "type": "PWM",
           "signal": "PWM#C",
-          "voltage": null
+          "voltage": null,
+          "ball": "E18",
+          "contact": "J1.69"
         },
         {
           "n": 3,
           "label": "UART#A_TX",
           "type": "UART",
           "signal": "UART#A_TX",
-          "voltage": null
+          "voltage": null,
+          "ball": "C17",
+          "contact": "J1.124"
         },
         {
           "n": 4,
           "label": "UART#BT_TX",
           "type": "UART",
           "signal": "UART#BT_TX",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA25",
+          "contact": "J1.52"
         },
         {
           "n": 5,
           "label": "UART#A_RX",
           "type": "UART",
           "signal": "UART#A_RX",
-          "voltage": null
+          "voltage": null,
+          "ball": "V25",
+          "contact": "J1.175"
         },
         {
           "n": 6,
           "label": "UART#BT_RX",
           "type": "UART",
           "signal": "UART#BT_RX",
-          "voltage": null
+          "voltage": null,
+          "ball": "Y23",
+          "contact": "J1.53"
         },
         {
           "n": 7,
           "label": "UART#B_TX",
           "type": "UART",
           "signal": "UART#B_TX",
-          "voltage": null
+          "voltage": null,
+          "ball": "R25",
+          "contact": "J1.171",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 8,
           "label": "UART#BT_CTS_B",
           "type": "UART",
           "signal": "UART#BT_CTS_B",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA24",
+          "contact": "J1.51",
+          "note": "The module table interchanges the GPIO names for pins 50 and 51. The VOUT signal and ball agree with GPIO0_58 in the TI ALW table."
         },
         {
           "n": 9,
           "label": "UART#B_RX",
           "type": "UART",
           "signal": "UART#B_RX",
-          "voltage": null
+          "voltage": null,
+          "ball": "R24",
+          "contact": "J1.115",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 10,
           "label": "UART#BT_RTS_B",
           "type": "UART",
           "signal": "UART#BT_RTS_B",
-          "voltage": null
+          "voltage": null,
+          "ball": "AB25",
+          "contact": "J1.50",
+          "note": "The module table interchanges the GPIO names for pins 50 and 51. The VOUT signal and ball agree with GPIO0_57 in the TI ALW table."
         }
       ],
       "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. PWM#B is shared with touch interrupt. Bluetooth routing depends on module options."

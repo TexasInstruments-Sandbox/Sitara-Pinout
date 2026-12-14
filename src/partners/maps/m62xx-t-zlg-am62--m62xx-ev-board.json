@@ -1,5 +1,6 @@
 {
-  "description": "M62xx-T with M62xx-EV-Board. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "processor": "am62",
+  "description": "M62xx-T with M62xx-EV-Board. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "ZLG evaluation board · Interface definitions",
@@ -61,10 +62,7 @@
           "signal": "MERR",
           "voltage": "1.8 V",
           "ball": "D1",
-          "note": "Module contact A22 · MCU_ERRORn.",
-          "alt": [
-            "MCU_ERRORn"
-          ]
+          "note": "Module contact A22 · MCU_ERRORn."
         },
         {
           "n": 7,
@@ -169,10 +167,7 @@
           "signal": "WSCL",
           "voltage": "3.3 V",
           "ball": "B9",
-          "note": "Module contact D14 · WKUP_I2C0_SCL.",
-          "alt": [
-            "WKUP_I2C0_SCL"
-          ]
+          "note": "Module contact D14 · WKUP_I2C0_SCL."
         },
         {
           "n": 16,
@@ -181,10 +176,7 @@
           "signal": "WSDA",
           "voltage": "3.3 V",
           "ball": "A9",
-          "note": "Module contact D12 · WKUP_I2C0_SDA.",
-          "alt": [
-            "WKUP_I2C0_SDA"
-          ]
+          "note": "Module contact D12 · WKUP_I2C0_SDA."
         },
         {
           "n": 17,
@@ -301,10 +293,7 @@
           "signal": "0CK",
           "voltage": "3.3 V",
           "ball": "A14",
-          "note": "Module contact C2 · SPI0_CLK.",
-          "alt": [
-            "SPI0_CLK"
-          ]
+          "note": "Module contact C2 · SPI0_CLK."
         },
         {
           "n": 27,

@@ -1,5 +1,6 @@
 {
-  "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "processor": "am62",
+  "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "ZLG module datasheet · Pin definitions",

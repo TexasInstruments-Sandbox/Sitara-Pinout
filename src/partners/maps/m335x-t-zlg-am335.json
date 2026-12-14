@@ -1,4 +1,5 @@
 {
+  "processor": "am335",
   "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {
@@ -480,7 +481,8 @@
           "type": "Other",
           "signal": "GPMC_A9",
           "voltage": "3.3 V",
-          "ball": "U16"
+          "ball": "U16",
+          "note": "Mode 3 uses MMC2_DAT7 or RMII2_CRS_DV. On silicon revision 2.0 and later, SMA2[0] selects the function."
         },
         {
           "n": "A60",

@@ -1,4 +1,5 @@
 {
+  "processor": "am62p",
   "description": "Carrier net names. Availability and pin multiplexing depend on the module assembly. Confirm shared signals before use.",
   "sources": [
     {
@@ -147,7 +148,9 @@
           "type": "GPIO",
           "signal": "J1.72-USB3_INTB",
           "voltage": null,
-          "note": "Shared with a USB interrupt function."
+          "note": "Shared with a USB interrupt function. Assembly options include no ALP → MCASP0_AFSX, ALP → MCASP0_AXR1.",
+          "ball": "F25",
+          "contact": "J1.72"
         },
         {
           "n": 18,

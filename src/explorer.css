@@ -414,6 +414,14 @@ dd {
     padding-bottom: 10px;
   }
 }
+.signal-mode {
+  font-size: 0.76em;
+  color: #465364;
+  background: #edf1f5;
+  padding: 0.18em 0.48em;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
 .mode-matches {
   display: grid;
   gap: 0.36em;

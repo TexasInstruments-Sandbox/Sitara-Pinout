@@ -1,4 +1,5 @@
 {
+  "processor": "am64",
   "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {

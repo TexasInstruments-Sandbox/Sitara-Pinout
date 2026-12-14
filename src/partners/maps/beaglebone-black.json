@@ -1357,7 +1357,8 @@
           "voltage": "3.3 V",
           "supply": "VDDSHV6",
           "padVoltage": "3.3 V",
-          "note": "Active-low bidirectional warm reset. Use open-drain signaling. Boot straps are sampled at power-up."
+          "note": "Active-low bidirectional warm reset. Use open-drain signaling. Boot straps are sampled at power-up.",
+          "muxSignal": "NRESETIN_OUT"
         },
         {
           "n": 11,
@@ -2489,7 +2490,8 @@
           "voltage": "3.3 V",
           "supply": "VDDSHV6",
           "padVoltage": "3.3 V",
-          "note": "Clock return tied to TCK on pin 11."
+          "note": "Clock return tied to TCK on pin 11.",
+          "muxSignal": "TCK"
         },
         {
           "n": 10,
@@ -2568,7 +2570,8 @@
           "voltage": "3.3 V",
           "supply": "VDDSHV6",
           "padVoltage": "3.3 V",
-          "note": "Active-low system reset shared with P9 pin 10. Use open-drain signaling."
+          "note": "Active-low system reset shared with P9 pin 10. Use open-drain signaling.",
+          "muxSignal": "NRESETIN_OUT"
         },
         {
           "n": 16,

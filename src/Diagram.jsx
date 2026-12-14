@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { ChevronDown } from 'lucide-react'
-import { matchedField, modesFor, supports, primaryType, types } from './pins'
+import { matchedField, modeLabel, modesFor, primaryType, signalFunction, supports, types } from './pins'
 import { screenRows } from './layout'
 import { SmallSocket } from './SmallSocket'
 import { Connector } from './Connector'
@@ -18,6 +18,10 @@ function PinSearch({ board, header, select }) {
   function change(q) {
     setQuery(q)
     setActive(0)
+  }
+  function resultLabel(pin, field) {
+    const name = field === pin.label ? signalFunction(pin) : field
+    return [field !== pin.label && field, modeLabel(pin, name)].filter(Boolean).join(' · ')
   }
   function choose({ h, p }) {
     change('')
@@ -71,7 +75,7 @@ function PinSearch({ board, header, select }) {
                 {h.id}.{p.n}
               </span>
               <strong>{p.label}</strong>
-              {field !== p.label && <small>{field}</small>}
+              <small>{resultLabel(p, field)}</small>
             </button>
           ))}
           {!matches.length && <p>No pins found on {board.name}.</p>}

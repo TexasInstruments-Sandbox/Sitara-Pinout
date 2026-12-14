@@ -1,5 +1,6 @@
 {
-  "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "processor": "am62-amc",
+  "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details. Ball coordinates follow the AMC equivalents in Octavo’s mapping sheet. PRU functions are omitted pending confirmation of the fitted part.",
   "sources": [
     {
       "title": "Octavo Systems · ball mapping spreadsheet",
@@ -509,10 +510,7 @@
           "signal": "TRSTN",
           "type": "JTAG",
           "voltage": null,
-          "ball": "A11",
-          "alt": [
-            "TRSTN"
-          ]
+          "ball": "A11"
         },
         {
           "n": "C10",

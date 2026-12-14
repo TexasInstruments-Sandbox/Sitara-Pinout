@@ -1417,7 +1417,8 @@
           "supply": "VDDSHV0",
           "padVoltage": "3.3 V",
           "voltage": "3.3 V",
-          "voltageNote": "The guide lists VDDSHV0 twice. Schematic sheet 14 and the PCB netlist tie U12 balls F15 and G14 to SoC_DVDD3V3."
+          "voltageNote": "The guide lists VDDSHV0 twice. Schematic sheet 14 and the PCB netlist tie U12 balls F15 and G14 to SoC_DVDD3V3.",
+          "muxSignal": "RESETSTATz"
         },
         {
           "n": 5,
@@ -1437,7 +1438,8 @@
           "supply": "VDDSHV0",
           "padVoltage": "3.3 V",
           "voltage": "3.3 V",
-          "voltageNote": "The guide lists VDDSHV0 twice. Schematic sheet 14 and the PCB netlist tie U12 balls F15 and G14 to SoC_DVDD3V3."
+          "voltageNote": "The guide lists VDDSHV0 twice. Schematic sheet 14 and the PCB netlist tie U12 balls F15 and G14 to SoC_DVDD3V3.",
+          "muxSignal": "EXTINTn"
         },
         {
           "n": 6,
@@ -1958,7 +1960,8 @@
           "supply": "VDDS_OSC0",
           "padVoltage": "1.8 V",
           "voltage": "3.3 V",
-          "voltageNote": "The header reset has a 3.3 V pull-up. U90 and U72 route the request to the 1.8 V MCU_PORz input."
+          "voltageNote": "The header reset has a 3.3 V pull-up. U90 and U72 route the request to the 1.8 V MCU_PORz input.",
+          "muxSignal": "MCU_PORz"
         },
         {
           "n": 16,

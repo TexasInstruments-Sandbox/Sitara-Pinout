@@ -1,5 +1,6 @@
 {
-  "description": "Contact names and levels follow the module manual. Verify switchable I/O supplies and variant-specific routing against the schematic.",
+  "processor": "am62",
+  "description": "Contact names and levels follow the module manual. Verify switchable I/O supplies and variant-specific routing against the schematic. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "TQMa62xx user manual · Connector pin assignments",

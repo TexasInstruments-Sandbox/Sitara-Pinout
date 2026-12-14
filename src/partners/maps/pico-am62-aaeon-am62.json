@@ -1,5 +1,6 @@
 {
-  "description": "Pico-ITX board with an eight-pin 3.3 V expansion header, four industrial serial ports, CAN FD and two Mini Card sockets. Pin diagrams follow the AAEON connector drawings.",
+  "processor": "am62",
+  "description": "Pico-ITX board with an eight-pin 3.3 V expansion header, four industrial serial ports, CAN FD and two Mini Card sockets. Pin diagrams follow the AAEON connector drawings. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "AAEON PICO-AM62 · 2nd edition, connector positions",
@@ -32,6 +33,14 @@
     {
       "title": "Rear photograph",
       "url": "https://dam.ti.com/transform/df5e0cd9-60b1-49ea-a5e2-3a2421772c25/AAEON-3P-PICOAM62-bottom"
+    },
+    {
+      "title": "AAEON · MMC1 block diagram and MicroSD connector",
+      "url": "https://newdata.aaeon.com.tw/download/MANUAL/PICO-AM62%20Manual%202nd%20Ed.pdf#page=18"
+    },
+    {
+      "title": "AAEON · Mini Card reset controls, §3.3.5",
+      "url": "https://newdata.aaeon.com.tw/download/MANUAL/PICO-AM62%20Manual%202nd%20Ed.pdf#page=69"
     }
   ],
   "headers": [
@@ -92,7 +101,9 @@
           "label": "SPI0_CS0",
           "type": "SPI",
           "voltage": "3.3 V",
-          "signal": "SPI0_CS0"
+          "signal": "SPI0_CS0",
+          "ball": "A13",
+          "supply": "VDDSHV0"
         },
         {
           "n": 8,
@@ -112,14 +123,7 @@
             "GPIO1_16": 7,
             "EHRPWM_TZn_IN5": 9
           },
-          "gpio": "GPIO1_16",
-          "alt": [
-            "SPI0_CS1",
-            "CP_GEMAC_CPTS0_TS_COMP",
-            "EHRPWM0_B",
-            "ECAP0_IN_APWM_OUT",
-            "EHRPWM_TZn_IN5"
-          ]
+          "gpio": "GPIO1_16"
         }
       ]
     },
@@ -1118,7 +1122,8 @@
           "label": "PERST1#",
           "type": "Other",
           "voltage": "3.3 V",
-          "signal": "PERST1#"
+          "signal": "PERST1#",
+          "note": "AAEON documents reset control via gpiochip1 line 6 in its Linux image. The processor ball and intervening circuitry are unconfirmed."
         },
         {
           "n": 23,
@@ -1490,7 +1495,8 @@
           "label": "PERST2#",
           "type": "Other",
           "voltage": "3.3 V",
-          "signal": "PERST2#"
+          "signal": "PERST2#",
+          "note": "AAEON documents reset control via gpiochip1 line 7 in its Linux image. The processor ball and intervening circuitry are unconfirmed."
         },
         {
           "n": 23,
@@ -1720,21 +1726,30 @@
           "label": "SD_DAT2",
           "type": "Other",
           "voltage": "3.3 V",
-          "signal": "SD_DAT2"
+          "signal": "SD_DAT2",
+          "ball": "C21",
+          "supply": "VDDSHV5",
+          "muxSignal": "MMC1_DAT2"
         },
         {
           "n": 2,
           "label": "SD_DAT3",
           "type": "Other",
           "voltage": "3.3 V",
-          "signal": "SD_DAT3"
+          "signal": "SD_DAT3",
+          "ball": "D22",
+          "supply": "VDDSHV5",
+          "muxSignal": "MMC1_DAT3"
         },
         {
           "n": 3,
           "label": "SD_CMD",
           "type": "Other",
           "voltage": "3.3 V",
-          "signal": "SD_CMD"
+          "signal": "SD_CMD",
+          "ball": "A21",
+          "supply": "VDDSHV5",
+          "muxSignal": "MMC1_CMD"
         },
         {
           "n": 4,
@@ -1749,7 +1764,10 @@
           "label": "SD_CLK",
           "type": "Other",
           "voltage": "3.3 V",
-          "signal": "SD_CLK"
+          "signal": "SD_CLK",
+          "ball": "B22",
+          "supply": "VDDSHV5",
+          "muxSignal": "MMC1_CLK"
         },
         {
           "n": 6,
@@ -1764,14 +1782,20 @@
           "label": "SD_DAT0",
           "type": "Other",
           "voltage": "3.3 V",
-          "signal": "SD_DAT0"
+          "signal": "SD_DAT0",
+          "ball": "A22",
+          "supply": "VDDSHV5",
+          "muxSignal": "MMC1_DAT0"
         },
         {
           "n": 8,
           "label": "SD_DAT1",
           "type": "Other",
           "voltage": "3.3 V",
-          "signal": "SD_DAT1"
+          "signal": "SD_DAT1",
+          "ball": "B21",
+          "supply": "VDDSHV5",
+          "muxSignal": "MMC1_DAT1"
         }
       ]
     }

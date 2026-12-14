@@ -1,5 +1,7 @@
 import modules from './partners/catalog.json'
 import { listProducts, vendorOrder } from './partners'
+import { withProcessor } from './processor'
+const tables = import.meta.glob('./processors/*.json', { import: 'default' })
 const maps = import.meta.glob('./partners/maps/*.json', { import: 'default' })
 const files = import.meta.glob('./data/*.json', { eager: true, import: 'default' })
 const ids = [
@@ -46,7 +48,10 @@ export const boards = vendors.flatMap((vendor) =>
 // hundreds of contacts with many alternate signals each.
 const loaded = new Map()
 export async function loadMap(id) {
-  const data = await maps['./partners/maps/' + id + '.json']()
+  const map = await maps['./partners/maps/' + id + '.json']()
+  const data = map.processor
+    ? withProcessor(map, await tables['./processors/' + map.processor + '.json']())
+    : map
   loaded.set(id, { ...boards.find((b) => b.id === id), ...data })
 }
 

@@ -1,4 +1,5 @@
 {
+  "processor": "am57",
   "description": "Reference pinout for TQMa5728. See Table 6 for differences between processor variants.",
   "sources": [
     {
@@ -1131,10 +1132,7 @@
           "type": "Other",
           "signal": "PR1_MII1_CRS / RGMII1_RXD0",
           "voltage": "3.3 V",
-          "ball": "A4",
-          "alt": [
-            "RGMII1_RXD0"
-          ]
+          "ball": "A4"
         },
         {
           "n": 24,
@@ -1150,10 +1148,7 @@
           "type": "Other",
           "signal": "PR1_MII1_COL / RGMII1_RXD1",
           "voltage": "3.3 V",
-          "ball": "B5",
-          "alt": [
-            "RGMII1_RXD1"
-          ]
+          "ball": "B5"
         },
         {
           "n": 26,
@@ -1168,10 +1163,7 @@
           "type": "Other",
           "signal": "PR1_MII1_RXLINK / RGMII1_RXD2",
           "voltage": "3.3 V",
-          "ball": "B4",
-          "alt": [
-            "RGMII1_RXD2"
-          ]
+          "ball": "B4"
         },
         {
           "n": 28,
@@ -1179,10 +1171,7 @@
           "type": "Other",
           "signal": "PR1_MII1_TXD1 / RGMII1_TXC",
           "voltage": "3.3 V",
-          "ball": "D5",
-          "alt": [
-            "RGMII1_TXC"
-          ]
+          "ball": "D5"
         },
         {
           "n": 29,
@@ -1190,10 +1179,7 @@
           "type": "Other",
           "signal": "PR1_MII1_RXER / RGMII1_RXD3",
           "voltage": "3.3 V",
-          "ball": "B3",
-          "alt": [
-            "RGMII1_RXD3"
-          ]
+          "ball": "B3"
         },
         {
           "n": 30,
@@ -1201,10 +1187,7 @@
           "type": "Other",
           "signal": "PR1_MII1_TXD0 / RGMII1_TXCTL",
           "voltage": "3.3 V",
-          "ball": "C2",
-          "alt": [
-            "RGMII1_TXCTL"
-          ]
+          "ball": "C2"
         },
         {
           "n": 31,
@@ -1227,10 +1210,7 @@
           "type": "Other",
           "signal": "PR1_MII1_RXD2 / RGMII1_TXD0",
           "voltage": "3.3 V",
-          "ball": "D6",
-          "alt": [
-            "RGMII1_TXD0"
-          ]
+          "ball": "D6"
         },
         {
           "n": 34,
@@ -1246,10 +1226,7 @@
           "type": "Other",
           "signal": "PR1_MII1_RXD3 / RGMII1_TXD1",
           "voltage": "3.3 V",
-          "ball": "B2",
-          "alt": [
-            "RGMII1_TXD1"
-          ]
+          "ball": "B2"
         },
         {
           "n": 36,
@@ -1257,10 +1234,7 @@
           "type": "Other",
           "signal": "PR1_MII1_RXD0 / RGMII1_RXCTL",
           "voltage": "3.3 V",
-          "ball": "A3",
-          "alt": [
-            "RGMII1_RXCTL"
-          ]
+          "ball": "A3"
         },
         {
           "n": 37,
@@ -1268,10 +1242,7 @@
           "type": "Other",
           "signal": "PR1_MII1_RXDV / RGMII1_TXD2",
           "voltage": "3.3 V",
-          "ball": "C4",
-          "alt": [
-            "RGMII1_TXD2"
-          ]
+          "ball": "C4"
         },
         {
           "n": 38,
@@ -1279,10 +1250,7 @@
           "type": "Other",
           "signal": "PR1_MII1_RXD1 / RGMII1_RXC",
           "voltage": "3.3 V",
-          "ball": "C5",
-          "alt": [
-            "RGMII1_RXC"
-          ]
+          "ball": "C5"
         },
         {
           "n": 39,
@@ -1290,10 +1258,7 @@
           "type": "Other",
           "signal": "PR1_MII1_MR_CLK / RGMII1_TXD3",
           "voltage": "3.3 V",
-          "ball": "C3",
-          "alt": [
-            "RGMII1_TXD3"
-          ]
+          "ball": "C3"
         },
         {
           "n": 40,
@@ -2001,10 +1966,7 @@
           "type": "Other",
           "signal": "PR1_MII0_MT_CLK / RGMII0_RXC",
           "voltage": "3.3 V",
-          "ball": "U5",
-          "alt": [
-            "RGMII0_RXC"
-          ]
+          "ball": "U5"
         },
         {
           "n": 45,
@@ -2037,10 +1999,7 @@
           "type": "Other",
           "signal": "PR1_MII0_TXD3 / RGMII0_RXCTL",
           "voltage": "3.3 V",
-          "ball": "V5",
-          "alt": [
-            "RGMII0_RXCTL"
-          ]
+          "ball": "V5"
         },
         {
           "n": 49,
@@ -2064,10 +2023,7 @@
           "type": "Other",
           "signal": "PR1_MII0_RXER / RGMII0_TXD2",
           "voltage": "3.3 V",
-          "ball": "U7",
-          "alt": [
-            "RGMII0_TXD2"
-          ]
+          "ball": "U7"
         },
         {
           "n": 52,
@@ -2075,10 +2031,7 @@
           "type": "Other",
           "signal": "PR1_MII0_TXD0 / RGMII0_RXD0",
           "voltage": "3.3 V",
-          "ball": "W2",
-          "alt": [
-            "RGMII0_RXD0"
-          ]
+          "ball": "W2"
         },
         {
           "n": 53,
@@ -2086,10 +2039,7 @@
           "type": "Other",
           "signal": "PR1_MII0_CRS / RGMII0_TXD3",
           "voltage": "3.3 V",
-          "ball": "V7",
-          "alt": [
-            "RGMII0_TXD3"
-          ]
+          "ball": "V7"
         },
         {
           "n": 54,
@@ -2097,10 +2047,7 @@
           "type": "Other",
           "signal": "PR1_MII0_TXD1 / RGMII0_RXD1",
           "voltage": "3.3 V",
-          "ball": "Y2",
-          "alt": [
-            "RGMII0_RXD1"
-          ]
+          "ball": "Y2"
         },
         {
           "n": 55,
@@ -2108,10 +2055,7 @@
           "type": "Other",
           "signal": "PR1_MII0_RXD0 / RGMII0_TXD0",
           "voltage": "3.3 V",
-          "ball": "U6",
-          "alt": [
-            "RGMII0_TXD0"
-          ]
+          "ball": "U6"
         },
         {
           "n": 56,
@@ -2119,10 +2063,7 @@
           "type": "Other",
           "signal": "PR1_MII0_TXD2 / RGMII0_RXD3",
           "voltage": "3.3 V",
-          "ball": "V4",
-          "alt": [
-            "RGMII0_RXD3"
-          ]
+          "ball": "V4"
         },
         {
           "n": 57,
@@ -2130,10 +2071,7 @@
           "type": "Other",
           "signal": "PR1_MII0_RXD1 / RGMII0_TXD1",
           "voltage": "3.3 V",
-          "ball": "V6",
-          "alt": [
-            "RGMII0_TXD1"
-          ]
+          "ball": "V6"
         },
         {
           "n": 58,
@@ -2141,10 +2079,7 @@
           "type": "Other",
           "signal": "PR1_MII0_TXEN / RGMII0_RXD2",
           "voltage": "3.3 V",
-          "ball": "V3",
-          "alt": [
-            "RGMII0_RXD2"
-          ]
+          "ball": "V3"
         },
         {
           "n": 59,
@@ -2166,10 +2101,7 @@
           "type": "Other",
           "signal": "PR1_MII0_RXD3 / RGMII0_TXC",
           "voltage": "3.3 V",
-          "ball": "W9",
-          "alt": [
-            "RGMII0_TXC"
-          ]
+          "ball": "W9"
         },
         {
           "n": 62,
@@ -2185,10 +2117,7 @@
           "type": "Other",
           "signal": "PR1_MII0_RXD2 / RGMII0_TXCTL",
           "voltage": "3.3 V",
-          "ball": "V9",
-          "alt": [
-            "RGMII0_TXCTL"
-          ]
+          "ball": "V9"
         },
         {
           "n": 64,

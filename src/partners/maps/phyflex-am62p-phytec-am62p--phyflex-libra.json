@@ -1,4 +1,5 @@
 {
+  "processor": "am62p",
   "description": "phyFLEX-AM62P with phyFLEX-Libra. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {
@@ -39,7 +40,9 @@
           "label": "TRST",
           "type": "JTAG",
           "signal": "TRST",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "B13",
+          "muxSignal": "TRSTn"
         },
         {
           "n": 4,
@@ -53,7 +56,8 @@
           "label": "TDI",
           "type": "JTAG",
           "signal": "TDI",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "E13"
         },
         {
           "n": 6,
@@ -67,7 +71,8 @@
           "label": "TMS",
           "type": "JTAG",
           "signal": "TMS",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "E14"
         },
         {
           "n": 8,
@@ -81,7 +86,8 @@
           "label": "TCK",
           "type": "JTAG",
           "signal": "TCK",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "C13"
         },
         {
           "n": 10,
@@ -109,7 +115,8 @@
           "label": "TDO",
           "type": "JTAG",
           "signal": "TDO",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "C14"
         },
         {
           "n": 14,

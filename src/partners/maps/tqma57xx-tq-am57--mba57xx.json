@@ -1,4 +1,5 @@
 {
+  "processor": "am57",
   "description": "Headers follow the carrier manual. Check the silkscreen for orientation and verify the voltage of any unlabeled signal.",
   "sources": [
     {
@@ -12,6 +13,10 @@
     {
       "title": "Reference image",
       "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa57xx/MBa57xx.UM.0101.pdf"
+    },
+    {
+      "title": "TQMa57xx user manual · Connector pin assignments",
+      "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa57xx/TQMa57xx.UM.0105.pdf#page=12"
     }
   ],
   "headers": [
@@ -31,119 +36,136 @@
           "label": "PR2_MII0_RXD[0]",
           "type": "Other",
           "signal": "PR2_MII0_RXD[0]",
-          "voltage": null
+          "voltage": null,
+          "ball": "C15"
         },
         {
           "n": 3,
           "label": "PR2_MDIO_DATA",
           "type": "Other",
           "signal": "PR2_MDIO_DATA",
-          "voltage": null
+          "voltage": null,
+          "ball": "D14"
         },
         {
           "n": 4,
           "label": "PR2_MII0_RXD[1]",
           "type": "Other",
           "signal": "PR2_MII0_RXD[1]",
-          "voltage": null
+          "voltage": null,
+          "ball": "A18"
         },
         {
           "n": 5,
           "label": "PR2_MDIO_MDCLK",
           "type": "Other",
           "signal": "PR2_MDIO_MDCLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "C14"
         },
         {
           "n": 6,
           "label": "PR2_MII0_RXD[2]",
           "type": "Other",
           "signal": "PR2_MII0_RXD[2]",
-          "voltage": null
+          "voltage": null,
+          "ball": "A19"
         },
         {
           "n": 7,
           "label": "PR2_MII0_COL",
           "type": "Other",
           "signal": "PR2_MII0_COL",
-          "voltage": null
+          "voltage": null,
+          "ball": "F15"
         },
         {
           "n": 8,
           "label": "PR2_MII0_RXD[3]",
           "type": "Other",
           "signal": "PR2_MII0_RXD[3]",
-          "voltage": null
+          "voltage": null,
+          "ball": "F14"
         },
         {
           "n": 9,
           "label": "PR2_MII0_CRS",
           "type": "Other",
           "signal": "PR2_MII0_CRS",
-          "voltage": null
+          "voltage": null,
+          "ball": "B18"
         },
         {
           "n": 10,
           "label": "PR2_MII0_MT_CLK",
           "type": "Other",
           "signal": "PR2_MII0_MT_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "F12"
         },
         {
           "n": 11,
           "label": "PR2_MII0_MR_CLK",
           "type": "Other",
           "signal": "PR2_MII0_MR_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "A13"
         },
         {
           "n": 12,
           "label": "PR2_MII0_TXD[0]",
           "type": "Other",
           "signal": "PR2_MII0_TXD[0]",
-          "voltage": null
+          "voltage": null,
+          "ball": "E14"
         },
         {
           "n": 13,
           "label": "PR2_MII0_RXDV",
           "type": "Other",
           "signal": "PR2_MII0_RXDV",
-          "voltage": null
+          "voltage": null,
+          "ball": "G14"
         },
         {
           "n": 14,
           "label": "PR2_MII0_TXD[1]",
           "type": "Other",
           "signal": "PR2_MII0_TXD[1]",
-          "voltage": null
+          "voltage": null,
+          "ball": "A12"
         },
         {
           "n": 15,
           "label": "PR2_MII0_RXER",
           "type": "Other",
           "signal": "PR2_MII0_RXER",
-          "voltage": null
+          "voltage": null,
+          "ball": "G12"
         },
         {
           "n": 16,
           "label": "PR2_MII0_TXD[2]",
           "type": "Other",
           "signal": "PR2_MII0_TXD[2]",
-          "voltage": null
+          "voltage": null,
+          "ball": "B13"
         },
         {
           "n": 17,
           "label": "PR2_MII0_RXLINK",
           "type": "Other",
           "signal": "PR2_MII0_RXLINK",
-          "voltage": null
+          "voltage": null,
+          "ball": "A16"
         },
         {
           "n": 18,
           "label": "PR2_MII0_TXD[3]",
           "type": "Other",
           "signal": "PR2_MII0_TXD[3]",
-          "voltage": null
+          "voltage": null,
+          "ball": "A11"
         },
         {
           "n": 19,
@@ -157,7 +179,8 @@
           "label": "PR2_MII0_TXEN",
           "type": "Other",
           "signal": "PR2_MII0_TXEN",
-          "voltage": null
+          "voltage": null,
+          "ball": "B12"
         }
       ],
       "note": "PDF page 44. Follow the pin 1 mark on X13. Shared signals may already be in use.",
@@ -179,119 +202,136 @@
           "label": "PR2_MII1_RXD[0]",
           "type": "Other",
           "signal": "PR2_MII1_RXD[0]",
-          "voltage": null
+          "voltage": null,
+          "ball": "AB5"
         },
         {
           "n": 3,
           "label": "PR2_MDIO_DATA",
           "type": "Other",
           "signal": "PR2_MDIO_DATA",
-          "voltage": null
+          "voltage": null,
+          "ball": "D14"
         },
         {
           "n": 4,
           "label": "PR2_MII1_RXD[1]",
           "type": "Other",
           "signal": "PR2_MII1_RXD[1]",
-          "voltage": null
+          "voltage": null,
+          "ball": "AB8"
         },
         {
           "n": 5,
           "label": "PR2_MDIO_MDCLK",
           "type": "Other",
           "signal": "PR2_MDIO_MDCLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "C14"
         },
         {
           "n": 6,
           "label": "PR2_MII1_RXD[2]",
           "type": "Other",
           "signal": "PR2_MII1_RXD[2]",
-          "voltage": null
+          "voltage": null,
+          "ball": "AD6"
         },
         {
           "n": 7,
           "label": "PR2_MII1_COL",
           "type": "Other",
           "signal": "PR2_MII1_COL",
-          "voltage": null
+          "voltage": null,
+          "ball": "D18"
         },
         {
           "n": 8,
           "label": "PR2_MII1_RXD[3]",
           "type": "Other",
           "signal": "PR2_MII1_RXD[3]",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC8"
         },
         {
           "n": 9,
           "label": "PR2_MII1_CRS",
           "type": "Other",
           "signal": "PR2_MII1_CRS",
-          "voltage": null
+          "voltage": null,
+          "ball": "E17"
         },
         {
           "n": 10,
           "label": "PR2_MII1_MT_CLK",
           "type": "Other",
           "signal": "PR2_MII1_MT_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC5"
         },
         {
           "n": 11,
           "label": "PR2_MII1_MR_CLK",
           "type": "Other",
           "signal": "PR2_MII1_MR_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC9"
         },
         {
           "n": 12,
           "label": "PR2_MII1_TXD[0]",
           "type": "Other",
           "signal": "PR2_MII1_TXD[0]",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC6"
         },
         {
           "n": 13,
           "label": "PR2_MII1_RXDV",
           "type": "Other",
           "signal": "PR2_MII1_RXDV",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC3"
         },
         {
           "n": 14,
           "label": "PR2_MII1_TXD[1]",
           "type": "Other",
           "signal": "PR2_MII1_TXD[1]",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC7"
         },
         {
           "n": 15,
           "label": "PR2_MII1_RXER",
           "type": "Other",
           "signal": "PR2_MII1_RXER",
-          "voltage": null
+          "voltage": null,
+          "ball": "B19"
         },
         {
           "n": 16,
           "label": "PR2_MII1_TXD[2]",
           "type": "Other",
           "signal": "PR2_MII1_TXD[2]",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC4"
         },
         {
           "n": 17,
           "label": "PR2_MII1_RXLINK",
           "type": "Other",
           "signal": "PR2_MII1_RXLINK",
-          "voltage": null
+          "voltage": null,
+          "ball": "C17"
         },
         {
           "n": 18,
           "label": "PR2_MII1_TXD[3]",
           "type": "Other",
           "signal": "PR2_MII1_TXD[3]",
-          "voltage": null
+          "voltage": null,
+          "ball": "AD4"
         },
         {
           "n": 19,
@@ -305,7 +345,8 @@
           "label": "PR2_MII1_TXEN",
           "type": "Other",
           "signal": "PR2_MII1_TXEN",
-          "voltage": null
+          "voltage": null,
+          "ball": "AB4"
         }
       ],
       "note": "PDF page 44. Follow the pin 1 mark on X12. Shared signals may already be in use.",
@@ -376,56 +417,64 @@
           "label": "PR1_PRU0_GPI1_AH3",
           "type": "GPIO",
           "signal": "PR1_PRU0_GPI1_AH3",
-          "voltage": null
+          "voltage": null,
+          "ball": "AH3"
         },
         {
           "n": 10,
           "label": "PR1_PRU0_GPO5_AG4",
           "type": "GPIO",
           "signal": "PR1_PRU0_GPO5_AG4",
-          "voltage": null
+          "voltage": null,
+          "ball": "AG4"
         },
         {
           "n": 11,
           "label": "PR1_PRU0_GPI2_AH5",
           "type": "GPIO",
           "signal": "PR1_PRU0_GPI2_AH5",
-          "voltage": null
+          "voltage": null,
+          "ball": "AH5"
         },
         {
           "n": 12,
           "label": "PR1_PRU0_GPO6_AG2",
           "type": "GPIO",
           "signal": "PR1_PRU0_GPO6_AG2",
-          "voltage": null
+          "voltage": null,
+          "ball": "AG2"
         },
         {
           "n": 13,
           "label": "PR1_PRU0_GPI3_AG6",
           "type": "GPIO",
           "signal": "PR1_PRU0_GPI3_AG6",
-          "voltage": null
+          "voltage": null,
+          "ball": "AG6"
         },
         {
           "n": 14,
           "label": "PR1_PRU0_GPO7_AG3",
           "type": "GPIO",
           "signal": "PR1_PRU0_GPO7_AG3",
-          "voltage": null
+          "voltage": null,
+          "ball": "AG3"
         },
         {
           "n": 15,
           "label": "PR1_PRU0_GPI4_AH4",
           "type": "GPIO",
           "signal": "PR1_PRU0_GPI4_AH4",
-          "voltage": null
+          "voltage": null,
+          "ball": "AH4"
         },
         {
           "n": 16,
           "label": "PR1_PRU0_GPO8_AG5",
           "type": "GPIO",
           "signal": "PR1_PRU0_GPO8_AG5",
-          "voltage": null
+          "voltage": null,
+          "ball": "AG5"
         },
         {
           "n": 17,
@@ -439,7 +488,8 @@
           "label": "PR1_PRU0_GPO9_AF2",
           "type": "GPIO",
           "signal": "PR1_PRU0_GPO9_AF2",
-          "voltage": null
+          "voltage": null,
+          "ball": "AF2"
         },
         {
           "n": 19,
@@ -453,7 +503,8 @@
           "label": "GPIO2_1_P9",
           "type": "GPIO",
           "signal": "GPIO2_1_P9",
-          "voltage": null
+          "voltage": null,
+          "ball": "P9"
         }
       ],
       "note": "PDF page 45. Follow the pin 1 mark on X37. Shared signals may already be in use.",
@@ -475,7 +526,8 @@
           "label": "GPIO2_2_P4",
           "type": "GPIO",
           "signal": "GPIO2_2_P4",
-          "voltage": null
+          "voltage": null,
+          "ball": "P4"
         },
         {
           "n": 3,
@@ -496,91 +548,104 @@
           "label": "GPIO3_25_AE6",
           "type": "GPIO",
           "signal": "GPIO3_25_AE6",
-          "voltage": null
+          "voltage": null,
+          "ball": "AE6"
         },
         {
           "n": 6,
           "label": "GPIO2_28_N2",
           "type": "GPIO",
           "signal": "GPIO2_28_N2",
-          "voltage": null
+          "voltage": null,
+          "ball": "N2"
         },
         {
           "n": 7,
           "label": "GPIO3_26_AD2",
           "type": "GPIO",
           "signal": "GPIO3_26_AD2",
-          "voltage": null
+          "voltage": null,
+          "ball": "AD2"
         },
         {
           "n": 8,
           "label": "GPIO2_30_AG8",
           "type": "GPIO",
           "signal": "GPIO2_30_AG8",
-          "voltage": null
+          "voltage": null,
+          "ball": "AG8"
         },
         {
           "n": 9,
           "label": "GPIO3_27_AD3",
           "type": "GPIO",
           "signal": "GPIO3_27_AD3",
-          "voltage": null
+          "voltage": null,
+          "ball": "AD3"
         },
         {
           "n": 10,
           "label": "GPIO2_31_AH7",
           "type": "GPIO",
           "signal": "GPIO2_31_AH7",
-          "voltage": null
+          "voltage": null,
+          "ball": "AH7"
         },
         {
           "n": 11,
           "label": "GPIO1_1_AC17",
           "type": "GPIO",
           "signal": "GPIO1_1_AC17",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC17"
         },
         {
           "n": 12,
           "label": "MCASP5_AA4",
           "type": "Audio",
           "signal": "MCASP5_AA4",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA4"
         },
         {
           "n": 13,
           "label": "GPIO1_2_AB16",
           "type": "GPIO",
           "signal": "GPIO1_2_AB16",
-          "voltage": null
+          "voltage": null,
+          "ball": "AB16"
         },
         {
           "n": 14,
           "label": "MCASP5_AB3",
           "type": "Audio",
           "signal": "MCASP5_AB3",
-          "voltage": null
+          "voltage": null,
+          "ball": "AB3"
         },
         {
           "n": 15,
           "label": "GPIO7_3_R6",
           "type": "GPIO",
           "signal": "GPIO7_3_R6",
-          "voltage": null
+          "voltage": null,
+          "ball": "R6"
         },
         {
           "n": 16,
           "label": "GPIO7_17_B24",
           "type": "GPIO",
           "signal": "GPIO7_17_B24",
-          "voltage": null
+          "voltage": null,
+          "ball": "B24"
         },
         {
           "n": 17,
           "label": "GPIO7_16_G17",
           "type": "GPIO",
           "signal": "GPIO7_16_G17",
-          "voltage": null
+          "voltage": null,
+          "ball": "G17"
         },
         {
           "n": 18,
@@ -672,14 +737,16 @@
           "label": "GPIO5_6_E12",
           "type": "GPIO",
           "signal": "GPIO5_6_E12",
-          "voltage": null
+          "voltage": null,
+          "ball": "E12"
         },
         {
           "n": 10,
           "label": "GPIO4_0_G6",
           "type": "GPIO",
           "signal": "GPIO4_0_G6",
-          "voltage": null
+          "voltage": null,
+          "ball": "G6"
         },
         {
           "n": 11,
@@ -693,63 +760,72 @@
           "label": "GPIO4_1_F2",
           "type": "GPIO",
           "signal": "GPIO4_1_F2",
-          "voltage": null
+          "voltage": null,
+          "ball": "F2"
         },
         {
           "n": 13,
           "label": "GPIO5_8_C12",
           "type": "GPIO",
           "signal": "GPIO5_8_C12",
-          "voltage": null
+          "voltage": null,
+          "ball": "C12"
         },
         {
           "n": 14,
           "label": "GPIO4_2_F3",
           "type": "GPIO",
           "signal": "GPIO4_2_F3",
-          "voltage": null
+          "voltage": null,
+          "ball": "F3"
         },
         {
           "n": 15,
           "label": "GPIO5_9_D12",
           "type": "GPIO",
           "signal": "GPIO5_9_D12",
-          "voltage": null
+          "voltage": null,
+          "ball": "D12"
         },
         {
           "n": 16,
           "label": "GPIO4_5_D2",
           "type": "GPIO",
           "signal": "GPIO4_5_D2",
-          "voltage": null
+          "voltage": null,
+          "ball": "D2"
         },
         {
           "n": 17,
           "label": "MCASP4_C18",
           "type": "Audio",
           "signal": "MCASP4_C18",
-          "voltage": null
+          "voltage": null,
+          "ball": "C18"
         },
         {
           "n": 18,
           "label": "GPIO5_1_J14",
           "type": "GPIO",
           "signal": "GPIO5_1_J14",
-          "voltage": null
+          "voltage": null,
+          "ball": "J14"
         },
         {
           "n": 19,
           "label": "MCASP2_A15",
           "type": "Audio",
           "signal": "MCASP2_A15",
-          "voltage": null
+          "voltage": null,
+          "ball": "A15"
         },
         {
           "n": 20,
           "label": "GPIO5_5_J11",
           "type": "GPIO",
           "signal": "GPIO5_5_J11",
-          "voltage": null
+          "voltage": null,
+          "ball": "J11"
         }
       ],
       "note": "PDF page 46. Follow the pin 1 mark on X45. Shared signals may already be in use.",
@@ -764,14 +840,16 @@
           "label": "MCASP2_B15",
           "type": "Audio",
           "signal": "MCASP2_B15",
-          "voltage": null
+          "voltage": null,
+          "ball": "B15"
         },
         {
           "n": 2,
           "label": "GPIO3_28_E1",
           "type": "GPIO",
           "signal": "GPIO3_28_E1",
-          "voltage": null
+          "voltage": null,
+          "ball": "E1"
         },
         {
           "n": 3,
@@ -792,98 +870,112 @@
           "label": "GPIO6_16_F21",
           "type": "GPIO",
           "signal": "GPIO6_16_F21",
-          "voltage": null
+          "voltage": null,
+          "ball": "F21"
         },
         {
           "n": 6,
           "label": "GPIO3_3_AF8",
           "type": "GPIO",
           "signal": "GPIO3_3_AF8",
-          "voltage": null
+          "voltage": null,
+          "ball": "AF8"
         },
         {
           "n": 7,
           "label": "GPIO6_19_B26",
           "type": "GPIO",
           "signal": "GPIO6_19_B26",
-          "voltage": null
+          "voltage": null,
+          "ball": "B26"
         },
         {
           "n": 8,
           "label": "GPIO3_6_AG7",
           "type": "GPIO",
           "signal": "GPIO3_6_AG7",
-          "voltage": null
+          "voltage": null,
+          "ball": "AG7"
         },
         {
           "n": 9,
           "label": "GPIO3_29_G2",
           "type": "GPIO",
           "signal": "GPIO3_29_G2",
-          "voltage": null
+          "voltage": null,
+          "ball": "G2"
         },
         {
           "n": 10,
           "label": "GPIO3_17_AF6",
           "type": "GPIO",
           "signal": "GPIO3_17_AF6",
-          "voltage": null
+          "voltage": null,
+          "ball": "AF6"
         },
         {
           "n": 11,
           "label": "GPIO3_30_H7",
           "type": "GPIO",
           "signal": "GPIO3_30_H7",
-          "voltage": null
+          "voltage": null,
+          "ball": "H7"
         },
         {
           "n": 12,
           "label": "GPIO3_18_AF3",
           "type": "GPIO",
           "signal": "GPIO3_18_AF3",
-          "voltage": null
+          "voltage": null,
+          "ball": "AF3"
         },
         {
           "n": 13,
           "label": "GPIO3_0_AD9",
           "type": "GPIO",
           "signal": "GPIO3_0_AD9",
-          "voltage": null
+          "voltage": null,
+          "ball": "AD9"
         },
         {
           "n": 14,
           "label": "GPIO3_20_AF1",
           "type": "GPIO",
           "signal": "GPIO3_20_AF1",
-          "voltage": null
+          "voltage": null,
+          "ball": "AF1"
         },
         {
           "n": 15,
           "label": "GPIO3_1_AF9",
           "type": "GPIO",
           "signal": "GPIO3_1_AF9",
-          "voltage": null
+          "voltage": null,
+          "ball": "AF9"
         },
         {
           "n": 16,
           "label": "GPIO3_21_AE3",
           "type": "GPIO",
           "signal": "GPIO3_21_AE3",
-          "voltage": null
+          "voltage": null,
+          "ball": "AE3"
         },
         {
           "n": 17,
           "label": "GPIO3_2_AE9",
           "type": "GPIO",
           "signal": "GPIO3_2_AE9",
-          "voltage": null
+          "voltage": null,
+          "ball": "AE9"
         },
         {
           "n": 18,
           "label": "GPIO3_22_AE5",
           "type": "GPIO",
           "signal": "GPIO3_22_AE5",
-          "voltage": null
+          "voltage": null,
+          "ball": "AE5"
         },
         {
           "n": 19,
@@ -975,7 +1067,8 @@
           "label": "RMII_MHZ_50_CLK",
           "type": "Other",
           "signal": "RMII_MHZ_50_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "U3"
         },
         {
           "n": 11,
@@ -989,7 +1082,8 @@
           "label": "GPIO3_23_AE1",
           "type": "GPIO",
           "signal": "GPIO3_23_AE1",
-          "voltage": null
+          "voltage": null,
+          "ball": "AE1"
         },
         {
           "n": 13,
@@ -1003,7 +1097,8 @@
           "label": "GPIO3_23_AE1",
           "type": "GPIO",
           "signal": "GPIO3_23_AE1",
-          "voltage": null
+          "voltage": null,
+          "ball": "AE1"
         },
         {
           "n": 15,
@@ -1017,7 +1112,8 @@
           "label": "NMIN_DSP",
           "type": "Other",
           "signal": "NMIN_DSP",
-          "voltage": null
+          "voltage": null,
+          "ball": "D21"
         },
         {
           "n": 17,
@@ -1068,91 +1164,104 @@
           "label": "QSPI_SCK",
           "type": "SPI",
           "signal": "QSPI_SCK",
-          "voltage": null
+          "voltage": null,
+          "ball": "R2"
         },
         {
           "n": 3,
           "label": "MMC4_DAT2",
           "type": "Other",
           "signal": "MMC4_DAT2",
-          "voltage": null
+          "voltage": null,
+          "ball": "D27"
         },
         {
           "n": 4,
           "label": "QSPI_SS0#",
           "type": "SPI",
           "signal": "QSPI_SS0#",
-          "voltage": null
+          "voltage": null,
+          "ball": "P2"
         },
         {
           "n": 5,
           "label": "MMC4_DAT3",
           "type": "Other",
           "signal": "MMC4_DAT3",
-          "voltage": null
+          "voltage": null,
+          "ball": "C28"
         },
         {
           "n": 6,
           "label": "QSPI_SS1#",
           "type": "SPI",
           "signal": "QSPI_SS1#",
-          "voltage": null
+          "voltage": null,
+          "ball": "P1"
         },
         {
           "n": 7,
           "label": "MMC4_CMD",
           "type": "Other",
           "signal": "MMC4_CMD",
-          "voltage": null
+          "voltage": null,
+          "ball": "C27"
         },
         {
           "n": 8,
           "label": "QSPI_RTCLK",
           "type": "SPI",
           "signal": "QSPI_RTCLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "R3"
         },
         {
           "n": 9,
           "label": "MMC4_CLK",
           "type": "Other",
           "signal": "MMC4_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "E25"
         },
         {
           "n": 10,
           "label": "QSPI_DATA0",
           "type": "SPI",
           "signal": "QSPI_DATA0",
-          "voltage": null
+          "voltage": null,
+          "ball": "U1"
         },
         {
           "n": 11,
           "label": "MMC4_DAT0",
           "type": "Other",
           "signal": "MMC4_DAT0",
-          "voltage": null
+          "voltage": null,
+          "ball": "D28"
         },
         {
           "n": 12,
           "label": "QSPI_DATA1",
           "type": "SPI",
           "signal": "QSPI_DATA1",
-          "voltage": null
+          "voltage": null,
+          "ball": "P3"
         },
         {
           "n": 13,
           "label": "MMC4_DAT1",
           "type": "Other",
           "signal": "MMC4_DAT1",
-          "voltage": null
+          "voltage": null,
+          "ball": "D26"
         },
         {
           "n": 14,
           "label": "QSPI_DATA2",
           "type": "SPI",
           "signal": "QSPI_DATA2",
-          "voltage": null
+          "voltage": null,
+          "ball": "U2"
         },
         {
           "n": 15,
@@ -1166,7 +1275,8 @@
           "label": "QSPI_DATA3",
           "type": "SPI",
           "signal": "QSPI_DATA3",
-          "voltage": null
+          "voltage": null,
+          "ball": "T2"
         },
         {
           "n": 17,
@@ -1413,7 +1523,8 @@
           "label": "I2C5_SCL",
           "type": "I2C",
           "signal": "I2C5_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "AB9"
         },
         {
           "n": 10,
@@ -1427,7 +1538,8 @@
           "label": "I2C5_SDA",
           "type": "I2C",
           "signal": "I2C5_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA3"
         },
         {
           "n": 12,
@@ -1448,35 +1560,40 @@
           "label": "UART8_RTS#",
           "type": "UART",
           "signal": "UART8_RTS#",
-          "voltage": null
+          "voltage": null,
+          "ball": "AH6"
         },
         {
           "n": 15,
           "label": "UART4_RXD",
           "type": "UART",
           "signal": "UART4_RXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "G16"
         },
         {
           "n": 16,
           "label": "UART8_RXD",
           "type": "UART",
           "signal": "UART8_RXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "AE8"
         },
         {
           "n": 17,
           "label": "UART4_TXD",
           "type": "UART",
           "signal": "UART4_TXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "D17"
         },
         {
           "n": 18,
           "label": "UART8_TXD",
           "type": "UART",
           "signal": "UART8_TXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "AD8"
         },
         {
           "n": 19,
@@ -1519,126 +1636,144 @@
           "label": "GPMC_A[1]",
           "type": "Other",
           "signal": "GPMC_A[1]",
-          "voltage": null
+          "voltage": null,
+          "ball": "T9"
         },
         {
           "n": 4,
           "label": "GPMC_AD[0]",
           "type": "Other",
           "signal": "GPMC_AD[0]",
-          "voltage": null
+          "voltage": null,
+          "ball": "M6"
         },
         {
           "n": 5,
           "label": "GPMC_A[2]",
           "type": "Other",
           "signal": "GPMC_A[2]",
-          "voltage": null
+          "voltage": null,
+          "ball": "T6"
         },
         {
           "n": 6,
           "label": "GPMC_AD[1]",
           "type": "Other",
           "signal": "GPMC_AD[1]",
-          "voltage": null
+          "voltage": null,
+          "ball": "M2"
         },
         {
           "n": 7,
           "label": "GPMC_A[3]",
           "type": "Other",
           "signal": "GPMC_A[3]",
-          "voltage": null
+          "voltage": null,
+          "ball": "T7"
         },
         {
           "n": 8,
           "label": "GPMC_AD[2]",
           "type": "Other",
           "signal": "GPMC_AD[2]",
-          "voltage": null
+          "voltage": null,
+          "ball": "L5"
         },
         {
           "n": 9,
           "label": "GPMC_A[4]",
           "type": "Other",
           "signal": "GPMC_A[4]",
-          "voltage": null
+          "voltage": null,
+          "ball": "P6"
         },
         {
           "n": 10,
           "label": "GPMC_AD[3]",
           "type": "Other",
           "signal": "GPMC_AD[3]",
-          "voltage": null
+          "voltage": null,
+          "ball": "M1"
         },
         {
           "n": 11,
           "label": "GPMC_A[5]",
           "type": "Other",
           "signal": "GPMC_A[5]",
-          "voltage": null
+          "voltage": null,
+          "ball": "R9"
         },
         {
           "n": 12,
           "label": "GPMC_AD[4]",
           "type": "Other",
           "signal": "GPMC_AD[4]",
-          "voltage": null
+          "voltage": null,
+          "ball": "L6"
         },
         {
           "n": 13,
           "label": "GPMC_A[6]",
           "type": "Other",
           "signal": "GPMC_A[6]",
-          "voltage": null
+          "voltage": null,
+          "ball": "R5"
         },
         {
           "n": 14,
           "label": "GPMC_AD[5]",
           "type": "Other",
           "signal": "GPMC_AD[5]",
-          "voltage": null
+          "voltage": null,
+          "ball": "L4"
         },
         {
           "n": 15,
           "label": "GPMC_A[7]",
           "type": "Other",
           "signal": "GPMC_A[7]",
-          "voltage": null
+          "voltage": null,
+          "ball": "P5"
         },
         {
           "n": 16,
           "label": "GPMC_AD[6]",
           "type": "Other",
           "signal": "GPMC_AD[6]",
-          "voltage": null
+          "voltage": null,
+          "ball": "L3"
         },
         {
           "n": 17,
           "label": "GPMC_A[8]",
           "type": "Other",
           "signal": "GPMC_A[8]",
-          "voltage": null
+          "voltage": null,
+          "ball": "N7"
         },
         {
           "n": 18,
           "label": "GPMC_AD[7]",
           "type": "Other",
           "signal": "GPMC_AD[7]",
-          "voltage": null
+          "voltage": null,
+          "ball": "L2"
         },
         {
           "n": 19,
           "label": "GPMC_A[9]",
           "type": "Other",
           "signal": "GPMC_A[9]",
-          "voltage": null
+          "voltage": null,
+          "ball": "R4"
         },
         {
           "n": 20,
           "label": "GPMC_AD[8]",
           "type": "Other",
           "signal": "GPMC_AD[8]",
-          "voltage": null
+          "voltage": null,
+          "ball": "L1"
         }
       ],
       "note": "PDF page 49. Follow the pin 1 mark on X51. Shared signals may already be in use.",
@@ -1653,14 +1788,16 @@
           "label": "GPMC_A[10]",
           "type": "Other",
           "signal": "GPMC_A[10]",
-          "voltage": null
+          "voltage": null,
+          "ball": "N9"
         },
         {
           "n": 2,
           "label": "GPMC_AD[9]",
           "type": "Other",
           "signal": "GPMC_AD[9]",
-          "voltage": null
+          "voltage": null,
+          "ball": "K2"
         },
         {
           "n": 3,
@@ -1674,105 +1811,120 @@
           "label": "GPMC_AD[10]",
           "type": "Other",
           "signal": "GPMC_AD[10]",
-          "voltage": null
+          "voltage": null,
+          "ball": "J1"
         },
         {
           "n": 5,
           "label": "GPMC_A27_G1",
           "type": "Other",
           "signal": "GPMC_A27_G1",
-          "voltage": null
+          "voltage": null,
+          "ball": "G1"
         },
         {
           "n": 6,
           "label": "GPMC_AD[11]",
           "type": "Other",
           "signal": "GPMC_AD[11]",
-          "voltage": null
+          "voltage": null,
+          "ball": "J2"
         },
         {
           "n": 7,
           "label": "QSPI_SS1#",
           "type": "SPI",
           "signal": "QSPI_SS1#",
-          "voltage": null
+          "voltage": null,
+          "ball": "P1"
         },
         {
           "n": 8,
           "label": "GPMC_AD[12]",
           "type": "Other",
           "signal": "GPMC_AD[12]",
-          "voltage": null
+          "voltage": null,
+          "ball": "H1"
         },
         {
           "n": 9,
           "label": "GPMC_WE#",
           "type": "Other",
           "signal": "GPMC_WE#",
-          "voltage": null
+          "voltage": null,
+          "ball": "M3"
         },
         {
           "n": 10,
           "label": "GPMC_AD[13]",
           "type": "Other",
           "signal": "GPMC_AD[13]",
-          "voltage": null
+          "voltage": null,
+          "ball": "J3"
         },
         {
           "n": 11,
           "label": "GPMC_OE#_RE#",
           "type": "Other",
           "signal": "GPMC_OE#_RE#",
-          "voltage": null
+          "voltage": null,
+          "ball": "M5"
         },
         {
           "n": 12,
           "label": "GPMC_AD[14]",
           "type": "Other",
           "signal": "GPMC_AD[14]",
-          "voltage": null
+          "voltage": null,
+          "ball": "H2"
         },
         {
           "n": 13,
           "label": "GPMC_CLK",
           "type": "Other",
           "signal": "GPMC_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "P7"
         },
         {
           "n": 14,
           "label": "GPMC_AD[15]",
           "type": "Other",
           "signal": "GPMC_AD[15]",
-          "voltage": null
+          "voltage": null,
+          "ball": "H3"
         },
         {
           "n": 15,
           "label": "GPMC_BE#[0]",
           "type": "Other",
           "signal": "GPMC_BE#[0]",
-          "voltage": null
+          "voltage": null,
+          "ball": "N6"
         },
         {
           "n": 16,
           "label": "GPMC_CS0",
           "type": "Other",
           "signal": "GPMC_CS0",
-          "voltage": null
+          "voltage": null,
+          "ball": "T1"
         },
         {
           "n": 17,
           "label": "GPMC_BE#[1]",
           "type": "Other",
           "signal": "GPMC_BE#[1]",
-          "voltage": null
+          "voltage": null,
+          "ball": "M4"
         },
         {
           "n": 18,
           "label": "GPMC_ADV#_ALE",
           "type": "Other",
           "signal": "GPMC_ADV#_ALE",
-          "voltage": null
+          "voltage": null,
+          "ball": "N1"
         },
         {
           "n": 19,
@@ -1843,189 +1995,216 @@
           "label": "VOUT1_CLK_R",
           "type": "Other",
           "signal": "VOUT1_CLK_R",
-          "voltage": null
+          "voltage": null,
+          "ball": "D11"
         },
         {
           "n": 8,
           "label": "VOUT1_DE_R",
           "type": "Other",
           "signal": "VOUT1_DE_R",
-          "voltage": null
+          "voltage": null,
+          "ball": "B10"
         },
         {
           "n": 9,
           "label": "VOUT1_HSYNC",
           "type": "Other",
           "signal": "VOUT1_HSYNC",
-          "voltage": null
+          "voltage": null,
+          "ball": "C11"
         },
         {
           "n": 10,
           "label": "VOUT1_D_R[1]",
           "type": "Other",
           "signal": "VOUT1_D_R[1]",
-          "voltage": null
+          "voltage": null,
+          "ball": "G10"
         },
         {
           "n": 11,
           "label": "VOUT1_VSYNC",
           "type": "Other",
           "signal": "VOUT1_VSYNC",
-          "voltage": null
+          "voltage": null,
+          "ball": "E11"
         },
         {
           "n": 12,
           "label": "VOUT1_D_R[3]",
           "type": "Other",
           "signal": "VOUT1_D_R[3]",
-          "voltage": null
+          "voltage": null,
+          "ball": "G11"
         },
         {
           "n": 13,
           "label": "VOUT1_D_R[0]",
           "type": "Other",
           "signal": "VOUT1_D_R[0]",
-          "voltage": null
+          "voltage": null,
+          "ball": "F11"
         },
         {
           "n": 14,
           "label": "VOUT1_D_R[5]",
           "type": "Other",
           "signal": "VOUT1_D_R[5]",
-          "voltage": null
+          "voltage": null,
+          "ball": "F9"
         },
         {
           "n": 15,
           "label": "VOUT1_D_R[2]",
           "type": "Other",
           "signal": "VOUT1_D_R[2]",
-          "voltage": null
+          "voltage": null,
+          "ball": "F10"
         },
         {
           "n": 16,
           "label": "VOUT1_D_R[7]",
           "type": "Other",
           "signal": "VOUT1_D_R[7]",
-          "voltage": null
+          "voltage": null,
+          "ball": "E7"
         },
         {
           "n": 17,
           "label": "VOUT1_D_R[4]",
           "type": "Other",
           "signal": "VOUT1_D_R[4]",
-          "voltage": null
+          "voltage": null,
+          "ball": "E9"
         },
         {
           "n": 18,
           "label": "VOUT1_D_R[9]",
           "type": "Other",
           "signal": "VOUT1_D_R[9]",
-          "voltage": null
+          "voltage": null,
+          "ball": "D9"
         },
         {
           "n": 19,
           "label": "VOUT1_D_R[6]",
           "type": "Other",
           "signal": "VOUT1_D_R[6]",
-          "voltage": null
+          "voltage": null,
+          "ball": "F8"
         },
         {
           "n": 20,
           "label": "VOUT1_D_R[11]",
           "type": "Other",
           "signal": "VOUT1_D_R[11]",
-          "voltage": null
+          "voltage": null,
+          "ball": "D8"
         },
         {
           "n": 21,
           "label": "VOUT1_D_R[8]",
           "type": "Other",
           "signal": "VOUT1_D_R[8]",
-          "voltage": null
+          "voltage": null,
+          "ball": "E8"
         },
         {
           "n": 22,
           "label": "VOUT1_D_R[13]",
           "type": "Other",
           "signal": "VOUT1_D_R[13]",
-          "voltage": null
+          "voltage": null,
+          "ball": "C6"
         },
         {
           "n": 23,
           "label": "VOUT1_D_R[10]",
           "type": "Other",
           "signal": "VOUT1_D_R[10]",
-          "voltage": null
+          "voltage": null,
+          "ball": "D7"
         },
         {
           "n": 24,
           "label": "VOUT1_D_R[15]",
           "type": "Other",
           "signal": "VOUT1_D_R[15]",
-          "voltage": null
+          "voltage": null,
+          "ball": "C7"
         },
         {
           "n": 25,
           "label": "VOUT1_D_R[12]",
           "type": "Other",
           "signal": "VOUT1_D_R[12]",
-          "voltage": null
+          "voltage": null,
+          "ball": "A5"
         },
         {
           "n": 26,
           "label": "VOUT1_D_R[17]",
           "type": "Other",
           "signal": "VOUT1_D_R[17]",
-          "voltage": null
+          "voltage": null,
+          "ball": "B8"
         },
         {
           "n": 27,
           "label": "VOUT1_D_R[14]",
           "type": "Other",
           "signal": "VOUT1_D_R[14]",
-          "voltage": null
+          "voltage": null,
+          "ball": "C8"
         },
         {
           "n": 28,
           "label": "VOUT1_D_R[19]",
           "type": "Other",
           "signal": "VOUT1_D_R[19]",
-          "voltage": null
+          "voltage": null,
+          "ball": "A8"
         },
         {
           "n": 29,
           "label": "VOUT1_D_R[16]",
           "type": "Other",
           "signal": "VOUT1_D_R[16]",
-          "voltage": null
+          "voltage": null,
+          "ball": "B7"
         },
         {
           "n": 30,
           "label": "VOUT1_D_R[21]",
           "type": "Other",
           "signal": "VOUT1_D_R[21]",
-          "voltage": null
+          "voltage": null,
+          "ball": "A9"
         },
         {
           "n": 31,
           "label": "VOUT1_D_R[18]",
           "type": "Other",
           "signal": "VOUT1_D_R[18]",
-          "voltage": null
+          "voltage": null,
+          "ball": "A7"
         },
         {
           "n": 32,
           "label": "VOUT1_D_R[23]",
           "type": "Other",
           "signal": "VOUT1_D_R[23]",
-          "voltage": null
+          "voltage": null,
+          "ball": "A10"
         },
         {
           "n": 33,
           "label": "VOUT1_D_R[20]",
           "type": "Other",
           "signal": "VOUT1_D_R[20]",
-          "voltage": null
+          "voltage": null,
+          "ball": "C9"
         },
         {
           "n": 34,
@@ -2039,7 +2218,8 @@
           "label": "VOUT1_D_R[22]",
           "type": "Other",
           "signal": "VOUT1_D_R[22]",
-          "voltage": null
+          "voltage": null,
+          "ball": "B9"
         },
         {
           "n": 36,
@@ -2067,7 +2247,8 @@
           "label": "I2C4_SCL",
           "type": "I2C",
           "signal": "I2C4_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "A21"
         },
         {
           "n": 40,
@@ -2081,7 +2262,8 @@
           "label": "I2C4_SDA",
           "type": "I2C",
           "signal": "I2C4_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "B14"
         },
         {
           "n": 42,
@@ -2095,28 +2277,32 @@
           "label": "SPI1_D1",
           "type": "SPI",
           "signal": "SPI1_D1",
-          "voltage": null
+          "voltage": null,
+          "ball": "F16"
         },
         {
           "n": 44,
           "label": "SPI1_D0",
           "type": "SPI",
           "signal": "SPI1_D0",
-          "voltage": null
+          "voltage": null,
+          "ball": "B25"
         },
         {
           "n": 45,
           "label": "SPI1_CS0",
           "type": "SPI",
           "signal": "SPI1_CS0",
-          "voltage": null
+          "voltage": null,
+          "ball": "A24"
         },
         {
           "n": 46,
           "label": "SPI1_SCLK",
           "type": "SPI",
           "signal": "SPI1_SCLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "A25"
         },
         {
           "n": 47,
@@ -2244,7 +2430,8 @@
           "label": "JTAG_TRST#",
           "type": "JTAG",
           "signal": "JTAG_TRST#",
-          "voltage": null
+          "voltage": null,
+          "ball": "D20"
         },
         {
           "n": 4,
@@ -2258,7 +2445,8 @@
           "label": "JTAG_TDI",
           "type": "JTAG",
           "signal": "JTAG_TDI",
-          "voltage": null
+          "voltage": null,
+          "ball": "D23"
         },
         {
           "n": 6,
@@ -2272,7 +2460,8 @@
           "label": "JTAG_TMS",
           "type": "JTAG",
           "signal": "JTAG_TMS",
-          "voltage": null
+          "voltage": null,
+          "ball": "F18"
         },
         {
           "n": 8,
@@ -2286,7 +2475,8 @@
           "label": "JTAG_TCK",
           "type": "JTAG",
           "signal": "JTAG_TCK",
-          "voltage": null
+          "voltage": null,
+          "ball": "E20"
         },
         {
           "n": 10,
@@ -2300,7 +2490,8 @@
           "label": "JTAG_RTCK",
           "type": "JTAG",
           "signal": "JTAG_RTCK",
-          "voltage": null
+          "voltage": null,
+          "ball": "E18"
         },
         {
           "n": 12,
@@ -2314,7 +2505,8 @@
           "label": "JTAG_TDO",
           "type": "JTAG",
           "signal": "JTAG_TDO",
-          "voltage": null
+          "voltage": null,
+          "ball": "F19"
         },
         {
           "n": 14,

@@ -1,4 +1,5 @@
 {
+  "processor": "am65",
   "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {
@@ -2019,7 +2020,8 @@
           "type": "GPIO",
           "signal": "PRG0_PRU0_GPIO6",
           "voltage": "1.8 V",
-          "ball": "T25"
+          "ball": "Y25",
+          "note": "The source lists T25. The named signal maps to Y25 in the TI package table. Confirm the route against the schematic."
         },
         {
           "n": "D14",

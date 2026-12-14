@@ -1,4 +1,5 @@
 {
+  "processor": "am62l",
   "description": "Pad index from PDF pages 21–29. Check the package drawing for orientation and the processor variant for signal availability.",
   "sources": [
     {

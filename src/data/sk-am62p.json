@@ -1897,7 +1897,8 @@
           "supply": "VDDS_OSC0",
           "padVoltage": "1.8 V",
           "voltage": "3.3 V",
-          "voltageNote": "The header reset has a 3.3 V pull-up. U127 and U108 route the request to the 1.8 V MCU_PORz input."
+          "voltageNote": "The header reset has a 3.3 V pull-up. U127 and U108 route the request to the 1.8 V MCU_PORz input.",
+          "muxSignal": "MCU_PORz"
         },
         {
           "n": 16,

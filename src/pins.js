@@ -96,6 +96,33 @@ const families = {
   JTAG: /(?:^|_)JTAG(?:_|$)/,
 }
 
+// A board label is sometimes an alias (e.g. SPI5_MISO for SPI5_D1).
+// Only associate a number with an identified processor function. In particular,
+// a GPIO net name on an analog or PWM contact is not its peripheral mode.
+export function signalFunction(pin) {
+  if (!pin.mux) return
+  if (pin.muxSignal) return pin.muxSignal
+  const names = Object.keys(pin.mux)
+  const label = names.find((name) => name.toUpperCase() === pin.label?.toUpperCase())
+  if (label) return label
+  if (pin.pads?.[pin.signal]) return pin.signal
+  if (pin.mux[pin.signal] != null && !families.GPIO.test(pin.signal)) return pin.signal
+}
+
+export function modeLabel(pin, name) {
+  if (pin.mux?.[name] == null && !pin.pads?.[name]) return ''
+  const modes = [pin.mux?.[name], pin.additionalModes?.[name]]
+    .filter((mode) => mode != null)
+    .sort((a, b) => a - b)
+  return [
+    pin.pads?.[name],
+    !modes.length && (pin.inputOnly?.includes(name) ? 'Input only' : 'Fixed'),
+    modes.length > 0 && (modes.length === 1 ? 'Mode ' : 'Modes ') + modes.join(', '),
+  ]
+    .filter(Boolean)
+    .join(' · ')
+}
+
 export function modesFor(pin, type) {
   const pattern = families[type]
   if (!pattern) return []
@@ -109,7 +136,8 @@ export function modesFor(pin, type) {
     // the alternate signal in parentheses, without a numbered mux table.
     ...(type === 'PRU' && pin.label && !pin.mux ? pin.label.split(/[()\s]+/) : []),
     ...(pin.gpio?.split(' / ') || []),
-    ...(pin.alt || []),
+    // Keep board aliases searchable, but never turn them into extra pad modes.
+    ...(!pin.mux || type === 'Analog' ? pin.alt || [] : []),
   ])
   return [...names].filter((name) => pattern.test(name.toUpperCase()))
 }

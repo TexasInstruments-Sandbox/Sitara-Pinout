@@ -1,4 +1,5 @@
 {
+  "processor": "am64",
   "description": "phyCore-AM64x with phyBOARD-Electra (PBA-C-25.A2). Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {
@@ -55,11 +56,10 @@
           "voltage": null,
           "alt": [
             "BM_4",
-            "FSI_RX3_D0",
-            "UART3_TX",
-            "GPIO0_82"
+            "UART3_TX"
           ],
-          "gpio": "GPIO0_82"
+          "gpio": "GPIO0_82",
+          "ball": "U18"
         },
         {
           "n": 6,
@@ -69,11 +69,10 @@
           "voltage": null,
           "alt": [
             "BM_5",
-            "FSI_RX3_D1",
-            "UART3_nRTS",
-            "GPIO0_83"
+            "UART3_nRTS"
           ],
-          "gpio": "GPIO0_83"
+          "gpio": "GPIO0_83",
+          "ball": "U19"
         },
         {
           "n": 7,
@@ -83,11 +82,10 @@
           "voltage": null,
           "alt": [
             "BM_9",
-            "FSI_RX0_D0",
-            "UART3_nCTS",
-            "GPIO0_24"
+            "UART3_nCTS"
           ],
-          "gpio": "GPIO0_24"
+          "gpio": "GPIO0_24",
+          "ball": "T17"
         },
         {
           "n": 8,
@@ -97,11 +95,10 @@
           "voltage": null,
           "alt": [
             "BM_3",
-            "FSI_RX3_CLK",
-            "UART3_RX",
-            "GPIO0_18"
+            "UART3_RX"
           ],
-          "gpio": "GPIO0_18"
+          "gpio": "GPIO0_18",
+          "ball": "U20"
         },
         {
           "n": 9,
@@ -122,7 +119,8 @@
           "label": "I2C1_SDA",
           "type": "I2C",
           "signal": "X_I2C1_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "B19"
         },
         {
           "n": 12,
@@ -131,17 +129,18 @@
           "signal": "X_ECAP0_IN_A/PWM_OUT/GPIO1_68",
           "voltage": null,
           "alt": [
-            "PWM_OUT",
-            "GPIO1_68"
+            "PWM_OUT"
           ],
-          "gpio": "GPIO1_68"
+          "gpio": "GPIO1_68",
+          "ball": "D18"
         },
         {
           "n": 13,
           "label": "I2C1_SCL",
           "type": "I2C",
           "signal": "X_I2C1_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "C18"
         },
         {
           "n": 14,
@@ -155,28 +154,32 @@
           "label": "JTAG_TMS",
           "type": "JTAG",
           "signal": "X_JTAG_TMS",
-          "voltage": null
+          "voltage": null,
+          "ball": "C12"
         },
         {
           "n": 16,
           "label": "JTAG_TRST",
           "type": "JTAG",
           "signal": "X_JTAG_TRST",
-          "voltage": null
+          "voltage": null,
+          "ball": "D11"
         },
         {
           "n": 17,
           "label": "JTAG_TDI",
           "type": "JTAG",
           "signal": "X_JTAG_TDI",
-          "voltage": null
+          "voltage": null,
+          "ball": "C11"
         },
         {
           "n": 18,
           "label": "JTAG_TDO",
           "type": "JTAG",
           "signal": "X_JTAG_TDO",
-          "voltage": null
+          "voltage": null,
+          "ball": "A12"
         },
         {
           "n": 19,
@@ -190,7 +193,8 @@
           "label": "JTAG_TCK",
           "type": "JTAG",
           "signal": "X_JTAG_TCK",
-          "voltage": null
+          "voltage": null,
+          "ball": "B11"
         },
         {
           "n": 21,
@@ -211,7 +215,8 @@
           "label": "PORz_OUT",
           "type": "Other",
           "signal": "X_PORz_OUT",
-          "voltage": null
+          "voltage": null,
+          "ball": "E17"
         },
         {
           "n": 24,
@@ -225,7 +230,8 @@
           "label": "UART0_CTS",
           "type": "UART",
           "signal": "X_UART0_CTS",
-          "voltage": null
+          "voltage": null,
+          "ball": "B16"
         },
         {
           "n": 26,
@@ -233,18 +239,16 @@
           "type": "SPI",
           "signal": "X_SPI1_CLK/EHRPWM6_SYNCI/GPIO1_49",
           "voltage": null,
-          "alt": [
-            "EHRPWM6_SYNCI",
-            "GPIO1_49"
-          ],
-          "gpio": "GPIO1_49"
+          "gpio": "GPIO1_49",
+          "ball": "C14"
         },
         {
           "n": 27,
           "label": "UART0_RTS",
           "type": "UART",
           "signal": "X_UART0_RTS",
-          "voltage": null
+          "voltage": null,
+          "ball": "A16"
         },
         {
           "n": 28,
@@ -252,10 +256,8 @@
           "type": "SPI",
           "signal": "X_SPI1_D0/GPIO1_50",
           "voltage": null,
-          "alt": [
-            "GPIO1_50"
-          ],
-          "gpio": "GPIO1_50"
+          "gpio": "GPIO1_50",
+          "ball": "B15"
         },
         {
           "n": 29,
@@ -270,10 +272,8 @@
           "type": "SPI",
           "signal": "X_SPI1_D1/GPIO1_51",
           "voltage": null,
-          "alt": [
-            "GPIO1_51"
-          ],
-          "gpio": "GPIO1_51"
+          "gpio": "GPIO1_51",
+          "ball": "A15"
         },
         {
           "n": 31,
@@ -283,11 +283,10 @@
           "voltage": null,
           "alt": [
             "BM_3",
-            "FSI_RX3_CLK",
-            "UART3_RX",
-            "GPIO0_18"
+            "UART3_RX"
           ],
-          "gpio": "GPIO0_18"
+          "gpio": "GPIO0_18",
+          "ball": "U20"
         },
         {
           "n": 32,
@@ -295,10 +294,8 @@
           "type": "SPI",
           "signal": "X_SPI1_CS0/GPIO1_47",
           "voltage": null,
-          "alt": [
-            "GPIO1_47"
-          ],
-          "gpio": "GPIO1_47"
+          "gpio": "GPIO1_47",
+          "ball": "B14"
         },
         {
           "n": 33,
@@ -308,11 +305,10 @@
           "voltage": null,
           "alt": [
             "BM_4",
-            "FSI_RX3_D0",
-            "UART3_TX",
-            "GPIO0_82"
+            "UART3_TX"
           ],
-          "gpio": "GPIO0_82"
+          "gpio": "GPIO0_82",
+          "ball": "U18"
         },
         {
           "n": 34,
@@ -335,11 +331,10 @@
           "signal": "X_SPI1_CS1/I2C2_SDA/UART6_TX/GPIO1_48",
           "voltage": null,
           "alt": [
-            "I2C2_SDA",
-            "UART6_TX",
-            "GPIO1_48"
+            "UART6_TX"
           ],
-          "gpio": "GPIO1_48"
+          "gpio": "GPIO1_48",
+          "ball": "D14"
         },
         {
           "n": 37,
@@ -454,28 +449,32 @@
           "label": "MCU_SAFETY_ERRORn",
           "type": "Other",
           "signal": "X_MCU_SAFETY_ERRORn",
-          "voltage": null
+          "voltage": null,
+          "ball": "A20"
         },
         {
           "n": 53,
           "label": "RESET_REQz",
           "type": "Other",
           "signal": "X_RESET_REQz",
-          "voltage": null
+          "voltage": null,
+          "ball": "E18"
         },
         {
           "n": 54,
           "label": "MCU_RESETSTATz",
           "type": "Other",
           "signal": "X_MCU_RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "B13"
         },
         {
           "n": 55,
           "label": "RESETSTATz",
           "type": "Other",
           "signal": "X_RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "F16"
         },
         {
           "n": 56,
@@ -496,7 +495,8 @@
           "label": "MCU_RESETz",
           "type": "Other",
           "signal": "X_MCU_RESETz",
-          "voltage": null
+          "voltage": null,
+          "ball": "B12"
         },
         {
           "n": 59,
@@ -554,28 +554,32 @@
           "label": "PRG1_RGMII1_RD0",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_RD0",
-          "voltage": null
+          "voltage": null,
+          "ball": "Y7"
         },
         {
           "n": 6,
           "label": "PRG1_RGMII1_RD1",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_RD1",
-          "voltage": null
+          "voltage": null,
+          "ball": "U8"
         },
         {
           "n": 7,
           "label": "PRG1_RGMII1_RD2",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_RD2",
-          "voltage": null
+          "voltage": null,
+          "ball": "W8"
         },
         {
           "n": 8,
           "label": "PRG1_RGMII1_RD3",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_RD3",
-          "voltage": null
+          "voltage": null,
+          "ball": "V8"
         },
         {
           "n": 9,
@@ -589,14 +593,16 @@
           "label": "PRG1_RGMII1_RXC",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_RXC",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA7"
         },
         {
           "n": 11,
           "label": "PRG1_RGMII1_RX_CTL",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_RX_CTL",
-          "voltage": null
+          "voltage": null,
+          "ball": "Y8"
         },
         {
           "n": 12,
@@ -604,17 +610,16 @@
           "type": "GPIO",
           "signal": "X_PRG1_PRU0_GPO7/GPIO0_52",
           "voltage": null,
-          "alt": [
-            "GPIO0_52"
-          ],
-          "gpio": "GPIO0_52"
+          "gpio": "GPIO0_52",
+          "ball": "U13"
         },
         {
           "n": 13,
           "label": "PRG1_RGMII1_TD0",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_TD0",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA8"
         },
         {
           "n": 14,
@@ -628,28 +633,32 @@
           "label": "PRG1_RGMII1_TD1",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_TD1",
-          "voltage": null
+          "voltage": null,
+          "ball": "U9"
         },
         {
           "n": 16,
           "label": "PRG1_RGMII1_TD2",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_TD2",
-          "voltage": null
+          "voltage": null,
+          "ball": "W9"
         },
         {
           "n": 17,
           "label": "PRG1_RGMII1_TD3",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_TD3",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA9"
         },
         {
           "n": 18,
           "label": "PRG1_RGMII1_TX_CTL",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_TX_CTL",
-          "voltage": null
+          "voltage": null,
+          "ball": "Y9"
         },
         {
           "n": 19,
@@ -663,7 +672,8 @@
           "label": "PRG1_RGMII1_TXC",
           "type": "Other",
           "signal": "X_PRG1_RGMII1_TXC",
-          "voltage": null
+          "voltage": null,
+          "ball": "V9"
         },
         {
           "n": 21,
@@ -671,24 +681,24 @@
           "type": "GPIO",
           "signal": "X_PRG1_PRU0_GPO17/GPIO0_62",
           "voltage": null,
-          "alt": [
-            "GPIO0_62"
-          ],
-          "gpio": "GPIO0_62"
+          "gpio": "GPIO0_62",
+          "ball": "U7"
         },
         {
           "n": 22,
           "label": "PRG1_PRU1_GPO8",
           "type": "GPIO",
           "signal": "X_PRG1_PRU1_GPO8",
-          "voltage": null
+          "voltage": null,
+          "ball": "U12"
         },
         {
           "n": 23,
           "label": "PRG1_MDIO0_MDIO",
           "type": "Other",
           "signal": "X_PRG1_MDIO0_MDIO",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA6"
         },
         {
           "n": 24,
@@ -702,28 +712,32 @@
           "label": "PRG1_MDIO0_MDC",
           "type": "Other",
           "signal": "X_PRG1_MDIO0_MDC",
-          "voltage": null
+          "voltage": null,
+          "ball": "Y6"
         },
         {
           "n": 26,
           "label": "CPSW_RGMII2_RD0",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_RD0",
-          "voltage": null
+          "voltage": null,
+          "ball": "W11"
         },
         {
           "n": 27,
           "label": "CPSW_RGMII2_RD1",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_RD1",
-          "voltage": null
+          "voltage": null,
+          "ball": "V11"
         },
         {
           "n": 28,
           "label": "CPSW_RGMII2_RD2",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_RD2",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA12"
         },
         {
           "n": 29,
@@ -737,28 +751,32 @@
           "label": "CPSW_RGMII2_RD3",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_RD3",
-          "voltage": null
+          "voltage": null,
+          "ball": "Y12"
         },
         {
           "n": 31,
           "label": "CPSW_RGMII2_RX_CTL",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_RX_CTL",
-          "voltage": null
+          "voltage": null,
+          "ball": "W12"
         },
         {
           "n": 32,
           "label": "CPSW_RGMII2_RXC",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_RXC",
-          "voltage": null
+          "voltage": null,
+          "ball": "U11"
         },
         {
           "n": 33,
           "label": "CPSW_RGMII2_TD0",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_TD0",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA10"
         },
         {
           "n": 34,
@@ -772,35 +790,40 @@
           "label": "CPSW_RGMII2_TD1",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_TD1",
-          "voltage": null
+          "voltage": null,
+          "ball": "V10"
         },
         {
           "n": 36,
           "label": "CPSW_RGMII2_TD2",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_TD2",
-          "voltage": null
+          "voltage": null,
+          "ball": "U10"
         },
         {
           "n": 37,
           "label": "CPSW_RGMII2_TD3",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_TD3",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA11"
         },
         {
           "n": 38,
           "label": "CPSW_RGMII2_TX_CTL",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_TX_CTL",
-          "voltage": null
+          "voltage": null,
+          "ball": "Y11"
         },
         {
           "n": 39,
           "label": "CPSW_RGMII2_TXC",
           "type": "Other",
           "signal": "X_CPSW_RGMII2_TXC",
-          "voltage": null
+          "voltage": null,
+          "ball": "Y10"
         },
         {
           "n": 40,
@@ -828,21 +851,24 @@
           "label": "PRG1_PRU0_GPO8",
           "type": "GPIO",
           "signal": "X_PRG1_PRU0_GPO8",
-          "voltage": null
+          "voltage": null,
+          "ball": "W13"
         },
         {
           "n": 44,
           "label": "PRG1_PRU0_GPO5",
           "type": "GPIO",
           "signal": "X_PRG1_PRU0_GPO5",
-          "voltage": null
+          "voltage": null,
+          "ball": "V13"
         },
         {
           "n": 45,
           "label": "PRG1_PRU1_GPO5",
           "type": "GPIO",
           "signal": "X_PRG1_PRU1_GPO5",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA13"
         },
         {
           "n": 46,
@@ -857,11 +883,8 @@
           "type": "Other",
           "signal": "X_GPMC0_CSn3/I2C2_SDA/GPIO0_44",
           "voltage": null,
-          "alt": [
-            "I2C2_SDA",
-            "GPIO0_44"
-          ],
-          "gpio": "GPIO0_44"
+          "gpio": "GPIO0_44",
+          "ball": "R21"
         },
         {
           "n": 48,
@@ -871,10 +894,10 @@
           "voltage": null,
           "alt": [
             "EQUEP0_S",
-            "GPIO0_41",
             "PBC_nKILL"
           ],
-          "gpio": "GPIO0_41"
+          "gpio": "GPIO0_41",
+          "ball": "R19"
         },
         {
           "n": 49,
@@ -883,11 +906,10 @@
           "signal": "X_GPMC0_CSn2/I2C2_SCL/GPIO0_43/PBC_nPFO",
           "voltage": null,
           "alt": [
-            "I2C2_SCL",
-            "GPIO0_43",
             "PBC_nPFO"
           ],
-          "gpio": "GPIO0_43"
+          "gpio": "GPIO0_43",
+          "ball": "P19"
         },
         {
           "n": 50,
@@ -897,10 +919,10 @@
           "voltage": null,
           "alt": [
             "EQUEP0_I",
-            "GPIO0_42",
             "PBC_nINT"
           ],
-          "gpio": "GPIO0_42"
+          "gpio": "GPIO0_42",
+          "ball": "R20"
         },
         {
           "n": 51,
@@ -916,12 +938,11 @@
           "signal": "X_GPMC0_ADVn_ALE/FSI_RX5_CLK/UART5_RX/GPIO0_32/CAN0_nEN",
           "voltage": null,
           "alt": [
-            "FSI_RX5_CLK",
             "UART5_RX",
-            "GPIO0_32",
             "CAN0_nEN"
           ],
-          "gpio": "GPIO0_32"
+          "gpio": "GPIO0_32",
+          "ball": "P16"
         },
         {
           "n": 53,
@@ -930,11 +951,10 @@
           "signal": "X_GPMC0_CLK/FSI_RX4_CLK/UART4_nRTS/GPIO0_31",
           "voltage": null,
           "alt": [
-            "FSI_RX4_CLK",
-            "UART4_nRTS",
-            "GPIO0_31"
+            "UART4_nRTS"
           ],
-          "gpio": "GPIO0_31"
+          "gpio": "GPIO0_31",
+          "ball": "R17"
         },
         {
           "n": 54,
@@ -943,19 +963,19 @@
           "signal": "X_GPMC0_BE0n_CLE/FSI_TX1_D0/UART6_nRTS/GPIO0_35/CAN1_nEN",
           "voltage": null,
           "alt": [
-            "FSI_TX1_D0",
             "UART6_nRTS",
-            "GPIO0_35",
             "CAN1_nEN"
           ],
-          "gpio": "GPIO0_35"
+          "gpio": "GPIO0_35",
+          "ball": "P17"
         },
         {
           "n": 55,
           "label": "PORz_OUT",
           "type": "Other",
           "signal": "X_PORz_OUT",
-          "voltage": null
+          "voltage": null,
+          "ball": "E17"
         },
         {
           "n": 56,
@@ -977,10 +997,8 @@
           "type": "I2C",
           "signal": "X_MCU_I2C1_SCL/MCU_GPIO0_20",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_20"
-          ],
-          "gpio": "MCU_GPIO0_20"
+          "gpio": "MCU_GPIO0_20",
+          "ball": "A11"
         },
         {
           "n": 59,
@@ -988,10 +1006,8 @@
           "type": "I2C",
           "signal": "X_MCU_I2C1_SDA/MCU_GPIO0_21",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_21"
-          ],
-          "gpio": "MCU_GPIO0_21"
+          "gpio": "MCU_GPIO0_21",
+          "ball": "B10"
         },
         {
           "n": 60,
@@ -999,10 +1015,8 @@
           "type": "SPI",
           "signal": "X_MCU_SPI1_CLK/MCU_GPIO0_7",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_7"
-          ],
-          "gpio": "MCU_GPIO0_7"
+          "gpio": "MCU_GPIO0_7",
+          "ball": "D7"
         },
         {
           "n": 61,
@@ -1010,10 +1024,8 @@
           "type": "SPI",
           "signal": "X_MCU_SPI1_D0/MCU_GPIO0_8",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_8"
-          ],
-          "gpio": "MCU_GPIO0_8"
+          "gpio": "MCU_GPIO0_8",
+          "ball": "C7"
         },
         {
           "n": 62,
@@ -1021,10 +1033,8 @@
           "type": "SPI",
           "signal": "X_MCU_SPI1_D1/MCU_GPIO0_9",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_9"
-          ],
-          "gpio": "MCU_GPIO0_9"
+          "gpio": "MCU_GPIO0_9",
+          "ball": "C8"
         },
         {
           "n": 63,
@@ -1039,10 +1049,8 @@
           "type": "SPI",
           "signal": "X_MCU_SPI0_CLK/MCU_GPIO0_11",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_11"
-          ],
-          "gpio": "MCU_GPIO0_11"
+          "gpio": "MCU_GPIO0_11",
+          "ball": "E6"
         },
         {
           "n": 65,
@@ -1050,10 +1058,8 @@
           "type": "SPI",
           "signal": "X_MCU_SPI1_CS0/MCU_GPIO0_5",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_5"
-          ],
-          "gpio": "MCU_GPIO0_5"
+          "gpio": "MCU_GPIO0_5",
+          "ball": "A7"
         },
         {
           "n": 66,
@@ -1068,10 +1074,8 @@
           "type": "SPI",
           "signal": "X_MCU_SPI0_D0/MCU_GPIO0_10",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_10"
-          ],
-          "gpio": "MCU_GPIO0_10"
+          "gpio": "MCU_GPIO0_10",
+          "ball": "E7"
         },
         {
           "n": 68,
@@ -1082,7 +1086,8 @@
           "alt": [
             "MCU_GPIO04"
           ],
-          "gpio": "MCU_GPIO04"
+          "gpio": "MCU_GPIO0_4",
+          "ball": "B6"
         },
         {
           "n": 69,
@@ -1090,10 +1095,8 @@
           "type": "SPI",
           "signal": "X_MCU_SPI0_CS0/MCU_GPIO0_13",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_13"
-          ],
-          "gpio": "MCU_GPIO0_13"
+          "gpio": "MCU_GPIO0_13",
+          "ball": "D6"
         },
         {
           "n": 70,
@@ -1101,10 +1104,8 @@
           "type": "SPI",
           "signal": "X_MCU_SPI0_CS1/MCU_GPIO0_12",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_12"
-          ],
-          "gpio": "MCU_GPIO0_12"
+          "gpio": "MCU_GPIO0_12",
+          "ball": "C6"
         },
         {
           "n": 71,
@@ -1112,10 +1113,8 @@
           "type": "UART",
           "signal": "X_MCU_UART1_nCTS/MCU_GPIO0_16",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_16"
-          ],
-          "gpio": "MCU_GPIO0_16"
+          "gpio": "MCU_GPIO0_16",
+          "ball": "B8"
         },
         {
           "n": 72,
@@ -1123,10 +1122,8 @@
           "type": "UART",
           "signal": "X_MCU_UART1_nRTS/MCU_GPIO0_17",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_17"
-          ],
-          "gpio": "MCU_GPIO0_17"
+          "gpio": "MCU_GPIO0_17",
+          "ball": "B9"
         },
         {
           "n": 73,
@@ -1141,10 +1138,8 @@
           "type": "UART",
           "signal": "X_MCU_UART1_TX/MCU_GPIO0_15",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_15"
-          ],
-          "gpio": "MCU_GPIO0_15"
+          "gpio": "MCU_GPIO0_15",
+          "ball": "D9"
         },
         {
           "n": 75,
@@ -1152,10 +1147,8 @@
           "type": "UART",
           "signal": "X_MCU_UART1_RX/MCU_GPIO0_14",
           "voltage": null,
-          "alt": [
-            "MCU_GPIO0_14"
-          ],
-          "gpio": "MCU_GPIO0_14"
+          "gpio": "MCU_GPIO0_14",
+          "ball": "C9"
         },
         {
           "n": 76,
@@ -1169,14 +1162,16 @@
           "label": "MCU_UART0_nRTS",
           "type": "UART",
           "signal": "X_MCU_UART0_nRTS",
-          "voltage": null
+          "voltage": null,
+          "ball": "E8"
         },
         {
           "n": 78,
           "label": "MCU_UART0_nCTS",
           "type": "UART",
           "signal": "X_MCU_UART0_nCTS",
-          "voltage": null
+          "voltage": null,
+          "ball": "D8"
         },
         {
           "n": 79,

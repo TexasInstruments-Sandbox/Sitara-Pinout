@@ -909,7 +909,8 @@
             "UART4_RXD",
             "EHRPWM2_A",
             "EHRPWM_TZn_IN1"
-          ]
+          ],
+          "muxSignal": "EHRPWM2_A"
         },
         {
           "n": 3,

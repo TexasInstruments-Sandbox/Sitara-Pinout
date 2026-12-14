@@ -1,4 +1,5 @@
 {
+  "processor": "am62p",
   "description": "Assembly-specific assignments are listed on individual contacts. Verify the order code before wiring.",
   "sources": [
     {

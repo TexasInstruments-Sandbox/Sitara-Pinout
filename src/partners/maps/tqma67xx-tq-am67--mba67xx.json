@@ -1,4 +1,5 @@
 {
+  "processor": "am67",
   "description": "Headers follow the carrier manual. Check the silkscreen for orientation and verify the voltage of any unlabeled signal.",
   "sources": [
     {
@@ -12,6 +13,10 @@
     {
       "title": "Reference image",
       "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/MBa67xx.UM.0100.pdf"
+    },
+    {
+      "title": "TQMa67xx user manual · Connector pin assignments",
+      "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa67xx/TQMa67xx.UM.0100.pdf#page=24"
     }
   ],
   "headers": [
@@ -94,7 +99,8 @@
           "label": "UART1_RTS#",
           "type": "UART",
           "signal": "UART1_RTS#",
-          "voltage": null
+          "voltage": null,
+          "ball": "A26"
         },
         {
           "n": 12,
@@ -150,7 +156,8 @@
           "label": "MCU_SPI0_D0",
           "type": "SPI",
           "signal": "MCU_SPI0_D0",
-          "voltage": null
+          "voltage": null,
+          "ball": "B12"
         },
         {
           "n": 20,
@@ -164,7 +171,8 @@
           "label": "MCU_SPI0_D1",
           "type": "SPI",
           "signal": "MCU_SPI0_D1",
-          "voltage": null
+          "voltage": null,
+          "ball": "C11"
         },
         {
           "n": 22,
@@ -178,14 +186,16 @@
           "label": "MCU_SPI0_CLK",
           "type": "SPI",
           "signal": "MCU_SPI0_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "A9"
         },
         {
           "n": 24,
           "label": "MCU_SPI0_CS0",
           "type": "SPI",
           "signal": "MCU_SPI0_CS0",
-          "voltage": null
+          "voltage": null,
+          "ball": "C12"
         },
         {
           "n": 25,
@@ -199,21 +209,24 @@
           "label": "MCU_SPI0_CS1",
           "type": "SPI",
           "signal": "MCU_SPI0_CS1",
-          "voltage": null
+          "voltage": null,
+          "ball": "A10"
         },
         {
           "n": 27,
           "label": "I2C1_SDA",
           "type": "I2C",
           "signal": "I2C1_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "A22"
         },
         {
           "n": 28,
           "label": "I2C1_SCL",
           "type": "I2C",
           "signal": "I2C1_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "C24"
         },
         {
           "n": 29,
@@ -277,42 +290,48 @@
           "label": "PORz_OUT",
           "type": "Other",
           "signal": "PORz_OUT",
-          "voltage": null
+          "voltage": null,
+          "ball": "D27"
         },
         {
           "n": 7,
           "label": "MCU_PORz",
           "type": "Other",
           "signal": "MCU_PORz",
-          "voltage": null
+          "voltage": null,
+          "ball": "E8"
         },
         {
           "n": 8,
           "label": "MCU_RESETSTATz",
           "type": "Other",
           "signal": "MCU_RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "E13"
         },
         {
           "n": 9,
           "label": "MCU_RESETz",
           "type": "Other",
           "signal": "MCU_RESETz",
-          "voltage": null
+          "voltage": null,
+          "ball": "D10"
         },
         {
           "n": 10,
           "label": "RESETSTATz",
           "type": "Other",
           "signal": "RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "E27"
         },
         {
           "n": 11,
           "label": "RESET_REQz",
           "type": "Other",
           "signal": "RESET_REQz",
-          "voltage": null
+          "voltage": null,
+          "ball": "E26"
         },
         {
           "n": 12,
@@ -376,7 +395,8 @@
           "label": "MCU_ERROR#",
           "type": "Other",
           "signal": "MCU_ERROR#",
-          "voltage": null
+          "voltage": null,
+          "ball": "B7"
         }
       ],
       "note": "PDF page 43. Follow the pin 1 mark on X31. ",

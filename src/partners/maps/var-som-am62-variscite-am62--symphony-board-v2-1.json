@@ -1,5 +1,6 @@
 {
-  "description": "Carrier net names. Availability and pin multiplexing depend on the module assembly. Confirm shared signals before use.",
+  "processor": "am62",
+  "description": "Carrier net names. Availability and pin multiplexing depend on the module assembly. Confirm shared signals before use. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "Symphony-Board V2.1 · tables 2-24 and 2-25",
@@ -147,7 +148,9 @@
           "type": "GPIO",
           "signal": "J1.72-USB3_INTB",
           "voltage": null,
-          "note": "Shared with a USB interrupt function."
+          "note": "Shared with a USB interrupt function.",
+          "ball": "D20",
+          "contact": "J1.72"
         },
         {
           "n": 18,

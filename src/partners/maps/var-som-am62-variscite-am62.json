@@ -1,5 +1,6 @@
 {
-  "description": "Assembly-specific assignments are listed on individual contacts. Verify the order code before wiring.",
+  "processor": "am62",
+  "description": "Assembly-specific assignments are listed on individual contacts. Verify the order code before wiring. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "J1 · table 2 and assembly options",
@@ -461,8 +462,9 @@
           "type": "Other",
           "signal": "VOUT0_DATA12",
           "voltage": null,
-          "gpio": "GPIO0_58",
-          "ball": "AB25"
+          "gpio": "GPIO0_57",
+          "ball": "AB25",
+          "note": "The module table interchanges the GPIO names for pins 50 and 51. The VOUT signal and ball agree with GPIO0_57 in the TI ALW table."
         },
         {
           "n": 51,
@@ -470,8 +472,9 @@
           "type": "Other",
           "signal": "VOUT0_DATA13",
           "voltage": null,
-          "gpio": "GPIO0_57",
-          "ball": "AA24"
+          "gpio": "GPIO0_58",
+          "ball": "AA24",
+          "note": "The module table interchanges the GPIO names for pins 50 and 51. The VOUT signal and ball agree with GPIO0_58 in the TI ALW table."
         },
         {
           "n": 52,

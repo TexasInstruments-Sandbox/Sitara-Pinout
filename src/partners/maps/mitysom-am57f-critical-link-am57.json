@@ -1,4 +1,5 @@
 {
+  "processor": "am57",
   "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {
@@ -974,18 +975,7 @@
           "signal": "RGMII0_TXD0",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "U6",
-          "alt": [
-            "RMII0_RXD0",
-            "MII0_RXD0",
-            "VIN2A_D10",
-            "SPI4_CS0",
-            "UART4_RTSN",
-            "PR1_MII0_RXD0",
-            "PR2_PRU1_GPI10",
-            "PR2_PRU1_GPO10",
-            "GPIO5_25"
-          ]
+          "ball": "U6"
         },
         {
           "n": "101",
@@ -1002,19 +992,7 @@
           "signal": "RGMII0_TXD1",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "V6",
-          "alt": [
-            "RMII0_RXD1",
-            "MII0_RXD1",
-            "VIN2A_VSYNC0",
-            "VIN4B_VSYNC1",
-            "SPI4_D0",
-            "UART4_CTSN",
-            "PR1_MII0_RXD1",
-            "PR2_PRU1_GPI9",
-            "PR2_PRU1_GPO9",
-            "GPIO5_24"
-          ]
+          "ball": "V6"
         },
         {
           "n": "103",
@@ -1029,19 +1007,7 @@
           "signal": "RGMII0_TXD2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "U7",
-          "alt": [
-            "RMII0_RXER",
-            "MII0_RXER",
-            "VIN2A_HSYNC0",
-            "VIN4B_HSYNC1",
-            "SPI4_D1",
-            "UART4_TXD",
-            "PR1_MII0_RXER",
-            "PR2_PRU1_GPI8",
-            "PR2_PRU1_GPO8",
-            "GPIO5_23"
-          ]
+          "ball": "U7"
         },
         {
           "n": "105",
@@ -1049,19 +1015,7 @@
           "signal": "SPI3_D1",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "Y1",
-          "alt": [
-            "UART3_TXD",
-            "RMII1_RXER",
-            "MII0_RXCLK",
-            "VIN2A_D2",
-            "VIN4B_D2",
-            "SPI4_CS1",
-            "PR1_MII_MR0_CLK",
-            "PR2_PRU1_GPI4",
-            "PR2_PRU1_GPO4",
-            "GPIO5_19"
-          ]
+          "ball": "Y1"
         },
         {
           "n": "106",
@@ -1069,19 +1023,7 @@
           "signal": "RGMII0_TXD3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "V7",
-          "alt": [
-            "RMII0_CRS",
-            "MII0_CRS",
-            "VIN2A_DE0",
-            "VIN4B_DE1",
-            "SPI4_SCLK",
-            "UART4_RXD",
-            "PR1_MII0_CRS",
-            "PR2_PRU1_GPI7",
-            "PR2_PRU1_GPO7",
-            "GPIO5_22"
-          ]
+          "ball": "V7"
         },
         {
           "n": "107",
@@ -1089,18 +1031,7 @@
           "signal": "SPI3_SCLK",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "V2",
-          "alt": [
-            "UART3_RXD",
-            "RMII1_CRS",
-            "MII0_RXDV",
-            "VIN2A_D1",
-            "VIN4B_D1",
-            "PR1_MII0_RXDV",
-            "PR2_PRU1_GPI3",
-            "PR2_PRU1_GPO3",
-            "GPIO5_18"
-          ]
+          "ball": "V2"
         },
         {
           "n": "108",
@@ -1108,20 +1039,7 @@
           "signal": "RGMII0_TXC",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "W9",
-          "alt": [
-            "UART3_CTSN",
-            "RMII1_RXD1",
-            "MII0_RXD3",
-            "VIN2A_D3",
-            "VIN4B_D3",
-            "SPI3_D0",
-            "SPI4_CS2",
-            "PR1_MII0_RXD3",
-            "PR2_PRU1_GPI5",
-            "PR2_PRU1_GPO5",
-            "GPIO5_20"
-          ]
+          "ball": "W9"
         },
         {
           "n": "109",
@@ -1129,12 +1047,7 @@
           "signal": "MMC1_SDWP",
           "type": "Other",
           "voltage": "3.3 V",
-          "ball": "Y9",
-          "alt": [
-            "UART6_TXD",
-            "I2C4_SCL",
-            "GPIO6_28"
-          ]
+          "ball": "Y9"
         },
         {
           "n": "110",
@@ -1142,20 +1055,7 @@
           "signal": "RGMII0_TXCTL",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "V9",
-          "alt": [
-            "UART3_RTSN",
-            "RMII1_RXD0",
-            "MII0_RXD2",
-            "VIN2A_D4",
-            "VIN4B_D4",
-            "SPI3_CS0",
-            "SPI4_CS3",
-            "PR1_MII0_RXD2",
-            "PR2_PRU1_GPI6",
-            "PR2_PRU1_GPO6",
-            "GPIO5_21"
-          ]
+          "ball": "V9"
         },
         {
           "n": "111",
@@ -1163,15 +1063,7 @@
           "signal": "PR2_MDIO_MDCLK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "C14",
-          "alt": [
-            "MCASP1_ACLKX",
-            "VIN6A_FLD0",
-            "I2C3_SDA",
-            "PR2_PRU1_GPI7",
-            "PR2_PRU1_GPO7",
-            "GPIO7_31"
-          ]
+          "ball": "C14"
         },
         {
           "n": "112",
@@ -1186,13 +1078,7 @@
           "signal": "PR2_MDIO_DATA",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "D14",
-          "alt": [
-            "MCASP1_FSX",
-            "VIN6A_DE0",
-            "I2C3_SCL",
-            "GPIO7_30"
-          ]
+          "ball": "D14"
         },
         {
           "n": "114",
@@ -1200,17 +1086,7 @@
           "signal": "RGMII0_RXD3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "V4",
-          "alt": [
-            "RMII1_TXD0",
-            "MII0_TXD2",
-            "VIN2A_D7",
-            "VIN4B_D7",
-            "PR1_MII0_TXD2",
-            "PR2_PRU1_GPI13",
-            "PR2_PRU1_GPO13",
-            "GPIO5_28"
-          ]
+          "ball": "V4"
         },
         {
           "n": "115",
@@ -1218,15 +1094,7 @@
           "signal": "UART4_RXD",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "G16",
-          "alt": [
-            "MCASP4_AXR0",
-            "SPI3_D0",
-            "UART8_CTSN",
-            "VOUT2_D18",
-            "VIN4A_D18",
-            "VIN5A_D13"
-          ]
+          "ball": "G16"
         },
         {
           "n": "116",
@@ -1234,16 +1102,7 @@
           "signal": "RGMII0_RXD2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "V3",
-          "alt": [
-            "RMII0_TXEN",
-            "MII0_TXEN",
-            "VIN2A_D8",
-            "PR1_MII0_TXEN",
-            "PR2_PRU1_GPI14",
-            "PR2_PRU1_GPO14",
-            "GPIO5_29"
-          ]
+          "ball": "V3"
         },
         {
           "n": "117",
@@ -1251,13 +1110,7 @@
           "signal": "MCASP4_AXR2",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "E12",
-          "alt": [
-            "MCASP1_AXR4",
-            "VOUT2_D4",
-            "VIN4A_D4",
-            "GPIO5_6"
-          ]
+          "ball": "E12"
         },
         {
           "n": "118",
@@ -1265,16 +1118,7 @@
           "signal": "RGMII0_RXD1",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "Y2",
-          "alt": [
-            "RMII0_TXD1",
-            "MII0_TXD1",
-            "VIN2A_D9",
-            "PR1_MII0_TXD1",
-            "PR2_PRU1_GPI15",
-            "PR2_PRU1_GPO15",
-            "GPIO5_30"
-          ]
+          "ball": "Y2"
         },
         {
           "n": "119",
@@ -1282,17 +1126,7 @@
           "signal": "MCASP4_AXR1",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "D17",
-          "alt": [
-            "SPI3_CS0",
-            "UART8_RTSN",
-            "UART4_TXD",
-            "VOUT2_D19",
-            "VIN4A_D19",
-            "VIN5A_D12",
-            "PR2_PRU1_GPI0",
-            "PR2_PRU1_GPO0"
-          ]
+          "ball": "D17"
         },
         {
           "n": "120",
@@ -1300,17 +1134,7 @@
           "signal": "RGMII0_RXD0",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "W2",
-          "alt": [
-            "RMII0_TXD0",
-            "MII0_TXD0",
-            "VIN2A_FLD0",
-            "VIN4B_FLD1",
-            "PR1_MII0_TXD0",
-            "PR2_PRU1_GPI16",
-            "PR2_PRU1_GPO16",
-            "GPIO5_31"
-          ]
+          "ball": "W2"
         },
         {
           "n": "121",
@@ -1318,16 +1142,7 @@
           "signal": "MCASP4_ACLKX",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "C18",
-          "alt": [
-            "MCASP4_ACLKR",
-            "SPI3_SCLK",
-            "UART8_RXD",
-            "I2C4_SDA",
-            "VOUT2_D16",
-            "VIN4A_D16",
-            "VIN5A_D15"
-          ]
+          "ball": "C18"
         },
         {
           "n": "122",
@@ -1335,17 +1150,7 @@
           "signal": "RGMII0_RXCTL",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "V5",
-          "alt": [
-            "RMII1_TXD1",
-            "MII0_TXD3",
-            "VIN2A_D6",
-            "VIN4B_D6",
-            "PR1_MII0_TXD3",
-            "PR2_PRU1_GPI12",
-            "PR2_PRU1_GPO12",
-            "GPIO5_27"
-          ]
+          "ball": "V5"
         },
         {
           "n": "123",
@@ -1353,16 +1158,7 @@
           "signal": "MCASP4_FSX",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "A21",
-          "alt": [
-            "MCASP4_FSR",
-            "SPI3_D1",
-            "UART8_TXD",
-            "I2C4_SCL",
-            "VOUT2_D17",
-            "VIN4A_D17",
-            "VIN5A_D14"
-          ]
+          "ball": "A21"
         },
         {
           "n": "124",
@@ -1370,17 +1166,7 @@
           "signal": "RGMII0_RXC",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "U5",
-          "alt": [
-            "RMII1_TXEN",
-            "MII0_TXCLK",
-            "VIN2A_D5",
-            "VIN4B_D5",
-            "PR1_MII_MT0_CLK",
-            "PR2_PRU1_GPI11",
-            "PR2_PRU1_GPO11",
-            "GPIO5_26"
-          ]
+          "ball": "U5"
         },
         {
           "n": "125",
@@ -1459,14 +1245,7 @@
           "signal": "MMC2_CLK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "J7",
-          "alt": [
-            "GPMC_A23",
-            "GPMC_A17",
-            "VIN4A_FLD0",
-            "VIN3B_D4",
-            "GPIO2_13"
-          ]
+          "ball": "J7"
         },
         {
           "n": "136",
@@ -1474,19 +1253,7 @@
           "signal": "RGMII1_TXD0",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "D6",
-          "alt": [
-            "VIN2A_D17",
-            "VIN2B_D6",
-            "VOUT2_D6",
-            "VIN3A_D9",
-            "MII1_TXD2",
-            "EHRPWM3A",
-            "PR1_MII1_RXD2",
-            "PR1_PRU1_GPI14",
-            "PR1_PRU1_GPO14",
-            "GPIO4_25"
-          ]
+          "ball": "D6"
         },
         {
           "n": "137",
@@ -1494,14 +1261,7 @@
           "signal": "MMC2_CMD",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "H6",
-          "alt": [
-            "GPMC_CS1",
-            "GPMC_A22",
-            "VIN4A_DE0",
-            "VIN3B_VSYNC1",
-            "GPIO2_18"
-          ]
+          "ball": "H6"
         },
         {
           "n": "138",
@@ -1509,19 +1269,7 @@
           "signal": "RGMII1_TXD1",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B2",
-          "alt": [
-            "VIN2A_D16",
-            "VIN2B_D7",
-            "VOUT2_D7",
-            "VIN3A_D8",
-            "MII1_TXD1",
-            "EQEP3_STROBE",
-            "PR1_MII1_RXD3",
-            "PR1_PRU1_GPI13",
-            "PR1_PRU1_GPO13",
-            "GPIO4_24"
-          ]
+          "ball": "B2"
         },
         {
           "n": "139",
@@ -1529,13 +1277,7 @@
           "signal": "MMC2_DAT0",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "J4",
-          "alt": [
-            "GPMC_A24",
-            "GPMC_A18",
-            "VIN3B_D5",
-            "GPIO2_14"
-          ]
+          "ball": "J4"
         },
         {
           "n": "140",
@@ -1543,17 +1285,7 @@
           "signal": "RGMII1_TXD2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "C4",
-          "alt": [
-            "VIN2A_D15",
-            "VOUT2_D8",
-            "MII1_TXD0",
-            "EQEP3_INDEX",
-            "PR1_MII1_RXDV",
-            "PR1_PRU1_GPI12",
-            "PR1_PRU1_GPO12",
-            "GPIO4_16"
-          ]
+          "ball": "C4"
         },
         {
           "n": "141",
@@ -1561,13 +1293,7 @@
           "signal": "MMC2_DAT1",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "J6",
-          "alt": [
-            "GPMC_A25",
-            "GPMC_A19",
-            "VIN3B_D6",
-            "GPIO2_15"
-          ]
+          "ball": "J6"
         },
         {
           "n": "142",
@@ -1575,17 +1301,7 @@
           "signal": "RGMII1_TXD3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "C3",
-          "alt": [
-            "VIN2A_D14",
-            "VOUT2_D9",
-            "MII1_TXCLK",
-            "EQEP3B_IN",
-            "PR1_MII_MR1_CLK",
-            "PR1_PRU1_GPI11",
-            "PR1_PRU1_GPO11",
-            "GPIO4_15"
-          ]
+          "ball": "C3"
         },
         {
           "n": "143",
@@ -1593,13 +1309,7 @@
           "signal": "MMC2_DAT2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "H4",
-          "alt": [
-            "GPMC_A26",
-            "GPMC_A20",
-            "VIN3B_D7",
-            "GPIO2_16"
-          ]
+          "ball": "H4"
         },
         {
           "n": "144",
@@ -1607,18 +1317,7 @@
           "signal": "RGMII1_TXC",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "D5",
-          "alt": [
-            "VIN2A_D12",
-            "VOUT2_D11",
-            "MII1_RXCLK",
-            "KBD_COL8",
-            "ECAP2_IN_PWM2_OUT",
-            "PR1_MII1_TXD1",
-            "PR1_PRU1_GPI9",
-            "PR1_PRU1_GPO9",
-            "GPIO4_13"
-          ]
+          "ball": "D5"
         },
         {
           "n": "145",
@@ -1626,13 +1325,7 @@
           "signal": "MMC2_DAT3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "H5",
-          "alt": [
-            "GPMC_A27",
-            "GPMC_A21",
-            "VIN3B_HSYNC1",
-            "GPIO2_17"
-          ]
+          "ball": "H5"
         },
         {
           "n": "146",
@@ -1640,18 +1333,7 @@
           "signal": "RGMII1_TXCTL",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "C2",
-          "alt": [
-            "VIN2A_D13",
-            "VOUT2_D10",
-            "MII1_RXDV",
-            "KBD_ROW8",
-            "EQEP3A_IN",
-            "PR1_MII1_TXD0",
-            "PR1_PRU1_GPI10",
-            "PR1_PRU1_GPO10",
-            "GPIO4_14"
-          ]
+          "ball": "C2"
         },
         {
           "n": "147",
@@ -1659,14 +1341,7 @@
           "signal": "GPMC_A19",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "K7",
-          "alt": [
-            "MMC2_DAT4",
-            "GPMC_A13",
-            "VIN4A_D12",
-            "VIN3B_D0",
-            "GPIO2_9"
-          ]
+          "ball": "K7"
         },
         {
           "n": "148",
@@ -1681,14 +1356,7 @@
           "signal": "GPMC_A20",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "M7",
-          "alt": [
-            "MMC2_DAT5",
-            "GPMC_A14",
-            "VIN4A_D13",
-            "VIN3B_D1",
-            "GPIO2_10"
-          ]
+          "ball": "M7"
         },
         {
           "n": "150",
@@ -1696,20 +1364,7 @@
           "signal": "RGMII1_RXD3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B3",
-          "alt": [
-            "VIN2A_D20",
-            "VIN2B_D3",
-            "VOUT2_D3",
-            "VIN3A_DE0",
-            "VIN3A_D12",
-            "MII1_RXER",
-            "ECAP3_IN_PWM3_OUT",
-            "PR1_MII1_RXER",
-            "PR1_PRU1_GPI17",
-            "PR1_PRU1_GPO17",
-            "GPIO4_28"
-          ]
+          "ball": "B3"
         },
         {
           "n": "151",
@@ -1717,14 +1372,7 @@
           "signal": "GPMC_A21",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "J5",
-          "alt": [
-            "MMC2_DAT6",
-            "GPMC_A15",
-            "VIN4A_D14",
-            "VIN3B_D2",
-            "GPIO2_11"
-          ]
+          "ball": "J5"
         },
         {
           "n": "152",
@@ -1732,19 +1380,7 @@
           "signal": "RGMII1_RXD2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B4",
-          "alt": [
-            "VIN2A_D21",
-            "VIN2B_D2",
-            "VOUT2_D2",
-            "VIN3A_FLD0",
-            "VIN3A_D13",
-            "MII1_COL",
-            "PR1_MII1_RXLINK",
-            "PR1_PRU1_GPI18",
-            "PR1_PRU1_GPO18",
-            "GPIO4_29"
-          ]
+          "ball": "B4"
         },
         {
           "n": "153",
@@ -1752,14 +1388,7 @@
           "signal": "GPMC_A22",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "K6",
-          "alt": [
-            "MMC2_DAT7",
-            "GPMC_A16",
-            "VIN4A_D15",
-            "VIN3B_D3",
-            "GPIO2_12"
-          ]
+          "ball": "K6"
         },
         {
           "n": "154",
@@ -1767,19 +1396,7 @@
           "signal": "RGMII1_RXD1",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B5",
-          "alt": [
-            "VIN2A_D22",
-            "VIN2B_D1",
-            "VOUT2_D1",
-            "VIN3A_HSYNC0",
-            "VIN3A_D14",
-            "MII1_CRS",
-            "PR1_MII1_COL",
-            "PR1_PRU1_GPI19",
-            "PR1_PRU1_GPO19",
-            "GPIO4_30"
-          ]
+          "ball": "B5"
         },
         {
           "n": "155",
@@ -1794,19 +1411,7 @@
           "signal": "RGMII1_RXD0",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "A4",
-          "alt": [
-            "VIN2A_D23",
-            "VIN2B_D0",
-            "VOUT2_D0",
-            "VIN3A_VSYNC0",
-            "VIN3A_D15",
-            "MII1_TXEN",
-            "PR1_MII1_CRS",
-            "PR1_PRU1_GPI20",
-            "PR1_PRU1_GPO20",
-            "GPIO4_31"
-          ]
+          "ball": "A4"
         },
         {
           "n": "157",
@@ -1814,13 +1419,7 @@
           "signal": "GPIO5_17",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "U3",
-          "alt": [
-            "RMII_MHZ_50_CLK",
-            "VIN2A_D11",
-            "PR2_PRU1_GPI2",
-            "PR2_PRU1_GPO2"
-          ]
+          "ball": "U3"
         },
         {
           "n": "158",
@@ -1828,19 +1427,7 @@
           "signal": "RGMII1_RXCTL",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "A3",
-          "alt": [
-            "VIN2A_D19",
-            "VIN2B_D4",
-            "VOUT2_D4",
-            "VIN3A_D11",
-            "MII1_TXER",
-            "EHRPWM3_TRIPZ_IN",
-            "PR1_MII1_RXD0",
-            "PR1_PRU1_GPI16",
-            "PR1_PRU1_GPO16",
-            "GPIO4_27"
-          ]
+          "ball": "A3"
         },
         {
           "n": "159",
@@ -1848,17 +1435,7 @@
           "signal": "MDIO_D",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "U4",
-          "alt": [
-            "UART3_CTSN",
-            "MII0_TXER",
-            "VIN2A_D0",
-            "VIN4B_D0",
-            "PR1_MII0_RXLINK",
-            "PR2_PRU1_GPI1",
-            "PR2_PRU1_GPO1",
-            "GPIO5_16"
-          ]
+          "ball": "U4"
         },
         {
           "n": "160",
@@ -1866,19 +1443,7 @@
           "signal": "RGMII1_RXC",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "C5",
-          "alt": [
-            "VIN2A_D18",
-            "VIN2B_D5",
-            "VOUT2_D5",
-            "VIN3A_D10",
-            "MII1_TXD3",
-            "EHRPWM3B",
-            "PR1_MII1_RXD1",
-            "PR1_PRU1_GPI15",
-            "PR1_PRU1_GPO15",
-            "GPIO4_26"
-          ]
+          "ball": "C5"
         },
         {
           "n": "161",
@@ -1886,17 +1451,7 @@
           "signal": "MDIO_MCLK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "V1",
-          "alt": [
-            "UART3_RTSN",
-            "MII0_COL",
-            "VIN2A_CLK0",
-            "VIN4B_CLK1",
-            "PR1_MII0_COL",
-            "PR2_PRU1_GPI0",
-            "PR2_PRU1_GPO0",
-            "GPIO5_15"
-          ]
+          "ball": "V1"
         },
         {
           "n": "162",
@@ -1911,12 +1466,7 @@
           "signal": "MMC1_SDCD",
           "type": "Other",
           "voltage": "3.3 V",
-          "ball": "W7",
-          "alt": [
-            "UART6_RXD",
-            "I2C4_SDA",
-            "GPIO6_27"
-          ]
+          "ball": "W7"
         },
         {
           "n": "164",
@@ -1924,18 +1474,7 @@
           "signal": "PR2_MII_MR1_CLK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AC9",
-          "alt": [
-            "MMC3_DAT2",
-            "SPI3_CS0",
-            "UART5_CTSN",
-            "VIN2B_D3",
-            "VIN5A_D3",
-            "EQEP3_INDEX",
-            "PR2_PRU0_GPI6",
-            "PR2_PRU0_GPO6",
-            "GPIO7_1"
-          ]
+          "ball": "AC9"
         },
         {
           "n": "165",
@@ -1943,10 +1482,7 @@
           "signal": "MMC1_CLK",
           "type": "Other",
           "voltage": "3.3 V",
-          "ball": "W6",
-          "alt": [
-            "GPIO6_21"
-          ]
+          "ball": "W6"
         },
         {
           "n": "166",
@@ -1954,18 +1490,7 @@
           "signal": "PR2_MII1_RXDV",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AC3",
-          "alt": [
-            "MMC3_DAT3",
-            "SPI3_CS1",
-            "UART5_RTSN",
-            "VIN2B_D2",
-            "VIN5A_D2",
-            "EQEP3_STROBE",
-            "PR2_PRU0_GPI7",
-            "PR2_PRU0_GPO7",
-            "GPIO7_2"
-          ]
+          "ball": "AC3"
         },
         {
           "n": "167",
@@ -1973,10 +1498,7 @@
           "signal": "MMC1_CMD",
           "type": "Other",
           "voltage": "3.3 V",
-          "ball": "Y6",
-          "alt": [
-            "GPIO6_22"
-          ]
+          "ball": "Y6"
         },
         {
           "n": "168",
@@ -1984,19 +1506,7 @@
           "signal": "PR2_MII1_CRS",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "E17",
-          "alt": [
-            "XREF_CLK1",
-            "MCASP2_AXR9",
-            "MCASP1_AXR5",
-            "MCASP2_AHCLKX",
-            "MCASP6_AHCLKX",
-            "VIN6A_CLK0",
-            "TIMER14",
-            "PR2_PRU1_GPI6",
-            "PR2_PRU1_GPO6",
-            "GPIO6_18"
-          ]
+          "ball": "E17"
         },
         {
           "n": "169",
@@ -2004,10 +1514,7 @@
           "signal": "MMC1_DAT3",
           "type": "Other",
           "voltage": "3.3 V",
-          "ball": "Y3",
-          "alt": [
-            "GPIO6_26"
-          ]
+          "ball": "Y3"
         },
         {
           "n": "170",
@@ -2015,16 +1522,7 @@
           "signal": "PR2_MII1_RXER",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B19",
-          "alt": [
-            "MCASP3_AXR0",
-            "MCASP2_AXR14",
-            "UART7_CTSN",
-            "UART5_RXD",
-            "VIN6A_D1",
-            "PR2_PRU0_GPI14",
-            "PR2_PRU0_GPO14"
-          ]
+          "ball": "B19"
         },
         {
           "n": "171",
@@ -2032,10 +1530,7 @@
           "signal": "MMC1_DAT2",
           "type": "Other",
           "voltage": "3.3 V",
-          "ball": "AA5",
-          "alt": [
-            "GPIO6_25"
-          ]
+          "ball": "AA5"
         },
         {
           "n": "172",
@@ -2043,21 +1538,7 @@
           "signal": "PR2_MII1_COL",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "D18",
-          "alt": [
-            "XREF_CLK0",
-            "MCASP2_AXR8",
-            "MCASP1_AXR4",
-            "MCASP1_AHCLKX",
-            "MCASP5_AHCLKX",
-            "VIN6A_D0",
-            "HDQ0",
-            "CLKOUT2",
-            "TIMER13",
-            "PR2_PRU1_GPI5",
-            "PR2_PRU1_GPO5",
-            "GPIO6_17"
-          ]
+          "ball": "D18"
         },
         {
           "n": "173",
@@ -2065,10 +1546,7 @@
           "signal": "MMC1_DAT1",
           "type": "Other",
           "voltage": "3.3 V",
-          "ball": "Y4",
-          "alt": [
-            "GPIO6_24"
-          ]
+          "ball": "Y4"
         },
         {
           "n": "174",
@@ -2076,18 +1554,7 @@
           "signal": "PR2_MII1_RXD0",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AB5",
-          "alt": [
-            "MMC3_DAT7",
-            "SPI4_CS0",
-            "UART10_RTSN",
-            "VIN2B_CLK1",
-            "VIN5A_VSYNC0",
-            "ECAP3_IN_PWM3_OUT",
-            "PR2_PRU0_GPI11",
-            "PR2_PRU0_GPO11",
-            "GPIO1_25"
-          ]
+          "ball": "AB5"
         },
         {
           "n": "175",
@@ -2095,10 +1562,7 @@
           "signal": "MMC1_DAT0",
           "type": "Other",
           "voltage": "3.3 V",
-          "ball": "AA6",
-          "alt": [
-            "GPIO6_23"
-          ]
+          "ball": "AA6"
         },
         {
           "n": "176",
@@ -2106,18 +1570,7 @@
           "signal": "PR2_MII1_RXD1",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AB8",
-          "alt": [
-            "MMC3_DAT6",
-            "SPI4_D0",
-            "UART10_CTSN",
-            "VIN2B_DE1",
-            "VIN5A_HSYNC0",
-            "EHRPWM3_TRIPZ_IN",
-            "PR2_PRU0_GPI10",
-            "PR2_PRU0_GPO10",
-            "GPIO1_24"
-          ]
+          "ball": "AB8"
         },
         {
           "n": "177",
@@ -2132,18 +1585,7 @@
           "signal": "PR2_MII1_RXD2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AD6",
-          "alt": [
-            "MMC3_DAT5",
-            "SPI4_D1",
-            "UART10_TXD",
-            "VIN2B_D0",
-            "VIN5A_D0",
-            "EHRPWM3B",
-            "PR2_PRU0_GPI9",
-            "PR2_PRU0_GPO9",
-            "GPIO1_23"
-          ]
+          "ball": "AD6"
         },
         {
           "n": "179",
@@ -2151,16 +1593,7 @@
           "signal": "GPMC_A12",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "P4",
-          "alt": [
-            "VIN4A_CLK0",
-            "GPMC_A0",
-            "VIN4B_FLD1",
-            "TIMER8",
-            "SPI4_CS1",
-            "DMA_EVT1",
-            "GPIO2_2"
-          ]
+          "ball": "P4"
         },
         {
           "n": "180",
@@ -2168,18 +1601,7 @@
           "signal": "PR2_MII1_RXD3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AC8",
-          "alt": [
-            "MMC3_DAT4",
-            "SPI4_SCLK",
-            "UART10_RXD",
-            "VIN2B_D1",
-            "VIN5A_D1",
-            "EHRPWM3A",
-            "PR2_PRU0_GPI8",
-            "PR2_PRU0_GPO8",
-            "GPIO1_22"
-          ]
+          "ball": "AC8"
         },
         {
           "n": "181",
@@ -2187,15 +1609,7 @@
           "signal": "GPMC_A10",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "N9",
-          "alt": [
-            "VIN3A_DE0",
-            "VOUT3_DE",
-            "VIN4B_CLK1",
-            "TIMER10",
-            "SPI4_D0",
-            "GPIO2_0"
-          ]
+          "ball": "N9"
         },
         {
           "n": "182",
@@ -2203,17 +1617,7 @@
           "signal": "PR2_MII1_RXLINK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "C17",
-          "alt": [
-            "MCASP3_AXR1",
-            "MCASP2_AXR15",
-            "UART7_RTSN",
-            "UART5_TXD",
-            "VIN6A_D0",
-            "VIN5A_FLD0",
-            "PR2_PRU0_GPI15",
-            "PR2_PRU0_GPO15"
-          ]
+          "ball": "C17"
         },
         {
           "n": "183",
@@ -2221,16 +1625,7 @@
           "signal": "GPMC_A11",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "P9",
-          "alt": [
-            "VIN3A_FLD0",
-            "VOUT3_FLD",
-            "VIN4A_FLD0",
-            "VIN4B_DE1",
-            "TIMER9",
-            "SPI4_CS0",
-            "GPIO2_1"
-          ]
+          "ball": "P9"
         },
         {
           "n": "184",
@@ -2238,17 +1633,7 @@
           "signal": "PR2_MII_MT1_CLK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AC5",
-          "alt": [
-            "GPIO6_10",
-            "MDIO_MCLK",
-            "I2C3_SDA",
-            "VIN2B_HSYNC1",
-            "VIN5A_CLK0",
-            "EHRPWM2A",
-            "PR2_PRU0_GPI0",
-            "PR2_PRU0_GPO0"
-          ]
+          "ball": "AC5"
         },
         {
           "n": "185",
@@ -2256,17 +1641,7 @@
           "signal": "I2C5_SCL",
           "type": "I2C",
           "voltage": "1.8 V",
-          "ball": "P6",
-          "alt": [
-            "GPMC_A4",
-            "QSPI1_CS3",
-            "VIN3A_D20",
-            "VOUT3_D20",
-            "VIN4A_D4",
-            "VIN4B_D4",
-            "UART6_RXD",
-            "GPIO1_26"
-          ]
+          "ball": "P6"
         },
         {
           "n": "186",
@@ -2274,17 +1649,7 @@
           "signal": "PR2_MII1_TXEN",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AB4",
-          "alt": [
-            "GPIO6_11",
-            "MDIO_D",
-            "I2C3_SCL",
-            "VIN2B_VSYNC1",
-            "VIN5A_DE0",
-            "EHRPWM2B",
-            "PR2_PRU0_GPI1",
-            "PR2_PRU0_GPO1"
-          ]
+          "ball": "AB4"
         },
         {
           "n": "187",
@@ -2292,16 +1657,7 @@
           "signal": "GPMC_A7",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "P5",
-          "alt": [
-            "VIN3A_D23",
-            "VOUT3_D23",
-            "VIN4A_D7",
-            "VIN4B_D7",
-            "UART8_TXD",
-            "UART6_RTSN",
-            "GPIO1_29"
-          ]
+          "ball": "P5"
         },
         {
           "n": "188",
@@ -2309,18 +1665,7 @@
           "signal": "PR2_MII1_TXD0",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AC6",
-          "alt": [
-            "MMC3_DAT1",
-            "SPI3_D0",
-            "UART5_TXD",
-            "VIN2B_D4",
-            "VIN5A_D4",
-            "EQEP3B_IN",
-            "PR2_PRU0_GPI5",
-            "PR2_PRU0_GPO5",
-            "GPIO7_0"
-          ]
+          "ball": "AC6"
         },
         {
           "n": "189",
@@ -2328,13 +1673,7 @@
           "signal": "DCAN1_TX",
           "type": "CAN",
           "voltage": "1.8 V",
-          "ball": "G20",
-          "alt": [
-            "UART8_RXD",
-            "MMC2_SDCD",
-            "HDMI1_HPD",
-            "GPIO1_14"
-          ]
+          "ball": "G20"
         },
         {
           "n": "190",
@@ -2342,18 +1681,7 @@
           "signal": "PR2_MII1_TXD1",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AC7",
-          "alt": [
-            "MMC3_DAT0",
-            "SPI3_D1",
-            "UART5_RXD",
-            "VIN2B_D5",
-            "VIN5A_D5",
-            "EQEP3A_IN",
-            "PR2_PRU0_GPI4",
-            "PR2_PRU0_GPO4",
-            "GPIO6_31"
-          ]
+          "ball": "AC7"
         },
         {
           "n": "191",
@@ -2361,14 +1689,7 @@
           "signal": "DCAN1_RX",
           "type": "CAN",
           "voltage": "1.8 V",
-          "ball": "G19",
-          "alt": [
-            "UART8_TXD",
-            "MMC2_SDWP",
-            "SATA1_LED",
-            "HDMI1_CEC",
-            "GPIO1_15"
-          ]
+          "ball": "G19"
         },
         {
           "n": "192",
@@ -2376,17 +1697,7 @@
           "signal": "PR2_MII1_TXD2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AC4",
-          "alt": [
-            "MMC3_CMD",
-            "SPI3_SCLK",
-            "VIN2B_D6",
-            "VIN5A_D6",
-            "ECAP2_IN_PWM2_OUT",
-            "PR2_PRU0_GPI3",
-            "PR2_PRU0_GPO3",
-            "GPIO6_30"
-          ]
+          "ball": "AC4"
         },
         {
           "n": "193",
@@ -2394,16 +1705,7 @@
           "signal": "UART10_TXD",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "F20",
-          "alt": [
-            "GPIO6_15",
-            "MCASP1_AXR9",
-            "DCAN2_RX",
-            "VOUT2_VSYNC",
-            "VIN4A_VSYNC0",
-            "I2C3_SCL",
-            "TIMER2"
-          ]
+          "ball": "F20"
         },
         {
           "n": "194",
@@ -2411,16 +1713,7 @@
           "signal": "PR2_MII1_TXD3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AD4",
-          "alt": [
-            "MMC3_CLK",
-            "VIN2B_D7",
-            "VIN5A_D7",
-            "EHRPWM2_TRIPZ_IN",
-            "PR2_PRU0_GPI2",
-            "PR2_PRU0_GPO2",
-            "GPIO6_29"
-          ]
+          "ball": "AD4"
         },
         {
           "n": "195",
@@ -2428,12 +1721,7 @@
           "signal": "SPI2_D0",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "G17",
-          "alt": [
-            "UART3_CTSN",
-            "UART5_RXD",
-            "GPIO7_16"
-          ]
+          "ball": "G17"
         },
         {
           "n": "196",
@@ -2448,12 +1736,7 @@
           "signal": "MCASP2_ACLKR",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "E15",
-          "alt": [
-            "MCASP8_AXR2",
-            "VOUT2_D8",
-            "VIN4A_D8"
-          ]
+          "ball": "E15"
         },
         {
           "n": "198",
@@ -2461,16 +1744,7 @@
           "signal": "PR2_MII_MR0_CLK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "A13",
-          "alt": [
-            "MCASP1_AXR13",
-            "MCASP7_AXR1",
-            "VIN6A_D10",
-            "TIMER10",
-            "PR2_PRU1_GPI15",
-            "PR2_PRU1_GPO15",
-            "GPIO6_4"
-          ]
+          "ball": "A13"
         },
         {
           "n": "199",
@@ -2478,10 +1752,7 @@
           "signal": "SPI1_D1",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "F16",
-          "alt": [
-            "GPIO7_8"
-          ]
+          "ball": "F16"
         },
         {
           "n": "200",
@@ -2489,17 +1760,7 @@
           "signal": "PR2_MII0_RXDV",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "G14",
-          "alt": [
-            "MCASP1_AXR14",
-            "MCASP7_ACLKX",
-            "MCASP7_ACLKR",
-            "VIN6A_D9",
-            "TIMER11",
-            "PR2_PRU1_GPI16",
-            "PR2_PRU1_GPO16",
-            "GPIO6_5"
-          ]
+          "ball": "G14"
         },
         {
           "n": "201",
@@ -2507,11 +1768,7 @@
           "signal": "UART1_TXD",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "C26",
-          "alt": [
-            "MMC4_SDWP",
-            "GPIO7_23"
-          ]
+          "ball": "C26"
         },
         {
           "n": "202",
@@ -2519,17 +1776,7 @@
           "signal": "PR2_MII0_CRS",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B18",
-          "alt": [
-            "MCASP3_ACLKX",
-            "MCASP3_ACLKR",
-            "MCASP2_AXR12",
-            "UART7_RXD",
-            "VIN6A_D3",
-            "PR2_PRU0_GPI12",
-            "PR2_PRU0_GPO12",
-            "GPIO5_13"
-          ]
+          "ball": "B18"
         },
         {
           "n": "203",
@@ -2537,16 +1784,7 @@
           "signal": "GPMC_A2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "T6",
-          "alt": [
-            "VIN3A_D18",
-            "VOUT3_D18",
-            "VIN4A_D2",
-            "VIN4B_D2",
-            "UART7_RXD",
-            "UART5_CTSN",
-            "GPIO7_5"
-          ]
+          "ball": "T6"
         },
         {
           "n": "204",
@@ -2554,16 +1792,7 @@
           "signal": "PR2_MII0_RXER",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "G12",
-          "alt": [
-            "MCASP1_AXR0",
-            "UART6_RXD",
-            "VIN6A_VSYNC0",
-            "I2C5_SDA",
-            "PR2_PRU1_GPI8",
-            "PR2_PRU1_GPO8",
-            "GPIO5_2"
-          ]
+          "ball": "G12"
         },
         {
           "n": "205",
@@ -2571,17 +1800,7 @@
           "signal": "GPMC_A3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "T7",
-          "alt": [
-            "QSPI1_CS2",
-            "VIN3A_D19",
-            "VOUT3_D19",
-            "VIN4A_D3",
-            "VIN4B_D3",
-            "UART7_TXD",
-            "UART5_RTSN",
-            "GPIO7_6"
-          ]
+          "ball": "T7"
         },
         {
           "n": "206",
@@ -2589,17 +1808,7 @@
           "signal": "PR2_MII0_COL",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "F15",
-          "alt": [
-            "MCASP3_FSX",
-            "MCASP3_FSR",
-            "MCASP2_AXR13",
-            "UART7_TXD",
-            "VIN6A_D2",
-            "PR2_PRU0_GPI13",
-            "PR2_PRU0_GPO13",
-            "GPIO5_14"
-          ]
+          "ball": "F15"
         },
         {
           "n": "207",
@@ -2607,16 +1816,7 @@
           "signal": "I2C5_SDA",
           "type": "I2C",
           "voltage": "1.8 V",
-          "ball": "R9",
-          "alt": [
-            "GPMC_A5",
-            "VIN3A_D21",
-            "VOUT3_D21",
-            "VIN4A_D5",
-            "VIN4B_D5",
-            "UART6_TXD",
-            "GPIO1_27"
-          ]
+          "ball": "R9"
         },
         {
           "n": "208",
@@ -2624,15 +1824,7 @@
           "signal": "PR2_MII0_RXD0",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "C15",
-          "alt": [
-            "MCASP2_AXR2",
-            "MCASP3_AXR2",
-            "VIN6A_D5",
-            "PR2_PRU0_GPI16",
-            "PR2_PRU0_GPO16",
-            "GPIO6_8"
-          ]
+          "ball": "C15"
         },
         {
           "n": "209",
@@ -2640,16 +1832,7 @@
           "signal": "I2C4_SDA",
           "type": "I2C",
           "voltage": "1.8 V",
-          "ball": "T9",
-          "alt": [
-            "GPMC_A1",
-            "VIN3A_D17",
-            "VOUT3_D17",
-            "VIN4A_D1",
-            "VIN4B_D1",
-            "UART5_TXD",
-            "GPIO7_4"
-          ]
+          "ball": "T9"
         },
         {
           "n": "210",
@@ -2657,13 +1840,7 @@
           "signal": "PR2_MII0_RXD1",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "A18",
-          "alt": [
-            "MCASP2_FSX",
-            "VIN6A_D6",
-            "PR2_PRU0_GPI19",
-            "PR2_PRU0_GPO19"
-          ]
+          "ball": "A18"
         },
         {
           "n": "211",
@@ -2671,14 +1848,7 @@
           "signal": "MCASP1_AXR2",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "G13",
-          "alt": [
-            "MCASP6_AXR2",
-            "UART6_CTSN",
-            "VOUT2_D2",
-            "VIN4A_D2",
-            "GPIO5_4"
-          ]
+          "ball": "G13"
         },
         {
           "n": "212",
@@ -2686,13 +1856,7 @@
           "signal": "PR2_MII0_RXD2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "A19",
-          "alt": [
-            "MCASP2_ACLKX",
-            "VIN6A_D7",
-            "PR2_PRU0_GPI18",
-            "PR2_PRU0_GPO18"
-          ]
+          "ball": "A19"
         },
         {
           "n": "213",
@@ -2700,14 +1864,7 @@
           "signal": "MCASP1_AXR3",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "J11",
-          "alt": [
-            "MCASP6_AXR3",
-            "UART6_RTSN",
-            "VOUT2_D3",
-            "VIN4A_D3",
-            "GPIO5_5"
-          ]
+          "ball": "J11"
         },
         {
           "n": "214",
@@ -2715,17 +1872,7 @@
           "signal": "PR2_MII0_RXD3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "F14",
-          "alt": [
-            "MCASP1_AXR15",
-            "MCASP7_FSX",
-            "MCASP7_FSR",
-            "VIN6A_D8",
-            "TIMER12",
-            "PR2_PRU0_GPI20",
-            "PR2_PRU0_GPO20",
-            "GPIO6_6"
-          ]
+          "ball": "F14"
         },
         {
           "n": "215",
@@ -2733,15 +1880,7 @@
           "signal": "GPMC_A8",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "N7",
-          "alt": [
-            "VIN3A_HSYNC0",
-            "VOUT3_HSYNC",
-            "VIN4B_HSYNC1",
-            "TIMER12",
-            "SPI4_SCLK",
-            "GPIO1_30"
-          ]
+          "ball": "N7"
         },
         {
           "n": "216",
@@ -2749,15 +1888,7 @@
           "signal": "PR2_MII0_RXLINK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "A16",
-          "alt": [
-            "MCASP2_AXR3",
-            "MCASP3_AXR3",
-            "VIN6A_D4",
-            "PR2_PRU0_GPI17",
-            "PR2_PRU0_GPO17",
-            "GPIO6_9"
-          ]
+          "ball": "A16"
         },
         {
           "n": "217",
@@ -2765,15 +1896,7 @@
           "signal": "GPMC_A9",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "R4",
-          "alt": [
-            "VIN3A_VSYNC0",
-            "VOUT3_VSYNC",
-            "VIN4B_VSYNC1",
-            "TIMER11",
-            "SPI4_D1",
-            "GPIO1_31"
-          ]
+          "ball": "R4"
         },
         {
           "n": "218",
@@ -2781,16 +1904,7 @@
           "signal": "PR2_MII_MT0_CLK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "F12",
-          "alt": [
-            "MCASP1_AXR1",
-            "UART6_TXD",
-            "VIN6A_HSYNC0",
-            "I2C5_SCL",
-            "PR2_PRU1_GPI9",
-            "PR2_PRU1_GPO9",
-            "GPIO5_3"
-          ]
+          "ball": "F12"
         },
         {
           "n": "219",
@@ -2798,16 +1912,7 @@
           "signal": "GPMC_A6",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "R5",
-          "alt": [
-            "VIN3A_D22",
-            "VOUT3_D22",
-            "VIN4A_D6",
-            "VIN4B_D6",
-            "UART8_RXD",
-            "UART6_CTSN",
-            "GPIO1_28"
-          ]
+          "ball": "R5"
         },
         {
           "n": "220",
@@ -2815,17 +1920,7 @@
           "signal": "PR2_MII0_TXEN",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B12",
-          "alt": [
-            "MCASP1_AXR8",
-            "MCASP6_AXR0",
-            "SPI3_SCLK",
-            "VIN6A_D15",
-            "TIMER5",
-            "PR2_PRU1_GPI10",
-            "PR2_PRU1_GPO10",
-            "GPIO5_10"
-          ]
+          "ball": "B12"
         },
         {
           "n": "221",
@@ -2833,16 +1928,7 @@
           "signal": "I2C4_SCL",
           "type": "I2C",
           "voltage": "1.8 V",
-          "ball": "R6",
-          "alt": [
-            "GPMC_A0",
-            "VIN3A_D16",
-            "VOUT3_D16",
-            "VIN4A_D0",
-            "VIN4B_D0",
-            "UART5_RXD",
-            "GPIO7_3"
-          ]
+          "ball": "R6"
         },
         {
           "n": "222",
@@ -2850,17 +1936,7 @@
           "signal": "PR2_MII0_TXD0",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "E14",
-          "alt": [
-            "MCASP1_AXR12",
-            "MCASP7_AXR0",
-            "SPI3_CS1",
-            "VIN6A_D11",
-            "TIMER9",
-            "PR2_PRU1_GPI14",
-            "PR2_PRU1_GPO14",
-            "GPIO4_18"
-          ]
+          "ball": "E14"
         },
         {
           "n": "223",
@@ -2868,15 +1944,7 @@
           "signal": "GPIO6_16",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "F21",
-          "alt": [
-            "MCASP1_AXR10",
-            "VOUT2_FLD",
-            "VIN4A_FLD0",
-            "CLKOUT1",
-            "TIMER3",
-            "GPIO6_16"
-          ]
+          "ball": "F21"
         },
         {
           "n": "224",
@@ -2884,18 +1952,7 @@
           "signal": "PR2_MII0_TXD1",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "A12",
-          "alt": [
-            "MCASP1_AXR11",
-            "MCASP6_FSX",
-            "MCASP6_FSR",
-            "SPI3_CS0",
-            "VIN6A_D12",
-            "TIMER8",
-            "PR2_PRU1_GPI13",
-            "PR2_PRU1_GPO13",
-            "GPIO4_17"
-          ]
+          "ball": "A12"
         },
         {
           "n": "225",
@@ -2910,18 +1967,7 @@
           "signal": "PR2_MII0_TXD2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B13",
-          "alt": [
-            "MCASP1_AXR10",
-            "MCASP6_ACLKX",
-            "MCASP6_ACLKR",
-            "SPI3_D0",
-            "VIN6A_D13",
-            "TIMER7",
-            "PR2_PRU1_GPI12",
-            "PR2_PRU1_GPO12",
-            "GPIO5_12"
-          ]
+          "ball": "B13"
         },
         {
           "n": "227",
@@ -2929,16 +1975,7 @@
           "signal": "UART10_RXD",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "E21",
-          "alt": [
-            "GPIO6_14",
-            "MCASP1_AXR8",
-            "DCAN2_TX",
-            "VOUT2_HSYNC",
-            "VIN4A_HSYNC0",
-            "I2C3_SDA",
-            "TIMER1"
-          ]
+          "ball": "E21"
         },
         {
           "n": "228",
@@ -2946,17 +1983,7 @@
           "signal": "PR2_MII0_TXD3",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "A11",
-          "alt": [
-            "MCASP1_AXR9",
-            "MCASP6_AXR1",
-            "SPI3_D1",
-            "VIN6A_D14",
-            "TIMER6",
-            "PR2_PRU1_GPI11",
-            "PR2_PRU1_GPO11",
-            "GPIO5_11"
-          ]
+          "ball": "A11"
         },
         {
           "n": "229",
@@ -2964,11 +1991,7 @@
           "signal": "SPI2_D1",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "B22",
-          "alt": [
-            "UART3_TXD",
-            "GPIO7_15"
-          ]
+          "ball": "B22"
         },
         {
           "n": "230",
@@ -2983,14 +2006,7 @@
           "signal": "UART2_RXD",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "D28",
-          "alt": [
-            "UART3_CTSN",
-            "UART3_RCTX",
-            "MMC4_DAT0",
-            "UART1_DCDN",
-            "GPIO7_26"
-          ]
+          "ball": "D28"
         },
         {
           "n": "232",
@@ -2998,11 +2014,7 @@
           "signal": "USB2_DRVVBUS",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AC10",
-          "alt": [
-            "TIMER15",
-            "GPIO6_13"
-          ]
+          "ball": "AC10"
         },
         {
           "n": "233",
@@ -3010,14 +2022,7 @@
           "signal": "UART2_TXD",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "D26",
-          "alt": [
-            "UART3_RTSN",
-            "UART3_SD",
-            "MMC4_DAT1",
-            "UART1_DSRN",
-            "GPIO7_27"
-          ]
+          "ball": "D26"
         },
         {
           "n": "234",
@@ -3025,32 +2030,15 @@
           "signal": "GPIO7_24",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "E25",
-          "alt": [
-            "UART1_CTSN",
-            "UART9_RXD",
-            "MMC4_CLK"
-          ]
+          "ball": "E25"
         },
         {
           "n": "235",
           "label": "VIN2A_DE0",
           "signal": "VIN2A_DE0",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "G2",
-          "alt": [
-            "VIN2A_FLD0",
-            "VIN2B_FLD1",
-            "VIN2B_DE1",
-            "VOUT2_DE",
-            "EMU6",
-            "KBD_ROW1",
-            "EQEP1B_IN",
-            "PR1_EDIO_DATA_IN1",
-            "PR1_EDIO_DATA_OUT1",
-            "GPIO3_29"
-          ]
+          "ball": "G2"
         },
         {
           "n": "236",
@@ -3066,20 +2054,7 @@
           "signal": "GPIO3_31",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "G1",
-          "alt": [
-            "VIN2A_HSYNC0",
-            "VIN2B_HSYNC1",
-            "VOUT2_HSYNC",
-            "EMU8",
-            "UART9_RXD",
-            "SPI4_SCLK",
-            "KBD_ROW2",
-            "EQEP1_STROBE",
-            "PR1_UART0_CTS_N",
-            "PR1_EDIO_D_IN3",
-            "PR1_EDIO_D_OUT3"
-          ]
+          "ball": "G1"
         },
         {
           "n": "238",
@@ -3093,21 +2068,9 @@
           "n": "239",
           "label": "VIN2A_D1",
           "signal": "VIN2A_D1",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "F3",
-          "alt": [
-            "VOUT2_D22",
-            "EMU11",
-            "UART9_RTSN",
-            "SPI4_CS0",
-            "KBD_ROW5",
-            "EHRPWM1_TRIPZ_IN",
-            "PR1_UART0_TXD",
-            "PR1_EDIO_DATA_IN6",
-            "PR1_EDIO_DATA_OUT6",
-            "GPIO4_2"
-          ]
+          "ball": "F3"
         },
         {
           "n": "240",
@@ -3120,21 +2083,9 @@
           "n": "241",
           "label": "VIN2A_D0",
           "signal": "VIN2A_D0",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "F2",
-          "alt": [
-            "VOUT2_D23",
-            "EMU10",
-            "UART9_CTSN",
-            "SPI4_D0",
-            "KBD_ROW4",
-            "EHRPWM1B",
-            "PR1_UART0_RXD",
-            "PR1_EDIO_DATA_IN5",
-            "PR1_EDIO_DATA_OUT5",
-            "GPIO4_1"
-          ]
+          "ball": "F2"
         },
         {
           "n": "242",
@@ -3147,18 +2098,9 @@
           "n": "243",
           "label": "VIN2A_CLK0",
           "signal": "VIN2A_CLK0",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "E1",
-          "alt": [
-            "VOUT2_FLD",
-            "EMU5",
-            "KBD_ROW0",
-            "EQEP1A_IN",
-            "PR1_EDIO_DATA_IN0",
-            "PR1_EDIO_DATA_OUT0",
-            "GPIO3_28"
-          ]
+          "ball": "E1"
         },
         {
           "n": "244",
@@ -3166,33 +2108,15 @@
           "signal": "GPIO5_1",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "J14",
-          "alt": [
-            "MCASP1_FSR",
-            "MCASP7_AXR3",
-            "VOUT2_D1",
-            "VIN4A_D1",
-            "I2C4_SCL"
-          ]
+          "ball": "J14"
         },
         {
           "n": "245",
           "label": "VIN2A_D3",
           "signal": "VIN2A_D3",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "E2",
-          "alt": [
-            "VOUT2_D20",
-            "EMU13",
-            "UART10_TXD",
-            "KBD_COL0",
-            "EHRPWM1_SYNCI",
-            "PR1_EDC_LATCH0_IN",
-            "PR1_PRU1_GPI0",
-            "PR1_PRU1_GPO0",
-            "GPIO4_4"
-          ]
+          "ball": "E2"
         },
         {
           "n": "246",
@@ -3200,32 +2124,15 @@
           "signal": "GPIO5_7",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "F13",
-          "alt": [
-            "MCASP1_AXR5",
-            "MCASP4_AXR3",
-            "VOUT2_D5",
-            "VIN4A_D5"
-          ]
+          "ball": "F13"
         },
         {
           "n": "247",
           "label": "VIN2A_D2",
           "signal": "VIN2A_D2",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "D1",
-          "alt": [
-            "VOUT2_D21",
-            "EMU12",
-            "UART10_RXD",
-            "KBD_ROW6",
-            "ECAP1_IN_PWM1_OUT",
-            "PR1_ECAP0ECAP_CAPIN_APWM_O",
-            "PR1_EDIO_DATA_IN7",
-            "PR1_EDIO_DATA_OUT7",
-            "GPIO4_3"
-          ]
+          "ball": "D1"
         },
         {
           "n": "248",
@@ -3233,13 +2140,7 @@
           "signal": "GPIO5_8",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "C12",
-          "alt": [
-            "MCASP1_AXR6",
-            "MCASP5_AXR2",
-            "VOUT2_D6",
-            "VIN4A_D6"
-          ]
+          "ball": "C12"
         },
         {
           "n": "249",
@@ -3247,18 +2148,7 @@
           "signal": "UART10_CTSN",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "D2",
-          "alt": [
-            "VIN2A_D4",
-            "VOUT2_D19",
-            "EMU14",
-            "KBD_COL1",
-            "EHRPWM1_SYNCO",
-            "PR1_EDC_SYNC0_OUT",
-            "PR1_PRU1_GPI1",
-            "PR1_PRU1_GPO1",
-            "GPIO4_5"
-          ]
+          "ball": "D2"
         },
         {
           "n": "250",
@@ -3266,35 +2156,15 @@
           "signal": "GPIO3_30",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "H7",
-          "alt": [
-            "VIN2A_FLD0",
-            "VIN2B_CLK1",
-            "VOUT2_CLK",
-            "EMU7",
-            "EQEP1_INDEX",
-            "PR1_EDIO_DATA_IN2",
-            "PR1_EDIO_DATA_OUT2"
-          ]
+          "ball": "H7"
         },
         {
           "n": "251",
           "label": "VIN2A_D6",
           "signal": "VIN2A_D6",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "C1",
-          "alt": [
-            "VOUT2_D17",
-            "EMU16",
-            "MII1_RXD1",
-            "KBD_COL3",
-            "EQEP2B_IN",
-            "PR1_MII_MT1_CLK",
-            "PR1_PRU1_GPI3",
-            "PR1_PRU1_GPO3",
-            "GPIO4_7"
-          ]
+          "ball": "C1"
         },
         {
           "n": "252",
@@ -3302,32 +2172,15 @@
           "signal": "GPIO5_0",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "B14",
-          "alt": [
-            "MCASP1_ACLKR",
-            "MCASP7_AXR2",
-            "VOUT2_D0",
-            "VIN4A_D0",
-            "I2C4_SDA"
-          ]
+          "ball": "B14"
         },
         {
           "n": "253",
           "label": "VIN2A_D10",
           "signal": "VIN2A_D10",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "D3",
-          "alt": [
-            "MDIO_MCLK",
-            "VOUT2_D13",
-            "KBD_COL7",
-            "EHRPWM2B",
-            "PR1_MDIO_MDCLK",
-            "PR1_PRU1_GPI7",
-            "PR1_PRU1_GPO7",
-            "GPIO4_11"
-          ]
+          "ball": "D3"
         },
         {
           "n": "254",
@@ -3335,30 +2188,15 @@
           "signal": "MCASP2_AXR1",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "A15",
-          "alt": [
-            "VOUT2_D11",
-            "VIN4A_D11"
-          ]
+          "ball": "A15"
         },
         {
           "n": "255",
           "label": "VIN2A_D7",
           "signal": "VIN2A_D7",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "E4",
-          "alt": [
-            "VOUT2_D16",
-            "EMU17",
-            "MII1_RXD2",
-            "KBD_COL4",
-            "EQEP2_INDEX",
-            "PR1_MII1_TXEN",
-            "PR1_PRU1_GPI4",
-            "PR1_PRU1_GPO4",
-            "GPIO4_8"
-          ]
+          "ball": "E4"
         },
         {
           "n": "256",
@@ -3366,11 +2204,7 @@
           "signal": "MCASP2_AXR0",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "B15",
-          "alt": [
-            "VOUT2_D10",
-            "VIN4A_D10"
-          ]
+          "ball": "B15"
         },
         {
           "n": "257",
@@ -3378,18 +2212,7 @@
           "signal": "UART10_RTSN",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "F4",
-          "alt": [
-            "VIN2A_D5",
-            "VOUT2_D18",
-            "EMU15",
-            "KBD_COL2",
-            "EQEP2A_IN",
-            "PR1_EDIO_SOF",
-            "PR1_PRU1_GPI2",
-            "PR1_PRU1_GPO2",
-            "GPIO4_6"
-          ]
+          "ball": "F4"
         },
         {
           "n": "258",
@@ -3397,32 +2220,15 @@
           "signal": "MCASP8_AXR0",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "D15",
-          "alt": [
-            "MCASP2_AXR4",
-            "VOUT2_D12",
-            "VIN4A_D12",
-            "GPIO1_4"
-          ]
+          "ball": "D15"
         },
         {
           "n": "259",
           "label": "VIN2A_D8",
           "signal": "VIN2A_D8",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "F5",
-          "alt": [
-            "VOUT2_D15",
-            "EMU18",
-            "MII1_RXD3",
-            "KBD_COL5",
-            "EQEP2_STROBE",
-            "PR1_MII1_TXD3",
-            "PR1_PRU1_GPI5",
-            "PR1_PRU1_GPO5",
-            "GPIO4_9"
-          ]
+          "ball": "F5"
         },
         {
           "n": "260",
@@ -3430,38 +2236,15 @@
           "signal": "MCASP8_AHCLKX",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "C23",
-          "alt": [
-            "XREF_CLK3",
-            "MCASP2_AXR11",
-            "MCASP1_AXR7",
-            "MCASP4_AHCLKX",
-            "VOUT2_DE",
-            "HDQ0",
-            "VIN4A_DE0",
-            "CLKOUT3",
-            "TIMER16",
-            "GPIO6_20"
-          ]
+          "ball": "C23"
         },
         {
           "n": "261",
           "label": "VIN2A_D9",
           "signal": "VIN2A_D9",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "E6",
-          "alt": [
-            "VOUT2_D14",
-            "EMU19",
-            "MII1_RXD0",
-            "KBD_COL6",
-            "EHRPWM2A",
-            "PR1_MII1_TXD2",
-            "PR1_PRU1_GPI6",
-            "PR1_PRU1_GPO6",
-            "GPIO4_10"
-          ]
+          "ball": "E6"
         },
         {
           "n": "262",
@@ -3469,31 +2252,15 @@
           "signal": "MCASP8_AXR1",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "B16",
-          "alt": [
-            "MCASP2_AXR5",
-            "VOUT2_D13",
-            "VIN4A_D13",
-            "GPIO6_7"
-          ]
+          "ball": "B16"
         },
         {
           "n": "263",
           "label": "VIN2A_D11",
           "signal": "VIN2A_D11",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "F6",
-          "alt": [
-            "MDIO_D",
-            "VOUT2_D12",
-            "KBD_ROW7",
-            "EHRPWM2_TRIPZONE_INPUT",
-            "PR1_MDIO_DATA",
-            "PR1_PRU1_GPI8",
-            "PR1_PRU1_GPO8",
-            "GPIO4_12"
-          ]
+          "ball": "F6"
         },
         {
           "n": "264",
@@ -3501,35 +2268,15 @@
           "signal": "MCASP8_FSX",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "A17",
-          "alt": [
-            "MCASP2_AXR7",
-            "MCASP8_FSR",
-            "VOUT2_D15",
-            "VIN4A_D15",
-            "GPIO1_5"
-          ]
+          "ball": "A17"
         },
         {
           "n": "265",
           "label": "VIN2A_VSYNC0",
           "signal": "VIN2A_VSYNC0",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "G6",
-          "alt": [
-            "VIN2B_VSYNC1",
-            "VOUT2_VSYNC",
-            "EMU9",
-            "UART9_TXD",
-            "SPI4_D1",
-            "KBD_ROW3",
-            "EHRPWM1A",
-            "PR1_UART0_RTS_N",
-            "PR1_EDIO_DATA_IN4",
-            "PR1_EDIO_DATA_OUT4",
-            "GPIO4_0"
-          ]
+          "ball": "G6"
         },
         {
           "n": "266",
@@ -3537,14 +2284,7 @@
           "signal": "MCASP8_ACLKX",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "B17",
-          "alt": [
-            "MCASP2_AXR6",
-            "MCASP8_ACLKR",
-            "VOUT2_D14",
-            "VIN4A_D14",
-            "GPIO2_29"
-          ]
+          "ball": "B17"
         },
         {
           "n": "267",
@@ -3552,13 +2292,7 @@
           "signal": "VOUT1_DE",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B10",
-          "alt": [
-            "VIN4A_DE0",
-            "VIN3A_DE0",
-            "SPI3_D1",
-            "GPIO4_20"
-          ]
+          "ball": "B10"
         },
         {
           "n": "268",
@@ -3566,12 +2300,7 @@
           "signal": "MCASP2_FSR",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "A20",
-          "alt": [
-            "MCASP8_AXR3",
-            "VOUT2_D9",
-            "VIN4A_D9"
-          ]
+          "ball": "A20"
         },
         {
           "n": "269",
@@ -3579,13 +2308,7 @@
           "signal": "VOUT1_CLK",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "D11",
-          "alt": [
-            "VIN4A_FLD0",
-            "VIN3A_FLD0",
-            "SPI3_CS0",
-            "GPIO4_19"
-          ]
+          "ball": "D11"
         },
         {
           "n": "270",
@@ -3593,12 +2316,7 @@
           "signal": "SPI2_CS0",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "B24",
-          "alt": [
-            "UART3_RTSN",
-            "UART5_TXD",
-            "GPIO7_17"
-          ]
+          "ball": "B24"
         },
         {
           "n": "271",
@@ -3606,15 +2324,7 @@
           "signal": "VOUT1_VSYNC",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "E11",
-          "alt": [
-            "VIN4A_VSYNC0",
-            "VIN3A_VSYNC0",
-            "SPI3_SCLK",
-            "PR2_PRU1_GPI17",
-            "PR2_PRU1_GPO17",
-            "GPIO4_23"
-          ]
+          "ball": "E11"
         },
         {
           "n": "272",
@@ -3622,10 +2332,7 @@
           "signal": "SPI1_SCLK",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "A25",
-          "alt": [
-            "GPIO7_7"
-          ]
+          "ball": "A25"
         },
         {
           "n": "273",
@@ -3633,14 +2340,7 @@
           "signal": "MCASP1_AXR7",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "D12",
-          "alt": [
-            "MCASP5_AXR3",
-            "VOUT2_D7",
-            "VIN4A_D7",
-            "TIMER4",
-            "GPIO5_9"
-          ]
+          "ball": "D12"
         },
         {
           "n": "274",
@@ -3648,10 +2348,7 @@
           "signal": "SPI1_D0",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "B25",
-          "alt": [
-            "GPIO7_9"
-          ]
+          "ball": "B25"
         },
         {
           "n": "275",
@@ -3659,11 +2356,7 @@
           "signal": "UART1_RXD",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "B27",
-          "alt": [
-            "MMC4_SDCD",
-            "GPIO7_22"
-          ]
+          "ball": "B27"
         },
         {
           "n": "276",
@@ -3671,11 +2364,7 @@
           "signal": "SPI2_SCLK",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "A26",
-          "alt": [
-            "UART3_RXD",
-            "GPIO7_14"
-          ]
+          "ball": "A26"
         },
         {
           "n": "277",
@@ -3690,17 +2379,7 @@
           "signal": "XREF_CLK2",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B26",
-          "alt": [
-            "MCASP2_AXR10",
-            "MCASP1_AXR6",
-            "MCASP3_AHCLKX",
-            "MCASP7_AHCLKX",
-            "VOUT2_CLK",
-            "VIN4A_CLK0",
-            "TIMER15",
-            "GPIO6_19"
-          ]
+          "ball": "B26"
         },
         {
           "n": "279",
@@ -3708,14 +2387,7 @@
           "signal": "UART3_RXD",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "D27",
-          "alt": [
-            "UART2_CTSN",
-            "MMC4_DAT2",
-            "UART10_RXD",
-            "UART1_DTRN",
-            "GPIO1_16"
-          ]
+          "ball": "D27"
         },
         {
           "n": "280",
@@ -3730,15 +2402,7 @@
           "signal": "UART3_TXD",
           "type": "UART",
           "voltage": "1.8 V",
-          "ball": "C28",
-          "alt": [
-            "UART2_RTSN",
-            "UART3_IRTX",
-            "MMC4_DAT3",
-            "UART10_TXD",
-            "UART1_RIN",
-            "GPIO1_17"
-          ]
+          "ball": "C28"
         },
         {
           "n": "E1-1",
@@ -3985,10 +2649,7 @@
           "signal": "WAKEUP1",
           "type": "Other",
           "voltage": "1.8 V",
-          "alt": [
-            "DCAN2_RX",
-            "GPIO1_1"
-          ]
+          "ball": "AC17"
         },
         {
           "n": "E4-5",
@@ -4091,16 +2752,7 @@
           "signal": "HDMI1_HPD",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B21",
-          "alt": [
-            "SPI1_CS2",
-            "UART4_RXD",
-            "MMC3_SDCD",
-            "SPI2_CS2",
-            "DCAN2_TX",
-            "MDIO_MCLK",
-            "GPIO7_12"
-          ]
+          "ball": "B21"
         },
         {
           "n": "5",
@@ -4116,16 +2768,7 @@
           "signal": "HDMI1_CEC",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "B20",
-          "alt": [
-            "SPI1_CS3",
-            "UART4_TXD",
-            "MMC3_SDWP",
-            "SPI2_CS3",
-            "DCAN2_RX",
-            "MDIO_D",
-            "GPIO7_13"
-          ]
+          "ball": "B20"
         },
         {
           "n": "7",
@@ -4140,10 +2783,7 @@
           "signal": "HDMI1_DDC_SCL",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "C25",
-          "alt": [
-            "I2C2_SDA"
-          ]
+          "ball": "C25"
         },
         {
           "n": "9",
@@ -4159,10 +2799,7 @@
           "signal": "HDMI1_DDC_SDA",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "F17",
-          "alt": [
-            "I2C2_SCL"
-          ]
+          "ball": "F17"
         },
         {
           "n": "11",
@@ -4178,10 +2815,7 @@
           "signal": "SPI1_CS0",
           "type": "SPI",
           "voltage": "1.8 V",
-          "ball": "A24",
-          "alt": [
-            "GPIO7_10"
-          ]
+          "ball": "A24"
         },
         {
           "n": "13",
@@ -4194,14 +2828,9 @@
           "n": "14",
           "label": "VIN1A_CLK0",
           "signal": "VIN1A_CLK0",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AG8",
-          "alt": [
-            "VOUT3_D16",
-            "VOUT3_FLD",
-            "GPIO2_30"
-          ]
+          "ball": "AG8"
         },
         {
           "n": "15",
@@ -4232,18 +2861,7 @@
           "signal": "MCASP5_ACLKX",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "AA3",
-          "alt": [
-            "MCASP5_ACLKR",
-            "SPI4_SCLK",
-            "UART9_RXD",
-            "I2C5_SDA",
-            "VOUT2_D20",
-            "VIN4A_D20",
-            "VIN5A_D11",
-            "PR2_PRU1_GPI1",
-            "PR2_PRU1_GPO1"
-          ]
+          "ball": "AA3"
         },
         {
           "n": "19",
@@ -4258,18 +2876,7 @@
           "signal": "MCASP5_FSX",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "AB9",
-          "alt": [
-            "MCASP5_FSR",
-            "SPI4_D1",
-            "UART9_TXD",
-            "I2C5_SCL",
-            "VOUT2_D21",
-            "VIN4A_D21",
-            "VIN5A_D10",
-            "PR2_PRU1_GPI2",
-            "PR2_PRU1_GPO2"
-          ]
+          "ball": "AB9"
         },
         {
           "n": "21",
@@ -4285,18 +2892,7 @@
           "signal": "GPIO3_0",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "AD9",
-          "alt": [
-            "VIN1A_DE0",
-            "VIN1B_HSYNC1",
-            "VOUT3_D17",
-            "VOUT3_DE",
-            "UART7_RXD",
-            "TIMER16",
-            "SPI3_SCLK",
-            "KBD_ROW0",
-            "EQEP1A_IN"
-          ]
+          "ball": "AD9"
         },
         {
           "n": "23",
@@ -4312,14 +2908,7 @@
           "signal": "GPIO3_5",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "AD8",
-          "alt": [
-            "VIN1A_D1",
-            "VOUT3_D6",
-            "VOUT3_D22",
-            "UART8_TXD",
-            "EHRPWM1B"
-          ]
+          "ball": "AD8"
         },
         {
           "n": "25",
@@ -4334,16 +2923,7 @@
           "signal": "GPIO3_3",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "AF8",
-          "alt": [
-            "VIN1A_VSYNC0",
-            "VIN1B_DE1",
-            "VOUT3_VSYNC",
-            "UART7_RTSN",
-            "TIMER13",
-            "SPI3_CS0",
-            "EQEP1_STROBE"
-          ]
+          "ball": "AF8"
         },
         {
           "n": "27",
@@ -4359,14 +2939,7 @@
           "signal": "GPIO3_4",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "AE8",
-          "alt": [
-            "VIN1A_D0",
-            "VOUT3_D7",
-            "VOUT3_D23",
-            "UART8_RXD",
-            "EHRPWM1A"
-          ]
+          "ball": "AE8"
         },
         {
           "n": "29",
@@ -4380,19 +2953,9 @@
           "n": "30",
           "label": "VIN1A_D13",
           "signal": "VIN1A_D13",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AF6",
-          "alt": [
-            "VIN1B_D2",
-            "VOUT3_D10",
-            "GPMC_A25",
-            "KBD_ROW7",
-            "PR1_EDC_SYNC1_OUT",
-            "PR1_PRU0_GPI10",
-            "PR1_PRU0_GPO10",
-            "GPIO3_17"
-          ]
+          "ball": "AF6"
         },
         {
           "n": "31",
@@ -4405,20 +2968,9 @@
           "n": "32",
           "label": "VIN1A_D21",
           "signal": "VIN1A_D21",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AE6",
-          "alt": [
-            "VIN1B_D2",
-            "VOUT3_D2",
-            "VIN3A_D5",
-            "KBD_COL6",
-            "PR1_EDIO_DATA_IN5",
-            "PR1_EDIO_DATA_OUT5",
-            "PR1_PRU0_GPI18",
-            "PR1_PRU0_GPO18",
-            "GPIO3_25"
-          ]
+          "ball": "AE6"
         },
         {
           "n": "33",
@@ -4434,18 +2986,7 @@
           "signal": "MCASP5_AXR1",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "AA4",
-          "alt": [
-            "SPI4_CS0",
-            "UART9_RTSN",
-            "UART3_TXD",
-            "VOUT2_D23",
-            "VIN4A_D23",
-            "VIN5A_D8",
-            "PR2_MDIO_DATA",
-            "PR2_PRU1_GPI4",
-            "PR2_PRU1_GPO4"
-          ]
+          "ball": "AA4"
         },
         {
           "n": "35",
@@ -4461,18 +3002,7 @@
           "signal": "MCASP5_AXR0",
           "type": "Audio",
           "voltage": "1.8 V",
-          "ball": "AB3",
-          "alt": [
-            "SPI4_D0",
-            "UART9_CTSN",
-            "UART3_RXD",
-            "VOUT2_D22",
-            "VIN4A_D22",
-            "VIN5A_D9",
-            "PR2_MDIO_MDCLK",
-            "PR2_PRU1_GPI3",
-            "PR2_PRU1_GPO3"
-          ]
+          "ball": "AB3"
         },
         {
           "n": "37",
@@ -4487,16 +3017,7 @@
           "signal": "GPIO3_2",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "AE9",
-          "alt": [
-            "VIN1A_HSYNC0",
-            "VIN1B_FLD1",
-            "VOUT3_HSYNC",
-            "UART7_CTSN",
-            "TIMER14",
-            "SPI3_D0",
-            "EQEP1_INDEX"
-          ]
+          "ball": "AE9"
         },
         {
           "n": "39",
@@ -4504,12 +3025,7 @@
           "signal": "GPIO7_25",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "C27",
-          "alt": [
-            "UART1_RTSN",
-            "UART9_TXD",
-            "MMC4_CMD"
-          ]
+          "ball": "C27"
         },
         {
           "n": "40",
@@ -4517,17 +3033,7 @@
           "signal": "GPIO3_1",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "AF9",
-          "alt": [
-            "VIN1A_FLD0",
-            "VIN1B_VSYNC1",
-            "VOUT3_CLK",
-            "UART7_TXD",
-            "TIMER15",
-            "SPI3_D1",
-            "KBD_ROW1",
-            "EQEP1B_IN"
-          ]
+          "ball": "AF9"
         },
         {
           "n": "41",
@@ -4535,11 +3041,7 @@
           "signal": "USB1_DRVVBUS",
           "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AB10",
-          "alt": [
-            "TIMER16",
-            "GPIO6_12"
-          ]
+          "ball": "AB10"
         },
         {
           "n": "42",
@@ -4547,14 +3049,7 @@
           "signal": "GPIO3_6",
           "type": "GPIO",
           "voltage": "1.8 V",
-          "ball": "AG7",
-          "alt": [
-            "VIN1A_D2",
-            "VOUT3_D5",
-            "VOUT3_D21",
-            "UART8_CTSN",
-            "EHRPWM1_TRIPZONE_INPUT"
-          ]
+          "ball": "AG7"
         },
         {
           "n": "43",
@@ -4568,13 +3063,9 @@
           "n": "44",
           "label": "VIN1B_CLK1",
           "signal": "VIN1B_CLK1",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AH7",
-          "alt": [
-            "VIN3A_CLK0",
-            "GPIO2_31"
-          ]
+          "ball": "AH7"
         },
         {
           "n": "45",
@@ -4588,17 +3079,9 @@
           "n": "46",
           "label": "VIN1A_D6",
           "signal": "VIN1A_D6",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AG6",
-          "alt": [
-            "VOUT3_D1",
-            "VOUT3_D17",
-            "EQEP2A_IN",
-            "PR1_PRU0_GPI3",
-            "PR1_PRU0_GPO3",
-            "GPIO3_10"
-          ]
+          "ball": "AG6"
         },
         {
           "n": "47",
@@ -4611,18 +3094,9 @@
           "n": "48",
           "label": "VIN1A_D3",
           "signal": "VIN1A_D3",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AH6",
-          "alt": [
-            "VOUT3_D4",
-            "VOUT3_D20",
-            "UART8_RTSN",
-            "ECAP1_IN_PWM1_OUT",
-            "PR1_PRU0_GPI0",
-            "PR1_PRU0_GPO0",
-            "GPIO3_7"
-          ]
+          "ball": "AH6"
         },
         {
           "n": "49",
@@ -4636,19 +3110,9 @@
           "n": "50",
           "label": "VIN1A_D11",
           "signal": "VIN1A_D11",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AG5",
-          "alt": [
-            "VIN1B_D4",
-            "VOUT3_D12",
-            "GPMC_A23",
-            "KBD_ROW5",
-            "PR1_EDC_LATCH1_IN",
-            "PR1_PRU0_GPI8",
-            "PR1_PRU0_GPO8",
-            "GPIO3_15"
-          ]
+          "ball": "AG5"
         },
         {
           "n": "51",
@@ -4662,17 +3126,9 @@
           "n": "52",
           "label": "VIN1A_D5",
           "signal": "VIN1A_D5",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AH5",
-          "alt": [
-            "VOUT3_D2",
-            "VOUT3_D18",
-            "EHRPWM1_SYNCO",
-            "PR1_PRU0_GPI2",
-            "PR1_PRU0_GPO2",
-            "GPIO3_9"
-          ]
+          "ball": "AH5"
         },
         {
           "n": "53",
@@ -4685,18 +3141,9 @@
           "n": "54",
           "label": "VIN1A_D8",
           "signal": "VIN1A_D8",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AG4",
-          "alt": [
-            "VIN1B_D7",
-            "VOUT3_D15",
-            "KBD_ROW2",
-            "EQEP2_INDEX",
-            "PR1_PRU0_GPI5",
-            "PR1_PRU0_GPO5",
-            "GPIO3_12"
-          ]
+          "ball": "AG4"
         },
         {
           "n": "55",
@@ -4710,17 +3157,9 @@
           "n": "56",
           "label": "VIN1A_D7",
           "signal": "VIN1A_D7",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AH4",
-          "alt": [
-            "VOUT3_D0",
-            "VOUT3_D16",
-            "EQEP2B_IN",
-            "PR1_PRU0_GPI4",
-            "PR1_PRU0_GPO4",
-            "GPIO3_11"
-          ]
+          "ball": "AH4"
         },
         {
           "n": "57",
@@ -4734,18 +3173,9 @@
           "n": "58",
           "label": "VIN1A_D10",
           "signal": "VIN1A_D10",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AG3",
-          "alt": [
-            "VIN1B_D5",
-            "VOUT3_D13",
-            "KBD_ROW4",
-            "PR1_EDC_LATCH0_IN",
-            "PR1_PRU0_GPI7",
-            "PR1_PRU0_GPO7",
-            "GPIO3_14"
-          ]
+          "ball": "AG3"
         },
         {
           "n": "59",
@@ -4758,164 +3188,73 @@
           "n": "60",
           "label": "VIN1A_D4",
           "signal": "VIN1A_D4",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AH3",
-          "alt": [
-            "VOUT3_D3",
-            "VOUT3_D19",
-            "EHRPWM1_SYNCI",
-            "PR1_PRU0_GPI1",
-            "PR1_PRU0_GPO1",
-            "GPIO3_8"
-          ]
+          "ball": "AH3"
         },
         {
           "n": "61",
           "label": "VIN1A_D17",
           "signal": "VIN1A_D17",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AE3",
-          "alt": [
-            "VIN1B_D6",
-            "VOUT3_D6",
-            "VIN3A_D1",
-            "KBD_COL2",
-            "PR1_EDIO_DATA_IN1",
-            "PR1_EDIO_DATA_OUT1",
-            "PR1_PRU0_GPI14",
-            "PR1_PRU0_GPO14",
-            "GPIO3_21"
-          ]
+          "ball": "AE3"
         },
         {
           "n": "62",
           "label": "VIN1A_D9",
           "signal": "VIN1A_D9",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AG2",
-          "alt": [
-            "VIN1B_D6",
-            "VOUT3_D14",
-            "KBD_ROW3",
-            "EQEP2_STROBE",
-            "PR1_PRU0_GPI6",
-            "PR1_PRU0_GPO6",
-            "GPIO3_13"
-          ]
+          "ball": "AG2"
         },
         {
           "n": "63",
           "label": "VIN1A_D15",
           "signal": "VIN1A_D15",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AF4",
-          "alt": [
-            "VIN1B_D0",
-            "VOUT3_D8",
-            "GPMC_A27",
-            "KBD_COL0",
-            "PR1_EDIO_SOF",
-            "PR1_PRU0_GPI12",
-            "PR1_PRU0_GPO12",
-            "GPIO3_19"
-          ]
+          "ball": "AF4"
         },
         {
           "n": "64",
           "label": "VIN1A_D12",
           "signal": "VIN1A_D12",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AF2",
-          "alt": [
-            "VIN1B_D3",
-            "VOUT3_D11",
-            "GPMC_A24",
-            "KBD_ROW6",
-            "PR1_EDC_SYNC0_OUT",
-            "PR1_PRU0_GPI9",
-            "PR1_PRU0_GPO9",
-            "GPIO3_16"
-          ]
+          "ball": "AF2"
         },
         {
           "n": "65",
           "label": "VIN1A_D18",
           "signal": "VIN1A_D18",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AE5",
-          "alt": [
-            "VIN1B_D5",
-            "VOUT3_D5",
-            "VIN3A_D2",
-            "KBD_COL3",
-            "PR1_EDIO_DATA_IN2",
-            "PR1_EDIO_DATA_OUT2",
-            "PR1_PRU0_GPI15",
-            "PR1_PRU0_GPO15",
-            "GPIO3_22"
-          ]
+          "ball": "AE5"
         },
         {
           "n": "66",
           "label": "VIN1A_D16",
           "signal": "VIN1A_D16",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AF1",
-          "alt": [
-            "VIN1B_D7",
-            "VOUT3_D7",
-            "VIN3A_D0",
-            "KBD_COL1",
-            "PR1_EDIO_DATA_IN0",
-            "PR1_EDIO_DATA_OUT0",
-            "PR1_PRU0_GPI13",
-            "PR1_PRU0_GPO13",
-            "GPIO3_20"
-          ]
+          "ball": "AF1"
         },
         {
           "n": "67",
           "label": "VIN1A_D23",
           "signal": "VIN1A_D23",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AD3",
-          "alt": [
-            "VIN1B_D0",
-            "VOUT3_D0",
-            "VIN3A_D7",
-            "KBD_COL8",
-            "PR1_EDIO_DATA_IN7",
-            "PR1_EDIO_DATA_OUT7",
-            "PR1_PRU0_GPI20",
-            "PR1_PRU0_GPO20",
-            "GPIO3_27"
-          ]
+          "ball": "AD3"
         },
         {
           "n": "68",
           "label": "VIN1A_D14",
           "signal": "VIN1A_D14",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AF3",
-          "alt": [
-            "VIN1B_D1",
-            "VOUT3_D9",
-            "GPMC_A26",
-            "KBD_ROW8",
-            "PR1_EDIO_LATCH_IN",
-            "PR1_PRU0_GPI11",
-            "PR1_PRU0_GPO11",
-            "GPIO3_18"
-          ]
+          "ball": "AF3"
         },
         {
           "n": "69",
@@ -4928,20 +3267,9 @@
           "n": "70",
           "label": "VIN1A_D20",
           "signal": "VIN1A_D20",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AE2",
-          "alt": [
-            "VIN1B_D3",
-            "VOUT3_D3",
-            "VIN3A_D4",
-            "KBD_COL5",
-            "PR1_EDIO_DATA_IN4",
-            "PR1_EDIO_DATA_OUT4",
-            "PR1_PRU0_GPI17",
-            "PR1_PRU0_GPO17",
-            "GPIO3_24"
-          ]
+          "ball": "AE2"
         },
         {
           "n": "71",
@@ -4955,20 +3283,9 @@
           "n": "72",
           "label": "VIN1A_D22",
           "signal": "VIN1A_D22",
-          "type": "Power",
+          "type": "Other",
           "voltage": "1.8 V",
-          "ball": "AD2",
-          "alt": [
-            "VIN1B_D1",
-            "VOUT3_D1",
-            "VIN3A_D6",
-            "KBD_COL7",
-            "PR1_EDIO_DATA_IN6",
-            "PR1_EDIO_DATA_OUT6",
-            "PR1_PRU0_GPI19",
-            "PR1_PRU0_GPO19",
-            "GPIO3_26"
-          ]
+          "ball": "AD2"
         },
         {
           "n": "73",
@@ -5027,9 +3344,8 @@
           "n": "80",
           "label": "RESERVED (NC)",
           "signal": "RESERVED (NC)",
-          "type": "Other",
-          "voltage": null,
-          "ball": "AC1"
+          "type": "NC",
+          "voltage": null
         },
         {
           "n": "81",
@@ -5042,9 +3358,8 @@
           "n": "82",
           "label": "RESERVED (NC)",
           "signal": "RESERVED (NC)",
-          "type": "Other",
-          "voltage": null,
-          "ball": "AC2"
+          "type": "NC",
+          "voltage": null
         },
         {
           "n": "83",
@@ -5058,9 +3373,8 @@
           "n": "84",
           "label": "RESERVED (NC)",
           "signal": "RESERVED (NC)",
-          "type": "Other",
-          "voltage": null,
-          "ball": "AB1"
+          "type": "NC",
+          "voltage": null
         },
         {
           "n": "85",
@@ -5074,9 +3388,8 @@
           "n": "86",
           "label": "RESERVED (NC)",
           "signal": "RESERVED (NC)",
-          "type": "Other",
-          "voltage": null,
-          "ball": "AB2"
+          "type": "NC",
+          "voltage": null
         },
         {
           "n": "87",
@@ -5089,9 +3402,8 @@
           "n": "88",
           "label": "RESERVED (NC)",
           "signal": "RESERVED (NC)",
-          "type": "Other",
-          "voltage": null,
-          "ball": "AA1"
+          "type": "NC",
+          "voltage": null
         },
         {
           "n": "89",
@@ -5105,9 +3417,8 @@
           "n": "90",
           "label": "RESERVED (NC)",
           "signal": "RESERVED (NC)",
-          "type": "Other",
-          "voltage": null,
-          "ball": "AA2"
+          "type": "NC",
+          "voltage": null
         },
         {
           "n": "91",
@@ -5207,7 +3518,8 @@
           "label": "AM57xx EMU1",
           "signal": "AM57xx EMU1",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "D24"
         },
         {
           "n": 3,
@@ -5221,7 +3533,8 @@
           "label": "AM57xx EMU0",
           "signal": "AM57xx EMU0",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "G21"
         },
         {
           "n": 5,
@@ -5235,7 +3548,8 @@
           "label": "AM57xx TCK",
           "signal": "AM57xx TCK",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "E20"
         },
         {
           "n": 7,
@@ -5249,7 +3563,8 @@
           "label": "AM57xx RTCK",
           "signal": "AM57xx RTCK",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "E18"
         },
         {
           "n": 9,
@@ -5263,7 +3578,8 @@
           "label": "AM57xx TDO",
           "signal": "AM57xx TDO",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "F19"
         },
         {
           "n": 11,
@@ -5291,7 +3607,8 @@
           "label": "AM57xx TDI",
           "signal": "AM57xx TDI",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "D23"
         },
         {
           "n": 15,
@@ -5305,7 +3622,8 @@
           "label": "AM57xx TRST",
           "signal": "AM57xx TRST",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "D20"
         },
         {
           "n": 17,
@@ -5319,7 +3637,8 @@
           "label": "AM57xx TMS",
           "signal": "AM57xx TMS",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "F18"
         },
         {
           "n": 19,

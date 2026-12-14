@@ -1,5 +1,6 @@
 {
-  "description": "Headers follow the carrier manual. Check the silkscreen for orientation and verify the voltage of any unlabeled signal.",
+  "processor": "am62",
+  "description": "Headers follow the carrier manual. Check the silkscreen for orientation and verify the voltage of any unlabeled signal. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "MBa62xx user manual · PDF pages 28, 33, 41",
@@ -12,6 +13,10 @@
     {
       "title": "Reference image",
       "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/carrierboard/MBa62xx/MBa62xx.UM.0102.pdf"
+    },
+    {
+      "title": "TQMa62xx user manual · Connector pin assignments",
+      "url": "https://www.tq-group.com/filedownloads/files/products/embedded/manuals/arm/embedded-modul/TQ-Socket/TQMa62xx/TQMa62xx.UM.0102.pdf#page=24"
     }
   ],
   "headers": [
@@ -122,7 +127,8 @@
           "label": "PR0_PRU1_GPI5",
           "type": "GPIO",
           "signal": "PR0_PRU1_GPI5",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "Y24"
         },
         {
           "n": 16,
@@ -157,7 +163,8 @@
           "label": "MCU_SAFETY_ERROR#",
           "type": "Other",
           "signal": "MCU_SAFETY_ERROR#",
-          "voltage": null
+          "voltage": null,
+          "ball": "D1"
         }
       ],
       "note": "PDF page 41. Follow the pin 1 mark on X27. ",
@@ -186,42 +193,48 @@
           "label": "MCU_PORz",
           "type": "Other",
           "signal": "MCU_PORz",
-          "voltage": null
+          "voltage": null,
+          "ball": "D2"
         },
         {
           "n": 4,
           "label": "PORz_OUT",
           "type": "Other",
           "signal": "PORz_OUT",
-          "voltage": null
+          "voltage": null,
+          "ball": "E21"
         },
         {
           "n": 5,
           "label": "MCU_RESETz",
           "type": "Other",
           "signal": "MCU_RESETz",
-          "voltage": null
+          "voltage": null,
+          "ball": "E11"
         },
         {
           "n": 6,
           "label": "MCU_RESETSTATz",
           "type": "Other",
           "signal": "MCU_RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "B12"
         },
         {
           "n": 7,
           "label": "RESET_REQz",
           "type": "Other",
           "signal": "RESET_REQz",
-          "voltage": null
+          "voltage": null,
+          "ball": "F20"
         },
         {
           "n": 8,
           "label": "RESETSTATz",
           "type": "Other",
           "signal": "RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "F22"
         },
         {
           "n": 9,
@@ -330,21 +343,24 @@
           "label": "TMS",
           "type": "JTAG",
           "signal": "TMS",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "B11"
         },
         {
           "n": 2,
           "label": "TRST",
           "type": "JTAG",
           "signal": "TRST",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "B10"
         },
         {
           "n": 3,
           "label": "TDI",
           "type": "JTAG",
           "signal": "TDI",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "A11"
         },
         {
           "n": 4,
@@ -372,7 +388,8 @@
           "label": "TDO",
           "type": "JTAG",
           "signal": "TDO",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "D12"
         },
         {
           "n": 8,
@@ -400,7 +417,8 @@
           "label": "TCK",
           "type": "JTAG",
           "signal": "TCK",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "A10"
         },
         {
           "n": 12,
@@ -414,14 +432,16 @@
           "label": "EMU0",
           "type": "JTAG",
           "signal": "EMU0",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "E12"
         },
         {
           "n": 14,
           "label": "EMU1",
           "type": "JTAG",
           "signal": "EMU1",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "C11"
         },
         {
           "n": 15,

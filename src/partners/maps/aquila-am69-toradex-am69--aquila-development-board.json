@@ -1,5 +1,6 @@
 {
-  "description": "Aquila Development Board V1.2A with translated I²C, analog inputs, JTAG, level shifters, controls and RS-485.",
+  "processor": "am69",
+  "description": "Aquila Development Board V1.2A with translated I²C, analog inputs, JTAG, level shifters, controls and RS-485. Mux assignments cover the AM69A version.",
   "sources": [
     {
       "title": "Aquila Development Board V1.2A · J13 translated I²C, sheet 33",
@@ -116,7 +117,8 @@
           "type": "Analog",
           "signal": "ADC_4",
           "voltage": "0–1.8 V",
-          "contact": "X1.D4"
+          "contact": "X1.D4",
+          "ball": "T36"
         },
         {
           "n": 2,
@@ -124,7 +126,8 @@
           "type": "Analog",
           "signal": "ADC_3",
           "voltage": "0–1.8 V",
-          "contact": "X1.D3"
+          "contact": "X1.D3",
+          "ball": "T34"
         },
         {
           "n": 3,
@@ -132,7 +135,8 @@
           "type": "Analog",
           "signal": "ADC_2",
           "voltage": "0–1.8 V",
-          "contact": "X1.D2"
+          "contact": "X1.D2",
+          "ball": "V36"
         },
         {
           "n": 4,
@@ -140,7 +144,8 @@
           "type": "Analog",
           "signal": "ADC_1",
           "voltage": "0–1.8 V",
-          "contact": "X1.D1"
+          "contact": "X1.D1",
+          "ball": "P36"
         },
         {
           "n": 5,

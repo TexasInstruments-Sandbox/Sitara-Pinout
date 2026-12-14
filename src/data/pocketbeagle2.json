@@ -187,7 +187,8 @@
           "voltage": "5 V",
           "supply": "VDDA_1P8_USB / VDDA_3P3_USB",
           "padVoltage": "1.8 V / 3.3 V",
-          "voltageNote": "The VBUS sense divider on sheet 14 feeds the USB PHY. The 1.8 V and 3.3 V values are its supply rails."
+          "voltageNote": "The VBUS sense divider on sheet 14 feeds the USB PHY. The 1.8 V and 3.3 V values are its supply rails.",
+          "fixed": true
         },
         {
           "n": 6,
@@ -273,7 +274,8 @@
           "voltage": "USB data",
           "supply": "VDDA_1P8_USB / VDDA_3P3_USB",
           "padVoltage": "1.8 V / 3.3 V",
-          "voltageNote": "USB differential pair. The two supply voltages power the USB PHY and do not describe a GPIO level."
+          "voltageNote": "USB differential pair. The two supply voltages power the USB PHY and do not describe a GPIO level.",
+          "fixed": true
         },
         {
           "n": 10,
@@ -353,7 +355,8 @@
           "voltage": "USB data",
           "supply": "VDDA_1P8_USB / VDDA_3P3_USB",
           "padVoltage": "1.8 V / 3.3 V",
-          "voltageNote": "USB differential pair. The two supply voltages power the USB PHY and do not describe a GPIO level."
+          "voltageNote": "USB differential pair. The two supply voltages power the USB PHY and do not describe a GPIO level.",
+          "fixed": true
         },
         {
           "n": 12,

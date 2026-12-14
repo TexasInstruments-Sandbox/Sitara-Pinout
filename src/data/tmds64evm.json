@@ -3237,7 +3237,8 @@
           "voltage": "0–1.8 V",
           "supply": "VDDA_ADC0",
           "padVoltage": "1.8 V",
-          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7.",
+          "fixed": true
         },
         {
           "n": 4,
@@ -3264,7 +3265,8 @@
           "voltage": "0–1.8 V",
           "supply": "VDDA_ADC0",
           "padVoltage": "1.8 V",
-          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7.",
+          "fixed": true
         },
         {
           "n": 7,
@@ -3275,7 +3277,8 @@
           "voltage": "0–1.8 V",
           "supply": "VDDA_ADC0",
           "padVoltage": "1.8 V",
-          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7.",
+          "fixed": true
         },
         {
           "n": 8,
@@ -3300,7 +3303,8 @@
           "voltage": "0–1.8 V",
           "supply": "VDDA_ADC0",
           "padVoltage": "1.8 V",
-          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7.",
+          "fixed": true
         },
         {
           "n": 11,
@@ -3311,7 +3315,8 @@
           "voltage": "0–1.8 V",
           "supply": "VDDA_ADC0",
           "padVoltage": "1.8 V",
-          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7.",
+          "fixed": true
         },
         {
           "n": 12,
@@ -3336,7 +3341,8 @@
           "voltage": "0–1.8 V",
           "supply": "VDDA_ADC0",
           "padVoltage": "1.8 V",
-          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7.",
+          "fixed": true
         },
         {
           "n": 15,
@@ -3347,7 +3353,8 @@
           "voltage": "0–1.8 V",
           "supply": "VDDA_ADC0",
           "padVoltage": "1.8 V",
-          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7.",
+          "fixed": true
         },
         {
           "n": 16,
@@ -3374,7 +3381,8 @@
           "voltage": "0–1.8 V",
           "supply": "VDDA_ADC0",
           "padVoltage": "1.8 V",
-          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7."
+          "voltageNote": "Full scale is ground to the actual VDDA_ADC0 supply, nominally 1.8 V. See AM64x datasheet section 6.7.7.",
+          "fixed": true
         },
         {
           "n": 19,
@@ -3977,7 +3985,8 @@
           },
           "supply": "VDDS_OSC",
           "padVoltage": "1.8 V",
-          "voltageNote": "R150 pulls the connector to 3.3 V. The reset gates drive the 1.8 V MCU_PORz pad."
+          "voltageNote": "R150 pulls the connector to 3.3 V. The reset gates drive the 1.8 V MCU_PORz pad.",
+          "muxSignal": "MCU_PORz"
         },
         {
           "n": 16,

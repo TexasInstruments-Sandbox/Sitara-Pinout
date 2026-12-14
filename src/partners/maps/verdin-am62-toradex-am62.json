@@ -1,5 +1,6 @@
 {
-  "description": "Verdin AM62 V1.2 module edge. Digital I/O uses 1.8 V. Peripheral availability depends on pin multiplexing.",
+  "processor": "am62",
+  "description": "Verdin AM62 V1.2 module edge. Digital I/O uses 1.8 V. Peripheral availability depends on pin multiplexing. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "X1 · tables 9–10, ADC table 14",
@@ -31,10 +32,7 @@
           "signal": "JTAG_1_TDI",
           "voltage": "1.8 V",
           "contact": "TDI",
-          "ball": "A11",
-          "alt": [
-            "TDI"
-          ]
+          "ball": "A11"
         },
         {
           "n": 2,
@@ -51,10 +49,7 @@
           "signal": "JTAG_1_TRST#",
           "voltage": "1.8 V",
           "contact": "TRSTn",
-          "ball": "B10",
-          "alt": [
-            "TRSTn"
-          ]
+          "ball": "B10"
         },
         {
           "n": 4,
@@ -71,10 +66,7 @@
           "signal": "JTAG_1_TDO",
           "voltage": "1.8 V",
           "contact": "TDO",
-          "ball": "D12",
-          "alt": [
-            "TDO"
-          ]
+          "ball": "D12"
         },
         {
           "n": 6,
@@ -107,10 +99,7 @@
           "signal": "JTAG_1_TCK",
           "voltage": "1.8 V",
           "contact": "TCK",
-          "ball": "A10",
-          "alt": [
-            "TCK"
-          ]
+          "ball": "A10"
         },
         {
           "n": 10,
@@ -134,18 +123,7 @@
           "voltage": "1.8 V",
           "contact": "I2C1_SDA",
           "ball": "A17",
-          "gpio": "GPIO1_29",
-          "alt": [
-            "I2C1_SDA",
-            "UART1_TXD",
-            "TIMER_IO1",
-            "SPI2_CLK",
-            "EHRPWM0_SYNCO",
-            "DDR0_IO_PLL_REFCLK_TEST0P",
-            "DDR0_IO_PLL_REFCLK_TEST1P",
-            "EHRPWM2_B",
-            "MMC2_SDWP"
-          ]
+          "gpio": "GPIO1_29"
         },
         {
           "n": 13,
@@ -154,10 +132,7 @@
           "signal": "JTAG_1_TMS",
           "voltage": "1.8 V",
           "contact": "TMS",
-          "ball": "B11",
-          "alt": [
-            "TMS"
-          ]
+          "ball": "B11"
         },
         {
           "n": 14,
@@ -167,18 +142,7 @@
           "voltage": "1.8 V",
           "contact": "I2C1_SCL",
           "ball": "B17",
-          "gpio": "GPIO1_28",
-          "alt": [
-            "I2C1_SCL",
-            "UART1_RXD",
-            "TIMER_IO0",
-            "SPI2_CS1",
-            "EHRPWM0_SYNCI",
-            "DDR0_IO_PLL_TESTOUT0P",
-            "DDR0_IO_PLL_TESTOUT1P",
-            "EHRPWM2_A",
-            "MMC2_SDCD"
-          ]
+          "gpio": "GPIO1_28"
         },
         {
           "n": 15,
@@ -188,12 +152,7 @@
           "voltage": "1.8 V",
           "contact": "SPI0_CS0",
           "ball": "A13",
-          "gpio": "GPIO1_15",
-          "alt": [
-            "SPI0_CS0",
-            "EHRPWM0_A",
-            "PR0_ECAP0_SYNC_IN"
-          ]
+          "gpio": "GPIO1_15"
         },
         {
           "n": 16,
@@ -203,14 +162,7 @@
           "voltage": "1.8 V",
           "contact": "SPI0_CS1",
           "ball": "C13",
-          "gpio": "GPIO1_16",
-          "alt": [
-            "SPI0_CS1",
-            "CP_GEMAC_CPTS0_TS_COMP",
-            "EHRPWM0_B",
-            "ECAP0_IN_APWM_OUT",
-            "EHRPWM_TZn_IN5"
-          ]
+          "gpio": "GPIO1_16"
         },
         {
           "n": 17,
@@ -220,13 +172,7 @@
           "voltage": "1.8 V",
           "contact": "MMC1_SDWP",
           "ball": "C17",
-          "gpio": "GPIO1_49",
-          "alt": [
-            "MMC1_SDWP",
-            "UART6_TXD",
-            "TIMER_IO7",
-            "UART3_CTSn"
-          ]
+          "gpio": "GPIO1_49"
         },
         {
           "n": 18,
@@ -243,12 +189,7 @@
           "voltage": "1.8 V",
           "contact": "SPI0_CLK",
           "ball": "A14",
-          "gpio": "GPIO1_17",
-          "alt": [
-            "SPI0_CLK",
-            "CP_GEMAC_CPTS0_TS_SYNC",
-            "EHRPWM1_A"
-          ]
+          "gpio": "GPIO1_17"
         },
         {
           "n": 20,
@@ -258,18 +199,7 @@
           "voltage": "1.8 V",
           "contact": "MCAN0_TX",
           "ball": "C15",
-          "gpio": "GPIO1_24",
-          "alt": [
-            "MCAN0_TX",
-            "UART5_RXD",
-            "TIMER_IO2",
-            "SYNC2_OUT",
-            "UART1_DTRn",
-            "EQEP2_I",
-            "PR0_UART0_RXD",
-            "MCASP2_AXR0",
-            "EHRPWM_TZn_IN3"
-          ]
+          "gpio": "GPIO1_24"
         },
         {
           "n": 21,
@@ -279,17 +209,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_AD15",
           "ball": "U24",
-          "gpio": "GPIO0_30",
-          "alt": [
-            "GPMC0_AD15",
-            "VOUT0_DATA23",
-            "UART5_TXD",
-            "MCASP2_ACLKR",
-            "PR0_PRU0_GPO3",
-            "PR0_PRU0_GPI3",
-            "TRC_DATA19",
-            "UART2_RTSn"
-          ]
+          "gpio": "GPIO0_30"
         },
         {
           "n": 22,
@@ -299,18 +219,7 @@
           "voltage": "1.8 V",
           "contact": "MCAN0_RX",
           "ball": "E15",
-          "gpio": "GPIO1_25",
-          "alt": [
-            "MCAN0_RX",
-            "UART5_TXD",
-            "TIMER_IO3",
-            "SYNC3_OUT",
-            "UART1_RIn",
-            "EQEP2_S",
-            "PR0_UART0_TXD",
-            "MCASP2_AXR1",
-            "EHRPWM_TZn_IN4"
-          ]
+          "gpio": "GPIO1_25"
         },
         {
           "n": 23,
@@ -329,12 +238,7 @@
           "contact": "MCU_MCAN0_TX",
           "note": "Interrupts are available only on the M4F core.",
           "ball": "D6",
-          "gpio": "MCU_GPIO0_13",
-          "alt": [
-            "MCU_MCAN0_TX",
-            "WKUP_TIMER_IO0",
-            "MCU_SPI0_CS3"
-          ]
+          "gpio": "MCU_GPIO0_13"
         },
         {
           "n": 25,
@@ -353,12 +257,7 @@
           "contact": "MCU_MCAN0_RX",
           "note": "Interrupts are available only on the M4F core.",
           "ball": "B3",
-          "gpio": "MCU_GPIO0_14",
-          "alt": [
-            "MCU_MCAN0_RX",
-            "MCU_TIMER_IO0",
-            "MCU_SPI1_CS3"
-          ]
+          "gpio": "MCU_GPIO0_14"
         },
         {
           "n": 27,
@@ -390,13 +289,7 @@
           "voltage": "1.8 V",
           "contact": "MCASP0_ACLKX",
           "ball": "B20",
-          "gpio": "GPIO1_11",
-          "alt": [
-            "MCASP0_ACLKX",
-            "SPI2_CS1",
-            "ECAP2_IN_APWM_OUT",
-            "EQEP1_A"
-          ]
+          "gpio": "GPIO1_11"
         },
         {
           "n": 31,
@@ -414,13 +307,7 @@
           "voltage": "1.8 V",
           "contact": "MCASP0_AFSX",
           "ball": "D20",
-          "gpio": "GPIO1_12",
-          "alt": [
-            "MCASP0_AFSX",
-            "SPI2_CS3",
-            "AUDIO_EXT_REFCLK1",
-            "EQEP1_B"
-          ]
+          "gpio": "GPIO1_12"
         },
         {
           "n": 33,
@@ -437,15 +324,7 @@
           "voltage": "1.8 V",
           "contact": "MCASP0_AXR0",
           "ball": "E18",
-          "gpio": "GPIO1_10",
-          "alt": [
-            "MCASP0_AXR0",
-            "PR0_ECAP0_IN_APWM_OUT",
-            "AUDIO_EXT_REFCLK0",
-            "PR0_UART0_TXD",
-            "EHRPWM1_B",
-            "EQEP0_I"
-          ]
+          "gpio": "GPIO1_10"
         },
         {
           "n": 35,
@@ -463,15 +342,7 @@
           "voltage": "1.8 V",
           "contact": "MCASP0_AXR1",
           "ball": "B18",
-          "gpio": "GPIO1_9",
-          "alt": [
-            "MCASP0_AXR1",
-            "SPI2_CS2",
-            "ECAP1_IN_APWM_OUT",
-            "PR0_UART0_RXD",
-            "EHRPWM1_A",
-            "EQEP0_S"
-          ]
+          "gpio": "GPIO1_9"
         },
         {
           "n": 37,
@@ -487,7 +358,8 @@
           "type": "Audio",
           "signal": "I2S_1_MCLK",
           "voltage": "1.8 V",
-          "contact": "GPMC0_WPn"
+          "contact": "GPMC0_WPn",
+          "ball": "K25"
         },
         {
           "n": 39,
@@ -519,14 +391,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_BE0n_CLE",
           "ball": "M24",
-          "gpio": "GPIO0_35",
-          "alt": [
-            "GPMC0_BE0n_CLE",
-            "MCASP1_ACLKX",
-            "PR0_PRU0_GPO12",
-            "PR0_PRU0_GPI12",
-            "TRC_DATA10"
-          ]
+          "gpio": "GPIO0_35"
         },
         {
           "n": 43,
@@ -544,14 +409,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_WAIT0",
           "ball": "U23",
-          "gpio": "GPIO0_37",
-          "alt": [
-            "GPMC0_WAIT0",
-            "MCASP1_AFSX",
-            "PR0_PRU0_GPO14",
-            "PR0_PRU0_GPI14",
-            "TRC_DATA12"
-          ]
+          "gpio": "GPIO0_37"
         },
         {
           "n": 45,
@@ -568,14 +426,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_WEn",
           "ball": "L25",
-          "gpio": "GPIO0_34",
-          "alt": [
-            "GPMC0_WEn",
-            "MCASP1_AXR0",
-            "PR0_PRU0_GPO11",
-            "PR0_PRU0_GPI11",
-            "TRC_DATA9"
-          ]
+          "gpio": "GPIO0_34"
         },
         {
           "n": 47,
@@ -593,14 +444,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_OEn_REn",
           "ball": "L24",
-          "gpio": "GPIO0_33",
-          "alt": [
-            "GPMC0_OEn_REn",
-            "MCASP1_AXR1",
-            "PR0_PRU0_GPO10",
-            "PR0_PRU0_GPI10",
-            "TRC_DATA8"
-          ]
+          "gpio": "GPIO0_33"
         },
         {
           "n": 49,
@@ -632,10 +476,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_CLK",
           "ball": "H24",
-          "gpio": "GPIO0_0",
-          "alt": [
-            "OSPI0_CLK"
-          ]
+          "gpio": "GPIO0_0"
         },
         {
           "n": 53,
@@ -645,16 +486,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_CSn3",
           "ball": "K24",
-          "gpio": "GPIO0_44",
-          "alt": [
-            "GPMC0_CSn3",
-            "I2C2_SDA",
-            "GPMC0_A20",
-            "UART4_TXD",
-            "MCASP1_AXR5",
-            "TRC_DATA18",
-            "MCASP1_ACLKR"
-          ]
+          "gpio": "GPIO0_44"
         },
         {
           "n": 54,
@@ -664,10 +496,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_CSn0",
           "ball": "F23",
-          "gpio": "GPIO0_11",
-          "alt": [
-            "OSPI0_CSn0"
-          ]
+          "gpio": "GPIO0_11"
         },
         {
           "n": 55,
@@ -677,17 +506,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_CSn2",
           "ball": "K22",
-          "gpio": "GPIO0_43",
-          "alt": [
-            "GPMC0_CSn2",
-            "I2C2_SCL",
-            "MCASP1_AXR4",
-            "UART4_RXD",
-            "PR0_PRU0_GPO19",
-            "PR0_PRU0_GPI19",
-            "TRC_DATA17",
-            "MCASP1_AFSR"
-          ]
+          "gpio": "GPIO0_43"
         },
         {
           "n": 56,
@@ -697,10 +516,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_D0",
           "ball": "E25",
-          "gpio": "GPIO0_3",
-          "alt": [
-            "OSPI0_D0"
-          ]
+          "gpio": "GPIO0_3"
         },
         {
           "n": 57,
@@ -710,10 +526,7 @@
           "voltage": "1.8 V",
           "contact": "MCU_I2C0_SDA",
           "ball": "D10",
-          "gpio": "MCU_GPIO0_18",
-          "alt": [
-            "MCU_I2C0_SDA"
-          ]
+          "gpio": "MCU_GPIO0_18"
         },
         {
           "n": 58,
@@ -723,10 +536,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_D1",
           "ball": "G24",
-          "gpio": "GPIO0_4",
-          "alt": [
-            "OSPI0_D1"
-          ]
+          "gpio": "GPIO0_4"
         },
         {
           "n": 59,
@@ -736,10 +546,7 @@
           "voltage": "1.8 V",
           "contact": "MCU_I2C0_SCL",
           "ball": "A8",
-          "gpio": "MCU_GPIO0_17",
-          "alt": [
-            "MCU_I2C0_SCL"
-          ]
+          "gpio": "MCU_GPIO0_17"
         },
         {
           "n": 60,
@@ -749,10 +556,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_D2",
           "ball": "F25",
-          "gpio": "GPIO0_5",
-          "alt": [
-            "OSPI0_D2"
-          ]
+          "gpio": "GPIO0_5"
         },
         {
           "n": 61,
@@ -763,11 +567,7 @@
           "contact": "HDMI_1_HPD",
           "note": "HDMI_1_HPD is the family contact name. This function is unavailable on Verdin AM62.",
           "ball": "A6",
-          "gpio": "MCU_GPIO0_7",
-          "alt": [
-            "MCU_TIMER_IO0",
-            "MCU_SPI1_D0"
-          ]
+          "gpio": "MCU_GPIO0_7"
         },
         {
           "n": 62,
@@ -777,10 +577,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_D3",
           "ball": "F24",
-          "gpio": "GPIO0_6",
-          "alt": [
-            "OSPI0_D3"
-          ]
+          "gpio": "GPIO0_6"
         },
         {
           "n": 63,
@@ -791,11 +588,7 @@
           "contact": "HDMI_1_CEC",
           "note": "HDMI_1_CEC is the family contact name. This function is unavailable on Verdin AM62.",
           "ball": "B6",
-          "gpio": "MCU_GPIO0_8",
-          "alt": [
-            "MCU_TIMER_IO1",
-            "MCU_SPI1_D1"
-          ]
+          "gpio": "MCU_GPIO0_8"
         },
         {
           "n": 64,
@@ -805,10 +598,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_CSn1",
           "ball": "G21",
-          "gpio": "GPIO0_12",
-          "alt": [
-            "OSPI0_CSn1"
-          ]
+          "gpio": "GPIO0_12"
         },
         {
           "n": 65,
@@ -826,11 +616,7 @@
           "contact": "QSPI_1_DQS",
           "note": "QSPI_1_DQS is the family contact name. This function is unavailable on Verdin AM62.",
           "ball": "B13",
-          "gpio": "GPIO1_18",
-          "alt": [
-            "CP_GEMAC_CPTS0_HW1TSPUSH",
-            "EHRPWM1_B"
-          ]
+          "gpio": "GPIO1_18"
         },
         {
           "n": 67,
@@ -865,13 +651,7 @@
           "voltage": null,
           "contact": "MMC1_DAT2",
           "ball": "C21",
-          "gpio": "GPIO1_43",
-          "alt": [
-            "MMC1_DAT2",
-            "CP_GEMAC_CPTS0_TS_SYNC",
-            "TIMER_IO1",
-            "UART2_TXD"
-          ]
+          "gpio": "GPIO1_43"
         },
         {
           "n": 71,
@@ -888,13 +668,7 @@
           "voltage": null,
           "contact": "MMC1_DAT3",
           "ball": "D22",
-          "gpio": "GPIO1_42",
-          "alt": [
-            "MMC1_DAT3",
-            "CP_GEMAC_CPTS0_TS_COMP",
-            "TIMER_IO0",
-            "UART2_RXD"
-          ]
+          "gpio": "GPIO1_42"
         },
         {
           "n": 73,
@@ -913,12 +687,7 @@
           "voltage": null,
           "contact": "MMC1_CMD",
           "ball": "A21",
-          "gpio": "GPIO1_47",
-          "alt": [
-            "MMC1_CMD",
-            "TIMER_IO5",
-            "UART3_TXD"
-          ]
+          "gpio": "GPIO1_47"
         },
         {
           "n": 75,
@@ -937,17 +706,7 @@
           "voltage": null,
           "contact": "GPMC0_AD14",
           "ball": "U25",
-          "gpio": "GPIO0_29",
-          "alt": [
-            "GPMC0_AD14",
-            "VOUT0_DATA22",
-            "UART5_RXD",
-            "MCASP2_AFSR",
-            "PR0_PRU0_GPO2",
-            "PR0_PRU0_GPI2",
-            "TRC_DATA20",
-            "UART2_CTSn"
-          ]
+          "gpio": "GPIO0_29"
         },
         {
           "n": 77,
@@ -964,12 +723,7 @@
           "voltage": null,
           "contact": "MMC1_CLK",
           "ball": "B22",
-          "gpio": "GPIO1_46",
-          "alt": [
-            "MMC1_CLK",
-            "TIMER_IO4",
-            "UART3_RXD"
-          ]
+          "gpio": "GPIO1_46"
         },
         {
           "n": 79,
@@ -988,14 +742,7 @@
           "voltage": null,
           "contact": "MMC1_DAT0",
           "ball": "A22",
-          "gpio": "GPIO1_45",
-          "alt": [
-            "MMC1_DAT0",
-            "CP_GEMAC_CPTS0_HW2TSPUSH",
-            "TIMER_IO3",
-            "UART2_CTSn",
-            "ECAP2_IN_APWM_OUT"
-          ]
+          "gpio": "GPIO1_45"
         },
         {
           "n": 81,
@@ -1014,14 +761,7 @@
           "voltage": null,
           "contact": "MMC1_DAT1",
           "ball": "B21",
-          "gpio": "GPIO1_44",
-          "alt": [
-            "MMC1_DAT1",
-            "CP_GEMAC_CPTS0_HW1TSPUSH",
-            "TIMER_IO2",
-            "UART2_RTSn",
-            "ECAP1_IN_APWM_OUT"
-          ]
+          "gpio": "GPIO1_44"
         },
         {
           "n": 83,
@@ -1038,13 +778,7 @@
           "voltage": null,
           "contact": "MMC1_SDCD",
           "ball": "D17",
-          "gpio": "GPIO1_48",
-          "alt": [
-            "MMC1_SDCD",
-            "UART6_RXD",
-            "TIMER_IO6",
-            "UART3_RTSn"
-          ]
+          "gpio": "GPIO1_48"
         },
         {
           "n": 85,
@@ -1110,10 +844,7 @@
           "voltage": "1.8 V",
           "contact": "WKUP_CLKOUT0",
           "ball": "A12",
-          "gpio": "MCU_GPIO0_23",
-          "alt": [
-            "WKUP_CLKOUT0"
-          ]
+          "gpio": "MCU_GPIO0_23"
         },
         {
           "n": 92,
@@ -1131,18 +862,7 @@
           "voltage": "1.8 V",
           "contact": "UART0_RTSn",
           "ball": "B15",
-          "gpio": "GPIO1_23",
-          "alt": [
-            "UART0_RTSn",
-            "SPI0_CS3",
-            "I2C3_SDA",
-            "UART2_TXD",
-            "TIMER_IO7",
-            "AUDIO_EXT_REFCLK1",
-            "PR0_ECAP0_IN_APWM_OUT",
-            "MCASP2_ACLKX",
-            "MMC2_SDWP"
-          ]
+          "gpio": "GPIO1_23"
         },
         {
           "n": 94,
@@ -1164,18 +884,7 @@
           "voltage": "1.8 V",
           "contact": "UART0_CTSn",
           "ball": "A15",
-          "gpio": "GPIO1_22",
-          "alt": [
-            "UART0_CTSn",
-            "SPI0_CS2",
-            "I2C3_SCL",
-            "UART2_RXD",
-            "TIMER_IO6",
-            "AUDIO_EXT_REFCLK0",
-            "PR0_ECAP0_SYNC_OUT",
-            "MCASP2_AFSX",
-            "MMC2_SDCD"
-          ]
+          "gpio": "GPIO1_22"
         },
         {
           "n": 96,
@@ -1393,14 +1102,7 @@
           "contact": "MCU_MCAN1_RX",
           "note": "Interrupts are available only on the M4F core.",
           "ball": "D4",
-          "gpio": "MCU_GPIO0_16",
-          "alt": [
-            "MCU_MCAN1_RX",
-            "MCU_TIMER_IO3",
-            "MCU_SPI0_CS2",
-            "MCU_SPI1_CS2",
-            "MCU_SPI1_CLK"
-          ]
+          "gpio": "MCU_GPIO0_16"
         },
         {
           "n": 117,
@@ -1528,13 +1230,7 @@
           "contact": "MCU_MCAN1_TX",
           "note": "Interrupts are available only on the M4F core.",
           "ball": "E5",
-          "gpio": "MCU_GPIO0_15",
-          "alt": [
-            "MCU_MCAN1_TX",
-            "MCU_TIMER_IO2",
-            "MCU_SPI1_CS1",
-            "MCU_EXT_REFCLK0"
-          ]
+          "gpio": "MCU_GPIO0_15"
         },
         {
           "n": 129,
@@ -1544,14 +1240,7 @@
           "voltage": "1.8 V",
           "contact": "MCASP0_AFSR",
           "ball": "E19",
-          "gpio": "GPIO1_13",
-          "alt": [
-            "MCASP0_AFSR",
-            "SPI2_CS0",
-            "UART1_RXD",
-            "EHRPWM0_A",
-            "EQEP1_S"
-          ]
+          "gpio": "GPIO1_13"
         },
         {
           "n": 130,
@@ -1573,14 +1262,7 @@
           "voltage": "1.8 V",
           "contact": "MCASP0_ACLKR",
           "ball": "A20",
-          "gpio": "GPIO1_14",
-          "alt": [
-            "MCASP0_ACLKR",
-            "SPI2_CLK",
-            "UART1_TXD",
-            "EHRPWM0_B",
-            "EQEP1_I"
-          ]
+          "gpio": "GPIO1_14"
         },
         {
           "n": 132,
@@ -1602,16 +1284,7 @@
           "voltage": "1.8 V",
           "contact": "MCASP0_AXR2",
           "ball": "A19",
-          "gpio": "GPIO1_8",
-          "alt": [
-            "MCASP0_AXR2",
-            "SPI2_D1",
-            "UART1_RTSn",
-            "UART6_TXD",
-            "ECAP2_IN_APWM_OUT",
-            "PR0_UART0_TXD",
-            "EQEP0_B"
-          ]
+          "gpio": "GPIO1_8"
         },
         {
           "n": 134,
@@ -1628,16 +1301,7 @@
           "voltage": "1.8 V",
           "contact": "MCASP0_AXR3",
           "ball": "B19",
-          "gpio": "GPIO1_7",
-          "alt": [
-            "MCASP0_AXR3",
-            "SPI2_D0",
-            "UART1_CTSn",
-            "UART6_RXD",
-            "ECAP1_IN_APWM_OUT",
-            "PR0_UART0_RXD",
-            "EQEP0_A"
-          ]
+          "gpio": "GPIO1_7"
         },
         {
           "n": 136,
@@ -1659,11 +1323,7 @@
           "voltage": "1.8 V",
           "contact": "WKUP_UART0_RXD",
           "ball": "B4",
-          "gpio": "MCU_GPIO0_9",
-          "alt": [
-            "WKUP_UART0_RXD",
-            "MCU_SPI0_CS2"
-          ]
+          "gpio": "MCU_GPIO0_9"
         },
         {
           "n": 138,
@@ -1685,11 +1345,7 @@
           "voltage": "1.8 V",
           "contact": "WKUP_UART0_TXD",
           "ball": "C5",
-          "gpio": "MCU_GPIO0_10",
-          "alt": [
-            "WKUP_UART0_TXD",
-            "MCU_SPI1_CS2"
-          ]
+          "gpio": "MCU_GPIO0_10"
         },
         {
           "n": 140,
@@ -1707,12 +1363,7 @@
           "voltage": "1.8 V",
           "contact": "WKUP_UART0_RTSn",
           "ball": "A4",
-          "gpio": "MCU_GPIO0_12",
-          "alt": [
-            "WKUP_UART0_RTSn",
-            "WKUP_TIMER_IO1",
-            "MCU_SPI1_CLK"
-          ]
+          "gpio": "MCU_GPIO0_12"
         },
         {
           "n": 142,
@@ -1734,12 +1385,7 @@
           "voltage": "1.8 V",
           "contact": "WKUP_UART0_CTSn",
           "ball": "C6",
-          "gpio": "MCU_GPIO0_11",
-          "alt": [
-            "WKUP_UART0_CTSn",
-            "WKUP_TIMER_IO0",
-            "MCU_SPI1_CS0"
-          ]
+          "gpio": "MCU_GPIO0_11"
         },
         {
           "n": 144,
@@ -1775,13 +1421,7 @@
           "voltage": "1.8 V",
           "contact": "UART0_RXD",
           "ball": "D14",
-          "gpio": "GPIO1_20",
-          "alt": [
-            "UART0_RXD",
-            "ECAP1_IN_APWM_OUT",
-            "SPI2_D0",
-            "EHRPWM2_A"
-          ]
+          "gpio": "GPIO1_20"
         },
         {
           "n": 148,
@@ -1800,13 +1440,7 @@
           "voltage": "1.8 V",
           "contact": "UART0_TXD",
           "ball": "E14",
-          "gpio": "GPIO1_21",
-          "alt": [
-            "UART0_TXD",
-            "ECAP2_IN_APWM_OUT",
-            "SPI2_D1",
-            "EHRPWM2_B"
-          ]
+          "gpio": "GPIO1_21"
         },
         {
           "n": 150,
@@ -1825,10 +1459,7 @@
           "voltage": "1.8 V",
           "contact": "MCU_UART0_RXD",
           "ball": "B5",
-          "gpio": "MCU_GPIO0_5",
-          "alt": [
-            "MCU_UART0_RXD"
-          ]
+          "gpio": "MCU_GPIO0_5"
         },
         {
           "n": 152,
@@ -1847,10 +1478,7 @@
           "voltage": "1.8 V",
           "contact": "MCU_UART0_TXD",
           "ball": "A5",
-          "gpio": "MCU_GPIO0_6",
-          "alt": [
-            "MCU_UART0_TXD"
-          ]
+          "gpio": "MCU_GPIO0_6"
         },
         {
           "n": 154,
@@ -1869,10 +1497,7 @@
           "voltage": null,
           "contact": "USB0_DRVVBUS",
           "ball": "C20",
-          "gpio": "GPIO1_50",
-          "alt": [
-            "USB0_DRVVBUS"
-          ]
+          "gpio": "GPIO1_50"
         },
         {
           "n": 156,
@@ -1883,13 +1508,7 @@
           "contact": "MMC2_CLK",
           "note": "Only the SDIO assembly option without Wi-Fi exposes this 1.8 V interface.",
           "ball": "D25",
-          "gpio": "GPIO0_69",
-          "alt": [
-            "MMC2_CLK",
-            "MCASP1_ACLKR",
-            "MCASP1_AXR5",
-            "UART6_RXD"
-          ]
+          "gpio": "GPIO0_69"
         },
         {
           "n": 157,
@@ -1899,12 +1518,7 @@
           "voltage": null,
           "contact": "MMC2_SDCD",
           "ball": "A23",
-          "gpio": "GPIO0_71",
-          "alt": [
-            "MMC2_SDCD",
-            "MCASP1_ACLKX",
-            "UART4_RXD"
-          ]
+          "gpio": "GPIO0_71"
         },
         {
           "n": 158,
@@ -1934,13 +1548,7 @@
           "contact": "MMC2_CMD",
           "note": "Only the SDIO assembly option without Wi-Fi exposes this 1.8 V interface.",
           "ball": "C24",
-          "gpio": "GPIO0_70",
-          "alt": [
-            "MMC2_CMD",
-            "MCASP1_AFSR",
-            "MCASP1_AXR4",
-            "UART6_TXD"
-          ]
+          "gpio": "GPIO0_70"
         },
         {
           "n": 161,
@@ -1950,12 +1558,7 @@
           "voltage": null,
           "contact": "SPI0_D1",
           "ball": "B14",
-          "gpio": "GPIO1_19",
-          "alt": [
-            "SPI0_D1",
-            "CP_GEMAC_CPTS0_HW2TSPUSH",
-            "EHRPWM_TZn_IN0"
-          ]
+          "gpio": "GPIO1_19"
         },
         {
           "n": 162,
@@ -1966,11 +1569,7 @@
           "contact": "MMC2_DAT0",
           "note": "Only the SDIO assembly option without Wi-Fi exposes this 1.8 V interface.",
           "ball": "B24",
-          "gpio": "GPIO0_68",
-          "alt": [
-            "MMC2_DAT0",
-            "MCASP1_AXR0"
-          ]
+          "gpio": "GPIO0_68"
         },
         {
           "n": 163,
@@ -1993,11 +1592,7 @@
           "contact": "MMC2_DAT1",
           "note": "Only the SDIO assembly option without Wi-Fi exposes this 1.8 V interface.",
           "ball": "C25",
-          "gpio": "GPIO0_67",
-          "alt": [
-            "MMC2_DAT1",
-            "MCASP1_AXR1"
-          ]
+          "gpio": "GPIO0_67"
         },
         {
           "n": 165,
@@ -2020,12 +1615,7 @@
           "contact": "MMC2_DAT2",
           "note": "Only the SDIO assembly option without Wi-Fi exposes this 1.8 V interface.",
           "ball": "E23",
-          "gpio": "GPIO0_66",
-          "alt": [
-            "MMC2_DAT2",
-            "MCASP1_AXR2",
-            "UART5_TXD"
-          ]
+          "gpio": "GPIO0_66"
         },
         {
           "n": 167,
@@ -2043,12 +1633,7 @@
           "contact": "MMC2_DAT3",
           "note": "Only the SDIO assembly option without Wi-Fi exposes this 1.8 V interface.",
           "ball": "D24",
-          "gpio": "GPIO0_65",
-          "alt": [
-            "MMC2_DAT3",
-            "MCASP1_AXR3",
-            "UART5_RXD"
-          ]
+          "gpio": "GPIO0_65"
         },
         {
           "n": 169,
@@ -2082,7 +1667,8 @@
           "signal": "MSP_36",
           "voltage": null,
           "contact": "GPMC0_AD1",
-          "note": "Check module assembly and wireless options before use."
+          "note": "Check module assembly and wireless options before use.",
+          "ball": "N23"
         },
         {
           "n": 173,
@@ -2098,7 +1684,8 @@
           "signal": "MSP_37",
           "voltage": null,
           "contact": "GPMC0_AD0",
-          "note": "Check module assembly and wireless options before use."
+          "note": "Check module assembly and wireless options before use.",
+          "ball": "M25"
         },
         {
           "n": 175,
@@ -2190,11 +1777,7 @@
           "contact": "OSPI0_DQS",
           "note": "Check module assembly and wireless options before use.",
           "ball": "J24",
-          "gpio": "GPIO0_2",
-          "alt": [
-            "OSPI0_DQS",
-            "UART5_CTSn"
-          ]
+          "gpio": "GPIO0_2"
         },
         {
           "n": 185,
@@ -2204,10 +1787,7 @@
           "voltage": null,
           "contact": "USB1_DRVVBUS",
           "ball": "F18",
-          "gpio": "GPIO1_51",
-          "alt": [
-            "USB1_DRVVBUS"
-          ]
+          "gpio": "GPIO1_51"
         },
         {
           "n": 186,
@@ -2218,11 +1798,7 @@
           "contact": "OSPI0_LBCLKO",
           "note": "Check module assembly and wireless options before use.",
           "ball": "G25",
-          "gpio": "GPIO0_1",
-          "alt": [
-            "OSPI0_LBCLKO",
-            "UART5_RTSn"
-          ]
+          "gpio": "GPIO0_1"
         },
         {
           "n": 187,
@@ -2232,12 +1808,7 @@
           "voltage": null,
           "contact": "MMC2_SDWP",
           "ball": "B23",
-          "gpio": "GPIO0_72",
-          "alt": [
-            "MMC2_SDWP",
-            "MCASP1_AFSX",
-            "UART4_TXD"
-          ]
+          "gpio": "GPIO0_72"
         },
         {
           "n": 188,
@@ -2256,14 +1827,7 @@
           "voltage": null,
           "contact": "GPMC0_WAIT1",
           "ball": "V25",
-          "gpio": "GPIO0_38",
-          "alt": [
-            "GPMC0_WAIT1",
-            "VOUT0_EXTPCLKIN",
-            "GPMC0_A21",
-            "UART6_RXD",
-            "EQEP2_I"
-          ]
+          "gpio": "GPIO0_38"
         },
         {
           "n": 190,
@@ -2274,15 +1838,7 @@
           "contact": "OSPI0_CSn3",
           "note": "Check module assembly and wireless options before use.",
           "ball": "E24",
-          "gpio": "GPIO0_14",
-          "alt": [
-            "OSPI0_CSn3",
-            "OSPI0_RESET_OUT0",
-            "OSPI0_ECC_FAIL",
-            "MCASP1_ACLKR",
-            "MCASP1_AXR3",
-            "UART5_TXD"
-          ]
+          "gpio": "GPIO0_14"
         },
         {
           "n": 191,
@@ -2292,10 +1848,7 @@
           "voltage": null,
           "contact": "MDIO0_MDIO",
           "ball": "AB22",
-          "gpio": "GPIO0_85",
-          "alt": [
-            "MDIO0_MDIO"
-          ]
+          "gpio": "GPIO0_85"
         },
         {
           "n": 192,
@@ -2306,15 +1859,7 @@
           "contact": "OSPI0_CSn2",
           "note": "Check module assembly and wireless options before use.",
           "ball": "H21",
-          "gpio": "GPIO0_13",
-          "alt": [
-            "OSPI0_CSn2",
-            "SPI1_CS1",
-            "OSPI0_RESET_OUT1",
-            "MCASP1_AFSR",
-            "MCASP1_AXR2",
-            "UART5_RXD"
-          ]
+          "gpio": "GPIO0_13"
         },
         {
           "n": 193,
@@ -2324,10 +1869,7 @@
           "voltage": null,
           "contact": "MDIO0_MDC",
           "ball": "AD24",
-          "gpio": "GPIO0_86",
-          "alt": [
-            "MDIO0_MDC"
-          ]
+          "gpio": "GPIO0_86"
         },
         {
           "n": 194,
@@ -2351,13 +1893,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_D5",
           "ball": "J25",
-          "gpio": "GPIO0_8",
-          "alt": [
-            "OSPI0_D5",
-            "SPI1_CLK",
-            "MCASP1_AXR0",
-            "UART6_TXD"
-          ]
+          "gpio": "GPIO0_8"
         },
         {
           "n": 197,
@@ -2367,15 +1903,7 @@
           "voltage": null,
           "contact": "RGMII2_RXC",
           "ball": "AD23",
-          "gpio": "GPIO1_2",
-          "alt": [
-            "RGMII2_RXC",
-            "RMII2_REF_CLK",
-            "MCASP2_AXR1",
-            "PR0_PRU0_GPO1",
-            "PR0_PRU0_GPI1",
-            "PR0_ECAP0_SYNC_IN"
-          ]
+          "gpio": "GPIO1_2"
         },
         {
           "n": 198,
@@ -2385,13 +1913,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_D7",
           "ball": "J22",
-          "gpio": "GPIO0_10",
-          "alt": [
-            "OSPI0_D7",
-            "SPI1_D1",
-            "MCASP1_AFSX",
-            "UART6_CTSn"
-          ]
+          "gpio": "GPIO0_10"
         },
         {
           "n": 199,
@@ -2401,14 +1923,7 @@
           "voltage": null,
           "contact": "RGMII2_RX_CTL",
           "ball": "AD22",
-          "gpio": "GPIO1_1",
-          "alt": [
-            "RGMII2_RX_CTL",
-            "RMII2_RX_ER",
-            "MCASP2_AXR3",
-            "PR0_PRU0_GPO0",
-            "PR0_PRU0_GPI0"
-          ]
+          "gpio": "GPIO1_1"
         },
         {
           "n": 200,
@@ -2418,13 +1933,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_D6",
           "ball": "H25",
-          "gpio": "GPIO0_9",
-          "alt": [
-            "OSPI0_D6",
-            "SPI1_D0",
-            "MCASP1_ACLKX",
-            "UART6_RTSn"
-          ]
+          "gpio": "GPIO0_9"
         },
         {
           "n": 201,
@@ -2434,15 +1943,7 @@
           "voltage": null,
           "contact": "RGMII2_RD0",
           "ball": "AE23",
-          "gpio": "GPIO1_3",
-          "alt": [
-            "RGMII2_RD0",
-            "RMII2_RXD0",
-            "MCASP2_AXR2",
-            "PR0_PRU0_GPO2",
-            "PR0_PRU0_GPI2",
-            "PR0_UART0_RTSn"
-          ]
+          "gpio": "GPIO1_3"
         },
         {
           "n": 202,
@@ -2452,13 +1953,7 @@
           "voltage": "1.8 V",
           "contact": "OSPI0_D4",
           "ball": "J23",
-          "gpio": "GPIO0_7",
-          "alt": [
-            "OSPI0_D4",
-            "SPI1_CS0",
-            "MCASP1_AXR1",
-            "UART6_RXD"
-          ]
+          "gpio": "GPIO0_7"
         },
         {
           "n": 203,
@@ -2468,15 +1963,7 @@
           "voltage": null,
           "contact": "RGMII2_RD1",
           "ball": "AB20",
-          "gpio": "GPIO1_4",
-          "alt": [
-            "RGMII2_RD1",
-            "RMII2_RXD1",
-            "MCASP2_AFSR",
-            "PR0_PRU0_GPO3",
-            "PR0_PRU0_GPI3",
-            "MCASP2_AXR7"
-          ]
+          "gpio": "GPIO1_4"
         },
         {
           "n": 204,
@@ -2493,15 +1980,7 @@
           "voltage": null,
           "contact": "RGMII2_RD2",
           "ball": "AC21",
-          "gpio": "GPIO1_5",
-          "alt": [
-            "RGMII2_RD2",
-            "MCASP2_AXR0",
-            "PR0_PRU0_GPO4",
-            "PR0_PRU0_GPI4",
-            "PR0_UART0_RXD",
-            "EQEP2_A"
-          ]
+          "gpio": "GPIO1_5"
         },
         {
           "n": 206,
@@ -2511,14 +1990,7 @@
           "voltage": "1.8 V",
           "contact": "MCU_SPI0_CS1",
           "ball": "B8",
-          "gpio": "MCU_GPIO0_1",
-          "alt": [
-            "MCU_SPI0_CS1",
-            "MCU_OBSCLK0",
-            "MCU_SYSCLKOUT0",
-            "MCU_EXT_REFCLK0",
-            "MCU_TIMER_IO1"
-          ]
+          "gpio": "MCU_GPIO0_1"
         },
         {
           "n": 207,
@@ -2528,15 +2000,7 @@
           "voltage": null,
           "contact": "RGMII2_RD3",
           "ball": "AE22",
-          "gpio": "GPIO1_6",
-          "alt": [
-            "RGMII2_RD3",
-            "AUDIO_EXT_REFCLK0",
-            "PR0_PRU0_GPO16",
-            "PR0_PRU0_GPI16",
-            "PR0_UART0_TXD",
-            "EQEP2_B"
-          ]
+          "gpio": "GPIO1_6"
         },
         {
           "n": 208,
@@ -2546,10 +2010,7 @@
           "voltage": "1.8 V",
           "contact": "MCU_SPI0_CLK",
           "ball": "A7",
-          "gpio": "MCU_GPIO0_2",
-          "alt": [
-            "MCU_SPI0_CLK"
-          ]
+          "gpio": "MCU_GPIO0_2"
         },
         {
           "n": 209,
@@ -2566,10 +2027,7 @@
           "voltage": "1.8 V",
           "contact": "MCU_SPI0_D0",
           "ball": "D9",
-          "gpio": "MCU_GPIO0_3",
-          "alt": [
-            "MCU_SPI0_D0"
-          ]
+          "gpio": "MCU_GPIO0_3"
         },
         {
           "n": 211,
@@ -2579,14 +2037,7 @@
           "voltage": null,
           "contact": "RGMII2_TX_CTL",
           "ball": "AA19",
-          "gpio": "GPIO0_87",
-          "alt": [
-            "RGMII2_TX_CTL",
-            "RMII2_TX_EN",
-            "MCASP2_AXR4",
-            "PR0_PRU1_GPO0",
-            "PR0_PRU1_GPI0"
-          ]
+          "gpio": "GPIO0_87"
         },
         {
           "n": 212,
@@ -2596,10 +2047,7 @@
           "voltage": "1.8 V",
           "contact": "MCU_SPI0_D1",
           "ball": "C9",
-          "gpio": "MCU_GPIO0_4",
-          "alt": [
-            "MCU_SPI0_D1"
-          ]
+          "gpio": "MCU_GPIO0_4"
         },
         {
           "n": 213,
@@ -2609,14 +2057,7 @@
           "voltage": null,
           "contact": "RGMII2_TXC",
           "ball": "AE21",
-          "gpio": "GPIO0_88",
-          "alt": [
-            "RGMII2_TXC",
-            "RMII2_CRS_DV",
-            "MCASP2_AXR5",
-            "PR0_PRU1_GPO1",
-            "PR0_PRU1_GPI1"
-          ]
+          "gpio": "GPIO0_88"
         },
         {
           "n": 214,
@@ -2633,16 +2074,7 @@
           "voltage": null,
           "contact": "RGMII2_TD3",
           "ball": "AC20",
-          "gpio": "GPIO1_0",
-          "alt": [
-            "RGMII2_TD3",
-            "MCASP2_ACLKX",
-            "PR0_PRU1_GPO16",
-            "PR0_PRU1_GPI16",
-            "PR0_ECAP0_SYNC_OUT",
-            "PR0_UART0_CTSn",
-            "EQEP2_S"
-          ]
+          "gpio": "GPIO1_0"
         },
         {
           "n": 216,
@@ -2652,16 +2084,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_DIR",
           "ball": "M22",
-          "gpio": "GPIO0_40",
-          "alt": [
-            "GPMC0_DIR",
-            "PR0_ECAP0_IN_APWM_OUT",
-            "MCASP2_AXR13",
-            "PR0_PRU0_GPO16",
-            "PR0_PRU0_GPI16",
-            "TRC_DATA14",
-            "EQEP2_S"
-          ]
+          "gpio": "GPIO0_40"
         },
         {
           "n": 217,
@@ -2671,15 +2094,7 @@
           "voltage": null,
           "contact": "RGMII2_TD2",
           "ball": "AD21",
-          "gpio": "GPIO0_91",
-          "alt": [
-            "RGMII2_TD2",
-            "MCASP2_AFSX",
-            "PR0_PRU1_GPO4",
-            "PR0_PRU1_GPI4",
-            "PR0_ECAP0_IN_APWM_OUT",
-            "EQEP2_I"
-          ]
+          "gpio": "GPIO0_91"
         },
         {
           "n": 218,
@@ -2689,14 +2104,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_BE1n",
           "ball": "N20",
-          "gpio": "GPIO0_36",
-          "alt": [
-            "GPMC0_BE1n",
-            "MCASP2_AXR12",
-            "PR0_PRU0_GPO13",
-            "PR0_PRU0_GPI13",
-            "TRC_DATA11"
-          ]
+          "gpio": "GPIO0_36"
         },
         {
           "n": 219,
@@ -2706,15 +2114,7 @@
           "voltage": null,
           "contact": "RGMII2_TD1",
           "ball": "AA18",
-          "gpio": "GPIO0_90",
-          "alt": [
-            "RGMII2_TD1",
-            "RMII2_TXD1",
-            "MCASP2_ACLKR",
-            "PR0_PRU1_GPO3",
-            "PR0_PRU1_GPI3",
-            "MCASP2_AXR8"
-          ]
+          "gpio": "GPIO0_90"
         },
         {
           "n": 220,
@@ -2724,14 +2124,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_CSn0",
           "ball": "M21",
-          "gpio": "GPIO0_41",
-          "alt": [
-            "GPMC0_CSn0",
-            "MCASP2_AXR14",
-            "PR0_PRU0_GPO17",
-            "PR0_PRU0_GPI17",
-            "TRC_DATA15"
-          ]
+          "gpio": "GPIO0_41"
         },
         {
           "n": 221,
@@ -2741,14 +2134,7 @@
           "voltage": null,
           "contact": "RGMII2_TD0",
           "ball": "Y18",
-          "gpio": "GPIO0_89",
-          "alt": [
-            "RGMII2_TD0",
-            "RMII2_TXD0",
-            "MCASP2_AXR6",
-            "PR0_PRU1_GPO2",
-            "PR0_PRU1_GPI2"
-          ]
+          "gpio": "GPIO0_89"
         },
         {
           "n": 222,
@@ -2758,16 +2144,7 @@
           "voltage": "1.8 V",
           "contact": "GPMC0_CSn1",
           "ball": "L21",
-          "gpio": "GPIO0_42",
-          "alt": [
-            "GPMC0_CSn1",
-            "PR0_PRU1_GPO16",
-            "PR0_PRU1_GPI16",
-            "MCASP2_AXR15",
-            "PR0_PRU0_GPO18",
-            "PR0_PRU0_GPI18",
-            "TRC_DATA16"
-          ]
+          "gpio": "GPIO0_42"
         },
         {
           "n": 223,
@@ -2937,10 +2314,7 @@
           "contact": "PCIE_1_RESET#",
           "note": "PCIE_1_RESET# is the family contact name. This function is unavailable on Verdin AM62.",
           "ball": "E8",
-          "gpio": "MCU_GPIO0_0",
-          "alt": [
-            "WKUP_TIMER_IO1"
-          ]
+          "gpio": "MCU_GPIO0_0"
         },
         {
           "n": 245,
@@ -2999,14 +2373,7 @@
           "voltage": null,
           "contact": "GPMC0_ADVn_ALE",
           "ball": "L23",
-          "gpio": "GPIO0_32",
-          "alt": [
-            "GPMC0_ADVn_ALE",
-            "MCASP1_AXR2",
-            "PR0_PRU0_GPO9",
-            "PR0_PRU0_GPI9",
-            "TRC_DATA7"
-          ]
+          "gpio": "GPIO0_32"
         },
         {
           "n": 253,
@@ -3037,15 +2404,7 @@
           "voltage": null,
           "contact": "GPMC0_CLK",
           "ball": "P25",
-          "gpio": "GPIO0_31",
-          "alt": [
-            "GPMC0_CLK",
-            "MCASP1_AXR3",
-            "GPMC0_FCLK_MUX",
-            "PR0_PRU0_GPO8",
-            "PR0_PRU0_GPI8",
-            "TRC_DATA6"
-          ]
+          "gpio": "GPIO0_31"
         },
         {
           "n": 257,

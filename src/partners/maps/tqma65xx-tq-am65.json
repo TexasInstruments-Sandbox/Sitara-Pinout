@@ -1,4 +1,5 @@
 {
+  "processor": "am65",
   "description": "Contact names and levels follow the module manual. Verify switchable I/O supplies and variant-specific routing against the schematic.",
   "sources": [
     {
@@ -771,7 +772,8 @@
           "type": "Other",
           "signal": "USB0_ID",
           "voltage": "3.3 V",
-          "ball": "AF1"
+          "ball": "AF7",
+          "note": "The source lists AF1. The named signal maps to AF7 in the TI package table. Confirm the route against the schematic."
         },
         {
           "n": "A53",
@@ -3361,7 +3363,7 @@
           "type": "Other",
           "signal": "OSC1",
           "voltage": "1.8 V",
-          "ball": "AD15"
+          "note": "The module table assigns AD15 to two signals. The oscillator route needs schematic confirmation."
         },
         {
           "n": "B109",
@@ -3659,7 +3661,8 @@
           "type": "JTAG",
           "signal": "JTAG_EMU0",
           "voltage": "1.8 / 3.3 V",
-          "ball": "AA1"
+          "ball": "AA2",
+          "note": "The source lists AA1. The named signal maps to AA2 in the TI package table. Confirm the route against the schematic."
         },
         {
           "n": "A19",
@@ -4060,7 +4063,8 @@
           "type": "Other",
           "signal": "eMMC_DAT5",
           "voltage": "1.8 / 3.3 V",
-          "ball": "B24"
+          "ball": "A24",
+          "note": "The source lists B24. The named signal maps to A24 in the TI package table. Confirm the route against the schematic."
         },
         {
           "n": "B46",

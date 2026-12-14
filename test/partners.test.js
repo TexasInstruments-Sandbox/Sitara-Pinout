@@ -6,6 +6,7 @@ import test from 'node:test'
 import { listProducts, vendorOrder, visibleVariants } from '../src/partners.js'
 import { filterBoards, supports, types } from '../src/pins.js'
 import { screenRows } from '../src/layout.js'
+import { withProcessor } from '../src/processor.js'
 
 const path = (name) => new URL('../' + name, import.meta.url)
 const data = (file) => JSON.parse(readFileSync(path('src/' + file + '.json')))
@@ -17,7 +18,10 @@ const products = listProducts(base, modules)
 const variants = modules.flatMap((m) => m.variants || [])
 const active = variants.filter((v) => v.count)
 const mapped = variants.filter((v) => v.count || v.draftCount)
-const load = (id) => data('partners/maps/' + id)
+const load = (id) => {
+  const map = data('partners/maps/' + id)
+  return map.processor ? withProcessor(map, data('processors/' + map.processor)) : map
+}
 const hash = (name) =>
   createHash('sha256')
     .update(readFileSync(path(name)))

@@ -1,5 +1,6 @@
 {
-  "description": "The J2 footprint provides 1.8 V expansion signals when fitted.",
+  "processor": "am62",
+  "description": "The J2 footprint provides 1.8 V expansion signals when fitted. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "Ivy V1.1 standard schematic · sheets 15 and 17",
@@ -89,10 +90,7 @@
           "voltage": "1.8 V",
           "contact": "X1.208 · MCU_SPI0_CLK",
           "ball": "A7",
-          "gpio": "MCU_GPIO0_2",
-          "alt": [
-            "MCU_SPI0_CLK"
-          ]
+          "gpio": "MCU_GPIO0_2"
         },
         {
           "n": 9,
@@ -109,14 +107,7 @@
           "voltage": "1.8 V",
           "contact": "X1.206 · MCU_SPI0_CS1",
           "ball": "B8",
-          "gpio": "MCU_GPIO0_1",
-          "alt": [
-            "MCU_SPI0_CS1",
-            "MCU_OBSCLK0",
-            "MCU_SYSCLKOUT0",
-            "MCU_EXT_REFCLK0",
-            "MCU_TIMER_IO1"
-          ]
+          "gpio": "MCU_GPIO0_1"
         },
         {
           "n": 11,

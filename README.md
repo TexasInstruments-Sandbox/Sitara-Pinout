@@ -37,6 +37,21 @@ The catalog excludes PRG modes that [TI identifies as unavailable on TDA4VM](htt
 
 The per-board files in [src/data](src/data) cite the relevant TI or BeagleBoard guides, schematics, PCB data and processor datasheets. Notes flag discrepancies such as SK-AM62B J3 pin 15 and the optional routing on SK-AM62-LP. Use the revision in the linked source when reconciling a difference. The diagram includes the extended P9 positions on BeagleBone AI-64 and the 5 × 30 matrix on TMDS64EVM J2.
 
+## Processor mux coverage
+
+Across the 19 published boards, **1,165 signal contacts** have numbered processor functions. The remaining signal contacts include 18 dedicated connections and 91 board or auxiliary-device signals. Power, ground and disconnected contacts are excluded. A shared contact counts once, even if two balls reach it.
+
+* On [Mo 62A J6 pin 7](https://texasinstruments-sandbox.github.io/Sitara-Pinout/#mo-62a-inhand-am62a/J6/7), ball K17 provides GPIO0_39 in mode 7 and UART6_TXD in mode 3. On [Mo 68A J11 pin 7](https://texasinstruments-sandbox.github.io/Sitara-Pinout/#mo-68a-inhand-am68/J11/7), Y25 provides GPIO0_30 in mode 7 and UART3_TXD in mode 11.
+* The signal row shows the setting for the named function when it can be identified. Mux modes highlights that function, or the functions matching the selected filter. Search results include the mode for a matching function. A mode number does not report the current pin configuration.
+* [The pending-board tracker](PLACEHOLDERS.md) counts numbered contacts on draft maps. Missing numbers can indicate fixed signals, external devices, conflicting documentation or missing routing data. A count alone cannot qualify a map for publication.
+
+### Verifying a new pinout
+
+1. Trace the connector through any carrier and module to the processor ball using the board references. Check both the package and the fitted device variant. Keep the connector signal, contact number and processor ball separate. Retain routing constraints in the pin notes.
+2. The [processor tables](src/processors) contain numbered functions from the linked TI pin attributes tables. The table key selects the package. For example, `am62` uses ALW and `am62-amc` uses AMC with PRU functions omitted. The SK-AM62-LP uses the AMC table. Octavo's AMC coordinates represent the equivalent discrete package. AM62x PRU availability depends on the fitted feature code.
+3. For a partner map, set `processor` to the table filename without the extension. [The loader](src/processor.js) resolves documented single-ball contacts when the map is opened. The explorer never infers a ball from a connector name. Explicit assignments handle board-specific routing and shared balls. Use `muxSignal` when a verified function has a different name from its header label. Use `fixed` for a dedicated ball with no numbered function.
+4. Check [the processor tests](test/processor.test.js) before publishing. They compare every listed mode, including duplicate mode numbers and both sides of a shared contact. Review board-level signals without a numbered mode separately. Run `npm run placeholders` after changing draft data.
+
 ## Development and deployment
 
 Use Node.js 24 and npm.

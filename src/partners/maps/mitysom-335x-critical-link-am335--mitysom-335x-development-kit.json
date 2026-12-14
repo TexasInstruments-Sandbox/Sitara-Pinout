@@ -1,4 +1,5 @@
 {
+  "processor": "am335",
   "description": "MitySOM-335x with MitySOM-335x Development Kit. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {
@@ -8,6 +9,10 @@
     {
       "title": "Reference image",
       "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x-Development-Kit-900x600-1.png"
+    },
+    {
+      "title": "Critical Link · 335X module datasheet",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-335x_Datasheet.pdf"
     }
   ],
   "headers": [
@@ -21,7 +26,8 @@
           "signal": "DVI R4",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 63"
+          "contact": "SoM 63",
+          "ball": "T5"
         },
         {
           "n": 2,
@@ -29,7 +35,8 @@
           "signal": "DVI R3",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 61"
+          "contact": "SoM 61",
+          "ball": "V4"
         },
         {
           "n": 3,
@@ -37,7 +44,8 @@
           "signal": "DVI R2",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 59"
+          "contact": "SoM 59",
+          "ball": "V3"
         },
         {
           "n": 4,
@@ -45,7 +53,8 @@
           "signal": "DVI R1",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 57"
+          "contact": "SoM 57",
+          "ball": "V2"
         },
         {
           "n": 5,
@@ -53,7 +62,8 @@
           "signal": "DVI R0",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 53"
+          "contact": "SoM 53",
+          "ball": "U4"
         },
         {
           "n": 6,
@@ -61,7 +71,8 @@
           "signal": "DVI G5",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 51"
+          "contact": "SoM 51",
+          "ball": "U3"
         },
         {
           "n": 7,
@@ -69,7 +80,8 @@
           "signal": "DVI G4",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 49"
+          "contact": "SoM 49",
+          "ball": "U2"
         },
         {
           "n": 8,
@@ -77,7 +89,8 @@
           "signal": "DVI G3",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 47"
+          "contact": "SoM 47",
+          "ball": "U1"
         },
         {
           "n": 9,
@@ -85,7 +98,8 @@
           "signal": "DVI G2",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 45"
+          "contact": "SoM 45",
+          "ball": "T4"
         },
         {
           "n": 10,
@@ -93,7 +107,8 @@
           "signal": "DVI G1",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 43"
+          "contact": "SoM 43",
+          "ball": "T3"
         },
         {
           "n": 11,
@@ -101,7 +116,8 @@
           "signal": "DVI G0",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 41"
+          "contact": "SoM 41",
+          "ball": "T2"
         },
         {
           "n": 12,
@@ -109,7 +125,8 @@
           "signal": "DVI B4",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 39"
+          "contact": "SoM 39",
+          "ball": "T1"
         },
         {
           "n": 13,
@@ -117,7 +134,8 @@
           "signal": "DVI B3",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 35"
+          "contact": "SoM 35",
+          "ball": "R4"
         },
         {
           "n": 14,
@@ -125,7 +143,8 @@
           "signal": "DVI B2",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 33"
+          "contact": "SoM 33",
+          "ball": "R3"
         },
         {
           "n": 15,
@@ -133,7 +152,8 @@
           "signal": "DVI B1",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 31"
+          "contact": "SoM 31",
+          "ball": "R2"
         },
         {
           "n": 16,
@@ -141,7 +161,8 @@
           "signal": "DVI B0",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 29"
+          "contact": "SoM 29",
+          "ball": "R1"
         },
         {
           "n": 17,
@@ -163,7 +184,8 @@
           "signal": "DVI CLK",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 65"
+          "contact": "SoM 65",
+          "ball": "V5"
         },
         {
           "n": 20,
@@ -171,7 +193,8 @@
           "signal": "DVI DE",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 71"
+          "contact": "SoM 71",
+          "ball": "R6"
         },
         {
           "n": 21,
@@ -179,7 +202,8 @@
           "signal": "DVI HSYNC",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 69"
+          "contact": "SoM 69",
+          "ball": "R5"
         },
         {
           "n": 22,
@@ -187,7 +211,8 @@
           "signal": "DVI VSYNC",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 67"
+          "contact": "SoM 67",
+          "ball": "U5"
         },
         {
           "n": 23,
@@ -230,7 +255,8 @@
           "signal": "BACKLIGHT_PWM",
           "type": "PWM",
           "voltage": "3.3 V",
-          "contact": "SoM 152"
+          "contact": "SoM 152",
+          "ball": "A13"
         },
         {
           "n": 29,
@@ -238,7 +264,31 @@
           "signal": "SPI0 D1/A2D 0",
           "type": "SPI",
           "voltage": null,
-          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+          "note": "Table 4 routes this position to B16 through P400 for the digital touchscreen or B6 through P401 for analog input. These paths are mutually exclusive.",
+          "ball": "B16 / B6",
+          "mux": {
+            "spi0_d1": 0,
+            "mmc1_sdwp": 1,
+            "I2C1_SDA": 2,
+            "ehrpwm0_tripzone_input": 3,
+            "pr1_uart0_rxd": 4,
+            "pr1_edio_data_in0": 5,
+            "pr1_edio_data_out0": 6,
+            "gpio0_4": 7,
+            "AIN0": 0
+          },
+          "pads": {
+            "spi0_d1": "B16",
+            "mmc1_sdwp": "B16",
+            "I2C1_SDA": "B16",
+            "ehrpwm0_tripzone_input": "B16",
+            "pr1_uart0_rxd": "B16",
+            "pr1_edio_data_in0": "B16",
+            "pr1_edio_data_out0": "B16",
+            "gpio0_4": "B16",
+            "AIN0": "B6"
+          },
+          "gpio": "gpio0_4"
         },
         {
           "n": 30,
@@ -246,7 +296,31 @@
           "signal": "SPI0 D0/A2D 1",
           "type": "SPI",
           "voltage": null,
-          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+          "note": "Table 4 routes this position to B17 through P400 for the digital touchscreen or C7 through P401 for analog input. These paths are mutually exclusive.",
+          "ball": "B17 / C7",
+          "mux": {
+            "spi0_d0": 0,
+            "uart2_txd": 1,
+            "I2C2_SCL": 2,
+            "ehrpwm0B": 3,
+            "pr1_uart0_rts_n": 4,
+            "pr1_edio_latch_in": 5,
+            "EMU3": 6,
+            "gpio0_3": 7,
+            "AIN1": 0
+          },
+          "pads": {
+            "spi0_d0": "B17",
+            "uart2_txd": "B17",
+            "I2C2_SCL": "B17",
+            "ehrpwm0B": "B17",
+            "pr1_uart0_rts_n": "B17",
+            "pr1_edio_latch_in": "B17",
+            "EMU3": "B17",
+            "gpio0_3": "B17",
+            "AIN1": "C7"
+          },
+          "gpio": "gpio0_3"
         },
         {
           "n": 31,
@@ -254,7 +328,31 @@
           "signal": "SPI0 SCLK/A2D 2",
           "type": "SPI",
           "voltage": null,
-          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+          "note": "Table 4 routes this position to A17 through P400 for the digital touchscreen or B7 through P401 for analog input. These paths are mutually exclusive.",
+          "ball": "A17 / B7",
+          "mux": {
+            "spi0_sclk": 0,
+            "uart2_rxd": 1,
+            "I2C2_SDA": 2,
+            "ehrpwm0A": 3,
+            "pr1_uart0_cts_n": 4,
+            "pr1_edio_sof": 5,
+            "EMU2": 6,
+            "gpio0_2": 7,
+            "AIN2": 0
+          },
+          "pads": {
+            "spi0_sclk": "A17",
+            "uart2_rxd": "A17",
+            "I2C2_SDA": "A17",
+            "ehrpwm0A": "A17",
+            "pr1_uart0_cts_n": "A17",
+            "pr1_edio_sof": "A17",
+            "EMU2": "A17",
+            "gpio0_2": "A17",
+            "AIN2": "B7"
+          },
+          "gpio": "gpio0_2"
         },
         {
           "n": 32,
@@ -262,7 +360,31 @@
           "signal": "SPI0 CS0/A2D 3",
           "type": "SPI",
           "voltage": null,
-          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+          "note": "Table 4 routes this position to A16 through P400 for the digital touchscreen or A7 through P401 for analog input. These paths are mutually exclusive.",
+          "ball": "A16 / A7",
+          "mux": {
+            "spi0_cs0": 0,
+            "mmc2_sdwp": 1,
+            "I2C1_SCL": 2,
+            "ehrpwm0_synci": 3,
+            "pr1_uart0_txd": 4,
+            "pr1_edio_data_in1": 5,
+            "pr1_edio_data_out1": 6,
+            "gpio0_5": 7,
+            "AIN3": 0
+          },
+          "pads": {
+            "spi0_cs0": "A16",
+            "mmc2_sdwp": "A16",
+            "I2C1_SCL": "A16",
+            "ehrpwm0_synci": "A16",
+            "pr1_uart0_txd": "A16",
+            "pr1_edio_data_in1": "A16",
+            "pr1_edio_data_out1": "A16",
+            "gpio0_5": "A16",
+            "AIN3": "A7"
+          },
+          "gpio": "gpio0_5"
         },
         {
           "n": 33,
@@ -270,7 +392,29 @@
           "signal": "TS IRQ N/A2D 4",
           "type": "Other",
           "voltage": null,
-          "note": "Touchscreen SPI or analog input. Check the jumper configuration in table 4."
+          "note": "Table 4 routes this position to D14 through P400 for the digital touchscreen or C8 through P401 for analog input. These paths are mutually exclusive.",
+          "ball": "D14 / C8",
+          "mux": {
+            "xdma_event_intr1": 0,
+            "tclkin": 2,
+            "clkout2": 3,
+            "timer7": 4,
+            "pr1_pru0_pru_r31_16": 5,
+            "EMU3": 6,
+            "gpio0_20": 7,
+            "AIN4": 0
+          },
+          "pads": {
+            "xdma_event_intr1": "D14",
+            "tclkin": "D14",
+            "clkout2": "D14",
+            "timer7": "D14",
+            "pr1_pru0_pru_r31_16": "D14",
+            "EMU3": "D14",
+            "gpio0_20": "D14",
+            "AIN4": "C8"
+          },
+          "gpio": "gpio0_20"
         },
         {
           "n": 34,
@@ -278,7 +422,8 @@
           "signal": "TS BUSY",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 203"
+          "contact": "SoM 203",
+          "ball": "A15"
         }
       ],
       "note": "Follow the J401 numbering in the kit datasheet.",
@@ -298,7 +443,8 @@
           "signal": "GPMC_AD15",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 107"
+          "contact": "SoM 107",
+          "ball": "U13"
         },
         {
           "n": 2,
@@ -313,7 +459,8 @@
           "signal": "GPMC_AD14",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 105"
+          "contact": "SoM 105",
+          "ball": "V13"
         },
         {
           "n": 4,
@@ -328,7 +475,8 @@
           "signal": "GPMC_AD13",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 103"
+          "contact": "SoM 103",
+          "ball": "R12"
         },
         {
           "n": 6,
@@ -343,7 +491,8 @@
           "signal": "GPMC_AD12",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 101"
+          "contact": "SoM 101",
+          "ball": "T12"
         },
         {
           "n": 8,
@@ -351,7 +500,8 @@
           "signal": "GPMC_CS1_N",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 113"
+          "contact": "SoM 113",
+          "ball": "U9"
         },
         {
           "n": 9,
@@ -359,7 +509,8 @@
           "signal": "GPMC_AD11",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 99"
+          "contact": "SoM 99",
+          "ball": "U12"
         },
         {
           "n": 10,
@@ -367,7 +518,8 @@
           "signal": "GPMC_CS2_N",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 111"
+          "contact": "SoM 111",
+          "ball": "V9"
         },
         {
           "n": 11,
@@ -375,7 +527,8 @@
           "signal": "GPMC_AD10",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 97"
+          "contact": "SoM 97",
+          "ball": "T11"
         },
         {
           "n": 12,
@@ -383,7 +536,8 @@
           "signal": "GPMC_WP_N",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 104"
+          "contact": "SoM 104",
+          "ball": "U17"
         },
         {
           "n": 13,
@@ -391,7 +545,8 @@
           "signal": "GPMC_AD9",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 95"
+          "contact": "SoM 95",
+          "ball": "T10"
         },
         {
           "n": 14,
@@ -399,7 +554,8 @@
           "signal": "GPMC_BEN1",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 102"
+          "contact": "SoM 102",
+          "ball": "U18"
         },
         {
           "n": 15,
@@ -407,7 +563,8 @@
           "signal": "GPMC_AD8",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 93"
+          "contact": "SoM 93",
+          "ball": "U10"
         },
         {
           "n": 16,
@@ -415,7 +572,8 @@
           "signal": "GPMC_WAIT0",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 100"
+          "contact": "SoM 100",
+          "ball": "T17"
         },
         {
           "n": 17,
@@ -423,7 +581,8 @@
           "signal": "GPMC_AD7",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 89"
+          "contact": "SoM 89",
+          "ball": "T9"
         },
         {
           "n": 18,
@@ -438,7 +597,8 @@
           "signal": "GPMC_AD6",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 87"
+          "contact": "SoM 87",
+          "ball": "R9"
         },
         {
           "n": 20,
@@ -446,7 +606,8 @@
           "signal": "GPMC_WE_N",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 98"
+          "contact": "SoM 98",
+          "ball": "U6"
         },
         {
           "n": 21,
@@ -454,7 +615,8 @@
           "signal": "GPMC_AD5",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 85"
+          "contact": "SoM 85",
+          "ball": "V8"
         },
         {
           "n": 22,
@@ -462,7 +624,8 @@
           "signal": "GPMC_CS3_N",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 94"
+          "contact": "SoM 94",
+          "ball": "T13"
         },
         {
           "n": 23,
@@ -470,7 +633,8 @@
           "signal": "GPMC_AD4",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 83"
+          "contact": "SoM 83",
+          "ball": "U8"
         },
         {
           "n": 24,
@@ -478,7 +642,8 @@
           "signal": "GPMC_OEN_RE_N",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 90"
+          "contact": "SoM 90",
+          "ball": "T7"
         },
         {
           "n": 25,
@@ -486,7 +651,8 @@
           "signal": "GPMC_AD3",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 81"
+          "contact": "SoM 81",
+          "ball": "T8"
         },
         {
           "n": 26,
@@ -494,7 +660,8 @@
           "signal": "GPMC_ADVN_ALE",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 88"
+          "contact": "SoM 88",
+          "ball": "R7"
         },
         {
           "n": 27,
@@ -502,7 +669,8 @@
           "signal": "GPMC_AD2",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 79"
+          "contact": "SoM 79",
+          "ball": "R8"
         },
         {
           "n": 28,
@@ -510,7 +678,8 @@
           "signal": "GPMC_BEN0_CLE",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 86"
+          "contact": "SoM 86",
+          "ball": "T6"
         },
         {
           "n": 29,
@@ -518,7 +687,8 @@
           "signal": "GPMC_AD1",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 77"
+          "contact": "SoM 77",
+          "ball": "V7"
         },
         {
           "n": 30,
@@ -526,7 +696,8 @@
           "signal": "GPMC_CLK",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 84"
+          "contact": "SoM 84",
+          "ball": "V12"
         },
         {
           "n": 31,
@@ -534,7 +705,8 @@
           "signal": "GPMC_AD0",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 75"
+          "contact": "SoM 75",
+          "ball": "U7"
         },
         {
           "n": 32,
@@ -570,7 +742,8 @@
           "signal": "SPI1_D1_MISO",
           "type": "SPI",
           "voltage": "3.3 V",
-          "contact": "SoM 197"
+          "contact": "SoM 197",
+          "ball": "D12"
         },
         {
           "n": 37,
@@ -578,7 +751,8 @@
           "signal": "GPIO3_14",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "contact": "SoM 122"
+          "contact": "SoM 122",
+          "note": "The carrier and module references disagree about GPIO3_14. Check the routing before use."
         },
         {
           "n": 38,
@@ -586,7 +760,8 @@
           "signal": "SPI1_D0_MOSI",
           "type": "SPI",
           "voltage": "3.3 V",
-          "contact": "SoM 195"
+          "contact": "SoM 195",
+          "ball": "B13"
         },
         {
           "n": 39,
@@ -594,7 +769,8 @@
           "signal": "I2C0_SDA",
           "type": "I2C",
           "voltage": "3.3 V",
-          "contact": "SoM 177"
+          "contact": "SoM 177",
+          "ball": "C17"
         },
         {
           "n": 40,
@@ -602,7 +778,8 @@
           "signal": "SPI1_SCLK",
           "type": "SPI",
           "voltage": "3.3 V",
-          "contact": "SoM 193"
+          "contact": "SoM 193",
+          "ball": "C18"
         },
         {
           "n": 41,
@@ -610,7 +787,8 @@
           "signal": "I2C0_SCL",
           "type": "I2C",
           "voltage": "3.3 V",
-          "contact": "SoM 179"
+          "contact": "SoM 179",
+          "ball": "C16"
         }
       ],
       "note": "Follow the J700 numbering in the kit datasheet. This connector is on the underside.",
@@ -627,7 +805,8 @@
           "signal": "TMS",
           "type": "JTAG",
           "voltage": null,
-          "contact": "SoM 172"
+          "contact": "SoM 172",
+          "ball": "C11"
         },
         {
           "n": 2,
@@ -635,7 +814,8 @@
           "signal": "TRST_N",
           "type": "JTAG",
           "voltage": null,
-          "contact": "SoM 174"
+          "contact": "SoM 174",
+          "ball": "B10"
         },
         {
           "n": 3,
@@ -643,7 +823,8 @@
           "signal": "TDI",
           "type": "JTAG",
           "voltage": null,
-          "contact": "SoM 168"
+          "contact": "SoM 168",
+          "ball": "B11"
         },
         {
           "n": 4,
@@ -672,7 +853,8 @@
           "signal": "TDO",
           "type": "JTAG",
           "voltage": null,
-          "contact": "SoM 170"
+          "contact": "SoM 170",
+          "ball": "A11"
         },
         {
           "n": 8,
@@ -687,7 +869,8 @@
           "signal": "TCK_RET",
           "type": "JTAG",
           "voltage": null,
-          "contact": "SoM 166"
+          "contact": "SoM 166",
+          "ball": "A12"
         },
         {
           "n": 10,
@@ -702,7 +885,8 @@
           "signal": "TCK",
           "type": "JTAG",
           "voltage": null,
-          "contact": "SoM 166"
+          "contact": "SoM 166",
+          "ball": "A12"
         },
         {
           "n": 12,
@@ -717,7 +901,8 @@
           "signal": "EMU0",
           "type": "JTAG",
           "voltage": null,
-          "contact": "SoM 160"
+          "contact": "SoM 160",
+          "ball": "C14"
         },
         {
           "n": 14,
@@ -725,7 +910,8 @@
           "signal": "EMU1",
           "type": "JTAG",
           "voltage": null,
-          "contact": "SoM 162"
+          "contact": "SoM 162",
+          "ball": "B14"
         }
       ],
       "note": "Follow the J101 numbering in the kit datasheet.",

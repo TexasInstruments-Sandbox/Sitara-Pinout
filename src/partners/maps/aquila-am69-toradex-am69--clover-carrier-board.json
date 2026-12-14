@@ -1,5 +1,6 @@
 {
-  "description": "V1.1 schematic pin order. Confirm the revision before wiring. Digital expansion uses 1.8 V.",
+  "processor": "am69",
+  "description": "V1.1 schematic pin order. Confirm the revision before wiring. Digital expansion uses 1.8 V. Mux assignments cover the AM69A version.",
   "sources": [
     {
       "title": "Clover V1.1 · schematic sheet 24",
@@ -34,7 +35,8 @@
           "type": "Analog",
           "signal": "ADC_1",
           "voltage": "0–1.8 V",
-          "contact": "X1.D1"
+          "contact": "X1.D1",
+          "ball": "P36"
         },
         {
           "n": 2,
@@ -42,7 +44,8 @@
           "type": "Analog",
           "signal": "ADC_2",
           "voltage": "0–1.8 V",
-          "contact": "X1.D2"
+          "contact": "X1.D2",
+          "ball": "V36"
         },
         {
           "n": 3,
@@ -50,7 +53,8 @@
           "type": "Analog",
           "signal": "ADC_3",
           "voltage": "0–1.8 V",
-          "contact": "X1.D3"
+          "contact": "X1.D3",
+          "ball": "T34"
         },
         {
           "n": 4,
@@ -58,7 +62,8 @@
           "type": "Analog",
           "signal": "ADC_4",
           "voltage": "0–1.8 V",
-          "contact": "X1.D4"
+          "contact": "X1.D4",
+          "ball": "T36"
         },
         {
           "n": 5,
@@ -80,7 +85,8 @@
           "type": "PWM",
           "signal": "PWM_1",
           "voltage": "1.8 V",
-          "contact": "X1.C25"
+          "contact": "X1.C25",
+          "ball": "AF38"
         },
         {
           "n": 8,
@@ -88,7 +94,8 @@
           "type": "PWM",
           "signal": "PWM_2",
           "voltage": "1.8 V",
-          "contact": "X1.C26"
+          "contact": "X1.C26",
+          "ball": "AE36"
         },
         {
           "n": 9,
@@ -96,7 +103,8 @@
           "type": "UART",
           "signal": "UART_1_RXD",
           "voltage": "1.8 V",
-          "contact": "X1.B35"
+          "contact": "X1.B35",
+          "ball": "AE35"
         },
         {
           "n": 10,
@@ -104,7 +112,8 @@
           "type": "UART",
           "signal": "UART_1_CTS",
           "voltage": "1.8 V",
-          "contact": "X1.B36"
+          "contact": "X1.B36",
+          "ball": "AG35"
         },
         {
           "n": 11,
@@ -112,7 +121,8 @@
           "type": "UART",
           "signal": "UART_1_TXD",
           "voltage": "1.8 V",
-          "contact": "X1.B37"
+          "contact": "X1.B37",
+          "ball": "AC35"
         },
         {
           "n": 12,
@@ -120,7 +130,8 @@
           "type": "UART",
           "signal": "UART_1_RTS",
           "voltage": "1.8 V",
-          "contact": "X1.B38"
+          "contact": "X1.B38",
+          "ball": "AH36"
         },
         {
           "n": 13,
@@ -128,7 +139,8 @@
           "type": "UART",
           "signal": "UART_2_RXD",
           "voltage": "1.8 V",
-          "contact": "X1.B31"
+          "contact": "X1.B31",
+          "ball": "K35"
         },
         {
           "n": 14,
@@ -136,7 +148,8 @@
           "type": "UART",
           "signal": "UART_2_CTS",
           "voltage": "1.8 V",
-          "contact": "X1.B32"
+          "contact": "X1.B32",
+          "ball": "L37"
         },
         {
           "n": 15,
@@ -144,7 +157,8 @@
           "type": "UART",
           "signal": "UART_2_TXD",
           "voltage": "1.8 V",
-          "contact": "X1.B33"
+          "contact": "X1.B33",
+          "ball": "K34"
         },
         {
           "n": 16,
@@ -152,7 +166,8 @@
           "type": "UART",
           "signal": "UART_2_RTS",
           "voltage": "1.8 V",
-          "contact": "X1.B34"
+          "contact": "X1.B34",
+          "ball": "L36"
         },
         {
           "n": 17,
@@ -184,7 +199,8 @@
           "type": "Other",
           "signal": "CTRL_WAKE1_MICO#",
           "voltage": null,
-          "contact": "X1.D6"
+          "contact": "X1.D6",
+          "ball": "M33"
         },
         {
           "n": 21,
@@ -229,7 +245,8 @@
           "type": "GPIO",
           "signal": "GPIO_01",
           "voltage": "1.8 V",
-          "contact": "X1.D23"
+          "contact": "X1.D23",
+          "ball": "AF36"
         },
         {
           "n": 2,
@@ -237,7 +254,8 @@
           "type": "GPIO",
           "signal": "GPIO_02",
           "voltage": "1.8 V",
-          "contact": "X1.D24"
+          "contact": "X1.D24",
+          "ball": "AG37"
         },
         {
           "n": 3,
@@ -245,7 +263,8 @@
           "type": "GPIO",
           "signal": "GPIO_03",
           "voltage": "1.8 V",
-          "contact": "X1.D25"
+          "contact": "X1.D25",
+          "ball": "AC33"
         },
         {
           "n": 4,
@@ -253,7 +272,8 @@
           "type": "GPIO",
           "signal": "GPIO_04",
           "voltage": "1.8 V",
-          "contact": "X1.C20"
+          "contact": "X1.C20",
+          "ball": "D32"
         },
         {
           "n": 5,
@@ -275,7 +295,8 @@
           "type": "I2C",
           "signal": "I2C_2_SDA",
           "voltage": "1.8 V",
-          "contact": "X1.C16"
+          "contact": "X1.C16",
+          "ball": "L34"
         },
         {
           "n": 8,
@@ -291,7 +312,8 @@
           "type": "I2C",
           "signal": "I2C_2_SCL",
           "voltage": "1.8 V",
-          "contact": "X1.C17"
+          "contact": "X1.C17",
+          "ball": "L35"
         },
         {
           "n": 10,
@@ -307,7 +329,8 @@
           "type": "SPI",
           "signal": "SPI_1_CS",
           "voltage": "1.8 V",
-          "contact": "X1.D9"
+          "contact": "X1.D9",
+          "ball": "AF35"
         },
         {
           "n": 12,
@@ -315,7 +338,8 @@
           "type": "SPI",
           "signal": "SPI_1_CLK",
           "voltage": "1.8 V",
-          "contact": "X1.D12"
+          "contact": "X1.D12",
+          "ball": "AD34"
         },
         {
           "n": 13,
@@ -323,7 +347,8 @@
           "type": "SPI",
           "signal": "SPI_1_MISO",
           "voltage": "1.8 V",
-          "contact": "X1.D10"
+          "contact": "X1.D10",
+          "ball": "AF34"
         },
         {
           "n": 14,
@@ -331,7 +356,8 @@
           "type": "SPI",
           "signal": "SPI_1_MOSI",
           "voltage": "1.8 V",
-          "contact": "X1.D11"
+          "contact": "X1.D11",
+          "ball": "AE34"
         },
         {
           "n": 15,
@@ -339,7 +365,8 @@
           "type": "SPI",
           "signal": "SPI_2_CLK",
           "voltage": "1.8 V",
-          "contact": "X1.D14"
+          "contact": "X1.D14",
+          "ball": "AN38"
         },
         {
           "n": 16,
@@ -347,7 +374,8 @@
           "type": "SPI",
           "signal": "SPI_2_MOSI",
           "voltage": "1.8 V",
-          "contact": "X1.D17"
+          "contact": "X1.D17",
+          "ball": "AM36"
         },
         {
           "n": 17,
@@ -355,7 +383,8 @@
           "type": "SPI",
           "signal": "SPI_2_MISO",
           "voltage": "1.8 V",
-          "contact": "X1.D15"
+          "contact": "X1.D15",
+          "ball": "AM35"
         },
         {
           "n": 18,
@@ -363,7 +392,8 @@
           "type": "SPI",
           "signal": "SPI_2_CS",
           "voltage": "1.8 V",
-          "contact": "X1.D16"
+          "contact": "X1.D16",
+          "ball": "AM37"
         },
         {
           "n": 19,
@@ -439,7 +469,8 @@
           "type": "UART",
           "signal": "UART_3_RXD",
           "voltage": "1.8 V",
-          "contact": "X1.D19"
+          "contact": "X1.D19",
+          "ball": "AK35"
         },
         {
           "n": 4,
@@ -447,7 +478,8 @@
           "type": "UART",
           "signal": "UART_3_TXD",
           "voltage": "1.8 V",
-          "contact": "X1.D20"
+          "contact": "X1.D20",
+          "ball": "AK38"
         },
         {
           "n": 5,
@@ -455,7 +487,8 @@
           "type": "UART",
           "signal": "UART_4_RXD",
           "voltage": "1.8 V",
-          "contact": "X1.D21"
+          "contact": "X1.D21",
+          "ball": "D31"
         },
         {
           "n": 6,
@@ -463,7 +496,8 @@
           "type": "UART",
           "signal": "UART_4_TXD",
           "voltage": "1.8 V",
-          "contact": "X1.D22"
+          "contact": "X1.D22",
+          "ball": "L33"
         }
       ],
       "note": "Read in order from the pin 1 end. Logic-level signals. J2 carries a separately translated interface."
@@ -487,7 +521,8 @@
           "type": "JTAG",
           "signal": "JTAG_1_TMS",
           "voltage": "1.8 V",
-          "contact": "X1.C13"
+          "contact": "X1.C13",
+          "ball": "AL36"
         },
         {
           "n": 3,
@@ -502,7 +537,8 @@
           "type": "JTAG",
           "signal": "JTAG_1_TCK",
           "voltage": "1.8 V",
-          "contact": "X1.C11"
+          "contact": "X1.C11",
+          "ball": "G35"
         },
         {
           "n": 5,
@@ -517,7 +553,8 @@
           "type": "JTAG",
           "signal": "JTAG_1_TDO",
           "voltage": "1.8 V",
-          "contact": "X1.C10"
+          "contact": "X1.C10",
+          "ball": "AL35"
         },
         {
           "n": 7,
@@ -532,7 +569,8 @@
           "type": "JTAG",
           "signal": "JTAG_1_TDI",
           "voltage": "1.8 V",
-          "contact": "X1.C8"
+          "contact": "X1.C8",
+          "ball": "AL37"
         },
         {
           "n": 9,

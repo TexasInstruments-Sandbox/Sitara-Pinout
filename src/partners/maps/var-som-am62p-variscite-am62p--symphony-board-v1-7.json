@@ -1,4 +1,5 @@
 {
+  "processor": "am62p",
   "description": "Carrier net names. Availability and pin multiplexing depend on the module assembly. Confirm shared signals before use.",
   "sources": [
     {
@@ -20,6 +21,10 @@
     {
       "title": "Reference image",
       "url": "https://variscite.com/wp-content/uploads/2025/08/new_VAR-SOM-AM62P.webp"
+    },
+    {
+      "title": "Variscite · Symphony V1.7D schematic, sheets 2 and 12",
+      "url": "https://variscite.com/wp-content/uploads/2019/07/Symphony-Board-Schematics.pdf#page=2"
     }
   ],
   "headers": [
@@ -33,70 +38,98 @@
           "label": "SAI#A_RXFS_PCIE#A_RESET_B",
           "type": "Audio",
           "signal": "SAI#A_RXFS_PCIE#A_RESET_B",
-          "voltage": null
+          "voltage": null,
+          "ball": "AB24",
+          "contact": "J1.23",
+          "note": "Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 2,
           "label": "SPI#A_SCK",
           "type": "SPI",
           "signal": "SPI#A_SCK",
-          "voltage": null
+          "voltage": null,
+          "ball": "G20",
+          "contact": "J1.43",
+          "note": "Assembly options include no ALP → MCASP0_ACLKR, ALP → MCASP0_AXR3."
         },
         {
           "n": 3,
           "label": "SAI#A_TXC",
           "type": "Audio",
           "signal": "SAI#A_TXC",
-          "voltage": null
+          "voltage": null,
+          "ball": "AD25",
+          "contact": "J1.25",
+          "note": "Assembly options include no ALP → GPMC0_AD13, ALP → SPI0_CLK. Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 4,
           "label": "SPI#A_CS0",
           "type": "SPI",
           "signal": "SPI#A_CS0",
-          "voltage": null
+          "voltage": null,
+          "ball": "G23",
+          "contact": "J1.39"
         },
         {
           "n": 5,
           "label": "SAI#A_RXD",
           "type": "Audio",
           "signal": "SAI#A_RXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "AA25",
+          "contact": "J1.21",
+          "note": "Assembly options include no ALP → GPMC0_AD10, ALP → SPI0_CS0. Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 6,
           "label": "SPI#A_SDI",
           "type": "SPI",
           "signal": "SPI#A_SDI",
-          "voltage": null
+          "voltage": null,
+          "ball": "E25",
+          "contact": "J1.41",
+          "note": "Assembly options include no ALP → MCASP0_AXR2, ALP → MCASP0_ACLKR."
         },
         {
           "n": 7,
           "label": "SAI#A_TXD",
           "type": "Audio",
           "signal": "SAI#A_TXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "W24",
+          "contact": "J1.26",
+          "note": "Assembly options include no ALP → GPMC0_AD11, ALP → SPI0_D0. Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 8,
           "label": "SPI#A_SDO",
           "type": "SPI",
           "signal": "SPI#A_SDO",
-          "voltage": null
+          "voltage": null,
+          "ball": "D25",
+          "contact": "J1.45",
+          "note": "Assembly options include no ALP → MCASP0_AXR3, ALP → OSPI0_CSn2."
         },
         {
           "n": 9,
           "label": "SAI#A_TXFS",
           "type": "Audio",
           "signal": "SAI#A_TXFS",
-          "voltage": null
+          "voltage": null,
+          "ball": "Y24",
+          "contact": "J1.24",
+          "note": "Assembly options include no ALP → GPMC0_AD12, ALP → SPI0_D1. Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 10,
           "label": "I2C#B_SCL",
           "type": "I2C",
           "signal": "I2C#B_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "T22",
+          "contact": "J1.174"
         },
         {
           "n": 11,
@@ -104,42 +137,54 @@
           "type": "Audio",
           "signal": "SAI#A_RXC_USDHC1_RESET_B",
           "voltage": null,
-          "note": "Also used for SD card power control."
+          "note": "Also used for SD card power control. Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises.",
+          "ball": "AC24",
+          "contact": "J1.22"
         },
         {
           "n": 12,
           "label": "I2C#B_SDA",
           "type": "I2C",
           "signal": "I2C#B_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "U25",
+          "contact": "J1.176"
         },
         {
           "n": 13,
           "label": "I2C#C_SCL",
           "type": "I2C",
           "signal": "I2C#C_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "C24",
+          "contact": "J1.92"
         },
         {
           "n": 14,
           "label": "I2C#A_SCL",
           "type": "I2C",
           "signal": "I2C#A_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "B25",
+          "contact": "J1.88"
         },
         {
           "n": 15,
           "label": "I2C#C_SDA",
           "type": "I2C",
           "signal": "I2C#C_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "B24",
+          "contact": "J1.90"
         },
         {
           "n": 16,
           "label": "I2C#A_SDA",
           "type": "I2C",
           "signal": "I2C#A_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "A24",
+          "contact": "J1.87"
         },
         {
           "n": 17,
@@ -147,7 +192,9 @@
           "type": "GPIO",
           "signal": "J1.72-USB3_INTB",
           "voltage": null,
-          "note": "Shared with a USB interrupt function."
+          "note": "Shared with a USB interrupt function. Assembly options include no ALP → MCASP0_AFSX, ALP → MCASP0_AXR1.",
+          "ball": "F25",
+          "contact": "J1.72"
         },
         {
           "n": 18,
@@ -184,70 +231,94 @@
           "label": "PWM#B_CPT_INT",
           "type": "PWM",
           "signal": "PWM#B_CPT_INT",
-          "voltage": null
+          "voltage": null,
+          "ball": "E20",
+          "contact": "J1.68"
         },
         {
           "n": 2,
           "label": "PWM#C",
           "type": "PWM",
           "signal": "PWM#C",
-          "voltage": null
+          "voltage": null,
+          "ball": "F23",
+          "contact": "J1.69"
         },
         {
           "n": 3,
           "label": "UART#A_TX",
           "type": "UART",
           "signal": "UART#A_TX",
-          "voltage": null
+          "voltage": null,
+          "ball": "D24",
+          "contact": "J1.124",
+          "note": "Assembly options include no ALP → MMC1_SDWP, ALP → OSPI0_CSn1."
         },
         {
           "n": 4,
           "label": "UART#BT_TX",
           "type": "UART",
           "signal": "UART#BT_TX",
-          "voltage": null
+          "voltage": null,
+          "ball": "AE23",
+          "contact": "J1.52"
         },
         {
           "n": 5,
           "label": "UART#A_RX",
           "type": "UART",
           "signal": "UART#A_RX",
-          "voltage": null
+          "voltage": null,
+          "ball": "AD24",
+          "contact": "J1.175",
+          "note": "Assembly options include no ALP → GPMC0_WAIT1, ALP → VOUT0_PCLK."
         },
         {
           "n": 6,
           "label": "UART#BT_RX",
           "type": "UART",
           "signal": "UART#BT_RX",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC23",
+          "contact": "J1.53"
         },
         {
           "n": 7,
           "label": "UART#B_TX",
           "type": "UART",
           "signal": "UART#B_TX",
-          "voltage": null
+          "voltage": null,
+          "ball": "AB25",
+          "contact": "J1.171",
+          "note": "Assembly options include no ALP → GPMC0_AD9, ALP → VOUT0_HSYNC. Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 8,
           "label": "UART#BT_CTS_B",
           "type": "UART",
           "signal": "UART#BT_CTS_B",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC21",
+          "contact": "J1.51"
         },
         {
           "n": 9,
           "label": "UART#B_RX",
           "type": "UART",
           "signal": "UART#B_RX",
-          "voltage": null
+          "voltage": null,
+          "ball": "AC25",
+          "contact": "J1.115",
+          "note": "Assembly options include no ALP → GPMC0_AD8, ALP → VOUT0_DE. Boot strap. Keep undriven until 1 ms after SYS_NRSTIN_3V3 rises."
         },
         {
           "n": 10,
           "label": "UART#BT_RTS_B",
           "type": "UART",
           "signal": "UART#BT_RTS_B",
-          "voltage": null
+          "voltage": null,
+          "ball": "AD21",
+          "contact": "J1.50"
         }
       ],
       "note": "Read from the pin 1 mark, with odd and even contacts in opposite rows. PWM#B is shared with touch interrupt. Bluetooth routing depends on module options."

@@ -314,7 +314,8 @@
           "voltage": "0–1.8 V",
           "supply": "VDDA_ADC",
           "padVoltage": "1.8 V",
-          "voltageNote": "V21 connects directly to the 1.8 V ADC input on sheet 24."
+          "voltageNote": "V21 connects directly to the 1.8 V ADC input on sheet 24.",
+          "fixed": true
         },
         {
           "n": 15,
@@ -676,7 +677,8 @@
           "voltage": "0–3.3 V",
           "supply": "VDDA_ADC",
           "padVoltage": "1.8 V",
-          "voltageNote": "U38 and the R312/R313 divider scale 0–3.3 V at AN to approximately 0–1.72 V at the ADC pad. See sheet 22."
+          "voltageNote": "U38 and the R312/R313 divider scale 0–3.3 V at AN to approximately 0–1.72 V at the ADC pad. See sheet 22.",
+          "fixed": true
         },
         {
           "n": 2,
@@ -701,7 +703,8 @@
           "note": "J20 pin 2.",
           "voltage": "3.3 V",
           "supply": "VDDSHV1",
-          "padVoltage": "3.3 V"
+          "padVoltage": "3.3 V",
+          "muxSignal": "GPIO0_84"
         },
         {
           "n": 3,
@@ -1010,7 +1013,8 @@
           "note": "J21 pin 2. This line also connects to the wake circuit.",
           "voltage": "3.3 V",
           "supply": "VDDSHV0",
-          "padVoltage": "3.3 V"
+          "padVoltage": "3.3 V",
+          "muxSignal": "GPIO0_44"
         },
         {
           "n": 16,
@@ -1039,7 +1043,8 @@
           "note": "J21 pin 1. Select EHRPWM2_A for the PWM output.",
           "voltage": "3.3 V",
           "supply": "VDDSHV0",
-          "padVoltage": "3.3 V"
+          "padVoltage": "3.3 V",
+          "muxSignal": "EHRPWM2_A"
         }
       ]
     },
@@ -1416,7 +1421,8 @@
             "ECAP0_IN_APWM_OUT",
             "ADC_EXT_TRIGGER0"
           ],
-          "note": "The Back button pulls this input to ground. Avoid output modes while the button is connected."
+          "note": "The Back button pulls this input to ground. Avoid output modes while the button is connected.",
+          "muxSignal": "GPIO0_104"
         },
         {
           "n": 10,
@@ -1454,7 +1460,8 @@
             "EHRPWM1_B",
             "TRC_DATA6"
           ],
-          "note": "The Left button pulls this input to ground. Avoid output modes while the button is connected."
+          "note": "The Left button pulls this input to ground. Avoid output modes while the button is connected.",
+          "muxSignal": "GPIO0_31"
         },
         {
           "n": 12,
@@ -1466,7 +1473,8 @@
           "supply": "VDDS_RTC",
           "padVoltage": "1.8 V",
           "note": "External wakeup input.",
-          "voltageNote": "U78 translates the 3.3 V input to the 1.8 V RTC domain."
+          "voltageNote": "U78 translates the 3.3 V input to the 1.8 V RTC domain.",
+          "fixed": true
         },
         {
           "n": 13,
@@ -1495,7 +1503,8 @@
             "SPI3_CS3",
             "TRC_DATA7"
           ],
-          "note": "The Up button pulls this input to ground. Avoid output modes while the button is connected."
+          "note": "The Up button pulls this input to ground. Avoid output modes while the button is connected.",
+          "muxSignal": "GPIO0_32"
         },
         {
           "n": 14,
@@ -1524,7 +1533,8 @@
             "EQEP1_I",
             "TRC_DATA16"
           ],
-          "note": "The Down button pulls this input to ground. Avoid output modes while the button is connected."
+          "note": "The Down button pulls this input to ground. Avoid output modes while the button is connected.",
+          "muxSignal": "GPIO0_42"
         },
         {
           "n": 15,
@@ -1559,7 +1569,8 @@
             "MCASP2_ACLKX",
             "MMC2_SDWP"
           ],
-          "note": "The Right button pulls this input to ground. Avoid output modes while the button is connected."
+          "note": "The Right button pulls this input to ground. Avoid output modes while the button is connected.",
+          "muxSignal": "GPIO0_95"
         },
         {
           "n": 16,

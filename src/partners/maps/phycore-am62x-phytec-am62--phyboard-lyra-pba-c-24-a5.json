@@ -1,5 +1,6 @@
 {
-  "description": "phyCORE-AM62x with phyBOARD-Lyra (PBA-C-24.A5). Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "processor": "am62",
+  "description": "phyCORE-AM62x with phyBOARD-Lyra (PBA-C-24.A5). Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details. Ball coordinates refer to the AM625 ALW package equivalent. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "PHYTEC development kit",
@@ -73,28 +74,32 @@
           "label": "JTAG_EMU0",
           "type": "JTAG",
           "signal": "X_JTAG_EMU0",
-          "voltage": null
+          "voltage": null,
+          "ball": "E12"
         },
         {
           "n": 9,
           "label": "WKUP_CLKOUT0",
           "type": "Other",
           "signal": "X_WKUP_CLKOUT0",
-          "voltage": null
+          "voltage": null,
+          "ball": "A12"
         },
         {
           "n": 10,
           "label": "JTAG_EMU1",
           "type": "JTAG",
           "signal": "X_JTAG_EMU1",
-          "voltage": null
+          "voltage": null,
+          "ball": "C11"
         },
         {
           "n": 11,
           "label": "MCU_UART0_RTSN",
           "type": "UART",
           "signal": "X_MCU_UART0_RTSN",
-          "voltage": null
+          "voltage": null,
+          "ball": "B6"
         },
         {
           "n": 12,
@@ -102,16 +107,15 @@
           "type": "Audio",
           "signal": "X_MCASP0_AXR3/UART1_CTSn",
           "voltage": null,
-          "alt": [
-            "UART1_CTSn"
-          ]
+          "ball": "B19"
         },
         {
           "n": 13,
           "label": "MCU_UART0_CTSN",
           "type": "UART",
           "signal": "X_MCU_UART0_CTSN",
-          "voltage": null
+          "voltage": null,
+          "ball": "A6"
         },
         {
           "n": 14,
@@ -119,16 +123,15 @@
           "type": "Audio",
           "signal": "X_MCASP0_ACLKR/UART1_TXD",
           "voltage": null,
-          "alt": [
-            "UART1_TXD"
-          ]
+          "ball": "A20"
         },
         {
           "n": 15,
           "label": "WKUP_UART0_RXD",
           "type": "UART",
           "signal": "X_WKUP_UART0_RXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "B4"
         },
         {
           "n": 16,
@@ -136,16 +139,15 @@
           "type": "Audio",
           "signal": "X_MCASP0_AXR2/UART1_RTSn",
           "voltage": null,
-          "alt": [
-            "UART1_RTSn"
-          ]
+          "ball": "A19"
         },
         {
           "n": 17,
           "label": "WKUP_UART0_TXD",
           "type": "UART",
           "signal": "X_WKUP_UART0_TXD",
-          "voltage": null
+          "voltage": null,
+          "ball": "C5"
         },
         {
           "n": 18,
@@ -153,10 +155,8 @@
           "type": "Other",
           "signal": "X_GPMC0_BE1n/GPIO0_36",
           "voltage": null,
-          "alt": [
-            "GPIO0_36"
-          ],
-          "gpio": "GPIO0_36"
+          "gpio": "GPIO0_36",
+          "ball": "N20"
         },
         {
           "n": 19,
@@ -171,16 +171,15 @@
           "type": "Audio",
           "signal": "X_MCASP0_AFSR/UART1_RXD",
           "voltage": null,
-          "alt": [
-            "UART1_RXD"
-          ]
+          "ball": "E19"
         },
         {
           "n": 21,
           "label": "MCU_SPI0_CLK",
           "type": "SPI",
           "signal": "X_MCU_SPI0_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "A7"
         },
         {
           "n": 22,
@@ -194,7 +193,8 @@
           "label": "MCU_SPI0_D0",
           "type": "SPI",
           "signal": "X_MCU_SPI0_D0",
-          "voltage": null
+          "voltage": null,
+          "ball": "D9"
         },
         {
           "n": 24,
@@ -208,7 +208,8 @@
           "label": "MCU_SPI0_D1",
           "type": "SPI",
           "signal": "X_MCU_SPI0_D1",
-          "voltage": null
+          "voltage": null,
+          "ball": "C9"
         },
         {
           "n": 26,
@@ -222,7 +223,8 @@
           "label": "MCU_SPI0_CS1",
           "type": "SPI",
           "signal": "X_MCU_SPI0_CS1",
-          "voltage": null
+          "voltage": null,
+          "ball": "B8"
         },
         {
           "n": 28,
@@ -250,7 +252,8 @@
           "label": "MCU_MCAN0_TX",
           "type": "CAN",
           "signal": "X_MCU_MCAN0_TX",
-          "voltage": null
+          "voltage": null,
+          "ball": "D6"
         },
         {
           "n": 32,
@@ -264,21 +267,24 @@
           "label": "MCU_MCAN0_RX",
           "type": "CAN",
           "signal": "X_MCU_MCAN0_RX",
-          "voltage": null
+          "voltage": null,
+          "ball": "B3"
         },
         {
           "n": 34,
           "label": "SPI0_CS0",
           "type": "SPI",
           "signal": "X_SPI0_CS0",
-          "voltage": null
+          "voltage": null,
+          "ball": "A13"
         },
         {
           "n": 35,
           "label": "MCU_MCAN1_RX",
           "type": "CAN",
           "signal": "X_MCU_MCAN1_RX",
-          "voltage": null
+          "voltage": null,
+          "ball": "D4"
         },
         {
           "n": 36,
@@ -287,23 +293,25 @@
           "signal": "X_SPI0_CS1/EHRPWM0_B/LVDS_PWM",
           "voltage": null,
           "alt": [
-            "EHRPWM0_B",
             "LVDS_PWM"
-          ]
+          ],
+          "ball": "C13"
         },
         {
           "n": 37,
           "label": "MCU_MCAN1_TX",
           "type": "CAN",
           "signal": "X_MCU_MCAN1_TX",
-          "voltage": null
+          "voltage": null,
+          "ball": "E5"
         },
         {
           "n": 38,
           "label": "SPI0_CLK",
           "type": "SPI",
           "signal": "X_SPI0_CLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "A14"
         },
         {
           "n": 39,
@@ -317,28 +325,32 @@
           "label": "SPI0_D0",
           "type": "SPI",
           "signal": "X_SPI0_D0",
-          "voltage": null
+          "voltage": null,
+          "ball": "B13"
         },
         {
           "n": 41,
           "label": "I2C0_SCL",
           "type": "I2C",
           "signal": "X_I2C0_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "B16"
         },
         {
           "n": 42,
           "label": "SPI0_D1",
           "type": "SPI",
           "signal": "X_SPI0_D1",
-          "voltage": null
+          "voltage": null,
+          "ball": "B14"
         },
         {
           "n": 43,
           "label": "I2C0_SDA",
           "type": "I2C",
           "signal": "X_I2C0_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "A16"
         },
         {
           "n": 44,
@@ -352,7 +364,8 @@
           "label": "WKUP_I2C0_SCL",
           "type": "I2C",
           "signal": "X_WKUP_I2C0_SCL",
-          "voltage": null
+          "voltage": null,
+          "ball": "B9"
         },
         {
           "n": 46,
@@ -366,7 +379,8 @@
           "label": "WKUP_I2C0_SDA",
           "type": "I2C",
           "signal": "X_WKUP_I2C0_SDA",
-          "voltage": null
+          "voltage": null,
+          "ball": "A9"
         },
         {
           "n": 48,
@@ -394,7 +408,8 @@
           "label": "MCU_SAFETY_ERRORn",
           "type": "Other",
           "signal": "X_MCU_SAFETY_ERRORn",
-          "voltage": null
+          "voltage": null,
+          "ball": "D1"
         },
         {
           "n": 52,
@@ -408,28 +423,32 @@
           "label": "RESETSTATz",
           "type": "Other",
           "signal": "X_RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "F22"
         },
         {
           "n": 54,
           "label": "WKUP_UART0_RTSN",
           "type": "UART",
           "signal": "X_WKUP_UART0_RTSN",
-          "voltage": null
+          "voltage": null,
+          "ball": "A4"
         },
         {
           "n": 55,
           "label": "MCU_RESETSTATz",
           "type": "Other",
           "signal": "X_MCU_RESETSTATz",
-          "voltage": null
+          "voltage": null,
+          "ball": "B12"
         },
         {
           "n": 56,
           "label": "WKUP_UART0_CTSN",
           "type": "UART",
           "signal": "X_WKUP_UART0_CTSN",
-          "voltage": null
+          "voltage": null,
+          "ball": "C6"
         },
         {
           "n": 57,
@@ -443,7 +462,8 @@
           "label": "USB0_DRVVBUS",
           "type": "Other",
           "signal": "X_USB0_DRVVBUS",
-          "voltage": null
+          "voltage": null,
+          "ball": "C20"
         },
         {
           "n": 59,

@@ -1,4 +1,5 @@
 {
+  "processor": "am64",
   "description": "M64xx with M6442-EV-Board. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {

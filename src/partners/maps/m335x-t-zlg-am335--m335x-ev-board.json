@@ -1,4 +1,5 @@
 {
+  "processor": "am335",
   "description": "M335x-T with M335x-EV-Board. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
   "sources": [
     {
@@ -12,6 +13,10 @@
     {
       "title": "Reference image",
       "url": "https://manual.zlg.cn/Public/Uploads/2021-03-25/605c42160a25d.png"
+    },
+    {
+      "title": "ZLG hardware manual · Pin assignments",
+      "url": "https://manual.zlg.cn/web/#/21/329"
     }
   ],
   "headers": [
@@ -25,7 +30,8 @@
           "type": "GPIO",
           "signal": "0.23",
           "voltage": "3.3 V",
-          "gpio": "GPIO0_23"
+          "gpio": "GPIO0_23",
+          "ball": "T10"
         },
         {
           "n": 2,
@@ -33,7 +39,8 @@
           "type": "GPIO",
           "signal": "0.27",
           "voltage": "3.3 V",
-          "gpio": "GPIO0_27"
+          "gpio": "GPIO0_27",
+          "ball": "U12"
         },
         {
           "n": 3,
@@ -41,7 +48,8 @@
           "type": "GPIO",
           "signal": "0.22",
           "voltage": "3.3 V",
-          "gpio": "GPIO0_22"
+          "gpio": "GPIO0_22",
+          "ball": "U10"
         },
         {
           "n": 4,
@@ -49,7 +57,8 @@
           "type": "GPIO",
           "signal": "0.26",
           "voltage": "3.3 V",
-          "gpio": "GPIO0_26"
+          "gpio": "GPIO0_26",
+          "ball": "T11"
         },
         {
           "n": 5,
@@ -98,84 +107,96 @@
           "label": "UART5_TX",
           "type": "UART",
           "signal": "TX5",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "J17"
         },
         {
           "n": 12,
           "label": "UART5_RX",
           "type": "UART",
           "signal": "RX5",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "H16"
         },
         {
           "n": 13,
           "label": "UART4_TX",
           "type": "UART",
           "signal": "TX4",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "K15"
         },
         {
           "n": 14,
           "label": "UART4_RX",
           "type": "UART",
           "signal": "RX4",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "J18"
         },
         {
           "n": 15,
           "label": "UART3_TX",
           "type": "UART",
           "signal": "TX3",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "L16"
         },
         {
           "n": 16,
           "label": "UART3_RX",
           "type": "UART",
           "signal": "RX3",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "L17"
         },
         {
           "n": 17,
           "label": "UART2_TX",
           "type": "UART",
           "signal": "TX2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "L18"
         },
         {
           "n": 18,
           "label": "UART2_RX",
           "type": "UART",
           "signal": "RX2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "K18"
         },
         {
           "n": 19,
           "label": "UART1_TX",
           "type": "UART",
           "signal": "TX1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "D15"
         },
         {
           "n": 20,
           "label": "UART1_RX",
           "type": "UART",
           "signal": "RX1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "D16"
         },
         {
           "n": 21,
           "label": "UART0_TX",
           "type": "UART",
           "signal": "TX0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "E16"
         },
         {
           "n": 22,
           "label": "UART0_RX",
           "type": "UART",
           "signal": "RX0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "E15"
         },
         {
           "n": 23,
@@ -242,14 +263,16 @@
           "label": "AXR0",
           "type": "Audio",
           "signal": "AXR0",
-          "voltage": null
+          "voltage": null,
+          "ball": "D12"
         },
         {
           "n": 5,
           "label": "AXR1",
           "type": "Audio",
           "signal": "AXR1",
-          "voltage": null
+          "voltage": null,
+          "ball": "D13"
         },
         {
           "n": 6,
@@ -270,28 +293,32 @@
           "label": "FSX",
           "type": "Audio",
           "signal": "FSX",
-          "voltage": null
+          "voltage": null,
+          "ball": "B13"
         },
         {
           "n": 9,
           "label": "FSR",
           "type": "Audio",
           "signal": "FSR",
-          "voltage": null
+          "voltage": null,
+          "ball": "C13"
         },
         {
           "n": 10,
           "label": "SCL2",
           "type": "I2C",
           "signal": "SCL2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "B17"
         },
         {
           "n": 11,
           "label": "SDA2",
           "type": "I2C",
           "signal": "SDA2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "A17"
         },
         {
           "n": 12,
@@ -299,7 +326,8 @@
           "type": "GPIO",
           "signal": "P1.31",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_31"
+          "gpio": "GPIO1_31",
+          "ball": "V9"
         },
         {
           "n": 13,
@@ -307,7 +335,8 @@
           "type": "GPIO",
           "signal": "P1.30",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_30"
+          "gpio": "GPIO1_30",
+          "ball": "U9"
         }
       ],
       "note": "The lowest row of IDC-A is J8. Pin 1 (5 V) is at the right. See Figure 1 and Table 6. Pins vary with the installed module. CAN pins carry logic signals and need a transceiver.",
@@ -397,7 +426,8 @@
           "type": "GPIO",
           "signal": "P1.12",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_12"
+          "gpio": "GPIO1_12",
+          "ball": "T12"
         },
         {
           "n": 12,
@@ -405,7 +435,8 @@
           "type": "GPIO",
           "signal": "P1.15",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_15"
+          "gpio": "GPIO1_15",
+          "ball": "U13"
         },
         {
           "n": 13,
@@ -413,7 +444,8 @@
           "type": "GPIO",
           "signal": "P1.14",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_14"
+          "gpio": "GPIO1_14",
+          "ball": "V13"
         },
         {
           "n": 14,
@@ -428,7 +460,8 @@
           "type": "GPIO",
           "signal": "P1.13",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_13"
+          "gpio": "GPIO1_13",
+          "ball": "R12"
         },
         {
           "n": 16,
@@ -442,28 +475,32 @@
           "label": "ADC6",
           "type": "Analog",
           "signal": "AI6",
-          "voltage": null
+          "voltage": null,
+          "ball": "A8"
         },
         {
           "n": 18,
           "label": "ADC7",
           "type": "Analog",
           "signal": "AI7",
-          "voltage": null
+          "voltage": null,
+          "ball": "C9"
         },
         {
           "n": 19,
           "label": "ADC4",
           "type": "Analog",
           "signal": "AI4",
-          "voltage": null
+          "voltage": null,
+          "ball": "C8"
         },
         {
           "n": 20,
           "label": "ADC5",
           "type": "Analog",
           "signal": "AI5",
-          "voltage": null
+          "voltage": null,
+          "ball": "B8"
         },
         {
           "n": 21,
@@ -656,28 +693,32 @@
           "label": "TFT_VCLK",
           "type": "Other",
           "signal": "TFT_VCLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "V5"
         },
         {
           "n": 21,
           "label": "TFT_VDEN",
           "type": "Other",
           "signal": "TFT_VDEN",
-          "voltage": null
+          "voltage": null,
+          "ball": "R6"
         },
         {
           "n": 22,
           "label": "TFT_HSYNC",
           "type": "Other",
           "signal": "TFT_HSYNC",
-          "voltage": null
+          "voltage": null,
+          "ball": "R5"
         },
         {
           "n": 23,
           "label": "TFT_VSYNC",
           "type": "Other",
           "signal": "TFT_VSYNC",
-          "voltage": null
+          "voltage": null,
+          "ball": "U5"
         },
         {
           "n": 24,
@@ -712,35 +753,40 @@
           "label": "TFT_B4",
           "type": "Other",
           "signal": "TFT_B4",
-          "voltage": null
+          "voltage": null,
+          "ball": "T1"
         },
         {
           "n": 29,
           "label": "TFT_B3",
           "type": "Other",
           "signal": "TFT_B3",
-          "voltage": null
+          "voltage": null,
+          "ball": "R4"
         },
         {
           "n": 30,
           "label": "TFT_B2",
           "type": "Other",
           "signal": "TFT_B2",
-          "voltage": null
+          "voltage": null,
+          "ball": "R3"
         },
         {
           "n": 31,
           "label": "TFT_B1",
           "type": "Other",
           "signal": "TFT_B1",
-          "voltage": null
+          "voltage": null,
+          "ball": "R2"
         },
         {
           "n": 32,
           "label": "TFT_B0",
           "type": "Other",
           "signal": "TFT_B0",
-          "voltage": null
+          "voltage": null,
+          "ball": "R1"
         },
         {
           "n": 33,
@@ -768,42 +814,48 @@
           "label": "TFT_G5",
           "type": "Other",
           "signal": "TFT_G5",
-          "voltage": null
+          "voltage": null,
+          "ball": "U3"
         },
         {
           "n": 37,
           "label": "TFT_G4",
           "type": "Other",
           "signal": "TFT_G4",
-          "voltage": null
+          "voltage": null,
+          "ball": "U2"
         },
         {
           "n": 38,
           "label": "TFT_G3",
           "type": "Other",
           "signal": "TFT_G3",
-          "voltage": null
+          "voltage": null,
+          "ball": "U1"
         },
         {
           "n": 39,
           "label": "TFT_G2",
           "type": "Other",
           "signal": "TFT_G2",
-          "voltage": null
+          "voltage": null,
+          "ball": "T4"
         },
         {
           "n": 40,
           "label": "TFT_G1",
           "type": "Other",
           "signal": "TFT_G1",
-          "voltage": null
+          "voltage": null,
+          "ball": "T3"
         },
         {
           "n": 41,
           "label": "TFT_G0",
           "type": "Other",
           "signal": "TFT_G0",
-          "voltage": null
+          "voltage": null,
+          "ball": "T2"
         },
         {
           "n": 42,
@@ -838,35 +890,40 @@
           "label": "TFT_R4",
           "type": "Other",
           "signal": "TFT_R4",
-          "voltage": null
+          "voltage": null,
+          "ball": "T5"
         },
         {
           "n": 47,
           "label": "TFT_R3",
           "type": "Other",
           "signal": "TFT_R3",
-          "voltage": null
+          "voltage": null,
+          "ball": "V4"
         },
         {
           "n": 48,
           "label": "TFT_R2",
           "type": "Other",
           "signal": "TFT_R2",
-          "voltage": null
+          "voltage": null,
+          "ball": "V3"
         },
         {
           "n": 49,
           "label": "TFT_R1",
           "type": "Other",
           "signal": "TFT_R1",
-          "voltage": null
+          "voltage": null,
+          "ball": "V2"
         },
         {
           "n": 50,
           "label": "TFT_R0",
           "type": "Other",
           "signal": "TFT_R0",
-          "voltage": null
+          "voltage": null,
+          "ball": "U4"
         }
       ],
       "note": "Check the orientation against the connector drawing.",

@@ -1,5 +1,6 @@
 {
-  "description": "MITYSOM-AM62 with MitySOM-AM62 Development Kit. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "processor": "am62",
+  "description": "MITYSOM-AM62 with MitySOM-AM62 Development Kit. Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "Development board · tables 4, 7 and 13",
@@ -12,6 +13,10 @@
     {
       "title": "Reference image",
       "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png"
+    },
+    {
+      "title": "Critical Link · AM62 module datasheet",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62_Datasheet.pdf"
     }
   ],
   "headers": [
@@ -39,7 +44,8 @@
           "signal": "GPMC_AD0_BM0",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 154"
+          "contact": "SoM 154",
+          "ball": "M25"
         },
         {
           "n": 4,
@@ -47,7 +53,8 @@
           "signal": "MCU_I2C0_SDA",
           "type": "I2C",
           "voltage": "3.3 V",
-          "contact": "SoM 231"
+          "contact": "SoM 231",
+          "ball": "D10"
         },
         {
           "n": 5,
@@ -55,7 +62,8 @@
           "signal": "GPMC_AD1_BM1",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 148"
+          "contact": "SoM 148",
+          "ball": "N23"
         },
         {
           "n": 6,
@@ -63,7 +71,8 @@
           "signal": "MCU_I2C0_SCL",
           "type": "I2C",
           "voltage": "3.3 V",
-          "contact": "SoM 233"
+          "contact": "SoM 233",
+          "ball": "A8"
         },
         {
           "n": 7,
@@ -71,7 +80,8 @@
           "signal": "GPMC_AD2_BM2",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 150"
+          "contact": "SoM 150",
+          "ball": "N24"
         },
         {
           "n": 8,
@@ -79,7 +89,8 @@
           "signal": "MCU_SPI0_D1",
           "type": "SPI",
           "voltage": "3.3 V",
-          "contact": "SoM 235"
+          "contact": "SoM 235",
+          "ball": "C9"
         },
         {
           "n": 9,
@@ -87,7 +98,8 @@
           "signal": "GPMC_AD3_BM3",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 152"
+          "contact": "SoM 152",
+          "ball": "N25"
         },
         {
           "n": 10,
@@ -95,7 +107,8 @@
           "signal": "MCU_SPI0_D0",
           "type": "SPI",
           "voltage": "3.3 V",
-          "contact": "SoM 237"
+          "contact": "SoM 237",
+          "ball": "D9"
         },
         {
           "n": 11,
@@ -103,7 +116,8 @@
           "signal": "GPMC_AD4_BM4",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 156"
+          "contact": "SoM 156",
+          "ball": "P24"
         },
         {
           "n": 12,
@@ -111,7 +125,8 @@
           "signal": "MCU_SPI0_CS0",
           "type": "SPI",
           "voltage": "3.3 V",
-          "contact": "SoM 239"
+          "contact": "SoM 239",
+          "ball": "E8"
         },
         {
           "n": 13,
@@ -119,7 +134,8 @@
           "signal": "GPMC_AD5_BM5",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 155"
+          "contact": "SoM 155",
+          "note": "The kit signal conflicts with SoM 155 (GPMC0_AD8) in the module pin table. Verify the carrier revision."
         },
         {
           "n": 14,
@@ -127,7 +143,8 @@
           "signal": "MCU_SPI0_CS1",
           "type": "SPI",
           "voltage": "3.3 V",
-          "contact": "SoM 241"
+          "contact": "SoM 241",
+          "ball": "B8"
         },
         {
           "n": 15,
@@ -135,7 +152,8 @@
           "signal": "GPMC_AD6_BM6",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 146"
+          "contact": "SoM 146",
+          "ball": "P21"
         },
         {
           "n": 16,
@@ -143,7 +161,8 @@
           "signal": "MCU_SPI0_CLK",
           "type": "SPI",
           "voltage": "3.3 V",
-          "contact": "SoM 243"
+          "contact": "SoM 243",
+          "ball": "A7"
         },
         {
           "n": 17,
@@ -151,7 +170,8 @@
           "signal": "GPMC_AD7_BM7",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 142"
+          "contact": "SoM 142",
+          "ball": "R23"
         },
         {
           "n": 18,
@@ -159,7 +179,8 @@
           "signal": "WKUP_I2C0_SCL",
           "type": "I2C",
           "voltage": "3.3 V",
-          "contact": "SoM 247"
+          "contact": "SoM 247",
+          "ball": "B9"
         },
         {
           "n": 19,
@@ -174,7 +195,8 @@
           "signal": "WKUP_I2C_SDA",
           "type": "I2C",
           "voltage": "3.3 V",
-          "contact": "SoM 249"
+          "contact": "SoM 249",
+          "ball": "A9"
         },
         {
           "n": 21,
@@ -182,7 +204,8 @@
           "signal": "GPMC_DIR",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 162"
+          "contact": "SoM 162",
+          "ball": "M22"
         },
         {
           "n": 22,
@@ -197,7 +220,8 @@
           "signal": "GPMC_BE1",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 159"
+          "contact": "SoM 159",
+          "ball": "N20"
         },
         {
           "n": 24,
@@ -212,7 +236,8 @@
           "signal": "GPMC_BE0",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 161"
+          "contact": "SoM 161",
+          "ball": "M24"
         },
         {
           "n": 26,
@@ -220,7 +245,8 @@
           "signal": "UART0_CTSn",
           "type": "UART",
           "voltage": "3.3 V",
-          "contact": "SoM 218"
+          "contact": "SoM 218",
+          "ball": "A15"
         },
         {
           "n": 27,
@@ -228,7 +254,8 @@
           "signal": "GPMC_OEn",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 163"
+          "contact": "SoM 163",
+          "ball": "L24"
         },
         {
           "n": 28,
@@ -236,7 +263,8 @@
           "signal": "UART0_RTSn",
           "type": "UART",
           "voltage": "3.3 V",
-          "contact": "SoM 212"
+          "contact": "SoM 212",
+          "ball": "B15"
         },
         {
           "n": 29,
@@ -244,7 +272,8 @@
           "signal": "GPMC_WEn",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 165"
+          "contact": "SoM 165",
+          "ball": "L25"
         },
         {
           "n": 30,
@@ -252,7 +281,8 @@
           "signal": "MCASP0_AXR3",
           "type": "Audio",
           "voltage": "3.3 V",
-          "contact": "SoM 197"
+          "contact": "SoM 197",
+          "ball": "B19"
         },
         {
           "n": 31,
@@ -260,7 +290,8 @@
           "signal": "GPMC_ADVn_ALE",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 164"
+          "contact": "SoM 164",
+          "ball": "L23"
         },
         {
           "n": 32,
@@ -268,7 +299,8 @@
           "signal": "MCASP0_AXR2",
           "type": "Audio",
           "voltage": "3.3 V",
-          "contact": "SoM 199"
+          "contact": "SoM 199",
+          "ball": "A19"
         },
         {
           "n": 33,
@@ -276,7 +308,8 @@
           "signal": "GPMC_CS0n",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 160"
+          "contact": "SoM 160",
+          "ball": "M21"
         },
         {
           "n": 34,
@@ -284,7 +317,8 @@
           "signal": "EXT_RCLK1",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 202"
+          "contact": "SoM 202",
+          "ball": "A18"
         },
         {
           "n": 35,
@@ -292,7 +326,8 @@
           "signal": "GPMC_CS2n",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 168"
+          "contact": "SoM 168",
+          "ball": "K22"
         },
         {
           "n": 36,
@@ -300,7 +335,8 @@
           "signal": "MCAN0_RX",
           "type": "CAN",
           "voltage": "3.3 V",
-          "contact": "SoM 206"
+          "contact": "SoM 206",
+          "ball": "E15"
         },
         {
           "n": 37,
@@ -308,7 +344,8 @@
           "signal": "GPMC_CS3n",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 167"
+          "contact": "SoM 167",
+          "ball": "K24"
         },
         {
           "n": 38,
@@ -316,7 +353,8 @@
           "signal": "MCAN0_TX",
           "type": "CAN",
           "voltage": "3.3 V",
-          "contact": "SoM 208"
+          "contact": "SoM 208",
+          "ball": "C15"
         },
         {
           "n": 39,
@@ -324,7 +362,8 @@
           "signal": "I2C1_SDA_3V3",
           "type": "I2C",
           "voltage": "3.3 V",
-          "contact": "SoM 207"
+          "contact": "SoM 207",
+          "ball": "A17"
         },
         {
           "n": 40,
@@ -332,7 +371,8 @@
           "signal": "SPI0_CS0",
           "type": "SPI",
           "voltage": "3.3 V",
-          "contact": "SoM 215"
+          "contact": "SoM 215",
+          "ball": "A13"
         },
         {
           "n": 41,
@@ -340,7 +380,8 @@
           "signal": "I2C1_SCL_3V3",
           "type": "I2C",
           "voltage": "3.3 V",
-          "contact": "SoM 205"
+          "contact": "SoM 205",
+          "ball": "B17"
         },
         {
           "n": 42,
@@ -348,7 +389,8 @@
           "signal": "EXTINTn",
           "type": "Other",
           "voltage": "3.3 V",
-          "contact": "SoM 104"
+          "contact": "SoM 104",
+          "note": "The kit signal conflicts with SoM 104 (RGMII1_TD3) in the module pin table. Verify the carrier revision."
         },
         {
           "n": 43,
@@ -396,7 +438,8 @@
           "signal": "OLDI_CLK0_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 44"
+          "contact": "SoM 44",
+          "ball": "AE3"
         },
         {
           "n": 2,
@@ -404,7 +447,8 @@
           "signal": "OLDI_CLK1_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 45"
+          "contact": "SoM 45",
+          "ball": "AD5"
         },
         {
           "n": 3,
@@ -412,7 +456,8 @@
           "signal": "OLDI_CLK0_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 46"
+          "contact": "SoM 46",
+          "ball": "AD4"
         },
         {
           "n": 4,
@@ -420,7 +465,8 @@
           "signal": "OLDI_CLK1_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 43"
+          "contact": "SoM 43",
+          "ball": "AE4"
         },
         {
           "n": 5,
@@ -442,7 +488,8 @@
           "signal": "ALDI_A0_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 56"
+          "contact": "SoM 56",
+          "ball": "Y6"
         },
         {
           "n": 8,
@@ -450,7 +497,8 @@
           "signal": "OLDI_A4_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 61"
+          "contact": "SoM 61",
+          "ball": "AC5"
         },
         {
           "n": 9,
@@ -458,7 +506,8 @@
           "signal": "OLDI_A0_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 54"
+          "contact": "SoM 54",
+          "ball": "AA5"
         },
         {
           "n": 10,
@@ -466,7 +515,8 @@
           "signal": "OLDI_A4_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 63"
+          "contact": "SoM 63",
+          "ball": "AC6"
         },
         {
           "n": 11,
@@ -488,7 +538,8 @@
           "signal": "OLDI_A1_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 52"
+          "contact": "SoM 52",
+          "ball": "AB4"
         },
         {
           "n": 14,
@@ -496,7 +547,8 @@
           "signal": "OLDI_A5_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 51"
+          "contact": "SoM 51",
+          "ball": "AD6"
         },
         {
           "n": 15,
@@ -504,7 +556,8 @@
           "signal": "OLDI_A1_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 50"
+          "contact": "SoM 50",
+          "ball": "AD3"
         },
         {
           "n": 16,
@@ -512,7 +565,8 @@
           "signal": "OLDI_A5_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 49"
+          "contact": "SoM 49",
+          "ball": "AE5"
         },
         {
           "n": 17,
@@ -534,7 +588,8 @@
           "signal": "OLDI_A2_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 62"
+          "contact": "SoM 62",
+          "ball": "AA8"
         },
         {
           "n": 20,
@@ -542,7 +597,8 @@
           "signal": "OLDI_A6_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 55"
+          "contact": "SoM 55",
+          "ball": "AD7"
         },
         {
           "n": 21,
@@ -550,7 +606,8 @@
           "signal": "OLDI_A2_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 64"
+          "contact": "SoM 64",
+          "ball": "Y8"
         },
         {
           "n": 22,
@@ -558,7 +615,8 @@
           "signal": "OLDI_A6_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 53"
+          "contact": "SoM 53",
+          "ball": "AE6"
         },
         {
           "n": 23,
@@ -580,7 +638,8 @@
           "signal": "ALDI_A3_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 60"
+          "contact": "SoM 60",
+          "ball": "AA7"
         },
         {
           "n": 26,
@@ -588,7 +647,8 @@
           "signal": "OLDI_A7_P",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 57"
+          "contact": "SoM 57",
+          "ball": "AE7"
         },
         {
           "n": 27,
@@ -596,7 +656,8 @@
           "signal": "OLDI_A3_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 58"
+          "contact": "SoM 58",
+          "ball": "AB6"
         },
         {
           "n": 28,
@@ -604,7 +665,8 @@
           "signal": "OLDI_A7_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 59"
+          "contact": "SoM 59",
+          "ball": "AD8"
         },
         {
           "n": 29,
@@ -626,7 +688,8 @@
           "signal": "I2C1_SCL_3V3",
           "type": "I2C",
           "voltage": null,
-          "contact": "SoM 205"
+          "contact": "SoM 205",
+          "ball": "B17"
         },
         {
           "n": 32,
@@ -641,7 +704,8 @@
           "signal": "I2C1_SDA_3V3",
           "type": "I2C",
           "voltage": null,
-          "contact": "SoM 207"
+          "contact": "SoM 207",
+          "ball": "A17"
         },
         {
           "n": 34,
@@ -649,7 +713,8 @@
           "signal": "OLDI_PWM",
           "type": "PWM",
           "voltage": null,
-          "contact": "SoM 200"
+          "contact": "SoM 200",
+          "ball": "E19"
         },
         {
           "n": 35,
@@ -657,7 +722,8 @@
           "signal": "OLDI_IRQ_N",
           "type": "Other",
           "voltage": null,
-          "contact": "SoM 244"
+          "contact": "SoM 244",
+          "ball": "A6"
         },
         {
           "n": 36,
@@ -709,7 +775,8 @@
           "signal": "TMS",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 230"
+          "contact": "SoM 230",
+          "ball": "B11"
         },
         {
           "n": 2,
@@ -717,7 +784,8 @@
           "signal": "TRST_N",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 234"
+          "contact": "SoM 234",
+          "ball": "B10"
         },
         {
           "n": 3,
@@ -725,7 +793,8 @@
           "signal": "TDI",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 232"
+          "contact": "SoM 232",
+          "ball": "A11"
         },
         {
           "n": 4,
@@ -754,7 +823,8 @@
           "signal": "TDO",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 224"
+          "contact": "SoM 224",
+          "ball": "D12"
         },
         {
           "n": 8,
@@ -783,7 +853,8 @@
           "signal": "TCK",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 236"
+          "contact": "SoM 236",
+          "ball": "A10"
         },
         {
           "n": 12,
@@ -798,7 +869,8 @@
           "signal": "EMU0",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 222"
+          "contact": "SoM 222",
+          "ball": "E12"
         },
         {
           "n": 14,
@@ -806,7 +878,8 @@
           "signal": "EMU1",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 228"
+          "contact": "SoM 228",
+          "ball": "C11"
         },
         {
           "n": 15,

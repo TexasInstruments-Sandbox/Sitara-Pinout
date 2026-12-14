@@ -230,7 +230,8 @@
           },
           "voltage": "3.3 V",
           "supply": "VDDSHV0",
-          "padVoltage": "3.3 V"
+          "padVoltage": "3.3 V",
+          "muxSignal": "GPIO1_9"
         },
         {
           "n": 8,
@@ -255,7 +256,8 @@
           "note": "The socket PWM contact connects to a pad with an eCAP APWM output option.",
           "voltage": "3.3 V",
           "supply": "VDDSHV0",
-          "padVoltage": "3.3 V"
+          "padVoltage": "3.3 V",
+          "muxSignal": "ECAP2_IN_APWM_OUT"
         },
         {
           "n": 9,
@@ -310,7 +312,8 @@
           },
           "voltage": "3.3 V",
           "supply": "VDDSHV0",
-          "padVoltage": "3.3 V"
+          "padVoltage": "3.3 V",
+          "muxSignal": "GPIO1_12"
         },
         {
           "n": 11,

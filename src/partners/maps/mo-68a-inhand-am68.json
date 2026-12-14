@@ -1,9 +1,21 @@
 {
-  "description": "Pin assignments follow the manufacturer’s connector tables. Check the assembly revision for voltage and routing details.",
+  "description": "J11 routes to the AM68A in the ALZ package. The default image enables SPI5 and UART5. GPIO use on peripheral pins requires a device tree overlay.",
   "sources": [
     {
       "title": "InHand · 40-pin header and orientation",
       "url": "https://developer.inhand.com/docs/downloads/hardware/mo68a/Mo68A_pinout_V1.0-20261028.pdf"
+    },
+    {
+      "title": "InHand · Mo 68A V1.1 schematic, J11 on sheet 18 and I/O supplies on sheet 12",
+      "url": "https://developer.inhand.com/docs/downloads/hardware/mo68a/Mo68A_schematic_V1.1-20261021.pdf#page=18"
+    },
+    {
+      "title": "TI · AM68x ALZ pin attributes, Table 5-1",
+      "url": "https://www.ti.com/lit/ds/symlink/am68a.pdf#page=12"
+    },
+    {
+      "title": "TI · AM68x feature limits, Table 4-1, note 10",
+      "url": "https://www.ti.com/lit/ds/symlink/am68a.pdf#page=7"
     },
     {
       "title": "Reference image",
@@ -35,7 +47,15 @@
           "signal": "I2C0_SDA",
           "type": "I2C",
           "voltage": "3.3 V",
-          "ball": "AE24"
+          "ball": "AE24",
+          "gpio": "GPIO0_57",
+          "mux": {
+            "I2C0_SDA": 0,
+            "GPIO0_57": 7
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "note": "This I²C pad has an open-drain output."
         },
         {
           "n": 4,
@@ -50,7 +70,15 @@
           "signal": "I2C0_SCL",
           "type": "I2C",
           "voltage": "3.3 V",
-          "ball": "AH25"
+          "ball": "AH25",
+          "gpio": "GPIO0_56",
+          "mux": {
+            "I2C0_SCL": 0,
+            "GPIO0_56": 7
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "note": "This I²C pad has an open-drain output."
         },
         {
           "n": 6,
@@ -66,10 +94,35 @@
           "type": "GPIO",
           "voltage": "3.3 V",
           "ball": "Y25",
+          "note": "The default image selects AUDIO_EXT_REFCLK1 (AUDIO_CLK).",
+          "gpio": "GPIO0_30",
+          "mux": {
+            "MCAN2_RX": 0,
+            "AUDIO_EXT_REFCLK1": 1,
+            "VOUT0_PCLK": 2,
+            "GPMC0_CSn1": 6,
+            "GPIO0_30": 7,
+            "SPI6_CS1": 8,
+            "EHRPWM4_B": 9,
+            "TRC_DATA17": 10,
+            "UART3_TXD": 11,
+            "GPMC0_DIR": 12,
+            "I2C5_SDA": 13
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
           "alt": [
-            "AUDIO_CLK"
-          ],
-          "note": "Defaults to AUDIO_CLK."
+            "MCAN2_RX",
+            "AUDIO_EXT_REFCLK1",
+            "VOUT0_PCLK",
+            "GPMC0_CSn1",
+            "SPI6_CS1",
+            "EHRPWM4_B",
+            "TRC_DATA17",
+            "UART3_TXD",
+            "GPMC0_DIR",
+            "I2C5_SDA"
+          ]
         },
         {
           "n": 8,
@@ -77,7 +130,26 @@
           "signal": "UART5_TXD",
           "type": "UART",
           "voltage": "3.3 V",
-          "ball": "W25"
+          "ball": "W25",
+          "gpio": "GPIO0_1",
+          "mux": {
+            "MCAN12_TX": 0,
+            "DSS_FSYNC0": 3,
+            "GPMC0_A24": 6,
+            "GPIO0_1": 7,
+            "TRC_CLK": 10,
+            "UART5_TXD": 11,
+            "GPMC0_CLK": 12
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN12_TX",
+            "DSS_FSYNC0",
+            "GPMC0_A24",
+            "TRC_CLK",
+            "GPMC0_CLK"
+          ]
         },
         {
           "n": 9,
@@ -92,7 +164,28 @@
           "signal": "UART5_RXD",
           "type": "UART",
           "voltage": "3.3 V",
-          "ball": "AC24"
+          "ball": "AC24",
+          "gpio": "GPIO0_2",
+          "mux": {
+            "MCAN12_RX": 0,
+            "UART0_DCDn": 1,
+            "DSS_FSYNC1": 3,
+            "GPMC0_A23": 6,
+            "GPIO0_2": 7,
+            "TRC_CTL": 10,
+            "UART5_RXD": 11,
+            "GPMC0_CSn3": 12
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN12_RX",
+            "UART0_DCDn",
+            "DSS_FSYNC1",
+            "GPMC0_A23",
+            "TRC_CTL",
+            "GPMC0_CSn3"
+          ]
         },
         {
           "n": 11,
@@ -100,7 +193,17 @@
           "signal": "WKUP_GPIO0_60",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "E27"
+          "ball": "E27",
+          "gpio": "WKUP_GPIO0_60",
+          "mux": {
+            "MCU_MCAN0_TX": 0,
+            "WKUP_GPIO0_60": 7
+          },
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCU_MCAN0_TX"
+          ]
         },
         {
           "n": 12,
@@ -108,7 +211,27 @@
           "signal": "MCASP0_ACLKX",
           "type": "Audio",
           "voltage": "3.3 V",
-          "ball": "AB28"
+          "ball": "AB28",
+          "gpio": "GPIO0_14",
+          "mux": {
+            "MCAN5_TX": 0,
+            "MCASP0_ACLKX": 1,
+            "VOUT0_DATA15": 2,
+            "GPMC0_AD0": 6,
+            "GPIO0_14": 7,
+            "EHRPWM_TZn_IN2": 9,
+            "UART8_RXD": 11
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN5_TX",
+            "VOUT0_DATA15",
+            "GPMC0_AD0",
+            "EHRPWM_TZn_IN2",
+            "UART8_RXD"
+          ],
+          "note": "I²S on MCASP0 requires a codec overlay. UART8 is used by the J6 debug console on separate pads. TI excludes HyperLink mode 3 on AM68A."
         },
         {
           "n": 13,
@@ -116,7 +239,17 @@
           "signal": "GPIO0_0",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "AG24"
+          "ball": "AG24",
+          "gpio": "GPIO0_0",
+          "mux": {
+            "EXTINTn": 0,
+            "GPIO0_0": 7
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "EXTINTn"
+          ]
         },
         {
           "n": 14,
@@ -131,7 +264,17 @@
           "signal": "WKUP_GPIO0_61",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "E28"
+          "ball": "E28",
+          "gpio": "WKUP_GPIO0_61",
+          "mux": {
+            "MCU_MCAN0_RX": 0,
+            "WKUP_GPIO0_61": 7
+          },
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCU_MCAN0_RX"
+          ]
         },
         {
           "n": 16,
@@ -139,7 +282,32 @@
           "signal": "GPIO0_27",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "V26"
+          "ball": "V26",
+          "gpio": "GPIO0_27",
+          "mux": {
+            "MCAN1_TX": 0,
+            "MCASP4_AFSX": 1,
+            "VOUT0_EXTPCLKIN": 2,
+            "DSS_FSYNC0": 4,
+            "GPMC0_AD7": 6,
+            "GPIO0_27": 7,
+            "EHRPWM_TZn_IN5": 9,
+            "TRC_CTL": 10,
+            "UART6_TXD": 11
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN1_TX",
+            "MCASP4_AFSX",
+            "VOUT0_EXTPCLKIN",
+            "DSS_FSYNC0",
+            "GPMC0_AD7",
+            "EHRPWM_TZn_IN5",
+            "TRC_CTL",
+            "UART6_TXD"
+          ],
+          "note": "TI excludes HyperLink mode 3 on AM68A."
         },
         {
           "n": 17,
@@ -154,7 +322,25 @@
           "signal": "GPIO0_51",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "AE27"
+          "ball": "AE27",
+          "gpio": "GPIO0_51",
+          "mux": {
+            "SPI0_CS0": 0,
+            "MCASP3_ACLKX": 3,
+            "MCASP3_ACLKR": 4,
+            "EHRPWM0_A": 5,
+            "GPIO0_51": 7,
+            "MCAN14_TX": 9
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "SPI0_CS0",
+            "MCASP3_ACLKX",
+            "MCASP3_ACLKR",
+            "EHRPWM0_A",
+            "MCAN14_TX"
+          ]
         },
         {
           "n": 19,
@@ -162,7 +348,35 @@
           "signal": "SPI5_MOSI",
           "type": "SPI",
           "voltage": "3.3 V",
-          "ball": "R27"
+          "ball": "R27",
+          "gpio": "GPIO0_28",
+          "mux": {
+            "MCAN1_RX": 0,
+            "MCASP4_AXR3": 1,
+            "VOUT0_DATA1": 2,
+            "VOUT0_DATA19": 5,
+            "GPMC0_BE0n_CLE": 6,
+            "GPIO0_28": 7,
+            "SPI5_D0": 8,
+            "EHRPWM0_SYNCI": 9,
+            "TRC_DATA5": 10,
+            "UART3_RTSn": 11
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN1_RX",
+            "MCASP4_AXR3",
+            "VOUT0_DATA1",
+            "VOUT0_DATA19",
+            "GPMC0_BE0n_CLE",
+            "SPI5_D0",
+            "EHRPWM0_SYNCI",
+            "TRC_DATA5",
+            "UART3_RTSn"
+          ],
+          "note": "The header uses SPI5_D0 for MOSI.",
+          "muxSignal": "SPI5_D0"
         },
         {
           "n": 20,
@@ -177,7 +391,41 @@
           "signal": "SPI5_MISO",
           "type": "SPI",
           "voltage": "3.3 V",
-          "ball": "AD27"
+          "ball": "AD27",
+          "gpio": "GPIO0_34",
+          "mux": {
+            "MCAN4_RX": 0,
+            "MCASP0_AXR6": 1,
+            "VOUT0_VSYNC": 2,
+            "MCASP1_AFSR": 3,
+            "VOUT0_VP0_VSYNC": 4,
+            "VOUT0_VP2_VSYNC": 5,
+            "GPMC0_CLKOUT": 6,
+            "GPIO0_34": 7,
+            "SPI3_CS2": 8,
+            "EHRPWM_TZn_IN4": 9,
+            "TRC_DATA20": 10,
+            "SPI5_D1": 11,
+            "GPMC0_FCLK_MUX": 12
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN4_RX",
+            "MCASP0_AXR6",
+            "VOUT0_VSYNC",
+            "MCASP1_AFSR",
+            "VOUT0_VP0_VSYNC",
+            "VOUT0_VP2_VSYNC",
+            "GPMC0_CLKOUT",
+            "SPI3_CS2",
+            "EHRPWM_TZn_IN4",
+            "TRC_DATA20",
+            "SPI5_D1",
+            "GPMC0_FCLK_MUX"
+          ],
+          "note": "The header uses SPI5_D1 for MISO.",
+          "muxSignal": "SPI5_D1"
         },
         {
           "n": 22,
@@ -185,7 +433,19 @@
           "signal": "WKUP_GPIO0_70",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "B26"
+          "ball": "B26",
+          "gpio": "WKUP_GPIO0_70",
+          "mux": {
+            "MCU_SPI0_CS0": 0,
+            "MCU_TIMER_IO1": 4,
+            "WKUP_GPIO0_70": 7
+          },
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCU_SPI0_CS0",
+            "MCU_TIMER_IO1"
+          ]
         },
         {
           "n": 23,
@@ -193,7 +453,34 @@
           "signal": "SPI5_CLK",
           "type": "SPI",
           "voltage": "3.3 V",
-          "ball": "T27"
+          "ball": "T27",
+          "gpio": "GPIO0_31",
+          "mux": {
+            "MCAN3_TX": 0,
+            "MCASP0_AXR3": 1,
+            "VOUT0_DATA2": 2,
+            "GPMC0_BE1n": 6,
+            "GPIO0_31": 7,
+            "SPI5_CLK": 8,
+            "EHRPWM_TZn_IN0": 9,
+            "TRC_DATA7": 10,
+            "UART3_CTSn": 11,
+            "SPI3_CS1": 12,
+            "SPI7_D1": 13
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN3_TX",
+            "MCASP0_AXR3",
+            "VOUT0_DATA2",
+            "GPMC0_BE1n",
+            "EHRPWM_TZn_IN0",
+            "TRC_DATA7",
+            "UART3_CTSn",
+            "SPI3_CS1",
+            "SPI7_D1"
+          ]
         },
         {
           "n": 24,
@@ -201,7 +488,34 @@
           "signal": "SPI5_CS0",
           "type": "SPI",
           "voltage": "3.3 V",
-          "ball": "U28"
+          "ball": "U28",
+          "gpio": "GPIO0_26",
+          "mux": {
+            "MCAN0_RX": 0,
+            "MCASP4_AXR1": 1,
+            "VOUT0_DATA3": 2,
+            "GPMC0_AD15": 6,
+            "GPIO0_26": 7,
+            "SPI5_CS0": 8,
+            "EHRPWM0_A": 9,
+            "TRC_DATA16": 10,
+            "UART2_TXD": 11,
+            "UART6_RTSn": 12,
+            "SPI7_D0": 13
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN0_RX",
+            "MCASP4_AXR1",
+            "VOUT0_DATA3",
+            "GPMC0_AD15",
+            "EHRPWM0_A",
+            "TRC_DATA16",
+            "UART2_TXD",
+            "UART6_RTSn",
+            "SPI7_D0"
+          ]
         },
         {
           "n": 25,
@@ -216,7 +530,34 @@
           "signal": "SPI5_CS1",
           "type": "SPI",
           "voltage": "3.3 V",
-          "ball": "W28"
+          "ball": "W28",
+          "gpio": "GPIO0_25",
+          "mux": {
+            "MCAN0_TX": 0,
+            "MCASP2_AXR2": 1,
+            "VOUT0_DATA4": 2,
+            "GPMC0_AD14": 6,
+            "GPIO0_25": 7,
+            "SPI5_CS1": 8,
+            "EHRPWM0_B": 9,
+            "TRC_DATA11": 10,
+            "UART2_RXD": 11,
+            "UART6_CTSn": 12,
+            "I2C3_SCL": 13
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN0_TX",
+            "MCASP2_AXR2",
+            "VOUT0_DATA4",
+            "GPMC0_AD14",
+            "EHRPWM0_B",
+            "TRC_DATA11",
+            "UART2_RXD",
+            "UART6_CTSn",
+            "I2C3_SCL"
+          ]
         },
         {
           "n": 27,
@@ -224,7 +565,15 @@
           "signal": "WKUP_I2C0_SDA",
           "type": "I2C",
           "voltage": "3.3 V",
-          "ball": "H27"
+          "ball": "H27",
+          "gpio": "WKUP_GPIO0_64",
+          "mux": {
+            "WKUP_I2C0_SDA": 0,
+            "WKUP_GPIO0_64": 7
+          },
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V",
+          "note": "WKUP_I2C0 also controls the onboard power regulators. Keep this bus in I²C mode."
         },
         {
           "n": 28,
@@ -232,7 +581,15 @@
           "signal": "WKUP_I2C0_SCL",
           "type": "I2C",
           "voltage": "3.3 V",
-          "ball": "H24"
+          "ball": "H24",
+          "gpio": "WKUP_GPIO0_63",
+          "mux": {
+            "WKUP_I2C0_SCL": 0,
+            "WKUP_GPIO0_63": 7
+          },
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V",
+          "note": "WKUP_I2C0 also controls the onboard power regulators. Keep this bus in I²C mode."
         },
         {
           "n": 29,
@@ -240,7 +597,34 @@
           "signal": "GPIO0_18",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "AB27"
+          "ball": "AB27",
+          "gpio": "GPIO0_18",
+          "mux": {
+            "MCAN7_TX": 0,
+            "MCASP0_AXR2": 1,
+            "VOUT0_DATA11": 2,
+            "GPMC0_ADVn_ALE": 6,
+            "GPIO0_18": 7,
+            "EQEP2_A": 9,
+            "TRC_DATA10": 10,
+            "UART4_CTSn": 11,
+            "GPMC0_WPn": 12,
+            "UART9_CTSn": 13
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN7_TX",
+            "MCASP0_AXR2",
+            "VOUT0_DATA11",
+            "GPMC0_ADVn_ALE",
+            "EQEP2_A",
+            "TRC_DATA10",
+            "UART4_CTSn",
+            "GPMC0_WPn",
+            "UART9_CTSn"
+          ],
+          "note": "TI excludes HyperLink mode 3 on AM68A."
         },
         {
           "n": 30,
@@ -255,7 +639,37 @@
           "signal": "GPIO0_33",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "AA28"
+          "ball": "AA28",
+          "gpio": "GPIO0_33",
+          "mux": {
+            "MCAN4_TX": 0,
+            "MCASP0_AXR5": 1,
+            "VOUT0_DE": 2,
+            "MCASP1_ACLKR": 3,
+            "VOUT0_VP0_DE": 4,
+            "VOUT0_VP2_DE": 5,
+            "GPMC0_CSn0": 6,
+            "GPIO0_33": 7,
+            "SPI6_CS3": 8,
+            "EHRPWM5_A": 9,
+            "TRC_DATA19": 10,
+            "I2C4_SCL": 13
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN4_TX",
+            "MCASP0_AXR5",
+            "VOUT0_DE",
+            "MCASP1_ACLKR",
+            "VOUT0_VP0_DE",
+            "VOUT0_VP2_DE",
+            "GPMC0_CSn0",
+            "SPI6_CS3",
+            "EHRPWM5_A",
+            "TRC_DATA19",
+            "I2C4_SCL"
+          ]
         },
         {
           "n": 32,
@@ -263,7 +677,43 @@
           "signal": "ECAP0_APWM",
           "type": "PWM",
           "voltage": "3.3 V",
-          "ball": "AB26"
+          "ball": "AB26",
+          "gpio": "GPIO0_49",
+          "mux": {
+            "ECAP0_IN_APWM_OUT": 0,
+            "MCASP4_AXR2": 1,
+            "CPTS0_RFT_CLK": 2,
+            "MCAN12_TX": 4,
+            "VOUT0_DATA23": 5,
+            "GPMC0_AD5": 6,
+            "GPIO0_49": 7,
+            "SPI6_D0": 8,
+            "SYNC0_OUT": 9,
+            "TRC_DATA1": 10,
+            "UART2_CTSn": 11,
+            "CPTS0_HW1TSPUSH": 12,
+            "I2C1_SCL": 13,
+            "UART3_RXD": 14
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "ECAP0_IN_APWM_OUT",
+            "MCASP4_AXR2",
+            "CPTS0_RFT_CLK",
+            "MCAN12_TX",
+            "VOUT0_DATA23",
+            "GPMC0_AD5",
+            "SPI6_D0",
+            "SYNC0_OUT",
+            "TRC_DATA1",
+            "UART2_CTSn",
+            "CPTS0_HW1TSPUSH",
+            "I2C1_SCL",
+            "UART3_RXD"
+          ],
+          "note": "TI excludes HyperLink mode 3 on AM68A.",
+          "muxSignal": "ECAP0_IN_APWM_OUT"
         },
         {
           "n": 33,
@@ -272,9 +722,35 @@
           "type": "GPIO",
           "voltage": "3.3 V",
           "ball": "U26",
+          "gpio": "GPIO0_32",
+          "mux": {
+            "MCAN3_RX": 0,
+            "MCASP0_AXR4": 1,
+            "VOUT0_HSYNC": 2,
+            "VOUT0_VP0_HSYNC": 4,
+            "VOUT0_VP2_HSYNC": 5,
+            "GPMC0_OEn_REn": 6,
+            "GPIO0_32": 7,
+            "SPI6_CS2": 8,
+            "EHRPWM5_B": 9,
+            "TRC_DATA18": 10,
+            "I2C4_SDA": 13
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
           "alt": [
-            "EHRPWM5_B"
-          ]
+            "MCAN3_RX",
+            "MCASP0_AXR4",
+            "VOUT0_HSYNC",
+            "VOUT0_VP0_HSYNC",
+            "VOUT0_VP2_HSYNC",
+            "GPMC0_OEn_REn",
+            "SPI6_CS2",
+            "EHRPWM5_B",
+            "TRC_DATA18",
+            "I2C4_SDA"
+          ],
+          "note": "TI excludes HyperLink mode 3 on AM68A."
         },
         {
           "n": 34,
@@ -289,7 +765,27 @@
           "signal": "MCASP0_AFSX",
           "type": "Audio",
           "voltage": "3.3 V",
-          "ball": "U27"
+          "ball": "U27",
+          "gpio": "GPIO0_15",
+          "mux": {
+            "MCAN5_RX": 0,
+            "MCASP0_AFSX": 1,
+            "VOUT0_DATA14": 2,
+            "GPMC0_AD1": 6,
+            "GPIO0_15": 7,
+            "EHRPWM2_B": 9,
+            "UART8_TXD": 11
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN5_RX",
+            "VOUT0_DATA14",
+            "GPMC0_AD1",
+            "EHRPWM2_B",
+            "UART8_TXD"
+          ],
+          "note": "I²S on MCASP0 requires a codec overlay. UART8 is used by the J6 debug console on separate pads. TI excludes HyperLink mode 3 on AM68A."
         },
         {
           "n": 36,
@@ -297,7 +793,27 @@
           "signal": "GPIO0_10",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "AB24"
+          "ball": "AB24",
+          "gpio": "GPIO0_10",
+          "mux": {
+            "MCAN16_RX": 0,
+            "VOUT0_DATA19": 2,
+            "GPMC0_A15": 6,
+            "GPIO0_10": 7,
+            "SPI0_CS3": 8,
+            "TRC_DATA24": 10,
+            "GPMC0_WAIT1": 12
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN16_RX",
+            "VOUT0_DATA19",
+            "GPMC0_A15",
+            "SPI0_CS3",
+            "TRC_DATA24",
+            "GPMC0_WAIT1"
+          ]
         },
         {
           "n": 37,
@@ -305,7 +821,27 @@
           "signal": "GPIO0_9",
           "type": "GPIO",
           "voltage": "3.3 V",
-          "ball": "Y28"
+          "ball": "Y28",
+          "gpio": "GPIO0_9",
+          "mux": {
+            "MCAN16_TX": 0,
+            "VOUT0_DATA20": 2,
+            "GPMC0_A16": 6,
+            "GPIO0_9": 7,
+            "SPI1_CS3": 8,
+            "TRC_DATA23": 10,
+            "I2C1_SDA": 12
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN16_TX",
+            "VOUT0_DATA20",
+            "GPMC0_A16",
+            "SPI1_CS3",
+            "TRC_DATA23",
+            "I2C1_SDA"
+          ]
         },
         {
           "n": 38,
@@ -313,7 +849,35 @@
           "signal": "MCASP0_AXR0",
           "type": "Audio",
           "voltage": "3.3 V",
-          "ball": "AC28"
+          "ball": "AC28",
+          "gpio": "GPIO0_16",
+          "mux": {
+            "MCAN6_TX": 0,
+            "MCASP0_AXR0": 1,
+            "VOUT0_DATA13": 2,
+            "GPMC0_AD2": 6,
+            "GPIO0_16": 7,
+            "SPI2_CS2": 8,
+            "EHRPWM2_A": 9,
+            "TRC_DATA14": 10,
+            "UART4_RXD": 11,
+            "SPI7_CLK": 13,
+            "UART8_CTSn": 14
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN6_TX",
+            "VOUT0_DATA13",
+            "GPMC0_AD2",
+            "SPI2_CS2",
+            "EHRPWM2_A",
+            "TRC_DATA14",
+            "UART4_RXD",
+            "SPI7_CLK",
+            "UART8_CTSn"
+          ],
+          "note": "I²S on MCASP0 requires a codec overlay. TI excludes HyperLink mode 3 on AM68A."
         },
         {
           "n": 39,
@@ -328,7 +892,37 @@
           "signal": "MCASP0_AXR1",
           "type": "Audio",
           "voltage": "3.3 V",
-          "ball": "Y26"
+          "ball": "Y26",
+          "gpio": "GPIO0_17",
+          "mux": {
+            "MCAN6_RX": 0,
+            "MCASP0_AXR1": 1,
+            "VOUT0_DATA12": 2,
+            "OBSCLK1": 4,
+            "GPMC0_AD3": 6,
+            "GPIO0_17": 7,
+            "SPI2_CS3": 8,
+            "EHRPWM0_SYNCO": 9,
+            "TRC_DATA12": 10,
+            "UART4_TXD": 11,
+            "SPI7_CS0": 13,
+            "UART8_RTSn": 14
+          },
+          "supply": "VDDSHV2",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCAN6_RX",
+            "VOUT0_DATA12",
+            "OBSCLK1",
+            "GPMC0_AD3",
+            "SPI2_CS3",
+            "EHRPWM0_SYNCO",
+            "TRC_DATA12",
+            "UART4_TXD",
+            "SPI7_CS0",
+            "UART8_RTSn"
+          ],
+          "note": "I²S on MCASP0 requires a codec overlay. TI excludes HyperLink mode 3 on AM68A."
         }
       ],
       "note": "Component side, header along the top edge. Odd pins are on the inner row, with pin 1 at lower left. GPIO signals use 3.3 V logic.",

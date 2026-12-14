@@ -1,4 +1,5 @@
 {
+  "processor": "am335",
   "description": "Reference for carrier PCB 1359.2 only. Verify the revision before wiring.",
   "sources": [
     {
@@ -12,6 +13,10 @@
     {
       "title": "Reference image",
       "url": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf#page=73"
+    },
+    {
+      "title": "PHYTEC L-771e_1 · Module connectors",
+      "url": "https://www.phytec.de/fileadmin/legacy/images/content/1.Products/SOMs/phyCORE-AM335x/L-771e_1.pdf#page=25"
     }
   ],
   "headers": [
@@ -24,28 +29,32 @@
           "label": "SPI0_SCLK",
           "type": "SPI",
           "signal": "X_SPI0_SCLK",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "A17"
         },
         {
           "n": 2,
           "label": "SPI0_D0",
           "type": "SPI",
           "signal": "X_SPI0_D0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "B17"
         },
         {
           "n": 3,
           "label": "SPI0_D1",
           "type": "SPI",
           "signal": "X_SPI0_D1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "B16"
         },
         {
           "n": 4,
           "label": "SPI0_CS0",
           "type": "SPI",
           "signal": "X_SPI0_CS0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "A16"
         },
         {
           "n": 5,
@@ -66,14 +75,16 @@
           "label": "I2C0_SCL",
           "type": "I2C",
           "signal": "X_I2C0_SCL",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C16"
         },
         {
           "n": 8,
           "label": "I2C0_SDA",
           "type": "I2C",
           "signal": "X_I2C0_SDA",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C17"
         },
         {
           "n": 9,
@@ -87,7 +98,8 @@
           "label": "ECAP0_IN_PWM0_OUT",
           "type": "PWM",
           "signal": "X_ECAP0_IN_PWM0_OUT",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C18"
         },
         {
           "n": 11,
@@ -375,7 +387,8 @@
           "label": "ECAP0_IN_PWM0_OUT",
           "type": "PWM",
           "signal": "X_ECAP0_IN_PWM0_OUT",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C18"
         },
         {
           "n": 11,
@@ -404,196 +417,224 @@
           "label": "LCD_D22",
           "type": "Other",
           "signal": "LCD_D22",
-          "voltage": null
+          "voltage": null,
+          "ball": "T10"
         },
         {
           "n": 2,
           "label": "LCD_D15",
           "type": "Other",
           "signal": "LCD_D15",
-          "voltage": null
+          "voltage": null,
+          "ball": "T5"
         },
         {
           "n": 3,
           "label": "LCD_D21",
           "type": "Other",
           "signal": "X_LCD_D21",
-          "voltage": null
+          "voltage": null,
+          "ball": "T11"
         },
         {
           "n": 4,
           "label": "LCD_D2",
           "type": "Other",
           "signal": "LCD_D2",
-          "voltage": null
+          "voltage": null,
+          "ball": "R3"
         },
         {
           "n": 5,
           "label": "LCD_D20",
           "type": "Other",
           "signal": "X_LCD_D20",
-          "voltage": null
+          "voltage": null,
+          "ball": "U12"
         },
         {
           "n": 6,
           "label": "LCD_D0",
           "type": "Other",
           "signal": "LCD_D0",
-          "voltage": null
+          "voltage": null,
+          "ball": "R1"
         },
         {
           "n": 7,
           "label": "LCD_D19",
           "type": "Other",
           "signal": "X_LCD_D19",
-          "voltage": null
+          "voltage": null,
+          "ball": "T12"
         },
         {
           "n": 8,
           "label": "LCD_D1",
           "type": "Other",
           "signal": "LCD_D1",
-          "voltage": null
+          "voltage": null,
+          "ball": "R2"
         },
         {
           "n": 9,
           "label": "LCD_D18",
           "type": "Other",
           "signal": "X_LCD_D18",
-          "voltage": null
+          "voltage": null,
+          "ball": "R12"
         },
         {
           "n": 10,
           "label": "LCD_D3",
           "type": "Other",
           "signal": "LCD_D3",
-          "voltage": null
+          "voltage": null,
+          "ball": "R4"
         },
         {
           "n": 11,
           "label": "LCD_D17",
           "type": "Other",
           "signal": "X_LCD_D17",
-          "voltage": null
+          "voltage": null,
+          "ball": "V13"
         },
         {
           "n": 12,
           "label": "LCD_D4",
           "type": "Other",
           "signal": "LCD_D4",
-          "voltage": null
+          "voltage": null,
+          "ball": "T1"
         },
         {
           "n": 13,
           "label": "LCD_D23",
           "type": "Other",
           "signal": "X_LCD_D23",
-          "voltage": null
+          "voltage": null,
+          "ball": "U10"
         },
         {
           "n": 14,
           "label": "LCD_D5",
           "type": "Other",
           "signal": "LCD_D5",
-          "voltage": null
+          "voltage": null,
+          "ball": "T2"
         },
         {
           "n": 15,
           "label": "LCD_D10",
           "type": "Other",
           "signal": "LCD_D10",
-          "voltage": null
+          "voltage": null,
+          "ball": "U3"
         },
         {
           "n": 16,
           "label": "LCD_D6",
           "type": "Other",
           "signal": "X_LCD_D6",
-          "voltage": null
+          "voltage": null,
+          "ball": "T3"
         },
         {
           "n": 17,
           "label": "LCD_D11",
           "type": "Other",
           "signal": "LCD_D11",
-          "voltage": null
+          "voltage": null,
+          "ball": "U4"
         },
         {
           "n": 18,
           "label": "LCD_D7",
           "type": "Other",
           "signal": "X_LCD_D7",
-          "voltage": null
+          "voltage": null,
+          "ball": "T4"
         },
         {
           "n": 19,
           "label": "LCD_D12",
           "type": "Other",
           "signal": "LCD_D12",
-          "voltage": null
+          "voltage": null,
+          "ball": "V2"
         },
         {
           "n": 20,
           "label": "LCD_HSYNC",
           "type": "Other",
           "signal": "X_LCD_HSYNC",
-          "voltage": null
+          "voltage": null,
+          "ball": "R5"
         },
         {
           "n": 21,
           "label": "LCD_D8",
           "type": "Other",
           "signal": "LCD_D8",
-          "voltage": null
+          "voltage": null,
+          "ball": "U1"
         },
         {
           "n": 22,
           "label": "LCD_VSYNC",
           "type": "Other",
           "signal": "X_LCD_VSYNC",
-          "voltage": null
+          "voltage": null,
+          "ball": "U5"
         },
         {
           "n": 23,
           "label": "LCD_D9",
           "type": "Other",
           "signal": "LCD_D9",
-          "voltage": null
+          "voltage": null,
+          "ball": "U2"
         },
         {
           "n": 24,
           "label": "LCD_AC_BIAS_EN",
           "type": "Other",
           "signal": "LCD_AC_BIAS_EN",
-          "voltage": null
+          "voltage": null,
+          "ball": "R6"
         },
         {
           "n": 25,
           "label": "LCD_D13",
           "type": "Other",
           "signal": "LCD_D13",
-          "voltage": null
+          "voltage": null,
+          "ball": "V3"
         },
         {
           "n": 26,
           "label": "LCD_D16",
           "type": "Other",
           "signal": "X_LCD_D16",
-          "voltage": null
+          "voltage": null,
+          "ball": "U13"
         },
         {
           "n": 27,
           "label": "LCD_D14",
           "type": "Other",
           "signal": "LCD_D14",
-          "voltage": null
+          "voltage": null,
+          "ball": "V4"
         },
         {
           "n": 28,
           "label": "LCD_PCLK",
           "type": "Other",
           "signal": "LCD_PCLK",
-          "voltage": null
+          "voltage": null,
+          "ball": "V5"
         },
         {
           "n": 29,

@@ -1,5 +1,6 @@
 {
-  "description": "The two 60-pin extension headers use carrier numbering. Display and camera sockets are shown in numerical contact order.",
+  "processor": "am62",
+  "description": "The two 60-pin extension headers use carrier numbering. Display and camera sockets are shown in numerical contact order. Ball coordinates refer to the AM625 ALW package equivalent. PRU functions require an AM62x variant with PRUSS enabled.",
   "sources": [
     {
       "title": "byteDEVKIT AM62xx · sections 4.1–4.7",
@@ -55,7 +56,8 @@
           "signal": "VOUT0_DATA0",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_45"
+          "gpio": "GPIO0_45",
+          "ball": "U22"
         },
         {
           "n": 5,
@@ -70,7 +72,8 @@
           "signal": "VOUT0_DATA1",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_46"
+          "gpio": "GPIO0_46",
+          "ball": "V24"
         },
         {
           "n": 7,
@@ -85,7 +88,8 @@
           "signal": "VOUT0_DATA2",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_47"
+          "gpio": "GPIO0_47",
+          "ball": "W25"
         },
         {
           "n": 9,
@@ -93,7 +97,8 @@
           "signal": "OSPI0_CLK",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_0"
+          "gpio": "GPIO0_0",
+          "ball": "H24"
         },
         {
           "n": 10,
@@ -101,7 +106,8 @@
           "signal": "VOUT0_DATA3",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_48"
+          "gpio": "GPIO0_48",
+          "ball": "W24"
         },
         {
           "n": 11,
@@ -109,7 +115,8 @@
           "signal": "OSPI0_IO0",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_3"
+          "gpio": "GPIO0_3",
+          "ball": "E25"
         },
         {
           "n": 12,
@@ -117,7 +124,8 @@
           "signal": "VOUT0_DATA4",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_49"
+          "gpio": "GPIO0_49",
+          "ball": "Y25"
         },
         {
           "n": 13,
@@ -125,7 +133,8 @@
           "signal": "OSPI0_IO1",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_4"
+          "gpio": "GPIO0_4",
+          "ball": "G24"
         },
         {
           "n": 14,
@@ -133,7 +142,8 @@
           "signal": "VOUT0_DATA5",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_50"
+          "gpio": "GPIO0_50",
+          "ball": "Y24"
         },
         {
           "n": 15,
@@ -141,7 +151,8 @@
           "signal": "OSPI0_IO2",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_5"
+          "gpio": "GPIO0_5",
+          "ball": "F25"
         },
         {
           "n": 16,
@@ -149,7 +160,8 @@
           "signal": "VOUT0_DATA6",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_51"
+          "gpio": "GPIO0_51",
+          "ball": "Y23"
         },
         {
           "n": 17,
@@ -157,7 +169,8 @@
           "signal": "OSPI0_IO3",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_6"
+          "gpio": "GPIO0_6",
+          "ball": "F24"
         },
         {
           "n": 18,
@@ -165,7 +178,8 @@
           "signal": "VOUT0_DATA7",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_52"
+          "gpio": "GPIO0_52",
+          "ball": "AA25"
         },
         {
           "n": 19,
@@ -173,7 +187,8 @@
           "signal": "OSPI0_IO4",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_7"
+          "gpio": "GPIO0_7",
+          "ball": "J23"
         },
         {
           "n": 20,
@@ -181,7 +196,8 @@
           "signal": "VOUT0_DATA8",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_53"
+          "gpio": "GPIO0_53",
+          "ball": "V21"
         },
         {
           "n": 21,
@@ -189,7 +205,8 @@
           "signal": "OSPI0_IO5",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_8"
+          "gpio": "GPIO0_8",
+          "ball": "J25"
         },
         {
           "n": 22,
@@ -197,7 +214,8 @@
           "signal": "VOUT0_DATA9",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_54"
+          "gpio": "GPIO0_54",
+          "ball": "W21"
         },
         {
           "n": 23,
@@ -205,7 +223,8 @@
           "signal": "OSPI0_IO6",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_9"
+          "gpio": "GPIO0_9",
+          "ball": "H25"
         },
         {
           "n": 24,
@@ -213,7 +232,8 @@
           "signal": "VOUT0_DATA10",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_55"
+          "gpio": "GPIO0_55",
+          "ball": "V20"
         },
         {
           "n": 25,
@@ -221,7 +241,8 @@
           "signal": "OSPI0_IO7",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_10"
+          "gpio": "GPIO0_10",
+          "ball": "J22"
         },
         {
           "n": 26,
@@ -229,7 +250,8 @@
           "signal": "VOUT0_DATA11",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_56"
+          "gpio": "GPIO0_56",
+          "ball": "AA23"
         },
         {
           "n": 27,
@@ -237,7 +259,8 @@
           "signal": "OSPI0_CS1",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_12"
+          "gpio": "GPIO0_12",
+          "ball": "G21"
         },
         {
           "n": 28,
@@ -245,7 +268,8 @@
           "signal": "VOUT0_DATA12",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_57"
+          "gpio": "GPIO0_57",
+          "ball": "AB25"
         },
         {
           "n": 29,
@@ -253,7 +277,8 @@
           "signal": "OSPI0_CS2",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_13"
+          "gpio": "GPIO0_13",
+          "ball": "H21"
         },
         {
           "n": 30,
@@ -261,7 +286,8 @@
           "signal": "VOUT0_DATA13",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_58"
+          "gpio": "GPIO0_58",
+          "ball": "AA24"
         },
         {
           "n": 31,
@@ -269,7 +295,8 @@
           "signal": "OSPI0_DQS",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_2"
+          "gpio": "GPIO0_2",
+          "ball": "J24"
         },
         {
           "n": 32,
@@ -277,7 +304,8 @@
           "signal": "VOUT0_DATA14",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_59"
+          "gpio": "GPIO0_59",
+          "ball": "Y22"
         },
         {
           "n": 33,
@@ -285,7 +313,8 @@
           "signal": "OSPI0_LBCLKO",
           "type": "SPI",
           "voltage": null,
-          "gpio": "GPIO0_1"
+          "gpio": "GPIO0_1",
+          "ball": "G25"
         },
         {
           "n": 34,
@@ -293,7 +322,8 @@
           "signal": "VOUT0_DATA15",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_60"
+          "gpio": "GPIO0_60",
+          "ball": "AA21"
         },
         {
           "n": 35,
@@ -301,7 +331,8 @@
           "signal": "MMC2_CLK",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_69"
+          "gpio": "GPIO0_69",
+          "ball": "D25"
         },
         {
           "n": 36,
@@ -309,7 +340,8 @@
           "signal": "VOUT0_PCLK",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_64"
+          "gpio": "GPIO0_64",
+          "ball": "AC24"
         },
         {
           "n": 37,
@@ -317,7 +349,8 @@
           "signal": "MMC2_CMD",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_70"
+          "gpio": "GPIO0_70",
+          "ball": "C24"
         },
         {
           "n": 38,
@@ -325,7 +358,8 @@
           "signal": "VOUT0_DE",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_62"
+          "gpio": "GPIO0_62",
+          "ball": "Y20"
         },
         {
           "n": 39,
@@ -333,7 +367,8 @@
           "signal": "MMC2_DATA0",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_68"
+          "gpio": "GPIO0_68",
+          "ball": "B24"
         },
         {
           "n": 40,
@@ -341,7 +376,8 @@
           "signal": "VOUT0_VSYNC",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_63"
+          "gpio": "GPIO0_63",
+          "ball": "AC25"
         },
         {
           "n": 41,
@@ -349,7 +385,8 @@
           "signal": "MMC2_DATA1",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_67"
+          "gpio": "GPIO0_67",
+          "ball": "C25"
         },
         {
           "n": 42,
@@ -357,7 +394,8 @@
           "signal": "VOUT0_HSYNC",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_61"
+          "gpio": "GPIO0_61",
+          "ball": "AB24"
         },
         {
           "n": 43,
@@ -365,7 +403,8 @@
           "signal": "MMC2_DATA2",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_66"
+          "gpio": "GPIO0_66",
+          "ball": "E23"
         },
         {
           "n": 44,
@@ -373,7 +412,8 @@
           "signal": "MCAN0_RX",
           "type": "CAN",
           "voltage": null,
-          "gpio": "GPIO1_25"
+          "gpio": "GPIO1_25",
+          "ball": "E15"
         },
         {
           "n": 45,
@@ -381,7 +421,8 @@
           "signal": "MMC2_DATA3",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO0_65"
+          "gpio": "GPIO0_65",
+          "ball": "D24"
         },
         {
           "n": 46,
@@ -389,7 +430,8 @@
           "signal": "MCAN0_TX",
           "type": "CAN",
           "voltage": null,
-          "gpio": "GPIO1_24"
+          "gpio": "GPIO1_24",
+          "ball": "C15"
         },
         {
           "n": 47,
@@ -403,7 +445,8 @@
           "label": "EMU0",
           "signal": "EMU0",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "E12"
         },
         {
           "n": 49,
@@ -417,7 +460,8 @@
           "label": "EMU1",
           "signal": "EMU1",
           "type": "JTAG",
-          "voltage": null
+          "voltage": null,
+          "ball": "C11"
         },
         {
           "n": 51,
@@ -426,12 +470,7 @@
           "type": "SPI",
           "voltage": null,
           "gpio": "GPIO1_16",
-          "alt": [
-            "CP_GEMAC_CPTS0_TS_COMP",
-            "EHRPWM0_B",
-            "ECAP0_IN_APWM_OUT",
-            "EHRPWM_TZn_IN5"
-          ]
+          "ball": "C13"
         },
         {
           "n": 52,
@@ -440,13 +479,7 @@
           "type": "Audio",
           "voltage": null,
           "gpio": "GPIO1_10",
-          "alt": [
-            "PR0_ECAP0_IN_APWM_OUT",
-            "AUDIO_EXT_REFCLK0",
-            "PR0_UART0_TXD",
-            "EHRPWM1_B",
-            "EQEP0_I"
-          ]
+          "ball": "E18"
         },
         {
           "n": 53,
@@ -455,10 +488,7 @@
           "type": "SPI",
           "voltage": null,
           "gpio": "GPIO1_15",
-          "alt": [
-            "EHRPWM0_A",
-            "PR0_ECAP0_SYNC_IN"
-          ]
+          "ball": "A13"
         },
         {
           "n": 54,
@@ -467,11 +497,7 @@
           "type": "Audio",
           "voltage": null,
           "gpio": "GPIO1_11",
-          "alt": [
-            "SPI2_CS1",
-            "ECAP2_IN_APWM_OUT",
-            "EQEP1_A"
-          ]
+          "ball": "B20"
         },
         {
           "n": 55,
@@ -480,10 +506,7 @@
           "type": "SPI",
           "voltage": null,
           "gpio": "GPIO1_18",
-          "alt": [
-            "CP_GEMAC_CPTS0_HW1TSPUSH",
-            "EHRPWM1_B"
-          ]
+          "ball": "B13"
         },
         {
           "n": 56,
@@ -492,12 +515,7 @@
           "type": "Audio",
           "voltage": null,
           "gpio": "GPIO1_14",
-          "alt": [
-            "SPI2_CLK",
-            "UART1_TXD",
-            "EHRPWM0_B",
-            "EQEP1_I"
-          ]
+          "ball": "A20"
         },
         {
           "n": 57,
@@ -506,10 +524,7 @@
           "type": "SPI",
           "voltage": null,
           "gpio": "GPIO1_19",
-          "alt": [
-            "CP_GEMAC_CPTS0_HW2TSPUSH",
-            "EHRPWM_TZn_IN0"
-          ]
+          "ball": "B14"
         },
         {
           "n": 58,
@@ -525,10 +540,7 @@
           "type": "SPI",
           "voltage": null,
           "gpio": "GPIO1_17",
-          "alt": [
-            "CP_GEMAC_CPTS0_TS_SYNC",
-            "EHRPWM1_A"
-          ]
+          "ball": "A14"
         },
         {
           "n": 60,
@@ -553,13 +565,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_31",
-          "alt": [
-            "MCASP1_AXR3",
-            "GPMC0_FCLK_MUX",
-            "PR0_PRU0_GPO8",
-            "PR0_PRU0_GPI8",
-            "TRC_DATA6"
-          ]
+          "ball": "P25"
         },
         {
           "n": 2,
@@ -575,7 +581,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_15"
+          "gpio": "GPIO0_15",
+          "ball": "M25"
         },
         {
           "n": 4,
@@ -583,7 +590,8 @@
           "signal": "I2C1_SCL",
           "type": "I2C",
           "voltage": null,
-          "gpio": "GPIO1_28"
+          "gpio": "GPIO1_28",
+          "ball": "B17"
         },
         {
           "n": 5,
@@ -592,7 +600,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_16"
+          "gpio": "GPIO0_16",
+          "ball": "N23"
         },
         {
           "n": 6,
@@ -600,7 +609,8 @@
           "signal": "I2C1_SDA",
           "type": "I2C",
           "voltage": null,
-          "gpio": "GPIO1_29"
+          "gpio": "GPIO1_29",
+          "ball": "A17"
         },
         {
           "n": 7,
@@ -609,7 +619,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_17"
+          "gpio": "GPIO0_17",
+          "ball": "N24"
         },
         {
           "n": 8,
@@ -617,7 +628,8 @@
           "signal": "MCU_I2C0_SCL",
           "type": "I2C",
           "voltage": null,
-          "gpio": "MCU_GPIO0_17"
+          "gpio": "MCU_GPIO0_17",
+          "ball": "A8"
         },
         {
           "n": 9,
@@ -626,7 +638,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_18"
+          "gpio": "GPIO0_18",
+          "ball": "N25"
         },
         {
           "n": 10,
@@ -634,7 +647,8 @@
           "signal": "MCU_I2C0_SDA",
           "type": "I2C",
           "voltage": null,
-          "gpio": "MCU_GPIO0_18"
+          "gpio": "MCU_GPIO0_18",
+          "ball": "D10"
         },
         {
           "n": 11,
@@ -643,7 +657,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_19"
+          "gpio": "GPIO0_19",
+          "ball": "P24"
         },
         {
           "n": 12,
@@ -652,12 +667,7 @@
           "type": "SPI",
           "voltage": null,
           "gpio": "MCU_GPIO0_1",
-          "alt": [
-            "MCU_OBSCLK0",
-            "MCU_SYSCLKOUT0",
-            "MCU_EXT_REFCLK0",
-            "MCU_TIMER_IO1"
-          ]
+          "ball": "B8"
         },
         {
           "n": 13,
@@ -666,7 +676,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_20"
+          "gpio": "GPIO0_20",
+          "ball": "P22"
         },
         {
           "n": 14,
@@ -675,9 +686,7 @@
           "type": "SPI",
           "voltage": null,
           "gpio": "MCU_GPIO0_0",
-          "alt": [
-            "WKUP_TIMER_IO1"
-          ]
+          "ball": "E8"
         },
         {
           "n": 15,
@@ -686,7 +695,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_21"
+          "gpio": "GPIO0_21",
+          "ball": "P21"
         },
         {
           "n": 16,
@@ -694,7 +704,8 @@
           "signal": "MCU_SPI0_D1",
           "type": "SPI",
           "voltage": null,
-          "gpio": "MCU_GPIO0_4"
+          "gpio": "MCU_GPIO0_4",
+          "ball": "C9"
         },
         {
           "n": 17,
@@ -703,7 +714,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_22"
+          "gpio": "GPIO0_22",
+          "ball": "R23"
         },
         {
           "n": 18,
@@ -711,7 +723,8 @@
           "signal": "MCU_SPI0_D0",
           "type": "SPI",
           "voltage": null,
-          "gpio": "MCU_GPIO0_3"
+          "gpio": "MCU_GPIO0_3",
+          "ball": "D9"
         },
         {
           "n": 19,
@@ -720,7 +733,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_23"
+          "gpio": "GPIO0_23",
+          "ball": "R24"
         },
         {
           "n": 20,
@@ -728,7 +742,8 @@
           "signal": "MCU_SPI0_CLK",
           "type": "SPI",
           "voltage": null,
-          "gpio": "MCU_GPIO0_2"
+          "gpio": "MCU_GPIO0_2",
+          "ball": "A7"
         },
         {
           "n": 21,
@@ -737,7 +752,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_24"
+          "gpio": "GPIO0_24",
+          "ball": "R25"
         },
         {
           "n": 22,
@@ -745,7 +761,8 @@
           "signal": "MCU_UART0_RXD",
           "type": "UART",
           "voltage": null,
-          "gpio": "MCU_GPIO0_5"
+          "gpio": "MCU_GPIO0_5",
+          "ball": "B5"
         },
         {
           "n": 23,
@@ -754,7 +771,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_25"
+          "gpio": "GPIO0_25",
+          "ball": "T25"
         },
         {
           "n": 24,
@@ -762,7 +780,8 @@
           "signal": "MCU_UART0_TXD",
           "type": "UART",
           "voltage": null,
-          "gpio": "MCU_GPIO0_6"
+          "gpio": "MCU_GPIO0_6",
+          "ball": "A5"
         },
         {
           "n": 25,
@@ -771,7 +790,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_26"
+          "gpio": "GPIO0_26",
+          "ball": "R21"
         },
         {
           "n": 26,
@@ -780,10 +800,7 @@
           "type": "UART",
           "voltage": null,
           "gpio": "MCU_GPIO0_7",
-          "alt": [
-            "MCU_TIMER_IO0",
-            "MCU_SPI1_D0"
-          ]
+          "ball": "A6"
         },
         {
           "n": 27,
@@ -792,7 +809,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_27"
+          "gpio": "GPIO0_27",
+          "ball": "T22"
         },
         {
           "n": 28,
@@ -801,10 +819,7 @@
           "type": "UART",
           "voltage": null,
           "gpio": "MCU_GPIO0_8",
-          "alt": [
-            "MCU_TIMER_IO1",
-            "MCU_SPI1_D1"
-          ]
+          "ball": "B6"
         },
         {
           "n": 29,
@@ -813,7 +828,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_28"
+          "gpio": "GPIO0_28",
+          "ball": "T24"
         },
         {
           "n": 30,
@@ -822,10 +838,7 @@
           "type": "CAN",
           "voltage": null,
           "gpio": "MCU_GPIO0_14",
-          "alt": [
-            "MCU_TIMER_IO0",
-            "MCU_SPI1_CS3"
-          ]
+          "ball": "B3"
         },
         {
           "n": 31,
@@ -834,7 +847,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_29"
+          "gpio": "GPIO0_29",
+          "ball": "U25"
         },
         {
           "n": 32,
@@ -843,10 +857,7 @@
           "type": "CAN",
           "voltage": null,
           "gpio": "MCU_GPIO0_13",
-          "alt": [
-            "WKUP_TIMER_IO0",
-            "MCU_SPI0_CS3"
-          ]
+          "ball": "D6"
         },
         {
           "n": 33,
@@ -855,7 +866,8 @@
           "type": "Other",
           "voltage": null,
           "note": "Processor boot strap. Verify the boot configuration before driving.",
-          "gpio": "GPIO0_30"
+          "gpio": "GPIO0_30",
+          "ball": "U24"
         },
         {
           "n": 34,
@@ -864,12 +876,7 @@
           "type": "CAN",
           "voltage": null,
           "gpio": "MCU_GPIO0_16",
-          "alt": [
-            "MCU_TIMER_IO3",
-            "MCU_SPI0_CS2",
-            "MCU_SPI1_CS2",
-            "MCU_SPI1_CLK"
-          ]
+          "ball": "D4"
         },
         {
           "n": 35,
@@ -878,12 +885,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_41",
-          "alt": [
-            "MCASP2_AXR14",
-            "PR0_PRU0_GPO17",
-            "PR0_PRU0_GPI17",
-            "TRC_DATA15"
-          ]
+          "ball": "M21"
         },
         {
           "n": 36,
@@ -892,11 +894,7 @@
           "type": "CAN",
           "voltage": null,
           "gpio": "MCU_GPIO0_15",
-          "alt": [
-            "MCU_TIMER_IO2",
-            "MCU_SPI1_CS1",
-            "MCU_EXT_REFCLK0"
-          ]
+          "ball": "E5"
         },
         {
           "n": 37,
@@ -905,14 +903,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_42",
-          "alt": [
-            "PR0_PRU1_GPO16",
-            "PR0_PRU1_GPI16",
-            "MCASP2_AXR15",
-            "PR0_PRU0_GPO18",
-            "PR0_PRU0_GPI18",
-            "TRC_DATA16"
-          ]
+          "ball": "L21"
         },
         {
           "n": 38,
@@ -920,7 +911,8 @@
           "signal": "WKUP_I2C0_SCL",
           "type": "I2C",
           "voltage": null,
-          "gpio": "MCU_GPIO0_19"
+          "gpio": "MCU_GPIO0_19",
+          "ball": "B9"
         },
         {
           "n": 39,
@@ -929,15 +921,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_43",
-          "alt": [
-            "I2C2_SCL",
-            "MCASP1_AXR4",
-            "UART4_RXD",
-            "PR0_PRU0_GPO19",
-            "PR0_PRU0_GPI19",
-            "TRC_DATA17",
-            "MCASP1_AFSR"
-          ]
+          "ball": "K22"
         },
         {
           "n": 40,
@@ -945,7 +929,8 @@
           "signal": "WKUP_I2C0_SDA",
           "type": "I2C",
           "voltage": null,
-          "gpio": "MCU_GPIO0_20"
+          "gpio": "MCU_GPIO0_20",
+          "ball": "A9"
         },
         {
           "n": 41,
@@ -954,14 +939,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_44",
-          "alt": [
-            "I2C2_SDA",
-            "GPMC0_A20",
-            "UART4_TXD",
-            "MCASP1_AXR5",
-            "TRC_DATA18",
-            "MCASP1_ACLKR"
-          ]
+          "ball": "K24"
         },
         {
           "n": 42,
@@ -970,9 +948,7 @@
           "type": "UART",
           "voltage": null,
           "gpio": "MCU_GPIO0_9",
-          "alt": [
-            "MCU_SPI0_CS2"
-          ]
+          "ball": "B4"
         },
         {
           "n": 43,
@@ -988,9 +964,7 @@
           "type": "UART",
           "voltage": null,
           "gpio": "MCU_GPIO0_10",
-          "alt": [
-            "MCU_SPI1_CS2"
-          ]
+          "ball": "C5"
         },
         {
           "n": 45,
@@ -999,12 +973,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_35",
-          "alt": [
-            "MCASP1_ACLKX",
-            "PR0_PRU0_GPO12",
-            "PR0_PRU0_GPI12",
-            "TRC_DATA10"
-          ]
+          "ball": "M24"
         },
         {
           "n": 46,
@@ -1013,10 +982,7 @@
           "type": "UART",
           "voltage": null,
           "gpio": "MCU_GPIO0_12",
-          "alt": [
-            "WKUP_TIMER_IO1",
-            "MCU_SPI1_CLK"
-          ]
+          "ball": "A4"
         },
         {
           "n": 47,
@@ -1025,12 +991,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_36",
-          "alt": [
-            "MCASP2_AXR12",
-            "PR0_PRU0_GPO13",
-            "PR0_PRU0_GPI13",
-            "TRC_DATA11"
-          ]
+          "ball": "N20"
         },
         {
           "n": 48,
@@ -1039,10 +1000,7 @@
           "type": "UART",
           "voltage": null,
           "gpio": "MCU_GPIO0_11",
-          "alt": [
-            "WKUP_TIMER_IO0",
-            "MCU_SPI1_CS0"
-          ]
+          "ball": "C6"
         },
         {
           "n": 49,
@@ -1051,14 +1009,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_40",
-          "alt": [
-            "PR0_ECAP0_IN_APWM_OUT",
-            "MCASP2_AXR13",
-            "PR0_PRU0_GPO16",
-            "PR0_PRU0_GPI16",
-            "TRC_DATA14",
-            "EQEP2_S"
-          ]
+          "ball": "M22"
         },
         {
           "n": 50,
@@ -1074,19 +1025,15 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_37",
-          "alt": [
-            "MCASP1_AFSX",
-            "PR0_PRU0_GPO14",
-            "PR0_PRU0_GPI14",
-            "TRC_DATA12"
-          ]
+          "ball": "U23"
         },
         {
           "n": 52,
           "label": "PORZ_OUT",
           "signal": "PORZ_OUT",
           "type": "Other",
-          "voltage": null
+          "voltage": null,
+          "ball": "E21"
         },
         {
           "n": 53,
@@ -1095,12 +1042,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_38",
-          "alt": [
-            "VOUT0_EXTPCLKIN",
-            "GPMC0_A21",
-            "UART6_RXD",
-            "EQEP2_I"
-          ]
+          "ball": "V25"
         },
         {
           "n": 54,
@@ -1108,7 +1050,8 @@
           "signal": "WKUP_CLKOUT0",
           "type": "Other",
           "voltage": null,
-          "gpio": "MCU_GPIO0_23"
+          "gpio": "MCU_GPIO0_23",
+          "ball": "A12"
         },
         {
           "n": 55,
@@ -1117,14 +1060,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_39",
-          "alt": [
-            "AUDIO_EXT_REFCLK1",
-            "GPMC0_A22",
-            "UART6_TXD",
-            "PR0_PRU0_GPO15",
-            "PR0_PRU0_GPI15",
-            "TRC_DATA13"
-          ]
+          "ball": "K25"
         },
         {
           "n": 56,
@@ -1132,7 +1068,8 @@
           "signal": "MCU_RESETSTATZ",
           "type": "Other",
           "voltage": null,
-          "gpio": "MCU_GPIO0_21"
+          "gpio": "MCU_GPIO0_21",
+          "ball": "B12"
         },
         {
           "n": 57,
@@ -1141,12 +1078,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_33",
-          "alt": [
-            "MCASP1_AXR1",
-            "PR0_PRU0_GPO10",
-            "PR0_PRU0_GPI10",
-            "TRC_DATA8"
-          ]
+          "ball": "L24"
         },
         {
           "n": 58,
@@ -1154,7 +1086,8 @@
           "signal": "EXT_REFCLK1",
           "type": "Other",
           "voltage": null,
-          "gpio": "GPIO1_30"
+          "gpio": "GPIO1_30",
+          "ball": "A18"
         },
         {
           "n": 59,
@@ -1163,12 +1096,7 @@
           "type": "Other",
           "voltage": null,
           "gpio": "GPIO0_34",
-          "alt": [
-            "MCASP1_AXR0",
-            "PR0_PRU0_GPO11",
-            "PR0_PRU0_GPI11",
-            "TRC_DATA9"
-          ]
+          "ball": "L25"
         },
         {
           "n": 60,
@@ -1432,7 +1360,8 @@
           "signal": "I2C1_SCL",
           "type": "I2C",
           "voltage": null,
-          "gpio": "GPIO1_28"
+          "gpio": "GPIO1_28",
+          "ball": "B17"
         },
         {
           "n": 5,
@@ -1440,7 +1369,8 @@
           "signal": "I2C1_SDA",
           "type": "I2C",
           "voltage": null,
-          "gpio": "GPIO1_29"
+          "gpio": "GPIO1_29",
+          "ball": "A17"
         },
         {
           "n": 6,
@@ -1981,7 +1911,8 @@
           "signal": "I2C1_SCL",
           "type": "I2C",
           "voltage": null,
-          "gpio": "GPIO1_28"
+          "gpio": "GPIO1_28",
+          "ball": "B17"
         },
         {
           "n": 21,
@@ -1989,7 +1920,8 @@
           "signal": "I2C1_SDA",
           "type": "I2C",
           "voltage": null,
-          "gpio": "GPIO1_29"
+          "gpio": "GPIO1_29",
+          "ball": "A17"
         },
         {
           "n": 22,

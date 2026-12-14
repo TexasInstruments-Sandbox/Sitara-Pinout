@@ -1,4 +1,5 @@
 {
+  "processor": "am57",
   "description": "PCM-057 with AM572x reference, PCB 1428.3. Cross-check later revisions. For AM571x differences see section 2.1.",
   "sources": [
     {
@@ -38,7 +39,8 @@
           "label": "CAN1_TX",
           "type": "CAN",
           "signal": "X_CAN1_TX",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "G20"
         },
         {
           "n": "B2",
@@ -52,7 +54,8 @@
           "label": "QSPI1_RTCLK",
           "type": "SPI",
           "signal": "X_QSPI1_RTCLK",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "R3"
         },
         {
           "n": "B3",
@@ -73,42 +76,48 @@
           "label": "QSPI1_SCLK",
           "type": "SPI",
           "signal": "X_QSPI1_SCLK",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "R2"
         },
         {
           "n": "A5",
           "label": "QSPI1_D3",
           "type": "SPI",
           "signal": "X_QSPI1_D3",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "T2"
         },
         {
           "n": "B5",
           "label": "QSPI1_CS0",
           "type": "SPI",
           "signal": "X_QSPI1_CS0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "P2"
         },
         {
           "n": "A6",
           "label": "QSPI1_D2",
           "type": "SPI",
           "signal": "X_QSPI1_D2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "U2"
         },
         {
           "n": "B6",
           "label": "QSPI1_CS1",
           "type": "SPI",
           "signal": "X_QSPI1_CS1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "P1"
         },
         {
           "n": "A7",
           "label": "QSPI1_D0",
           "type": "SPI",
           "signal": "X_QSPI1_D0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "U1"
         },
         {
           "n": "B7",
@@ -122,14 +131,16 @@
           "label": "QSPI1_D1",
           "type": "SPI",
           "signal": "X_QSPI1_D1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "P3"
         },
         {
           "n": "B8",
           "label": "GPMC_BEN0",
           "type": "Other",
           "signal": "X_GPMC_BEN0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "N6"
         },
         {
           "n": "A9",
@@ -143,7 +154,8 @@
           "label": "GPMC_BEN1",
           "type": "Other",
           "signal": "X_GPMC_BEN1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "M4"
         },
         {
           "n": "A10",
@@ -151,16 +163,15 @@
           "type": "Other",
           "signal": "X_GPMC_AD4/SYSBOOT4",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT4"
-          ]
+          "ball": "L6"
         },
         {
           "n": "B10",
           "label": "GPMC_CLK",
           "type": "Other",
           "signal": "X_GPMC_CLK",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "P7"
         },
         {
           "n": "A11",
@@ -168,16 +179,15 @@
           "type": "Other",
           "signal": "X_GPMC_AD5/SYSBOOT5",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT5"
-          ]
+          "ball": "L4"
         },
         {
           "n": "B11",
           "label": "GPMC_CS0",
           "type": "Other",
           "signal": "X_GPMC_CS0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "T1"
         },
         {
           "n": "A12",
@@ -185,9 +195,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD6/SYSBOOT6",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT6"
-          ]
+          "ball": "L3"
         },
         {
           "n": "B12",
@@ -202,9 +210,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD7/SYSBOOT7",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT7"
-          ]
+          "ball": "L2"
         },
         {
           "n": "B13",
@@ -212,9 +218,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD0/SYSBOOT0",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT0"
-          ]
+          "ball": "M6"
         },
         {
           "n": "A14",
@@ -229,9 +233,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD1/SYSBOOT1",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT1"
-          ]
+          "ball": "M2"
         },
         {
           "n": "A15",
@@ -239,9 +241,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD12/SYSBOOT12",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT12"
-          ]
+          "ball": "H1"
         },
         {
           "n": "B15",
@@ -249,9 +249,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD2/SYSBOOT2",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT2"
-          ]
+          "ball": "L5"
         },
         {
           "n": "A16",
@@ -259,9 +257,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD13/SYSBOOT13",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT13"
-          ]
+          "ball": "J3"
         },
         {
           "n": "B16",
@@ -269,9 +265,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD3/SYSBOOT3",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT3"
-          ]
+          "ball": "M1"
         },
         {
           "n": "A17",
@@ -279,9 +273,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD14/SYSBOOT14",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT14"
-          ]
+          "ball": "H2"
         },
         {
           "n": "B17",
@@ -296,9 +288,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD15/SYSBOOT15",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT15"
-          ]
+          "ball": "H3"
         },
         {
           "n": "B18",
@@ -306,9 +296,7 @@
           "type": "Other",
           "signal": "X_GPMC_AD8/SYSBOOT8",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT8"
-          ]
+          "ball": "L1"
         },
         {
           "n": "A19",
@@ -323,16 +311,15 @@
           "type": "Other",
           "signal": "X_GPMC_AD9/SYSBOOT9",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT9"
-          ]
+          "ball": "K2"
         },
         {
           "n": "A20",
           "label": "GPMC_ADVN_ALE",
           "type": "Other",
           "signal": "X_GPMC_ADVN_ALE",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "N1"
         },
         {
           "n": "B20",
@@ -340,16 +327,15 @@
           "type": "Other",
           "signal": "X_GPMC_AD10/SYSBOOT10",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT10"
-          ]
+          "ball": "J1"
         },
         {
           "n": "A21",
           "label": "GPMC_OEN_REN",
           "type": "Other",
           "signal": "X_GPMC_OEN_REN",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "M5"
         },
         {
           "n": "B21",
@@ -357,16 +343,15 @@
           "type": "Other",
           "signal": "X_GPMC_AD11/SYSBOOT11",
           "voltage": "3.3 V",
-          "alt": [
-            "SYSBOOT11"
-          ]
+          "ball": "J2"
         },
         {
           "n": "A22",
           "label": "GPMC_WAIT0",
           "type": "Other",
           "signal": "X_GPMC_WAIT0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "N2"
         },
         {
           "n": "B22",
@@ -380,7 +365,8 @@
           "label": "GPMC_WEN",
           "type": "Other",
           "signal": "X_GPMC_WEN",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "M3"
         },
         {
           "n": "B23",
@@ -408,35 +394,40 @@
           "label": "RGMII1_TXD3",
           "type": "Other",
           "signal": "X_RGMII1_TXD3",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C3"
         },
         {
           "n": "B25",
           "label": "RGMII1_TXC",
           "type": "Other",
           "signal": "X_RGMII1_TXC",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "D5"
         },
         {
           "n": "A26",
           "label": "RGMII1_TXD2",
           "type": "Other",
           "signal": "X_RGMII1_TXD2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C4"
         },
         {
           "n": "B26",
           "label": "RGMII1_TXCTL",
           "type": "Other",
           "signal": "X_RGMII1_TXCTL",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C2"
         },
         {
           "n": "A27",
           "label": "RGMII1_TXD1",
           "type": "Other",
           "signal": "X_RGMII1_TXD1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "B2"
         },
         {
           "n": "B27",
@@ -450,14 +441,16 @@
           "label": "RGMII1_TXD0",
           "type": "Other",
           "signal": "X_RGMII1_TXD0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "D6"
         },
         {
           "n": "B28",
           "label": "RGMII1_RXC",
           "type": "Other",
           "signal": "X_RGMII1_RXC",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C5"
         },
         {
           "n": "A29",
@@ -471,35 +464,40 @@
           "label": "RGMII1_RXCTL",
           "type": "Other",
           "signal": "X_RGMII1_RXCTL",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "A3"
         },
         {
           "n": "A30",
           "label": "RGMII1_RXD1",
           "type": "Other",
           "signal": "X_RGMII1_RXD1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "B5"
         },
         {
           "n": "B30",
           "label": "RGMII1_RXD3",
           "type": "Other",
           "signal": "X_RGMII1_RXD3",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "B3"
         },
         {
           "n": "A31",
           "label": "RGMII1_RXD0",
           "type": "Other",
           "signal": "X_RGMII1_RXD0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "A4"
         },
         {
           "n": "B31",
           "label": "RGMII1_RXD2",
           "type": "Other",
           "signal": "X_RGMII1_RXD2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "B4"
         },
         {
           "n": "A32",
@@ -667,7 +665,8 @@
           "label": "MCASP2_ACLKX",
           "type": "Audio",
           "signal": "X_MCASP2_ACLKX",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "A19"
         },
         {
           "n": "A44",
@@ -681,21 +680,24 @@
           "label": "MCASP2_AXR2",
           "type": "Audio",
           "signal": "X_MCASP2_AXR2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C15"
         },
         {
           "n": "A45",
           "label": "WAKEUP2",
           "type": "Other",
           "signal": "X_WAKEUP2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AB16"
         },
         {
           "n": "B45",
           "label": "MCASP2_AXR3",
           "type": "Audio",
           "signal": "X_MCASP2_AXR3",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "A16"
         },
         {
           "n": "A46",
@@ -703,14 +705,16 @@
           "type": "GPIO",
           "signal": "X_GPIO4_3",
           "voltage": "3.3 V",
-          "gpio": "GPIO4_3"
+          "gpio": "GPIO4_3",
+          "ball": "D1"
         },
         {
           "n": "B46",
           "label": "MCASP2_FSX",
           "type": "Audio",
           "signal": "X_MCASP2_FSX",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "A18"
         },
         {
           "n": "A47",
@@ -718,7 +722,8 @@
           "type": "GPIO",
           "signal": "X_GPIO4_19",
           "voltage": "3.3 V",
-          "gpio": "GPIO4_19"
+          "gpio": "GPIO4_19",
+          "ball": "D11"
         },
         {
           "n": "B47",
@@ -732,7 +737,8 @@
           "label": "XREF_CLK3",
           "type": "Other",
           "signal": "X_XREF_CLK3",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C23"
         },
         {
           "n": "B48",
@@ -761,7 +767,8 @@
           "type": "GPIO",
           "signal": "X_GPIO1_26",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_26"
+          "gpio": "GPIO1_26",
+          "ball": "P6"
         },
         {
           "n": "B50",
@@ -776,7 +783,8 @@
           "type": "GPIO",
           "signal": "X_GPIO1_27",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_27"
+          "gpio": "GPIO1_27",
+          "ball": "R9"
         },
         {
           "n": "B51",
@@ -791,7 +799,8 @@
           "type": "GPIO",
           "signal": "X_GPIO1_28",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_28"
+          "gpio": "GPIO1_28",
+          "ball": "R5"
         },
         {
           "n": "B52",
@@ -806,7 +815,8 @@
           "type": "GPIO",
           "signal": "X_GPIO1_29",
           "voltage": "3.3 V",
-          "gpio": "GPIO1_29"
+          "gpio": "GPIO1_29",
+          "ball": "P5"
         },
         {
           "n": "B53",
@@ -814,7 +824,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_3",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_3"
+          "gpio": "GPIO8_3",
+          "ball": "G11"
         },
         {
           "n": "A54",
@@ -829,7 +840,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_4",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_4"
+          "gpio": "GPIO8_4",
+          "ball": "E9"
         },
         {
           "n": "A55",
@@ -837,7 +849,8 @@
           "type": "GPIO",
           "signal": "X_GPIO2_2",
           "voltage": "3.3 V",
-          "gpio": "GPIO2_2"
+          "gpio": "GPIO2_2",
+          "ball": "P4"
         },
         {
           "n": "B55",
@@ -845,7 +858,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_5",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_5"
+          "gpio": "GPIO8_5",
+          "ball": "F9"
         },
         {
           "n": "A56",
@@ -853,7 +867,8 @@
           "type": "GPIO",
           "signal": "X_GPIO7_5",
           "voltage": "3.3 V",
-          "gpio": "GPIO7_5"
+          "gpio": "GPIO7_5",
+          "ball": "T6"
         },
         {
           "n": "B56",
@@ -861,7 +876,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_6",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_6"
+          "gpio": "GPIO8_6",
+          "ball": "F8"
         },
         {
           "n": "A57",
@@ -869,7 +885,8 @@
           "type": "GPIO",
           "signal": "X_GPIO6_4",
           "voltage": "3.3 V",
-          "gpio": "GPIO6_4"
+          "gpio": "GPIO6_4",
+          "ball": "A13"
         },
         {
           "n": "B57",
@@ -884,7 +901,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_2",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_2"
+          "gpio": "GPIO8_2",
+          "ball": "F10"
         },
         {
           "n": "B58",
@@ -892,7 +910,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_7",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_7"
+          "gpio": "GPIO8_7",
+          "ball": "E7"
         },
         {
           "n": "A59",
@@ -907,7 +926,8 @@
           "type": "GPIO",
           "signal": "X_GPIO4_20",
           "voltage": "3.3 V",
-          "gpio": "GPIO4_20"
+          "gpio": "GPIO4_20",
+          "ball": "B10"
         },
         {
           "n": "A60",
@@ -915,7 +935,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_20",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_20"
+          "gpio": "GPIO8_20",
+          "ball": "C9"
         },
         {
           "n": "B60",
@@ -923,7 +944,8 @@
           "type": "GPIO",
           "signal": "X_GPIO4_21",
           "voltage": "3.3 V",
-          "gpio": "GPIO4_21"
+          "gpio": "GPIO4_21",
+          "ball": "B11"
         },
         {
           "n": "A61",
@@ -931,7 +953,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_21",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_21"
+          "gpio": "GPIO8_21",
+          "ball": "A9"
         },
         {
           "n": "B61",
@@ -939,7 +962,8 @@
           "type": "GPIO",
           "signal": "X_GPIO4_22",
           "voltage": "3.3 V",
-          "gpio": "GPIO4_22"
+          "gpio": "GPIO4_22",
+          "ball": "C11"
         },
         {
           "n": "A62",
@@ -947,7 +971,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_22",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_22"
+          "gpio": "GPIO8_22",
+          "ball": "B9"
         },
         {
           "n": "B62",
@@ -962,7 +987,8 @@
           "type": "GPIO",
           "signal": "X_GPIO8_23",
           "voltage": "3.3 V",
-          "gpio": "GPIO8_23"
+          "gpio": "GPIO8_23",
+          "ball": "A10"
         },
         {
           "n": "B63",
@@ -1144,7 +1170,8 @@
           "label": "XREF_CLK0",
           "type": "Other",
           "signal": "X_XREF_CLK0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "D18"
         },
         {
           "n": "B76",
@@ -1158,7 +1185,8 @@
           "label": "JTAG_TMS",
           "type": "JTAG",
           "signal": "X_JTAG_TMS",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "F18"
         },
         {
           "n": "B77",
@@ -1172,14 +1200,16 @@
           "label": "JTAG_TRSTn",
           "type": "JTAG",
           "signal": "X_JTAG_TRSTn",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "D20"
         },
         {
           "n": "B78",
           "label": "JTAG_TCLK",
           "type": "JTAG",
           "signal": "X_JTAG_TCLK",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "E20"
         },
         {
           "n": "A79",
@@ -1193,21 +1223,24 @@
           "label": "JTAG_TDI",
           "type": "JTAG",
           "signal": "X_JTAG_TDI",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "D23"
         },
         {
           "n": "A80",
           "label": "JTAG_RTCK",
           "type": "JTAG",
           "signal": "X_JTAG_RTCK",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "E18"
         },
         {
           "n": "B80",
           "label": "JTAG_TDO",
           "type": "JTAG",
           "signal": "X_JTAG_TDO",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "F19"
         }
       ],
       "note": "0.5 mm pitch. See the module pinout drawing in the hardware manual.",
@@ -1363,7 +1396,8 @@
           "label": "MMC1_CLK",
           "type": "Other",
           "signal": "X_MMC1_CLK",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "W6"
         },
         {
           "n": "B11",
@@ -1377,14 +1411,16 @@
           "label": "MMC1_CMD",
           "type": "Other",
           "signal": "X_MMC1_CMD",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "Y6"
         },
         {
           "n": "B12",
           "label": "MMC1_DAT0",
           "type": "Other",
           "signal": "X_MMC1_DAT0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AA6"
         },
         {
           "n": "A13",
@@ -1398,7 +1434,8 @@
           "label": "MMC1_DAT1",
           "type": "Other",
           "signal": "X_MMC1_DAT1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "Y4"
         },
         {
           "n": "A14",
@@ -1412,7 +1449,8 @@
           "label": "MMC1_DAT2",
           "type": "Other",
           "signal": "X_MMC1_DAT2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AA5"
         },
         {
           "n": "A15",
@@ -1426,14 +1464,16 @@
           "label": "MMC1_DAT3",
           "type": "Other",
           "signal": "X_MMC1_DAT3",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "Y3"
         },
         {
           "n": "A16",
           "label": "I2C1_SCL",
           "type": "I2C",
           "signal": "X_I2C1_SCL",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C20"
         },
         {
           "n": "B16",
@@ -1447,7 +1487,8 @@
           "label": "I2C1_SDA",
           "type": "I2C",
           "signal": "X_I2C1_SDA",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C21"
         },
         {
           "n": "B17",
@@ -1461,7 +1502,8 @@
           "label": "USB1_DM",
           "type": "Other",
           "signal": "X_USB1_DM",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AC12"
         },
         {
           "n": "B18",
@@ -1475,7 +1517,8 @@
           "label": "USB1_DP",
           "type": "Other",
           "signal": "X_USB1_DP",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AD12"
         },
         {
           "n": "B19",
@@ -1503,7 +1546,8 @@
           "label": "USB_TXN0",
           "type": "Other",
           "signal": "X_USB_TXN0",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AC11"
         },
         {
           "n": "B21",
@@ -1517,7 +1561,8 @@
           "label": "USB_TXP0",
           "type": "Other",
           "signal": "X_USB_TXP0",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AD11"
         },
         {
           "n": "B22",
@@ -1538,28 +1583,32 @@
           "label": "PCIE_RXN0",
           "type": "Other",
           "signal": "X_PCIE_RXN0",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AG13"
         },
         {
           "n": "A24",
           "label": "USB_RXP0",
           "type": "Other",
           "signal": "X_USB_RXP0",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AE12"
         },
         {
           "n": "B24",
           "label": "PCIE_RXP0",
           "type": "Other",
           "signal": "X_PCIE_RXP0",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AH13"
         },
         {
           "n": "A25",
           "label": "USB_RXN0",
           "type": "Other",
           "signal": "X_USB_RXN0",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AF12"
         },
         {
           "n": "B25",
@@ -1580,28 +1629,32 @@
           "label": "PCIE_TXN0",
           "type": "Other",
           "signal": "X_PCIE_TXN0",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AG14"
         },
         {
           "n": "A27",
           "label": "USB2_DM",
           "type": "Other",
           "signal": "X_USB2_DM",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AF11"
         },
         {
           "n": "B27",
           "label": "PCIE_TXP0",
           "type": "Other",
           "signal": "X_PCIE_TXP0",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AH14"
         },
         {
           "n": "A28",
           "label": "USB2_DP",
           "type": "Other",
           "signal": "X_USB2_DP",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AE11"
         },
         {
           "n": "B28",
@@ -1615,28 +1668,32 @@
           "label": "USB2_DRVVBUS",
           "type": "Other",
           "signal": "X_USB2_DRVVBUS",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AC10"
         },
         {
           "n": "B29",
           "label": "PCIE_TXN1",
           "type": "Other",
           "signal": "X_PCIE_TXN1",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AG12"
         },
         {
           "n": "A30",
           "label": "USB1_DRVVBUS",
           "type": "Other",
           "signal": "X_USB1_DRVVBUS",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AB10"
         },
         {
           "n": "B30",
           "label": "PCIE_TXP1",
           "type": "Other",
           "signal": "X_PCIE_TXP1",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AH12"
         },
         {
           "n": "A31",
@@ -1664,7 +1721,8 @@
           "label": "PCIE_RXN1",
           "type": "Other",
           "signal": "X_PCIE_RXN1",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AG11"
         },
         {
           "n": "A33",
@@ -1678,7 +1736,8 @@
           "label": "PCIE_RXP1",
           "type": "Other",
           "signal": "X_PCIE_RXP1",
-          "voltage": "Differential"
+          "voltage": "Differential",
+          "ball": "AH11"
         },
         {
           "n": "A34",
@@ -1748,7 +1807,8 @@
           "label": "MMC3_CLK",
           "type": "Other",
           "signal": "X_MMC3_CLK",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AD4"
         },
         {
           "n": "A39",
@@ -1762,7 +1822,8 @@
           "label": "MMC3_CMD",
           "type": "Other",
           "signal": "X_MMC3_CMD",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AC4"
         },
         {
           "n": "A40",
@@ -1776,63 +1837,72 @@
           "label": "MMC3_DAT0",
           "type": "Other",
           "signal": "X_MMC3_DAT0",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AC7"
         },
         {
           "n": "A41",
           "label": "MCASP1_ACLKX",
           "type": "Audio",
           "signal": "X_MCASP1_ACLKX",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C14"
         },
         {
           "n": "B41",
           "label": "MMC3_DAT1",
           "type": "Other",
           "signal": "X_MMC3_DAT1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AC6"
         },
         {
           "n": "A42",
           "label": "MCASP1_AXR14",
           "type": "Audio",
           "signal": "X_MCASP1_AXR14",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "G14"
         },
         {
           "n": "B42",
           "label": "MMC3_DAT2",
           "type": "Other",
           "signal": "X_MMC3_DAT2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AC9"
         },
         {
           "n": "A43",
           "label": "MCASP1_AXR15",
           "type": "Audio",
           "signal": "X_MCASP1_AXR15",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "F14"
         },
         {
           "n": "B43",
           "label": "MMC3_DAT3",
           "type": "Other",
           "signal": "X_MMC3_DAT3",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AC3"
         },
         {
           "n": "A44",
           "label": "MCASP1_FSX",
           "type": "Audio",
           "signal": "X_MCASP1_FSX",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "D14"
         },
         {
           "n": "B44",
           "label": "MMC3_DAT4",
           "type": "Other",
           "signal": "X_MMC3_DAT4",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AC8"
         },
         {
           "n": "A45",
@@ -1846,42 +1916,48 @@
           "label": "MMC3_DAT5",
           "type": "Other",
           "signal": "X_MMC3_DAT5",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AD6"
         },
         {
           "n": "A46",
           "label": "XREF_CLK1",
           "type": "Other",
           "signal": "X_XREF_CLK1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "E17"
         },
         {
           "n": "B46",
           "label": "MMC3_DAT6",
           "type": "Other",
           "signal": "X_MMC3_DAT6",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AB8"
         },
         {
           "n": "A47",
           "label": "XREF_CLK2",
           "type": "Other",
           "signal": "X_XREF_CLK2",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "B26"
         },
         {
           "n": "B47",
           "label": "MMC3_DAT7",
           "type": "Other",
           "signal": "X_MMC3_DAT7",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AB5"
         },
         {
           "n": "A48",
           "label": "WAKEUP1",
           "type": "Other",
           "signal": "X_WAKEUP1",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "AC17"
         },
         {
           "n": "B48",
@@ -1896,7 +1972,8 @@
           "type": "GPIO",
           "signal": "X_GPIO4_23",
           "voltage": "3.3 V",
-          "gpio": "GPIO4_23"
+          "gpio": "GPIO4_23",
+          "ball": "E11"
         },
         {
           "n": "B49",
@@ -2027,7 +2104,8 @@
           "label": "HDMI1_DDC_SDA",
           "type": "Other",
           "signal": "X_HDMI1_DDC_SDA",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "F17"
         },
         {
           "n": "A58",
@@ -2041,7 +2119,8 @@
           "label": "HDMI1_DDC_SCL",
           "type": "Other",
           "signal": "X_HDMI1_DDC_SCL",
-          "voltage": "3.3 V"
+          "voltage": "3.3 V",
+          "ball": "C25"
         },
         {
           "n": "A59",

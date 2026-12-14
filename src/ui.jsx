@@ -195,8 +195,10 @@ export function Masthead({ shareURL }) {
             wiring.
           </p>
           <p>
-            Mux modes are processor options. Switches, buffers and software can limit which ones work. When
-            two balls share a contact, compare their columns and enable only one output.
+            The mode beside a signal is the processor setting for that function. Open Mux modes to see
+            the alternatives on each ball. Fixed connections have no selectable mode. This tool cannot
+            read the active configuration. Board routing and software can limit which modes work.
+            When two balls share a contact, compare their columns and enable only one output.
           </p>
           <h3>Share or print</h3>
           <p>

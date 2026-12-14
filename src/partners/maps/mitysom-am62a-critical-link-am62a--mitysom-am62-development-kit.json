@@ -1,4 +1,5 @@
 {
+  "processor": "am62a",
   "description": "J9 on the common AM62 / AM62A / AM62P development board. Check the fitted module and board revision before connecting a probe.",
   "sources": [
     {
@@ -12,6 +13,10 @@
     {
       "title": "Reference image",
       "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62x-A-P-Development-Kit-900x600-1.png"
+    },
+    {
+      "title": "Critical Link · AM62A module datasheet",
+      "url": "https://www.criticallink.com/wp-content/uploads/MitySOM-AM62A_Datasheet.pdf"
     }
   ],
   "headers": [
@@ -25,7 +30,8 @@
           "signal": "TMS",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 230"
+          "contact": "SoM 230",
+          "ball": "B14"
         },
         {
           "n": 2,
@@ -33,7 +39,8 @@
           "signal": "TRST_N",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 234"
+          "contact": "SoM 234",
+          "ball": "F15"
         },
         {
           "n": 3,
@@ -41,7 +48,8 @@
           "signal": "TDI",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 232"
+          "contact": "SoM 232",
+          "ball": "A16"
         },
         {
           "n": 4,
@@ -70,7 +78,8 @@
           "signal": "TDO",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 224"
+          "contact": "SoM 224",
+          "ball": "C14"
         },
         {
           "n": 8,
@@ -99,7 +108,8 @@
           "signal": "TCK",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 236"
+          "contact": "SoM 236",
+          "ball": "A14"
         },
         {
           "n": 12,
@@ -114,7 +124,8 @@
           "signal": "EMU0",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 222"
+          "contact": "SoM 222",
+          "ball": "C13"
         },
         {
           "n": 14,
@@ -122,7 +133,8 @@
           "signal": "EMU1",
           "type": "JTAG",
           "voltage": "3.3 V",
-          "contact": "SoM 228"
+          "contact": "SoM 228",
+          "ball": "E10"
         },
         {
           "n": 15,

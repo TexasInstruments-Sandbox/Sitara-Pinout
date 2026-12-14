@@ -1,4 +1,5 @@
 {
+  "processor": "am67",
   "description": "Socketed TQMa67xx only. This map does not describe the soldered LGA variant.",
   "sources": [
     {

@@ -1,4 +1,5 @@
 {
+  "processor": "am62l",
   "description": "Partial contact list. Unlisted contacts have no verified assignment. Digital logic defaults to 1.8 V.",
   "sources": [
     {
@@ -43,9 +44,7 @@
           "signal": "UART1_RXD",
           "voltage": "1.8 V",
           "note": "Processor pad MCASP0_AFSR.",
-          "alt": [
-            "MCASP0_AFSR"
-          ]
+          "ball": "C11"
         },
         {
           "n": "A22",
@@ -54,9 +53,7 @@
           "signal": "UART3_RXD",
           "voltage": "1.8 V",
           "note": "Processor pad MMC1_CLK.",
-          "alt": [
-            "MMC1_CLK"
-          ]
+          "ball": "Y2"
         },
         {
           "n": "A26",
@@ -114,9 +111,7 @@
           "signal": "UART1_TXD",
           "voltage": "1.8 V",
           "note": "Processor pad MCASP0_ACLKR.",
-          "alt": [
-            "MCASP0_ACLKR"
-          ]
+          "ball": "A12"
         },
         {
           "n": "B23",
@@ -125,9 +120,7 @@
           "signal": "UART3_TXD",
           "voltage": "1.8 V",
           "note": "Processor pad MMC1_CMD.",
-          "alt": [
-            "MMC1_CMD"
-          ]
+          "ball": "Y3"
         },
         {
           "n": "B27",
@@ -199,9 +192,7 @@
           "signal": "UART1_RTSn",
           "voltage": "1.8 V",
           "note": "Processor pad MCASP0_AXR2.",
-          "alt": [
-            "MCASP0_AXR2"
-          ]
+          "ball": "B10"
         },
         {
           "n": "C14",
@@ -210,9 +201,7 @@
           "signal": "UART1_CTSn",
           "voltage": "1.8 V",
           "note": "Processor pad MCASP0_AXR3.",
-          "alt": [
-            "MCASP0_AXR3"
-          ]
+          "ball": "A8"
         },
         {
           "n": "C20",
@@ -228,9 +217,7 @@
           "signal": "UART4_RXD",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_CSN2.",
-          "alt": [
-            "GPMC0_CSN2"
-          ]
+          "ball": "M23"
         },
         {
           "n": "C23",
@@ -239,9 +226,7 @@
           "signal": "UART4_TXD",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_CSN3.",
-          "alt": [
-            "GPMC0_CSN3"
-          ]
+          "ball": "M22"
         },
         {
           "n": "C25",
@@ -299,9 +284,7 @@
           "signal": "GPIO_C_0",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_DQS.",
-          "alt": [
-            "OSPI0_DQS"
-          ]
+          "ball": "E22"
         },
         {
           "n": "D4",
@@ -310,9 +293,7 @@
           "signal": "GPIO_C_1",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_LBCLKO.",
-          "alt": [
-            "OSPI0_LBCLKO"
-          ]
+          "ball": "E18"
         },
         {
           "n": "D5",
@@ -335,9 +316,7 @@
           "signal": "UART2_TXD",
           "voltage": "1.8 V",
           "note": "Processor pad MMC1_DAT2.",
-          "alt": [
-            "MMC1_DAT2"
-          ]
+          "ball": "AA2"
         },
         {
           "n": "D14",
@@ -346,9 +325,7 @@
           "signal": "UART2_RXD",
           "voltage": "1.8 V",
           "note": "Processor pad MMC1_DAT3.",
-          "alt": [
-            "MMC1_DAT3"
-          ]
+          "ball": "AB2"
         },
         {
           "n": "D15",
@@ -357,9 +334,7 @@
           "signal": "UART2_RTSn",
           "voltage": "1.8 V",
           "note": "Processor pad MMC1_DAT1.",
-          "alt": [
-            "MMC1_DAT1"
-          ]
+          "ball": "Y4"
         },
         {
           "n": "D16",
@@ -368,9 +343,7 @@
           "signal": "UART2_CTSn",
           "voltage": "1.8 V",
           "note": "Processor pad MMC1_DAT0.",
-          "alt": [
-            "MMC1_DAT0"
-          ]
+          "ball": "AA1"
         },
         {
           "n": "D17",
@@ -379,9 +352,7 @@
           "signal": "GPIO_A_0",
           "voltage": "1.8 V",
           "note": "Processor pad UART0_RTSN.",
-          "alt": [
-            "UART0_RTSN"
-          ]
+          "ball": "B13"
         },
         {
           "n": "D18",
@@ -397,9 +368,7 @@
           "signal": "GPIO_B_0",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_D4.",
-          "alt": [
-            "OSPI0_D4"
-          ]
+          "ball": "F21"
         },
         {
           "n": "D21",
@@ -408,23 +377,23 @@
           "signal": "MMC2_PWR_EN",
           "voltage": "1.8 V",
           "note": "Processor pad MMC2_SDWP.",
-          "alt": [
-            "MMC2_SDWP"
-          ]
+          "ball": "T21"
         },
         {
           "n": "D22",
           "label": "UART0_RXD",
           "type": "UART",
           "signal": "UART0_RXD",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "D13"
         },
         {
           "n": "D23",
           "label": "UART0_TXD",
           "type": "UART",
           "signal": "UART0_TXD",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "C13"
         },
         {
           "n": "D28",
@@ -475,9 +444,7 @@
           "signal": "GPIO_C_2",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_OEN_REN.",
-          "alt": [
-            "GPMC0_OEN_REN"
-          ]
+          "ball": "N20"
         },
         {
           "n": "E15",
@@ -500,9 +467,7 @@
           "signal": "GPIO_A_1",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_CLK.",
-          "alt": [
-            "OSPI0_CLK"
-          ]
+          "ball": "D22"
         },
         {
           "n": "E18",
@@ -511,9 +476,7 @@
           "signal": "BL_PWM",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_CLK.",
-          "alt": [
-            "GPMC0_CLK"
-          ]
+          "ball": "L21"
         },
         {
           "n": "E19",
@@ -522,16 +485,15 @@
           "signal": "GPIO_B_1",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_D5.",
-          "alt": [
-            "OSPI0_D5"
-          ]
+          "ball": "F19"
         },
         {
           "n": "E20",
           "label": "MMC2_CMD",
           "type": "Other",
           "signal": "MMC2_CMD",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "U23"
         },
         {
           "n": "E21",
@@ -547,9 +509,7 @@
           "signal": "ENET_B_RGMII_TXD1",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_TD1.",
-          "alt": [
-            "RGMII2_TD1"
-          ]
+          "ball": "AB13"
         },
         {
           "n": "F2",
@@ -558,9 +518,7 @@
           "signal": "ENET_B_RGMII_TXD3",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_TD3.",
-          "alt": [
-            "RGMII2_TD3"
-          ]
+          "ball": "AA13"
         },
         {
           "n": "F3",
@@ -569,9 +527,7 @@
           "signal": "LCD_EN",
           "voltage": "1.8 V",
           "note": "Processor pad UART0_CTSN.",
-          "alt": [
-            "UART0_CTSN"
-          ]
+          "ball": "B14"
         },
         {
           "n": "F4",
@@ -580,9 +536,7 @@
           "signal": "LCD_BL_EN",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_WPN.",
-          "alt": [
-            "GPMC0_WPN"
-          ]
+          "ball": "N21"
         },
         {
           "n": "F15",
@@ -605,9 +559,7 @@
           "signal": "GPIO_A_2",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_D0.",
-          "alt": [
-            "OSPI0_D0"
-          ]
+          "ball": "C22"
         },
         {
           "n": "F18",
@@ -616,9 +568,7 @@
           "signal": "PWM_1",
           "voltage": "1.8 V",
           "note": "Processor pad EXT_REFCLK1.",
-          "alt": [
-            "EXT_REFCLK1"
-          ]
+          "ball": "D16"
         },
         {
           "n": "F20",
@@ -632,7 +582,8 @@
           "label": "MMC2_CLK",
           "type": "Other",
           "signal": "MMC2_CLK",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "R23"
         },
         {
           "n": "F33",
@@ -655,9 +606,7 @@
           "signal": "ENET_B_RGMII_TXD0",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_TD0.",
-          "alt": [
-            "RGMII2_TD0"
-          ]
+          "ball": "AC12"
         },
         {
           "n": "G2",
@@ -666,9 +615,7 @@
           "signal": "ENET_B_RGMII_TXD2",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_TD2.",
-          "alt": [
-            "RGMII2_TD2"
-          ]
+          "ball": "AA12"
         },
         {
           "n": "G15",
@@ -677,9 +624,7 @@
           "signal": "ENET_A_RGMII_TXD1",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_TD1.",
-          "alt": [
-            "RGMII1_TD1"
-          ]
+          "ball": "W13"
         },
         {
           "n": "G16",
@@ -688,9 +633,7 @@
           "signal": "ENET_A_RGMII_TXD3",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_TD3.",
-          "alt": [
-            "RGMII1_TD3"
-          ]
+          "ball": "AA11"
         },
         {
           "n": "G17",
@@ -699,9 +642,7 @@
           "signal": "GPIO_A_3",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_D1.",
-          "alt": [
-            "OSPI0_D1"
-          ]
+          "ball": "D21"
         },
         {
           "n": "G18",
@@ -710,9 +651,7 @@
           "signal": "PWM_2",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_WEN.",
-          "alt": [
-            "GPMC0_WEN"
-          ]
+          "ball": "M19"
         },
         {
           "n": "G20",
@@ -721,9 +660,7 @@
           "signal": "MMC2_D0",
           "voltage": "1.8 V",
           "note": "Processor pad MMC2_DAT0.",
-          "alt": [
-            "MMC2_DAT0"
-          ]
+          "ball": "U22"
         },
         {
           "n": "G21",
@@ -732,9 +669,7 @@
           "signal": "MMC2_D1",
           "voltage": "1.8 V",
           "note": "Processor pad MMC2_DAT1.",
-          "alt": [
-            "MMC2_DAT1"
-          ]
+          "ball": "T22"
         },
         {
           "n": "G34",
@@ -750,9 +685,7 @@
           "signal": "ENET_B_RGMII_TXCLK",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_TXC.",
-          "alt": [
-            "RGMII2_TXC"
-          ]
+          "ball": "Y13"
         },
         {
           "n": "H2",
@@ -775,9 +708,7 @@
           "signal": "ENET_A_RGMII_TXD0",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_TD0.",
-          "alt": [
-            "RGMII1_TD0"
-          ]
+          "ball": "AC10"
         },
         {
           "n": "H16",
@@ -786,9 +717,7 @@
           "signal": "ENET_A_RGMII_TXD2",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_TD2.",
-          "alt": [
-            "RGMII1_TD2"
-          ]
+          "ball": "Y11"
         },
         {
           "n": "H17",
@@ -797,9 +726,7 @@
           "signal": "GPIO_A_4",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_D2.",
-          "alt": [
-            "OSPI0_D2"
-          ]
+          "ball": "E23"
         },
         {
           "n": "H18",
@@ -808,9 +735,7 @@
           "signal": "PWM_3",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_AD0.",
-          "alt": [
-            "GPMC0_AD0"
-          ]
+          "ball": "L22"
         },
         {
           "n": "H19",
@@ -819,9 +744,7 @@
           "signal": "GPIO_B_4",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_CSN0.",
-          "alt": [
-            "OSPI0_CSN0"
-          ]
+          "ball": "C20"
         },
         {
           "n": "H20",
@@ -830,9 +753,7 @@
           "signal": "MMC2_D2",
           "voltage": "1.8 V",
           "note": "Processor pad MMC2_DAT2.",
-          "alt": [
-            "MMC2_DAT2"
-          ]
+          "ball": "T23"
         },
         {
           "n": "H21",
@@ -841,9 +762,7 @@
           "signal": "MMC2_D3",
           "voltage": "1.8 V",
           "note": "Processor pad MMC2_DAT3.",
-          "alt": [
-            "MMC2_DAT3"
-          ]
+          "ball": "R22"
         },
         {
           "n": "H32",
@@ -859,9 +778,7 @@
           "signal": "ENET_B_RGMII_RXD0",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_RD0.",
-          "alt": [
-            "RGMII2_RD0"
-          ]
+          "ball": "AB9"
         },
         {
           "n": "J2",
@@ -870,9 +787,7 @@
           "signal": "ENET_B_RGMII_TXCTL",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_TX_CTL.",
-          "alt": [
-            "RGMII2_TX_CTL"
-          ]
+          "ball": "AB12"
         },
         {
           "n": "J15",
@@ -881,9 +796,7 @@
           "signal": "ENET_A_RGMII_TXCLK",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_TXC.",
-          "alt": [
-            "RGMII1_TXC"
-          ]
+          "ball": "W11"
         },
         {
           "n": "J16",
@@ -899,9 +812,7 @@
           "signal": "GPIO_A_5",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_D3.",
-          "alt": [
-            "OSPI0_D3"
-          ]
+          "ball": "D23"
         },
         {
           "n": "J18",
@@ -910,9 +821,7 @@
           "signal": "PWM_4",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_AD1.",
-          "alt": [
-            "GPMC0_AD1"
-          ]
+          "ball": "L23"
         },
         {
           "n": "J19",
@@ -921,9 +830,7 @@
           "signal": "GPIO_B_5",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_CSN1.",
-          "alt": [
-            "OSPI0_CSN1"
-          ]
+          "ball": "D20"
         },
         {
           "n": "J20",
@@ -939,9 +846,7 @@
           "signal": "MMC2_CD",
           "voltage": "1.8 V",
           "note": "Processor pad MMC2_SDCD.",
-          "alt": [
-            "MMC2_SDCD"
-          ]
+          "ball": "T20"
         },
         {
           "n": "J33",
@@ -964,9 +869,7 @@
           "signal": "ENET_B_RGMII_RXD1",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_RD1.",
-          "alt": [
-            "RGMII2_RD1"
-          ]
+          "ball": "AC9"
         },
         {
           "n": "K2",
@@ -982,9 +885,7 @@
           "signal": "ENET_A_RGMII_RXD0",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_RD0.",
-          "alt": [
-            "RGMII1_RD0"
-          ]
+          "ball": "Y8"
         },
         {
           "n": "K16",
@@ -993,9 +894,7 @@
           "signal": "ENET_A_RGMII_TXCTL",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_TX_CTL.",
-          "alt": [
-            "RGMII1_TX_CTL"
-          ]
+          "ball": "AB11"
         },
         {
           "n": "K18",
@@ -1004,9 +903,7 @@
           "signal": "PWM_5",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_AD9.",
-          "alt": [
-            "GPMC0_AD9"
-          ]
+          "ball": "H20"
         },
         {
           "n": "K19",
@@ -1015,9 +912,7 @@
           "signal": "GPIO_B_6",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_CSN2.",
-          "alt": [
-            "OSPI0_CSN2"
-          ]
+          "ball": "D18"
         },
         {
           "n": "K34",
@@ -1033,9 +928,7 @@
           "signal": "ENET_B_RGMII_RXCTL",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_RX_CTL.",
-          "alt": [
-            "RGMII2_RX_CTL"
-          ]
+          "ball": "AC8"
         },
         {
           "n": "L2",
@@ -1058,9 +951,7 @@
           "signal": "ENET_A_RGMII_RXD1",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_RD1.",
-          "alt": [
-            "RGMII1_RD1"
-          ]
+          "ball": "AA6"
         },
         {
           "n": "L16",
@@ -1083,9 +974,7 @@
           "signal": "GPIO_B_7",
           "voltage": "1.8 V",
           "note": "Processor pad OSPI0_CSN3.",
-          "alt": [
-            "OSPI0_CSN3"
-          ]
+          "ball": "C23"
         },
         {
           "n": "M1",
@@ -1094,9 +983,7 @@
           "signal": "ENET_B_RGMII_RXD2",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_RD2.",
-          "alt": [
-            "RGMII2_RD2"
-          ]
+          "ball": "AB10"
         },
         {
           "n": "M2",
@@ -1112,9 +999,7 @@
           "signal": "ENET_A_RGMII_RXCTL",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_RX_CTL.",
-          "alt": [
-            "RGMII1_RX_CTL"
-          ]
+          "ball": "Y6"
         },
         {
           "n": "M16",
@@ -1169,9 +1054,7 @@
           "signal": "ENET_B_RGMII_RXD3",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_RD3.",
-          "alt": [
-            "RGMII2_RD3"
-          ]
+          "ball": "AB8"
         },
         {
           "n": "N15",
@@ -1180,9 +1063,7 @@
           "signal": "ENET_A_RGMII_RXD2",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_RD2.",
-          "alt": [
-            "RGMII1_RD2"
-          ]
+          "ball": "AA8"
         },
         {
           "n": "N16",
@@ -1198,9 +1079,7 @@
           "signal": "JTAG_TCK",
           "voltage": "1.8 V",
           "note": "Processor pad TCK.",
-          "alt": [
-            "TCK"
-          ]
+          "ball": "AB14"
         },
         {
           "n": "N18",
@@ -1220,9 +1099,7 @@
           "signal": "JTAG_TMS",
           "voltage": "1.8 V",
           "note": "Processor pad TMS.",
-          "alt": [
-            "TMS"
-          ]
+          "ball": "Y17"
         },
         {
           "n": "N34",
@@ -1238,9 +1115,7 @@
           "signal": "ENET_B_RGMII_RXCLK",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII2_RXC.",
-          "alt": [
-            "RGMII2_RXC"
-          ]
+          "ball": "AC7"
         },
         {
           "n": "P2",
@@ -1263,9 +1138,7 @@
           "signal": "ENET_A_RGMII_RXD3",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_RD3.",
-          "alt": [
-            "RGMII1_RD3"
-          ]
+          "ball": "W8"
         },
         {
           "n": "P17",
@@ -1274,9 +1147,7 @@
           "signal": "JTAG_TDI",
           "voltage": "1.8 V",
           "note": "Processor pad TDI.",
-          "alt": [
-            "TDI"
-          ]
+          "ball": "AC16"
         },
         {
           "n": "P18",
@@ -1306,9 +1177,7 @@
           "signal": "ENET_A_RGMII_RXCLK",
           "voltage": "1.8 V",
           "note": "Processor pad RGMII1_RXC.",
-          "alt": [
-            "RGMII1_RXC"
-          ]
+          "ball": "Y7"
         },
         {
           "n": "R16",
@@ -1324,9 +1193,7 @@
           "signal": "JTAG_TDO",
           "voltage": "1.8 V",
           "note": "Processor pad TDO.",
-          "alt": [
-            "TDO"
-          ]
+          "ball": "AB15"
         },
         {
           "n": "R18",
@@ -1335,9 +1202,7 @@
           "signal": "BOOTMODE1",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_AD15.",
-          "alt": [
-            "GPMC0_AD15"
-          ]
+          "ball": "F23"
         },
         {
           "n": "R19",
@@ -1346,9 +1211,7 @@
           "signal": "JTAG_TRSTN",
           "voltage": "1.8 V",
           "note": "Processor pad TRSTN.",
-          "alt": [
-            "TRSTN"
-          ]
+          "ball": "AB16"
         },
         {
           "n": "R20",
@@ -1364,9 +1227,7 @@
           "signal": "ENET_MDIO",
           "voltage": "1.8 V",
           "note": "Processor pad MDIO0_MDIO.",
-          "alt": [
-            "MDIO0_MDIO"
-          ]
+          "ball": "AC13"
         },
         {
           "n": "T16",
@@ -1375,9 +1236,7 @@
           "signal": "ENET_MDC",
           "voltage": "1.8 V",
           "note": "Processor pad MDIO0_MDC.",
-          "alt": [
-            "MDIO0_MDC"
-          ]
+          "ball": "AC15"
         },
         {
           "n": "T17",
@@ -1414,16 +1273,15 @@
           "signal": "SPI0_DI",
           "voltage": "1.8 V",
           "note": "Processor pad SPI0_D0.",
-          "alt": [
-            "SPI0_D0"
-          ]
+          "ball": "E12"
         },
         {
           "n": "U16",
           "label": "SPI0_CLK",
           "type": "SPI",
           "signal": "SPI0_CLK",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "E13"
         },
         {
           "n": "U17",
@@ -1432,9 +1290,7 @@
           "signal": "RESETN",
           "voltage": "1.8 V",
           "note": "Processor pad RESETZ.",
-          "alt": [
-            "RESETZ"
-          ]
+          "ball": "E16"
         },
         {
           "n": "U18",
@@ -1450,9 +1306,7 @@
           "signal": "BOOTMODE0",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_AD14.",
-          "alt": [
-            "GPMC0_AD14"
-          ]
+          "ball": "F22"
         },
         {
           "n": "V1",
@@ -1468,9 +1322,7 @@
           "signal": "SPI0_DO",
           "voltage": "1.8 V",
           "note": "Processor pad SPI0_D1.",
-          "alt": [
-            "SPI0_D1"
-          ]
+          "ball": "B12"
         },
         {
           "n": "V16",
@@ -1486,9 +1338,7 @@
           "signal": "EXT_EN",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_BE1N.",
-          "alt": [
-            "GPMC0_BE1N"
-          ]
+          "ball": "P22"
         },
         {
           "n": "V19",
@@ -1511,9 +1361,7 @@
           "signal": "I2S0_RXD0",
           "voltage": "1.8 V",
           "note": "Processor pad MCASP0_AXR0.",
-          "alt": [
-            "MCASP0_AXR0"
-          ]
+          "ball": "B9"
         },
         {
           "n": "W3",
@@ -1536,9 +1384,7 @@
           "signal": "I2S0_LCLK",
           "voltage": "1.8 V",
           "note": "Processor pad MCASP0_AFSX.",
-          "alt": [
-            "MCASP0_AFSX"
-          ]
+          "ball": "B11"
         },
         {
           "n": "W19",
@@ -1554,9 +1400,7 @@
           "signal": "I2S0_BCLK",
           "voltage": "1.8 V",
           "note": "Processor pad MCASP0_ACLKX.",
-          "alt": [
-            "MCASP0_ACLKX"
-          ]
+          "ball": "A11"
         },
         {
           "n": "W21",
@@ -1565,9 +1409,7 @@
           "signal": "I2S0_TXD0",
           "voltage": "1.8 V",
           "note": "Processor pad MCASP0_AXR1.",
-          "alt": [
-            "MCASP0_AXR1"
-          ]
+          "ball": "A9"
         },
         {
           "n": "W34",
@@ -1616,7 +1458,8 @@
           "label": "SPI0_CS0",
           "type": "SPI",
           "signal": "SPI0_CS0",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "E11"
         },
         {
           "n": "Y16",
@@ -1660,9 +1503,7 @@
           "signal": "SPI1_CLK",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_AD5.",
-          "alt": [
-            "GPMC0_AD5"
-          ]
+          "ball": "H22"
         },
         {
           "n": "Y22",
@@ -1671,9 +1512,7 @@
           "signal": "SPI1_DI",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_AD2.",
-          "alt": [
-            "GPMC0_AD2"
-          ]
+          "ball": "K22"
         },
         {
           "n": "Y23",
@@ -1682,9 +1521,7 @@
           "signal": "SPI1_DO",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_AD3.",
-          "alt": [
-            "GPMC0_AD3"
-          ]
+          "ball": "J23"
         },
         {
           "n": "Y25",
@@ -1721,9 +1558,7 @@
           "signal": "LCD_ID",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_CSN1.",
-          "alt": [
-            "GPMC0_CSN1"
-          ]
+          "ball": "L19"
         },
         {
           "n": "AA8",
@@ -1767,9 +1602,7 @@
           "signal": "I2C_A_SCL",
           "voltage": "1.8 V",
           "note": "Processor pad I2C1_SCL.",
-          "alt": [
-            "I2C1_SCL"
-          ]
+          "ball": "D7"
         },
         {
           "n": "AA16",
@@ -1778,9 +1611,7 @@
           "signal": "I2C_A_SDA",
           "voltage": "1.8 V",
           "note": "Processor pad I2C1_SDA.",
-          "alt": [
-            "I2C1_SDA"
-          ]
+          "ball": "A6"
         },
         {
           "n": "AA17",
@@ -1810,9 +1641,7 @@
           "signal": "I2C_B_SCL",
           "voltage": "1.8 V",
           "note": "Processor pad I2C2_SCL.",
-          "alt": [
-            "I2C2_SCL"
-          ]
+          "ball": "B8"
         },
         {
           "n": "AA21",
@@ -1821,9 +1650,7 @@
           "signal": "I2C_B_SDA",
           "voltage": "1.8 V",
           "note": "Processor pad I2C2_SDA.",
-          "alt": [
-            "I2C2_SDA"
-          ]
+          "ball": "D8"
         },
         {
           "n": "AA22",
@@ -1839,9 +1666,7 @@
           "signal": "SPI1_CS0",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_AD4.",
-          "alt": [
-            "GPMC0_AD4"
-          ]
+          "ball": "K23"
         },
         {
           "n": "AA25",
@@ -1986,9 +1811,7 @@
           "signal": "USB0_ID",
           "voltage": "1.8 V",
           "note": "Processor pad SPI0_CS1.",
-          "alt": [
-            "SPI0_CS1"
-          ]
+          "ball": "D11"
         },
         {
           "n": "AB15",
@@ -2011,9 +1834,7 @@
           "signal": "CAN0_TX",
           "voltage": "1.8 V",
           "note": "Processor pad MCAN0_TX.",
-          "alt": [
-            "MCAN0_TX"
-          ]
+          "ball": "B16"
         },
         {
           "n": "AB18",
@@ -2029,9 +1850,7 @@
           "signal": "CAN1_TX",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_DIR.",
-          "alt": [
-            "GPMC0_DIR"
-          ]
+          "ball": "M21"
         },
         {
           "n": "AB20",
@@ -2166,7 +1985,8 @@
           "label": "USB0_DRVVBUS",
           "type": "Other",
           "signal": "USB0_DRVVBUS",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "C6"
         },
         {
           "n": "AC17",
@@ -2175,9 +1995,7 @@
           "signal": "CAN0_RX",
           "voltage": "1.8 V",
           "note": "Processor pad MCAN0_RX.",
-          "alt": [
-            "MCAN0_RX"
-          ]
+          "ball": "B15"
         },
         {
           "n": "AC18",
@@ -2193,16 +2011,15 @@
           "signal": "CAN1_RX",
           "voltage": "1.8 V",
           "note": "Processor pad GPMC0_WAIT1.",
-          "alt": [
-            "GPMC0_WAIT1"
-          ]
+          "ball": "N22"
         },
         {
           "n": "AC20",
           "label": "USB1_DRVVBUS",
           "type": "Other",
           "signal": "USB1_DRVVBUS",
-          "voltage": "1.8 V"
+          "voltage": "1.8 V",
+          "ball": "A5"
         },
         {
           "n": "AC21",
