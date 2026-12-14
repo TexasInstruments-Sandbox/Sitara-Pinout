@@ -9,12 +9,20 @@ export function boardFaces(id) {
 }
 
 export function assetFor(board, header) {
-  return photos[board.id].markers[header.id] ? board.id : board.id + '-rear'
+  const { Front, Back } = boardFaces(board.id)
+  // J29 on BeagleBadge straddles the board edge. The debug pins are on the back.
+  if (header.view?.style === 'soicbite') return Back
+  return images[Front].markers?.[header.id] ? Front : Back
 }
 
 // Keep the calibrated view, close-up and printable map on the same photo
 // revision, even when Pages has cached a previous asset at this path.
 export function assetURL(asset, guide = false) {
   const path = guide ? './guides/' + asset + '.svg' : './boards/' + asset + '.webp'
-  return path + '?v=' + images[asset].sha256.slice(0, 12)
+  return (
+    path +
+    '?v=' +
+    images[asset].sha256.slice(0, 12) +
+    (guide ? '-' + Object.keys(images[asset].markers).length : '')
+  )
 }

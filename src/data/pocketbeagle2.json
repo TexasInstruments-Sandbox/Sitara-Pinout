@@ -32,6 +32,10 @@
     {
       "title": "PCB layout · connector positions and pin numbers",
       "url": "https://github.com/beagleboard/pocketbeagle-2/blob/be5f0a4a84b8279968722a813887cf7cae3e22ff/design/pocketbeagle2%20revA_241205.brd"
+    },
+    {
+      "title": "J1 JTAG schematic · sheet 15",
+      "url": "https://github.com/beagleboard/pocketbeagle-2/blob/be5f0a4a84b8279968722a813887cf7cae3e22ff/pocketbeagle2_sch.pdf#page=15"
     }
   ],
   "headers": [
@@ -2195,6 +2199,142 @@
             "MCASP1_AXR0"
           ],
           "note": "The UART buffer drives the connector from the processor pad. Use this pin only as an output. Input modes cannot receive signals from the connector."
+        }
+      ]
+    },
+    {
+      "id": "J1",
+      "name": "JTAG",
+      "layout": "sequential",
+      "note": "Pin 1 is at the upper right, beside the single alignment hole. This 10-pin Tag-Connect uses a 3.3 V target reference.",
+      "view": {
+        "style": "tagconnect",
+        "reverse": true,
+        "horizontal": true
+      },
+      "pins": [
+        {
+          "n": 1,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3",
+          "note": "Target voltage reference for the debug probe."
+        },
+        {
+          "n": 2,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "SOC_TMS",
+          "ball": "B11",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TMS": 0
+          },
+          "note": "Test mode select."
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 4,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "SOC_TCK",
+          "ball": "A10",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TCK": 0
+          },
+          "note": "Test clock input."
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 6,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "SOC_TDO",
+          "ball": "D12",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TDO": 0
+          },
+          "note": "Test data output from the target."
+        },
+        {
+          "n": 7,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "SOC_EMU0",
+          "ball": "E12",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "EMU0": 0
+          },
+          "note": "Emulation signal 0."
+        },
+        {
+          "n": 8,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "SOC_TDI",
+          "ball": "A11",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TDI": 0
+          },
+          "note": "Test data input to the target."
+        },
+        {
+          "n": 9,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "SOC_TRST#",
+          "ball": "B10",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TRSTn": 0
+          },
+          "note": "Active-low JTAG test reset."
+        },
+        {
+          "n": 10,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "SOC_EMU1",
+          "ball": "C11",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "EMU1": 0
+          },
+          "note": "Emulation signal 1."
         }
       ]
     }

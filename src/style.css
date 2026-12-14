@@ -3,6 +3,7 @@
 @import './diagram.css';
 @import './connector.css';
 @import './levels.css';
+@import './debug.css';
 :root {
   font-family: 'Inter Variable', Arial, sans-serif;
   --red: #c00;
@@ -170,10 +171,11 @@ nav button:not(.primary):hover,
   gap: 16px;
 }
 .catalog h1 {
-  font-size: clamp(17px, 1.48vw, 26px);
-  font-weight: 610;
-  line-height: 1.3;
-  letter-spacing: -0.027em;
+  font-size: clamp(17px, 1.32vw, 22px);
+  color: #414952;
+  font-weight: 480;
+  line-height: 1.4;
+  letter-spacing: -0.018em;
   text-wrap: balance;
 }
 .search {

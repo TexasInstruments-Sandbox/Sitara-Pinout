@@ -162,7 +162,12 @@ function BootSwitches({ id, config, value, change }) {
           }}
         />
       )}
-      <div className={'switch-layout' + (banks.length === 1 ? ' single-bank' : '')}>
+      <div
+        className={
+          'switch-layout' +
+          (banks.length === 1 ? ' single-bank' : banks[0].axis === 'horizontal' ? ' paired-banks' : '')
+        }
+      >
         <div className="switch-panel dots">
           {order.map((i) => (
             <Bank

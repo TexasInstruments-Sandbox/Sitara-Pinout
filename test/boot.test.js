@@ -136,7 +136,9 @@ test('AM64x SK and EVM wire the same boot word in opposite directions', () => {
   const sk = configs['sk-am64b']
   assert.deepEqual(sk.displayOrder, ['SW3', 'SW2'])
   assert.ok(sk.banks.every((bank) => bank.reverse && bank.on === 'left'))
-  assert.ok(configs.tmds64evm.banks.every((bank) => !bank.reverse && bank.on === 'right'))
+  assert.ok(
+    configs.tmds64evm.banks.every((bank) => !bank.reverse && bank.on === 'top' && bank.axis === 'horizontal'),
+  )
   const bits = ['00000010', '01000011']
   const fields = bootFields('sk-am64b', sk.presets, bits)
   const uart = fields.backup.find((o) => o.label === 'UART').bits

@@ -10,12 +10,16 @@
       "url": "https://www.ti.com/lit/ug/spruiy9c/spruiy9c.pdf#page=38"
     },
     {
-      "title": "PROC100A schematic · Sheets 10, 25–27, 31–32 and 36 (ZIP)",
+      "title": "PROC100A schematic · Sheets 10, 23, 25–27, 31–32 and 36 (ZIP)",
       "url": "https://www.ti.com/lit/zip/SPRR460"
     },
     {
       "title": "AM64x datasheet SPRSP56J · Table 5-1",
       "url": "https://www.ti.com/lit/ds/symlink/am6442.pdf"
+    },
+    {
+      "title": "J14 external JTAG · Table 2-15",
+      "url": "https://www.ti.com/lit/ug/spruiy9c/spruiy9c.pdf#page=21"
     }
   ],
   "headers": [
@@ -2447,6 +2451,224 @@
           "signal": "VCC3V3_PRU",
           "voltage": "3.3 V",
           "supply": "VCC3V3_PRU"
+        }
+      ]
+    },
+    {
+      "id": "J14",
+      "name": "JTAG · cTI 20",
+      "layout": "odd-even",
+      "view": {
+        "style": "cti",
+        "reverse": true,
+        "swap": true
+      },
+      "note": "External JTAG · 1.27 mm pitch. Pin 1 is at the lower right. Connecting an external probe switches the target away from the onboard XDS110.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "JTAG_TMS",
+          "note": "Test mode select input from the probe.",
+          "voltage": "3.3 V",
+          "ball": "C12",
+          "mux": {
+            "TMS": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "JTAG_TRST#",
+          "note": "Active-low reset for the JTAG test logic. R460 connects pin 2 to JTAG_TRST# through 100 Ω.",
+          "voltage": "3.3 V",
+          "ball": "D11",
+          "mux": {
+            "TRSTn": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "JTAG_TDI",
+          "note": "Serial test data input from the probe.",
+          "voltage": "3.3 V",
+          "ball": "C11",
+          "mux": {
+            "TDI": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "TDIS",
+          "type": "JTAG",
+          "signal": "JTAG_TDIS",
+          "note": "Target disconnect sense. R201 ties this contact to ground through 0 Ω.",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VCC_3V3_SYS",
+          "note": "Target voltage reference output for the probe. Do not power the board through this pin.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 6,
+          "label": "Key",
+          "type": "NC",
+          "note": "The missing pin keys the probe connector.",
+          "voltage": "NC"
+        },
+        {
+          "n": 7,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "JTAG_TDO",
+          "note": "Serial test data output to the probe.",
+          "voltage": "3.3 V",
+          "ball": "A12",
+          "mux": {
+            "TDO": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 8,
+          "label": "Probe detect",
+          "type": "JTAG",
+          "signal": "SEL_XDS110_INV",
+          "note": "The probe grounds this contact to select external JTAG. R188 pulls it high when disconnected.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 9,
+          "label": "RTCK",
+          "type": "JTAG",
+          "signal": "JTAG_cTI_RTCK",
+          "note": "Test clock return to the probe. Pin 11 feeds this signal through U25 and R198.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 11,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "JTAG_cTI_TCK",
+          "note": "Test clock input from the probe.",
+          "voltage": "3.3 V",
+          "ball": "B11",
+          "mux": {
+            "TCK": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "JTAG_EMU0",
+          "note": "Bidirectional emulation signal 0.",
+          "voltage": "3.3 V",
+          "ball": "D10",
+          "mux": {
+            "EMU0": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "JTAG_EMU1",
+          "note": "Bidirectional emulation signal 1.",
+          "voltage": "3.3 V",
+          "ball": "E10",
+          "mux": {
+            "EMU1": 0,
+            "MCU_OBSCLK0": 15
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCU_OBSCLK0"
+          ]
+        },
+        {
+          "n": 15,
+          "label": "RESETz",
+          "type": "JTAG",
+          "signal": "JTAG_EMU_RSTn",
+          "note": "Active-low target reset through U67 and U45.",
+          "voltage": "3.3 V",
+          "ball": "B21",
+          "mux": {
+            "MCU_PORz": 0
+          },
+          "supply": "VDDS_OSC",
+          "padVoltage": "1.8 V",
+          "voltageNote": "R199 pulls the connector to 3.3 V. The reset gates drive the 1.8 V MCU_PORz pad."
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
         }
       ]
     }

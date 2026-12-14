@@ -21,7 +21,10 @@ test('Every photo matches its measured image and generated guide', () => {
   for (const board of boards) {
     assert.ok(read('public/catalog/' + board.id + '.webp').length)
     for (const { id } of board.headers) {
-      const [l, t, r, b] = photos[board.id].markers[id] || photos[board.id + '-rear'].markers[id]
+      const [l, t, r, b] =
+        photos[board.id].markers[id] ||
+        photos[board.id + '-rear']?.markers[id] ||
+        photos[board.id + '-front'].markers[id]
       assert.ok(l >= 0 && t >= 0 && l < r && t < b && r <= 1 && b <= 1, board.id + ' ' + id)
     }
   }
@@ -115,7 +118,9 @@ test('Physical orientation keeps the axes of each top-down connector and the dia
         assert.ok(!h.view?.turn)
         continue
       }
-      const source = [photos[board.id], photos[board.id + '-rear']].find((photo) => photo?.markers[h.id])
+      const source = [photos[board.id], photos[board.id + '-rear'], photos[board.id + '-front']].find(
+        (photo) => photo?.markers[h.id],
+      )
       assert.equal(h.view?.turn, undefined)
       const angle = source.turn || 0
       const [l, t, r, b] = rotateRect(source.markers[h.id], angle)
@@ -136,32 +141,28 @@ test('Physical orientation keeps the axes of each top-down connector and the dia
   assert.deepEqual(top('beagleplay', 'J7'), [1])
   assert.deepEqual(top('beagleplay', 'J18'), [4])
   assert.deepEqual(top('tmds62levm', 'J11'), ['A05', 'A04', 'A03', 'A02', 'A01'])
-  assert.deepEqual(top('tmds64evm', 'J2'), ['A30', 'B30', 'C30', 'D30', 'E30'])
+  assert.deepEqual(top('tmds64evm', 'J2').slice(0, 3), ['E30', 'E29', 'E28'])
 })
 
-test('All eight TMDS64EVM connectors follow the same Ethernet-up photo', () => {
-  assert.equal(photos.tmds64evm.turn, 90)
+test('TMDS64EVM stays in landscape with Ethernet on the left', () => {
+  assert.equal(photos.tmds64evm.turn || 0, 0)
+  const range = (n, start = 1, step = 1) => Array.from({ length: n }, (_, i) => start + step * i)
   const edges = {
-    J1: [
-      [1, 2],
-      [23, 24],
+    J1: [range(12, 2, 2), range(12, 1, 2)],
+    J2: ['E', 'A'].map((letter) => range(30, 30, -1).map((n) => letter + n)),
+    J3: [range(10, 2, 2), range(10, 1, 2)],
+    J4: [range(5), range(5)],
+    J5: [
+      [3, 2, 1],
+      [3, 2, 1],
     ],
-    J2: [
-      ['A30', 'B30', 'C30', 'D30', 'E30'],
-      ['A1', 'B1', 'C1', 'D1', 'E1'],
-    ],
-    J3: [
-      [1, 2],
-      [19, 20],
-    ],
-    J4: [[1], [5]],
-    J5: [[3], [1]],
     J7: [
-      [9, 7, 5, 3, 1],
-      [10, 8, 6, 4, 2],
+      [1, 2],
+      [9, 10],
     ],
-    J31: [[1], [3]],
-    J32: [[1], [3]],
+    J25: [range(10, 19, -2), range(10, 20, -2)],
+    J31: [range(3), range(3)],
+    J32: [range(3), range(3)],
   }
   for (const [ref, expected] of Object.entries(edges)) {
     const h = header('tmds64evm', ref)
@@ -207,5 +208,47 @@ test('All board and catalog images are WebP cutouts with an alpha channel', () =
     // Extended WebP stores the alpha feature in bit 4 of its VP8X flags.
     assert.equal(webp.toString('ascii', 12, 16), 'VP8X', name)
     assert.ok(webp[20] & 0x10, name)
+  }
+})
+
+test('JTAG headers identify the target voltage, keyed positions and physical orientations', () => {
+  const jt = boards.flatMap((b) => b.headers.filter((h) => h.name.includes('JTAG')))
+  assert.equal(jt.length, 19)
+  assert.equal(jt.flatMap((h) => h.pins).length, 284)
+  for (const h of jt) {
+    assert.ok(h.pins.some((p) => p.type === 'JTAG'))
+    assert.ok(h.pins.some((p) => p.type === 'Power' && ['1.8 V', '3.3 V'].includes(p.voltage)))
+    if (h.view.style === 'cti') {
+      assert.equal(h.pins[4].label, 'VTref')
+      assert.equal(h.pins[5].label.toLowerCase(), 'key')
+      assert.equal(h.pins[5].type, 'NC')
+    }
+  }
+  for (const [board, ref, firstRow] of [
+    ['sk-am62b', 'J17', [20, 19]],
+    ['tmds62levm', 'J10', [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]],
+    ['beagleplay', 'J19', [6, 5]],
+    ['beagleplay', 'J11', [1, 10]],
+    ['pocketbeagle2', 'J1', [5, 4, 3, 2, 1]],
+    ['beaglebone-ai64', 'J11', [10, 9, 8, 7, 6]],
+    ['beagley-ai', 'J3', [1, 10]],
+    ['beaglebadge', 'J29', [1, 2, 3, 4, 5, 6, 7, 8]],
+  ])
+    assert.deepEqual(
+      screenRows(header(board, ref))[0].map((p) => p.n),
+      firstRow,
+    )
+  assert.equal(header('beagleplay', 'J19').pins[0].voltage, '1.8 V')
+  assert.equal(header('beagleplay', 'J11').pins[0].voltage, '3.3 V')
+})
+
+test('Every board has a verified image for each side', () => {
+  const assets = { ...photos, ...JSON.parse(read('src/faces.json')) }
+  for (const b of boards) {
+    const id = b.id
+    const asset = id + (id === 'pocketbeagle2' ? '-front' : '-rear')
+    const file = read('public/boards/' + asset + '.webp')
+    assert.equal(createHash('sha256').update(file).digest('hex'), assets[asset].sha256, asset)
+    assert.ok(file[20] & 0x10, asset)
   }
 })

@@ -10,7 +10,7 @@
       "url": "https://www.ti.com/lit/ug/spruj63d/spruj63d.pdf#page=48"
     },
     {
-      "title": "PROC101C/D schematics · Sheets 9, 15, 21, 27–29 and 31–35 (ZIP)",
+      "title": "PROC101C/D schematics · Sheets 9, 15, 21, 23–24, 27–29 and 31–35 (ZIP)",
       "url": "https://www.ti.com/lit/zip/SPRR462"
     },
     {
@@ -20,6 +20,10 @@
     {
       "title": "CDCLVC1310 clock buffer · LVCMOS outputs, p. 7",
       "url": "https://www.ti.com/lit/ds/symlink/cdclvc1310.pdf#page=7"
+    },
+    {
+      "title": "J25 external JTAG · Table 2-16",
+      "url": "https://www.ti.com/lit/ug/spruj63d/spruj63d.pdf#page=25"
     }
   ],
   "headers": [
@@ -27,7 +31,7 @@
       "id": "J1",
       "name": "MCU safety header",
       "layout": "odd-even",
-      "note": "Pin 1 is at the upper left. Odd pins run down the left column. This header carries MCU domain signals and reset lines.",
+      "note": "Pin 1 is at the lower left. Odd pins run left to right along the bottom. This header carries MCU domain signals and reset lines.",
       "pins": [
         {
           "n": 1,
@@ -411,15 +415,21 @@
           "padVoltage": "1.8 V",
           "voltageNote": "R7 pulls this input up to 3.3 V. Gate U35 on sheet 34 drives the 1.8 V processor reset net."
         }
-      ]
+      ],
+      "view": {
+        "horizontal": true,
+        "swap": true
+      }
     },
     {
       "id": "J2",
       "name": "High-speed expansion",
       "layout": "matrix",
-      "note": "1.27 mm Samtec · A1 is at the lower left. Rows count upward to 30. Some signals share routing with Ethernet, CAN, trace or FSI.",
+      "note": "1.27 mm Samtec · A1 is at the lower right. Columns count from 30 on the left to 1 on the right. Some signals share routing with Ethernet, CAN, trace or FSI.",
       "view": {
+        "horizontal": true,
         "reverse": true,
+        "swap": true,
         "style": "samtec"
       },
       "pins": [
@@ -3203,7 +3213,7 @@
       "id": "J3",
       "name": "ADC header",
       "layout": "odd-even",
-      "note": "Pin 1 is at the upper left. Odd pins run down the left column. ADC0 exposes eight analog inputs. Check the ADC voltage limits in the AM64x datasheet before connecting a signal.",
+      "note": "Pin 1 is at the lower left. Odd pins run left to right along the bottom. ADC0 exposes eight analog inputs. Check the ADC voltage limits in the AM64x datasheet before connecting a signal.",
       "pins": [
         {
           "n": 1,
@@ -3379,14 +3389,19 @@
           "signal": "DGND",
           "voltage": "0 V"
         }
-      ]
+      ],
+      "view": {
+        "horizontal": true,
+        "swap": true
+      }
     },
     {
       "id": "J4",
       "name": "I2C1 test",
       "layout": "single",
-      "note": "Pin 1 is at the top of the 2.54 mm friction-lock header. This bus is shared with current monitors, I/O expanders and the display.",
+      "note": "Pin 1 is at the left of the 2.54 mm friction-lock header. This bus is shared with current monitors, I/O expanders and the display.",
       "view": {
+        "horizontal": true,
         "style": "lock"
       },
       "pins": [
@@ -3466,8 +3481,9 @@
       "id": "J5",
       "name": "I2C0 test",
       "layout": "single",
-      "note": "Pin 1 is at the bottom. I2C0 is shared with the onboard identification EEPROM and J2.",
+      "note": "Pin 1 is at the right. I2C0 is shared with the onboard identification EEPROM and J2.",
       "view": {
+        "horizontal": true,
         "reverse": true
       },
       "pins": [
@@ -3514,11 +3530,7 @@
       "id": "J7",
       "name": "FSI header",
       "layout": "odd-even",
-      "note": "Pin 1 is at the upper right, with pin 2 below it. PROC101C/D sheet 28 places RX on odd pins and TX on even pins, unlike guide Table 2-32. The FSI switch selects J7 or J2.",
-      "view": {
-        "horizontal": true,
-        "reverse": true
-      },
+      "note": "Pin 1 is at the upper left, with pin 2 to its right. PROC101C/D sheet 28 places RX on odd pins and TX on even pins, unlike guide Table 2-32. The FSI switch selects J7 or J2.",
       "pins": [
         {
           "n": 1,
@@ -3715,7 +3727,7 @@
       "id": "J31",
       "name": "CAN0 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet at the top, J31 is the lower CAN header. Pin 1 is at the top. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
+      "note": "With Ethernet on the left, J31 is the right CAN header. Pin 1 is on the left. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
       "pins": [
         {
           "n": 1,
@@ -3742,13 +3754,16 @@
           "supply": "VCC_CAN",
           "voltageNote": "The TCAN1042HGV transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
         }
-      ]
+      ],
+      "view": {
+        "horizontal": true
+      }
     },
     {
       "id": "J32",
       "name": "CAN1 · CAN FD",
       "layout": "single",
-      "note": "With Ethernet at the top, J32 is the upper CAN header. Pin 1 is at the top. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
+      "note": "With Ethernet on the left, J32 is the left CAN header. Pin 1 is on the left. The CAN_MUX_SEL signal steers the controller between the transceiver and J2.",
       "pins": [
         {
           "n": 1,
@@ -3774,6 +3789,227 @@
           "voltage": "Differential",
           "supply": "VCC_CAN",
           "voltageNote": "The TCAN1042HGV transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
+        }
+      ],
+      "view": {
+        "horizontal": true
+      }
+    },
+    {
+      "id": "J25",
+      "name": "JTAG · cTI 20",
+      "layout": "odd-even",
+      "view": {
+        "horizontal": true,
+        "reverse": true,
+        "style": "cti"
+      },
+      "note": "External JTAG · 1.27 mm pitch. Pin 1 is at the upper right. Connecting an external probe switches the target away from the onboard XDS110.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "JTAG_TMS",
+          "note": "Test mode select input from the probe.",
+          "voltage": "3.3 V",
+          "ball": "C12",
+          "mux": {
+            "TMS": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "JTAG_TRST#",
+          "note": "Active-low reset for the JTAG test logic. R685 connects pin 2 to JTAG_TRST# through 100 Ω.",
+          "voltage": "3.3 V",
+          "ball": "D11",
+          "mux": {
+            "TRSTn": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "JTAG_TDI",
+          "note": "Serial test data input from the probe.",
+          "voltage": "3.3 V",
+          "ball": "C11",
+          "mux": {
+            "TDI": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "TDIS",
+          "type": "JTAG",
+          "signal": "JTAG_TDIS",
+          "note": "Target disconnect sense. R177 ties this contact to ground through 0 Ω.",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VCC_3V3_SYS",
+          "note": "Target voltage reference output for the probe. Do not power the board through this pin.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 6,
+          "label": "Key",
+          "type": "NC",
+          "note": "The missing pin keys the probe connector.",
+          "voltage": "NC"
+        },
+        {
+          "n": 7,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "JTAG_TDO",
+          "note": "Serial test data output to the probe.",
+          "voltage": "3.3 V",
+          "ball": "A12",
+          "mux": {
+            "TDO": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 8,
+          "label": "Probe detect",
+          "type": "JTAG",
+          "signal": "SEL_XDS110_INV",
+          "note": "The probe grounds this contact to select external JTAG. R184 pulls it high when disconnected.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 9,
+          "label": "RTCK",
+          "type": "JTAG",
+          "signal": "JTAG_cTI_RTCK",
+          "note": "Test clock return to the probe. Pin 11 feeds this signal through U93 and R491.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 11,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "JTAG_cTI_TCK",
+          "note": "Test clock input from the probe.",
+          "voltage": "3.3 V",
+          "ball": "B11",
+          "mux": {
+            "TCK": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "JTAG_EMU0",
+          "note": "Bidirectional emulation signal 0.",
+          "voltage": "3.3 V",
+          "ball": "D10",
+          "mux": {
+            "EMU0": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "JTAG_EMU1",
+          "note": "Bidirectional emulation signal 1.",
+          "voltage": "3.3 V",
+          "ball": "E10",
+          "mux": {
+            "EMU1": 0,
+            "MCU_OBSCLK0": 15
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "alt": [
+            "MCU_OBSCLK0"
+          ]
+        },
+        {
+          "n": 15,
+          "label": "RESETz",
+          "type": "JTAG",
+          "signal": "JTAG_EMU_RSTn",
+          "note": "Active-low target reset through U41 and U35.",
+          "voltage": "3.3 V",
+          "ball": "B21",
+          "mux": {
+            "MCU_PORz": 0
+          },
+          "supply": "VDDS_OSC",
+          "padVoltage": "1.8 V",
+          "voltageNote": "R150 pulls the connector to 3.3 V. The reset gates drive the 1.8 V MCU_PORz pad."
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
         }
       ]
     }

@@ -3,26 +3,26 @@ import { readdirSync, readFileSync } from 'node:fs'
 import test from 'node:test'
 
 const expected = {
-  beaglebadge: { 'J28-J27': 30, 'J20-J21': 16, J6: 4, J7: 4, J25: 4 },
-  'beaglebone-ai64': { P8: 46, P9: 50, J10: 16, J2: 3, J3: 3 },
-  beagleplay: { J21: 16, J7: 4, J18: 4, J6: 3 },
-  'beagley-ai': { J14: 40, J13: 3, J18: 4 },
-  pocketbeagle2: { P1: 36, P2: 36, J4: 3 },
-  'sk-am62-lp': { J3: 40, J10: 28, J11: 20 },
-  'sk-am62-sip': { J3: 40, J9: 28, J10: 20 },
-  'sk-am62b': { J3: 40, J9: 28, J10: 20 },
-  'sk-am62p': { J4: 40, J11: 28, J14: 20, J1: 3 },
-  'sk-am64b': { J4: 40, J9: 28, J10: 54 },
-  'sk-am68': { J3: 40, J1: 3, J2: 3, J5: 3, J6: 3 },
-  'sk-am69': { J27: 40, J4: 3, J5: 3, J8: 3, J9: 3 },
-  'sk-tda4vm': { J3: 40, J1: 3, J2: 3, J5: 3, J6: 3 },
-  tmds62levm: { J2: 30, J3: 10, J11: 10, J16: 4, J6: 4, J18: 4 },
-  tmds64evm: { J1: 24, J2: 150, J3: 20, J4: 5, J5: 3, J7: 10, J31: 3, J32: 3 },
+  beaglebadge: { 'J28-J27': 30, 'J20-J21': 16, J6: 4, J7: 4, J25: 4, J29: 16 },
+  'beaglebone-ai64': { P8: 46, P9: 50, J10: 16, J2: 3, J3: 3, J11: 10 },
+  beagleplay: { J21: 16, J7: 4, J18: 4, J6: 3, J19: 10, J11: 10 },
+  'beagley-ai': { J14: 40, J13: 3, J18: 4, J3: 10 },
+  pocketbeagle2: { P1: 36, P2: 36, J4: 3, J1: 10 },
+  'sk-am62-lp': { J3: 40, J10: 28, J11: 20, J19: 20 },
+  'sk-am62-sip': { J3: 40, J9: 28, J10: 20, J17: 20 },
+  'sk-am62b': { J3: 40, J9: 28, J10: 20, J17: 20 },
+  'sk-am62p': { J4: 40, J11: 28, J14: 20, J1: 3, J23: 20 },
+  'sk-am64b': { J4: 40, J9: 28, J10: 54, J14: 20 },
+  'sk-am68': { J3: 40, J1: 3, J2: 3, J5: 3, J6: 3, J13: 20, J14: 6 },
+  'sk-am69': { J27: 40, J4: 3, J5: 3, J8: 3, J9: 3, J15: 20, J18: 6 },
+  'sk-tda4vm': { J3: 40, J1: 3, J2: 3, J5: 3, J6: 3, J9: 20, J7: 6 },
+  tmds62levm: { J2: 30, J3: 10, J11: 10, J16: 4, J6: 4, J18: 4, J10: 20 },
+  tmds64evm: { J1: 24, J2: 150, J3: 20, J4: 5, J5: 3, J7: 10, J31: 3, J32: 3, J25: 20 },
 }
 const dir = new URL('../src/data/', import.meta.url)
 const files = readdirSync(dir).filter((file) => file.endsWith('.json'))
 const load = (id) => JSON.parse(readFileSync(new URL(id + '.json', dir), 'utf8'))
-const types = new Set('Power Ground GPIO SPI I2C UART PWM Audio Analog CAN Other NC'.split(' '))
+const types = new Set('Power Ground GPIO SPI I2C UART PWM Audio Analog CAN JTAG Other NC'.split(' '))
 const range = (length) => Array.from({ length }, (_, i) => i + 1)
 
 function positions(key, count) {

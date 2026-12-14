@@ -3,6 +3,8 @@ import { rows } from './pins.js'
 // Layout in the displayed board view. Start with connector numbering,
 // then apply the physical direction of its rows and columns.
 export function screenRows(header) {
+  // Show each face of a SOICbite edge in its own left-to-right view.
+  if (header.view?.style === 'soicbite') return [header.pins.slice(0, 8), header.pins.slice(8)]
   const grid = rows(header)
   if (header.view?.reverse) grid.reverse()
   if (header.view?.swap) grid.forEach((row) => row.reverse())

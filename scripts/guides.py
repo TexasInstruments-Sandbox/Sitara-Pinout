@@ -14,7 +14,7 @@ TOOL = SKILL / "skills/sitara-board-explorer/scripts/render_explorer.py"
 
 
 def export(asset, photo, folder):
-    key = asset.removesuffix("-rear")
+    key = asset.removesuffix("-rear").removesuffix("-front")
     board = json.loads((ROOT / f"src/data/{key}.json").read_text())
     webp = ROOT / f"public/boards/{asset}.webp"
     if hashlib.sha256(webp.read_bytes()).hexdigest() != photo["sha256"]:
@@ -28,7 +28,7 @@ def export(asset, photo, folder):
         if ref not in photo["markers"]:
             continue
         # These four connectors overlap in the angled photograph.
-        cluster = key == "sk-am68" and ref != "J3"
+        cluster = key == "sk-am68" and ref in {"J1","J2","J5","J6"}
         if cluster and ref != "J1":
             continue
         x0, y0, x1, y1 = photo["markers"][ref]
@@ -40,7 +40,7 @@ def export(asset, photo, folder):
             x=round(w*(x0+x1)/2), y=round(h*(y0+y1)/2),
             detailWidth=min(w, max(160, round(1.5*max(w*(x1-x0), h*(y1-y0)))))
         ))
-    side = "Connector-side PCB artwork" if asset.endswith("-rear") else "Header locations"
+    side = "Connector-side PCB artwork" if asset=="beaglebadge-rear" else "Header locations"
     manifest = dict(name=board["name"], revision=f'{board["soc"]} · {side}',
                     image=dict(file=png.name, width=w, height=h,
                                sha256=hashlib.sha256(png.read_bytes()).hexdigest(),

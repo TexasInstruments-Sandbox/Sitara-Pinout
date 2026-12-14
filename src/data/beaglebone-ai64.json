@@ -28,6 +28,10 @@
     {
       "title": "Rev B1 bill of materials · U19 TDA4VM88TGBALFR",
       "url": "https://github.com/beagleboard/beaglebone-ai-64/blob/7313ca3cca8a7035bd077dc51d4a9b3a40e4c1a3/hw/BeagleBone_AI-64_Rev_B1_BOM_220602.csv"
+    },
+    {
+      "title": "J11 JTAG schematic · sheet 10",
+      "url": "https://github.com/beagleboard/beaglebone-ai-64/blob/7313ca3cca8a7035bd077dc51d4a9b3a40e4c1a3/hw/BeagleBone_AI-64_Rev_B1_SCH_220602.pdf#page=10"
     }
   ],
   "headers": [
@@ -3217,6 +3221,143 @@
             "SPI7_CS1"
           ],
           "note": "The UART buffer drives the connector from the processor pad. Use this pin only as an output. Input modes cannot receive signals from the connector."
+        }
+      ]
+    },
+    {
+      "id": "J11",
+      "name": "JTAG",
+      "layout": "sequential",
+      "note": "Pin 1 is at the lower left, beside the single alignment hole. This 10-pin Tag-Connect sits beside the microSD socket.",
+      "view": {
+        "style": "tagconnect",
+        "swap": true,
+        "horizontal": true
+      },
+      "pins": [
+        {
+          "n": 1,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VSYS_MCUIO_3V3",
+          "voltage": "3.3 V",
+          "supply": "VSYS_IO_3V3",
+          "note": "Target voltage reference for the debug probe.",
+          "voltageNote": "Sheet 10 labels the reference VSYS_MCUIO_3V3. The PCB uses the shared VSYS_IO_3V3 net."
+        },
+        {
+          "n": 2,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "SOC_TMS",
+          "ball": "V2",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TMS": 0
+          },
+          "note": "Test mode select."
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 4,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "SOC_TCK",
+          "ball": "E29",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TCK": 0
+          },
+          "note": "Test clock input."
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 6,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "SOC_TDO",
+          "ball": "V3",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TDO": 0
+          },
+          "note": "Test data output from the target."
+        },
+        {
+          "n": 7,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "SOC_EMU0",
+          "ball": "C26",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "EMU0": 0
+          },
+          "note": "Emulation signal 0."
+        },
+        {
+          "n": 8,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "SOC_TDI",
+          "ball": "V1",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TDI": 0
+          },
+          "note": "Test data input to the target."
+        },
+        {
+          "n": 9,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "SOC_TRST#",
+          "ball": "F24",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TRSTn": 0
+          },
+          "note": "Active-low JTAG test reset."
+        },
+        {
+          "n": 10,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "SOC_EMU1",
+          "ball": "B29",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "EMU1": 0
+          },
+          "note": "Emulation signal 1."
         }
       ]
     }

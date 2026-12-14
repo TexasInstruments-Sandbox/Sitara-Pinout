@@ -10,7 +10,11 @@
       "url": "https://www.ti.com/lit/ug/spruj40f/spruj40f.pdf#page=58"
     },
     {
-      "title": "PROC114A1 schematic and PCB nets · Sheets 14, 32–34, 37, 39, 42–43 (ZIP)",
+      "title": "User guide SPRUJ40F · JTAG connector J17, Table 2-8",
+      "url": "https://www.ti.com/lit/ug/spruj40f/spruj40f.pdf#page=24"
+    },
+    {
+      "title": "PROC114A1 schematic, BOM and PCB nets · Sheets 14, 29–30, 32–34, 37, 39, 42–43 (ZIP)",
       "url": "https://www.ti.com/lit/zip/SPRR481"
     },
     {
@@ -24,6 +28,10 @@
     {
       "title": "SK-AM62B product page",
       "url": "https://www.ti.com/tool/SK-AM62B"
+    },
+    {
+      "title": "TI emulation headers · cTI 20-pin signals, Table 13",
+      "url": "https://www.ti.com/lit/ug/spru655i/spru655i.pdf#page=16"
     }
   ],
   "headers": [
@@ -1761,6 +1769,229 @@
           "supply": "VDDSHV3",
           "padVoltage": "3.3 V",
           "voltage": "3.3 V"
+        }
+      ]
+    },
+    {
+      "id": "J17",
+      "name": "JTAG · cTI 20-pin",
+      "layout": "odd-even",
+      "view": {
+        "style": "cti",
+        "swap": true,
+        "reverse": true
+      },
+      "note": "Pin 1 is at the lower right. Odd pins run up the right column. The 1.27 mm cTI header selects an external probe in place of the onboard XDS110. Position 6 is the key.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "JTAG_TMS",
+          "note": "Test mode select input from the probe.",
+          "ball": "B11",
+          "mux": {
+            "TMS": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "JTAG_TRST#",
+          "note": "Active-low reset for the JTAG test logic.",
+          "ball": "B10",
+          "mux": {
+            "TRSTn": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "JTAG_TDI",
+          "note": "Serial test data from the probe to the processor.",
+          "ball": "A11",
+          "mux": {
+            "TDI": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "TDIS",
+          "type": "JTAG",
+          "signal": "JTAG_TDIS",
+          "note": "Target disconnect sense. R608 ties TDIS to digital ground through a 0 Ω link.",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 5,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VCC_3V3_SYS",
+          "note": "Target voltage reference for the probe. Do not supply power through this contact.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 6,
+          "label": "KEY",
+          "type": "NC",
+          "signal": "NC",
+          "note": "Missing post for cable alignment.",
+          "voltage": "NC"
+        },
+        {
+          "n": 7,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "JTAG_TDO",
+          "note": "Serial test data from the processor to the probe.",
+          "ball": "D12",
+          "mux": {
+            "TDO": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 8,
+          "label": "CABLE_DET",
+          "type": "JTAG",
+          "signal": "SEL_XDS110_INV",
+          "note": "The probe grounds this contact to select external JTAG. A pull-up selects the onboard XDS110 when disconnected.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 9,
+          "label": "RTCK",
+          "type": "JTAG",
+          "signal": "JTAG_CTI_RTCK",
+          "note": "U91 returns a buffered copy of TCK to the probe.",
+          "voltage": "3.3 V",
+          "supply": "VCC_3V3_SYS"
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 11,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "JTAG_CTI_TCK",
+          "note": "Test clock input from the probe.",
+          "ball": "A10",
+          "mux": {
+            "TCK": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 13,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "JTAG_EMU0",
+          "note": "Emulation signal 0. Its state is also sampled at reset.",
+          "ball": "E12",
+          "mux": {
+            "EMU0": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "JTAG_EMU1",
+          "note": "Emulation signal 1. Its state is also sampled at reset.",
+          "ball": "C11",
+          "mux": {
+            "EMU1": 0
+          },
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "voltage": "3.3 V"
+        },
+        {
+          "n": 15,
+          "label": "EMU_RSTn",
+          "type": "JTAG",
+          "signal": "JTAG_EMU_RSTN",
+          "note": "Active-low system reset request from the probe. Use an open-drain output.",
+          "ball": "D2",
+          "mux": {
+            "MCU_PORz": 0
+          },
+          "supply": "VDDS_OSC0",
+          "padVoltage": "1.8 V",
+          "voltage": "3.3 V",
+          "voltageNote": "The header reset has a 3.3 V pull-up. U90 and U72 route the request to the 1.8 V MCU_PORz input."
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "signal": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V",
+          "supply": "DGND"
         }
       ]
     }

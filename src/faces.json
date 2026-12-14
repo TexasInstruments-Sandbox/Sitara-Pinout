@@ -76,20 +76,7 @@
     "sourceSHA256": "9d8fd786cecb1cebf3c58b1bc4d2337818f74a3f2cceb41555e3fc3a45252ea8",
     "width": 1572,
     "height": 1148,
-    "sha256": "2c15b724e002499a7f88122e17bc06da79b50541bad8c23c322a29aea6072370",
-    "turn": -90
-  },
-  "beagley-ai-rear": {
-    "url": "https://raw.githubusercontent.com/beagleboard/beagley-ai/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/images/beagley-ai-board-back.png",
-    "sourceSize": [
-      2665,
-      1723
-    ],
-    "sourceSHA256": "ba773d5e6b0a0e79e55b1d939857c919a3eba3a1c0e1aab8dbeb30fe7e5a96a2",
-    "width": 1600,
-    "height": 1035,
-    "sha256": "b70597537c79e4dc0681be02022e74c32c643863070bacec5b7bcc0052a49040",
-    "turn": -90
+    "sha256": "2c15b724e002499a7f88122e17bc06da79b50541bad8c23c322a29aea6072370"
   },
   "tmds62levm-rear": {
     "url": "https://dam.ti.com/transform/44c11b2b-7633-49ef-bb78-5f0d5a878951/TMDS62LEVM-bottom",
@@ -102,30 +89,6 @@
     "height": 949,
     "sha256": "c014148537ee39da1fe9c1b4f6548179dbe36eb81f121e7a8b99a1c5b64742cf",
     "turn": 90
-  },
-  "beaglebone-ai64-rear": {
-    "url": "https://raw.githubusercontent.com/beagleboard/beaglebone-ai-64/7313ca3cca8a7035bd077dc51d4a9b3a40e4c1a3/doc/SRM/images/back.png",
-    "sourceSize": [
-      2185,
-      1752
-    ],
-    "sourceSHA256": "5942b0ba4a913a4bd17f9b3d35905733bd2f73d003ee84067cba9e42d5fbbbf3",
-    "width": 1600,
-    "height": 1283,
-    "sha256": "7ce2a7fbd8187b5a8c2d440ba42973cbf8a28adcbec8ae3fd53a538cf1a74da7",
-    "turn": -90
-  },
-  "pocketbeagle2-front": {
-    "url": "https://raw.githubusercontent.com/beagleboard/pocketbeagle-2/be5f0a4a84b8279968722a813887cf7cae3e22ff/images/pocketbeagle2-front.jpg",
-    "sourceSize": [
-      3184,
-      2388
-    ],
-    "sourceSHA256": "02e76244e040a826c4ac04f60da73fa1c2c25f917b41ce5863e1ef00045b42b0",
-    "width": 1600,
-    "height": 1000,
-    "sha256": "145bb9bacf82bfc1d3fdcf82667b32f787ad739d0a78da3ca5e317849f329ca1",
-    "turn": -90
   },
   "beagleplay-rear": {
     "url": "https://www.beagleboard.org/app/uploads/2023/03/back.png-1.webp",

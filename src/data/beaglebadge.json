@@ -20,6 +20,10 @@
     {
       "title": "PCB layout · connector positions and pin numbers",
       "url": "https://github.com/beagleboard/BeagleBadge/blob/913d7402e97a5b6f7b6fb2332bcc9b7b52c6a5e1/design/BeagleBadge_V1.0_260826.brd"
+    },
+    {
+      "title": "J29 JTAG & buttons schematic · sheet 19",
+      "url": "https://github.com/beagleboard/BeagleBadge/blob/913d7402e97a5b6f7b6fb2332bcc9b7b52c6a5e1/design/BeagleBadge_V1.0_SCH_260728.pdf#page=19"
     }
   ],
   "headers": [
@@ -1257,6 +1261,308 @@
         },
         {
           "n": 4,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        }
+      ]
+    },
+    {
+      "id": "J29",
+      "name": "JTAG & buttons",
+      "layout": "sequential",
+      "note": "SOICbite edge contacts run left to right with the lanyard slot at the top. Pins 1–8 are on the connector side and pins 9–16 are on the display side. The board translates the 3.3 V JTAG signals to 1.8 V at the processor.",
+      "view": {
+        "style": "soicbite",
+        "horizontal": true
+      },
+      "pins": [
+        {
+          "n": 1,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VDD_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3",
+          "note": "Target voltage reference for the debug probe."
+        },
+        {
+          "n": 2,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "SoC_TCK/3V3",
+          "ball": "AB14",
+          "voltage": "3.3 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TCK": 0
+          },
+          "note": "Test clock input.",
+          "voltageNote": "U80 translates the 3.3 V probe input to the 1.8 V processor domain."
+        },
+        {
+          "n": 3,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "SoC_TMS/3V3",
+          "ball": "Y17",
+          "voltage": "3.3 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TMS": 0
+          },
+          "note": "Test mode select.",
+          "voltageNote": "U80 translates the 3.3 V probe input to the 1.8 V processor domain."
+        },
+        {
+          "n": 4,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "SoC_TDI/3V3",
+          "ball": "AC16",
+          "voltage": "3.3 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TDI": 0
+          },
+          "note": "Test data input to the target.",
+          "voltageNote": "U80 translates the 3.3 V probe input to the 1.8 V processor domain."
+        },
+        {
+          "n": 5,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "SoC_TDO/3V3",
+          "ball": "AB15",
+          "voltage": "3.3 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TDO": 0
+          },
+          "note": "Test data output from the target.",
+          "voltageNote": "U81 buffers the 1.8 V processor output to 3.3 V."
+        },
+        {
+          "n": 6,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "SoC_TRST#/3V3",
+          "ball": "AB16",
+          "voltage": "3.3 V",
+          "supply": "VDDS0",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TRSTn": 0
+          },
+          "note": "Active-low JTAG test reset.",
+          "voltageNote": "U80 translates the 3.3 V probe input to the 1.8 V processor domain."
+        },
+        {
+          "n": 7,
+          "label": "RESETz",
+          "type": "JTAG",
+          "signal": "RESETz",
+          "ball": "E16",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "RESETz": 0
+          },
+          "note": "Active-low warm reset input to the processor."
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 9,
+          "label": "Back",
+          "type": "GPIO",
+          "signal": "D16/GPIO0_104/BACK/3V3",
+          "ball": "D16",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "EXT_REFCLK1": 0,
+            "SYNC1_OUT": 1,
+            "SPI2_CS3": 2,
+            "TIMER_IO0": 4,
+            "CLKOUT0": 5,
+            "CP_GEMAC_CPTS0_RFT_CLK": 6,
+            "GPIO0_104": 7,
+            "ECAP0_IN_APWM_OUT": 8,
+            "ADC_EXT_TRIGGER0": 9
+          },
+          "gpio": "GPIO0_104",
+          "alt": [
+            "EXT_REFCLK1",
+            "SYNC1_OUT",
+            "SPI2_CS3",
+            "TIMER_IO0",
+            "CLKOUT0",
+            "CP_GEMAC_CPTS0_RFT_CLK",
+            "ECAP0_IN_APWM_OUT",
+            "ADC_EXT_TRIGGER0"
+          ],
+          "note": "The Back button pulls this input to ground. Avoid output modes while the button is connected."
+        },
+        {
+          "n": 10,
+          "label": "Select",
+          "type": "Other",
+          "signal": "BOOT/Select/Button/3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_3V3",
+          "note": "Shared with the active-low Select button SW2. Holding it during power-up changes the boot straps."
+        },
+        {
+          "n": 11,
+          "label": "Left",
+          "type": "GPIO",
+          "signal": "L21/GPIO0_31/LEFT/3V3",
+          "ball": "L21",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "GPMC0_CLK": 0,
+            "VOUT0_DATA16": 1,
+            "MCASP1_AXR3": 2,
+            "GPMC0_FCLK_MUX": 3,
+            "EHRPWM1_B": 4,
+            "TRC_DATA6": 6,
+            "GPIO0_31": 7
+          },
+          "gpio": "GPIO0_31",
+          "alt": [
+            "GPMC0_CLK",
+            "VOUT0_DATA16",
+            "MCASP1_AXR3",
+            "GPMC0_FCLK_MUX",
+            "EHRPWM1_B",
+            "TRC_DATA6"
+          ],
+          "note": "The Left button pulls this input to ground. Avoid output modes while the button is connected."
+        },
+        {
+          "n": 12,
+          "label": "EXT_WAKEUP0",
+          "type": "Other",
+          "signal": "EXT_WAKEUP0/3V3",
+          "ball": "AB19",
+          "voltage": "3.3 V",
+          "supply": "VDDS_RTC",
+          "padVoltage": "1.8 V",
+          "note": "External wakeup input.",
+          "voltageNote": "U78 translates the 3.3 V input to the 1.8 V RTC domain."
+        },
+        {
+          "n": 13,
+          "label": "Up",
+          "type": "GPIO",
+          "signal": "N19/GPIO0_32/UP/3V3",
+          "ball": "N19",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "GPMC0_ADVn_ALE": 0,
+            "VOUT0_DATA17": 1,
+            "MCASP1_AXR2": 2,
+            "EHRPWM_TZn_IN1": 4,
+            "SPI3_CS3": 5,
+            "TRC_DATA7": 6,
+            "GPIO0_32": 7
+          },
+          "gpio": "GPIO0_32",
+          "alt": [
+            "GPMC0_ADVn_ALE",
+            "VOUT0_DATA17",
+            "MCASP1_AXR2",
+            "EHRPWM_TZn_IN1",
+            "SPI3_CS3",
+            "TRC_DATA7"
+          ],
+          "note": "The Up button pulls this input to ground. Avoid output modes while the button is connected."
+        },
+        {
+          "n": 14,
+          "label": "Down",
+          "type": "GPIO",
+          "signal": "L19/GPIO0_42/DOWN/3V3",
+          "ball": "L19",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "GPMC0_CSn1": 0,
+            "VOUT0_PCLK": 1,
+            "SPI2_CS0": 2,
+            "MCASP2_AXR15": 3,
+            "EQEP1_I": 4,
+            "TRC_DATA16": 6,
+            "GPIO0_42": 7
+          },
+          "gpio": "GPIO0_42",
+          "alt": [
+            "GPMC0_CSn1",
+            "VOUT0_PCLK",
+            "SPI2_CS0",
+            "MCASP2_AXR15",
+            "EQEP1_I",
+            "TRC_DATA16"
+          ],
+          "note": "The Down button pulls this input to ground. Avoid output modes while the button is connected."
+        },
+        {
+          "n": 15,
+          "label": "Right",
+          "type": "GPIO",
+          "signal": "B13/GPIO0_95/RIGHT/3V3",
+          "ball": "B13",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV1",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "UART0_RTSn": 0,
+            "SPI0_CS3": 1,
+            "I2C3_SDA": 2,
+            "UART2_TXD": 3,
+            "TIMER_IO3": 4,
+            "AUDIO_EXT_REFCLK1": 5,
+            "MCAN2_TX": 6,
+            "GPIO0_95": 7,
+            "MCASP2_ACLKX": 8,
+            "MMC2_SDWP": 9
+          },
+          "gpio": "GPIO0_95",
+          "alt": [
+            "UART0_RTSn",
+            "SPI0_CS3",
+            "I2C3_SDA",
+            "UART2_TXD",
+            "TIMER_IO3",
+            "AUDIO_EXT_REFCLK1",
+            "MCAN2_TX",
+            "MCASP2_ACLKX",
+            "MMC2_SDWP"
+          ],
+          "note": "The Right button pulls this input to ground. Avoid output modes while the button is connected."
+        },
+        {
+          "n": 16,
           "label": "GND",
           "type": "Ground",
           "signal": "GND",

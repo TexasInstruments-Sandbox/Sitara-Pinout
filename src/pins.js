@@ -9,6 +9,7 @@ export const types = [
   'Audio',
   'Analog',
   'CAN',
+  'JTAG',
   'Other',
   'NC',
 ]
@@ -76,6 +77,7 @@ const families = {
   Audio: /(?:^|_)(?:MCASP|AUDIO|I2S)\d*_/,
   Analog: /(?:^|_)AIN\d+$|^ADC102S051 IN/,
   CAN: /(?:^|_)M?CAN\d*_/,
+  JTAG: /(?:^|_)JTAG(?:_|$)/,
 }
 
 export function modesFor(pin, type) {

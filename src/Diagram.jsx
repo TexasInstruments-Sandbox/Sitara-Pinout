@@ -123,7 +123,17 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
   const style = header.view?.style || ''
   const ref = useRef(null)
   const horizontal = header.view?.horizontal
-  const direction = style === 'bank' ? 'horizontal' : horizontal ? 'across' : header.layout
+  const direction =
+    style === 'bank'
+      ? 'horizontal'
+      : header.layout === 'matrix'
+        ? 'matrix'
+        : horizontal
+          ? 'across'
+          : style === 'tagconnect'
+            ? 'odd-even'
+            : header.layout
+  const debug = ['cti', 'tagconnect', 'soicbite'].includes(style)
   const leadsLeft = header.view?.leadsLeft
   const matrix = header.layout === 'matrix'
   const groups = types
@@ -194,16 +204,18 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
           <strong>
             {active.count} {filter} {active.count === 1 ? 'pin' : 'pins'}
           </strong>
-          {!['Power', 'Ground', 'NC', 'Other'].includes(filter) &&
+          {!['Power', 'Ground', 'NC', 'Other', 'JTAG'].includes(filter) &&
             ' · Includes alternate functions. Check board routing.'}
         </div>
       )}
       <div
         className={'diagram-space ' + style}
         style={{
-          '--mobile-height': horizontal
-            ? '430px'
-            : layout.length * (matrix ? 86 : 36) + (style ? 135 : 54) + 'px',
+          '--mobile-height': matrix
+            ? '740px'
+            : horizontal
+              ? '430px'
+              : layout.length * (matrix ? 86 : 36) + (style ? 135 : 54) + 'px',
         }}
         ref={ref}
         onKeyDown={navigate}
@@ -217,6 +229,8 @@ export function Diagram({ board, header, pin, chooseHeader, select, filter, setF
               <span>J28 · 1–15</span>
               <span>J27 · 16–30</span>
             </div>
+          ) : debug ? (
+            <span className={'debug-housing' + (header.view.reverse ? ' reversed' : '')} aria-hidden="true" />
           ) : (
             style && <Connector {...{ board, header }} />
           )}

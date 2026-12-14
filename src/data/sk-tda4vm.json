@@ -10,12 +10,20 @@
       "url": "https://www.ti.com/lit/ug/spruj21e/spruj21e.pdf#page=10"
     },
     {
-      "title": "PROC112A1/B bills of materials and schematics · Sheets 18, 23 and 37 (ZIP)",
+      "title": "PROC112A1/B bills of materials and schematics · Sheets 12–13, 18, 22–23 and 37 (ZIP)",
       "url": "https://www.ti.com/lit/zip/SPRR438"
     },
     {
       "title": "TI TDA4VM · Tables 4-1 and 5-1, restrictions on p. 12",
       "url": "https://www.ti.com/lit/ds/symlink/tda4vm.pdf#page=12"
+    },
+    {
+      "title": "J9 external JTAG · Section 2.3.3 and Table 2-6",
+      "url": "https://www.ti.com/lit/ug/spruj21e/spruj21e.pdf#page=7"
+    },
+    {
+      "title": "Lattice ispMACH 4000ZE · CPLD JTAG supply and pin descriptions",
+      "url": "https://www.latticesemi.com/view_document?document_id=29095#page=33"
     }
   ],
   "headers": [
@@ -1016,6 +1024,328 @@
           "voltage": "Differential",
           "supply": "VSYS_5V0",
           "voltageNote": "The TCAN1046V transceiver uses a 5 V supply. This contact carries a differential CAN bus signal."
+        }
+      ]
+    },
+    {
+      "id": "J9",
+      "name": "JTAG · cTI 20",
+      "layout": "odd-even",
+      "view": {
+        "style": "cti",
+        "horizontal": true,
+        "reverse": true
+      },
+      "note": "External JTAG · 1.27 mm pitch. Pin 1 is at the upper right. The connector is J9 on schematic sheet 13 despite the J3 caption in Table 2-6.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "SOC_TMS",
+          "note": "Test mode select input from the probe.",
+          "voltage": "3.3 V",
+          "ball": "V2",
+          "mux": {
+            "TMS": 0
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 2,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "SOC_TRST#",
+          "note": "Active-low reset for the JTAG test logic.",
+          "voltage": "3.3 V",
+          "ball": "F24",
+          "mux": {
+            "TRSTn": 0
+          },
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 3,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "SOC_TDI",
+          "note": "Serial test data input from the probe.",
+          "voltage": "3.3 V",
+          "ball": "V1",
+          "mux": {
+            "TDI": 0
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 4,
+          "label": "TDIS",
+          "type": "JTAG",
+          "signal": "cTI20_TDIS",
+          "note": "Target disconnect sense. R51 ties this contact to ground through 0 Ω.",
+          "voltage": "0 V"
+        },
+        {
+          "n": 5,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VSYS_IO_3V3",
+          "note": "Target voltage reference output for the probe. Do not power the board through this pin.",
+          "voltage": "3.3 V",
+          "supply": "VSYS_IO_3V3"
+        },
+        {
+          "n": 6,
+          "label": "Key",
+          "type": "NC",
+          "note": "The missing pin keys the probe connector.",
+          "voltage": "NC"
+        },
+        {
+          "n": 7,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "SOC_TDO",
+          "note": "Serial test data output to the probe.",
+          "voltage": "3.3 V",
+          "ball": "V3",
+          "mux": {
+            "TDO": 0
+          },
+          "supply": "VDDSHV0",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 8,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 9,
+          "label": "RTCK",
+          "type": "JTAG",
+          "signal": "cTI20_RTCK",
+          "note": "Test clock return to the probe. Pin 11 feeds this signal through R26.",
+          "voltage": "3.3 V",
+          "supply": "VSYS_IO_3V3"
+        },
+        {
+          "n": 10,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 11,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "SOC_TCK",
+          "note": "Test clock input from the probe.",
+          "voltage": "3.3 V",
+          "ball": "E29",
+          "mux": {
+            "TCK": 0
+          },
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 12,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 13,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "SOC_EMU0",
+          "note": "Bidirectional emulation signal 0.",
+          "voltage": "3.3 V",
+          "ball": "C26",
+          "mux": {
+            "EMU0": 0
+          },
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 14,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "SOC_EMU1",
+          "note": "Bidirectional emulation signal 1.",
+          "voltage": "3.3 V",
+          "ball": "B29",
+          "mux": {
+            "EMU1": 0
+          },
+          "supply": "VDDSHV0_MCU",
+          "padVoltage": "3.3 V"
+        },
+        {
+          "n": 15,
+          "label": "RESETz",
+          "type": "JTAG",
+          "signal": "JTAG_RESETz",
+          "note": "Active-low target reset input to CPLD U38 pin 33.",
+          "voltage": "3.3 V",
+          "supply": "VSYS_IO_3V3"
+        },
+        {
+          "n": 16,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        },
+        {
+          "n": 17,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 18,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 19,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC"
+        },
+        {
+          "n": 20,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
+        }
+      ]
+    },
+    {
+      "id": "J7",
+      "name": "CPLD JTAG",
+      "layout": "single",
+      "view": {
+        "reverse": true
+      },
+      "note": "1.8 V programming header for CPLD U38. Pin 1 is at the bottom. For processor debug, use J9.",
+      "pins": [
+        {
+          "n": 1,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VSYS_MCUIO_1V8",
+          "supply": "VSYS_MCUIO_1V8",
+          "voltage": "1.8 V",
+          "note": "CPLD programming voltage reference. Do not apply 3.3 V.",
+          "voltageNote": "Revision A1 uses VSYS_MCUIO_1V8 directly. Revision B feeds VCC_CPLD from that rail through R3758 on sheet 22."
+        },
+        {
+          "n": 2,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "CPLD_TCK",
+          "ball": "D22",
+          "note": "Test clock input at U38 pin 11. The processor pad shares this line through R181 (0 Ω). Avoid simultaneous drive.",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV1_MCU",
+          "padVoltage": "1.8 V",
+          "gpio": "WKUP_GPIO0_32",
+          "alt": [
+            "MCU_OSPI1_D0"
+          ],
+          "mux": {
+            "MCU_OSPI1_D0": 0,
+            "WKUP_GPIO0_32": 7
+          }
+        },
+        {
+          "n": 3,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "CPLD_TMS",
+          "ball": "C23",
+          "note": "Test mode select input at U38 pin 25. The processor pad shares this line through R180 (0 Ω). Avoid simultaneous drive.",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV1_MCU",
+          "padVoltage": "1.8 V",
+          "gpio": "WKUP_GPIO0_35",
+          "alt": [
+            "MCU_OSPI1_D3",
+            "MCU_UART0_CTSn",
+            "MCU_SPI0_CS1"
+          ],
+          "mux": {
+            "MCU_OSPI1_D3": 0,
+            "MCU_UART0_CTSn": 4,
+            "MCU_SPI0_CS1": 5,
+            "WKUP_GPIO0_35": 7
+          }
+        },
+        {
+          "n": 4,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "CPLD_TDI",
+          "ball": "G22",
+          "note": "Serial data input at U38 pin 1. The processor pad shares this line through R179 (0 Ω). Avoid simultaneous drive.",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV1_MCU",
+          "padVoltage": "1.8 V",
+          "gpio": "WKUP_GPIO0_33",
+          "alt": [
+            "MCU_OSPI1_D1",
+            "MCU_UART0_RXD",
+            "MCU_SPI1_CS1"
+          ],
+          "mux": {
+            "MCU_OSPI1_D1": 0,
+            "MCU_UART0_RXD": 4,
+            "MCU_SPI1_CS1": 5,
+            "WKUP_GPIO0_33": 7
+          }
+        },
+        {
+          "n": 5,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "CPLD_TDO",
+          "ball": "D23",
+          "note": "Serial data output at U38 pin 35. The processor pad shares this line through R178 (0 Ω). Avoid simultaneous drive.",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV1_MCU",
+          "padVoltage": "1.8 V",
+          "gpio": "WKUP_GPIO0_34",
+          "alt": [
+            "MCU_OSPI1_D2",
+            "MCU_UART0_TXD",
+            "MCU_SPI1_CS2"
+          ],
+          "mux": {
+            "MCU_OSPI1_D2": 0,
+            "MCU_UART0_TXD": 4,
+            "MCU_SPI1_CS2": 5,
+            "WKUP_GPIO0_34": 7
+          }
+        },
+        {
+          "n": 6,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "DGND",
+          "voltage": "0 V"
         }
       ]
     }

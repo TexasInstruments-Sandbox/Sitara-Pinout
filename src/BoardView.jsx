@@ -13,7 +13,8 @@ function Stage({ board, header, onHeader, expand, asset, face, showFace, connect
   const [view, setView] = useState(initial)
   const transpose = Math.abs(angle) === 90
   const [l, t, r, b] = rotateRect(markers[header.id] || [0, 0, 1, 1], angle)
-  const group = located && board.id === 'sk-am68' && header.id !== 'J3'
+  const canGroup = (id) => board.id === 'sk-am68' && ['J1', 'J2', 'J5', 'J6'].includes(id)
+  const group = located && canGroup(header.id)
   function clamp(z, x, y) {
     const bounds = area.current.getBoundingClientRect()
     const maxX = (bounds.width * (z - 1)) / 2,
@@ -35,7 +36,7 @@ function Stage({ board, header, onHeader, expand, asset, face, showFace, connect
   const marked = new Set()
   const spots = Object.entries(markers).map(([id, rect]) => {
     const [x, y, end, base] = rotateRect(rect, angle)
-    const selected = header.id === id || (group && id !== 'J3')
+    const selected = header.id === id || (group && canGroup(id))
     if (marked.has(rect.join())) return null
     marked.add(rect.join())
     const skew =
@@ -47,7 +48,7 @@ function Stage({ board, header, onHeader, expand, asset, face, showFace, connect
       height: (base - y) * 100 + '%',
       ...(skew && { transform: 'rotate(' + skew + 'deg) scaleY(.54)' }),
     }
-    const name = board.id === 'sk-am68' && id !== 'J3' ? 'CAN group' : id
+    const name = canGroup(id) ? 'CAN group' : id
     return (
       <button
         key={id}
@@ -63,7 +64,7 @@ function Stage({ board, header, onHeader, expand, asset, face, showFace, connect
       />
     )
   })
-  const below = t <= 0.075 && b < 0.63
+  const below = t <= 0.105 && b < 0.63
   const tagStyle = { left: 50 * (l + r) + '%', top: (below ? b : t) * 100 + '%' }
   return (
     <>

@@ -2,16 +2,16 @@
   "banks": [
     {
       "id": "SW2",
-      "axis": "vertical",
+      "axis": "horizontal",
       "reverse": false,
-      "on": "right",
+      "on": "top",
       "count": 8
     },
     {
       "id": "SW3",
-      "axis": "vertical",
+      "axis": "horizontal",
       "reverse": false,
-      "on": "right",
+      "on": "top",
       "count": 8
     }
   ],
@@ -116,7 +116,7 @@
       "backup": "None"
     }
   ],
-  "note": "Power off before changing SW2 (upper) and SW3 (lower). Switch 1 is at the top of each bank. SW2.1 selects BOOTMODE0. SW3.3–5 select the backup source.",
+  "note": "Power off before setting SW2 on the left and SW3 on the right. Start at switch 1 on the left of each bank. SW2.1 selects BOOTMODE0. SW3.3–5 select the backup source.",
   "sources": [
     {
       "name": "TMDS64EVM guide SPRUJ63D · Tables 2-8 to 2-13",

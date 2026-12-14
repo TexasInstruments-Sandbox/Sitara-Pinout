@@ -28,6 +28,18 @@
     {
       "title": "PCB layout · connector positions and pin numbers",
       "url": "https://github.com/beagleboard/Beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/Design/20230215_beagleplayv022_10.brd"
+    },
+    {
+      "title": "J19 AM62 JTAG schematic · sheet 18",
+      "url": "https://github.com/beagleboard/Beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_sch.pdf#page=18"
+    },
+    {
+      "title": "J11 CC1352 JTAG schematic · sheet 19",
+      "url": "https://github.com/beagleboard/Beagleplay/blob/7a59a98ae27dc4fd9e2bd8975ff90cdb44a366ea/BeaglePlay_sch.pdf#page=19"
+    },
+    {
+      "title": "TI CC1352P7 · RGZ signal descriptions, table 6-1",
+      "url": "https://www.ti.com/lit/ds/symlink/cc1352p7.pdf#page=7"
     }
   ],
   "headers": [
@@ -648,6 +660,250 @@
             "EHRPWM2_B"
           ],
           "note": "The UART buffer drives the connector from the processor pad. Use this pin only as an output. Input modes cannot receive signals from the connector."
+        }
+      ]
+    },
+    {
+      "id": "J19",
+      "name": "AM62 JTAG",
+      "layout": "sequential",
+      "note": "Pin 1 is at the lower right. The JTAG-AM62 Tag-Connect uses 1.8 V logic. The separate CC1352 wireless MCU connector uses 3.3 V.",
+      "view": {
+        "style": "tagconnect",
+        "reverse": true,
+        "swap": true
+      },
+      "pins": [
+        {
+          "n": 1,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VDD_1V8",
+          "voltage": "1.8 V",
+          "supply": "VDD_1V8",
+          "note": "Target voltage reference for the debug probe."
+        },
+        {
+          "n": 2,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "SOC_TMS",
+          "ball": "B11",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TMS": 0
+          },
+          "note": "Test mode select."
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 4,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "SOC_TCK",
+          "ball": "A10",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TCK": 0
+          },
+          "note": "Test clock input."
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 6,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "SOC_TDO",
+          "ball": "D12",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TDO": 0
+          },
+          "note": "Test data output from the target."
+        },
+        {
+          "n": 7,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "SOC_EMU0",
+          "ball": "E12",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "EMU0": 0
+          },
+          "note": "Emulation signal 0."
+        },
+        {
+          "n": 8,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "SOC_TDI",
+          "ball": "A11",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TDI": 0
+          },
+          "note": "Test data input to the target."
+        },
+        {
+          "n": 9,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "SOC_TRST#",
+          "ball": "B10",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "TRSTn": 0
+          },
+          "note": "Active-low JTAG test reset."
+        },
+        {
+          "n": 10,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "SOC_EMU1",
+          "ball": "C11",
+          "voltage": "1.8 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "1.8 V",
+          "mux": {
+            "EMU1": 0
+          },
+          "note": "Emulation signal 1."
+        }
+      ]
+    },
+    {
+      "id": "J11",
+      "name": "CC1352 JTAG",
+      "layout": "sequential",
+      "note": "Pin 1 is at the upper left. The JTAG-CC1352 Tag-Connect serves the 3.3 V wireless MCU. Use J19 for the 1.8 V AM62 processor.",
+      "view": {
+        "style": "tagconnect"
+      },
+      "pins": [
+        {
+          "n": 1,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "MCU_3V3",
+          "voltage": "3.3 V",
+          "supply": "MCU_3V3",
+          "note": "Target voltage reference for the debug probe."
+        },
+        {
+          "n": 2,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "CC1352_TMS",
+          "voltage": "3.3 V",
+          "supply": "MCU_3V3",
+          "padVoltage": "3.3 V",
+          "note": "Test mode select. CC1352P7 U9 pin 24 (JTAG_TMSC).",
+          "alt": [
+            "JTAG_TMSC"
+          ]
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 4,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "CC1352_TCK",
+          "voltage": "3.3 V",
+          "supply": "MCU_3V3",
+          "padVoltage": "3.3 V",
+          "note": "Test clock input. CC1352P7 U9 pin 25 (JTAG_TCKC).",
+          "alt": [
+            "JTAG_TCKC"
+          ]
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 6,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "CC1352_TDO",
+          "voltage": "3.3 V",
+          "supply": "MCU_3V3",
+          "padVoltage": "3.3 V",
+          "note": "Test data output from the target. CC1352P7 U9 pin 26 (DIO_16).",
+          "gpio": "DIO_16"
+        },
+        {
+          "n": 7,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC",
+          "note": "Unconnected contact."
+        },
+        {
+          "n": 8,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "CC1352_TDI",
+          "voltage": "3.3 V",
+          "supply": "MCU_3V3",
+          "padVoltage": "3.3 V",
+          "note": "Test data input to the target. CC1352P7 U9 pin 27 (DIO_17).",
+          "gpio": "DIO_17"
+        },
+        {
+          "n": 9,
+          "label": "NC",
+          "type": "NC",
+          "voltage": "NC",
+          "note": "Unconnected contact."
+        },
+        {
+          "n": 10,
+          "label": "RESET_N",
+          "type": "JTAG",
+          "signal": "CC1352_RESET_N",
+          "voltage": "3.3 V",
+          "supply": "MCU_3V3",
+          "padVoltage": "3.3 V",
+          "note": "Active-low reset for the wireless MCU. CC1352P7 U9 pin 35 (RESET_N)."
         }
       ]
     }

@@ -167,6 +167,12 @@ export function Masthead({ shareURL }) {
             pin to see its modes. Search across the board by pin number, signal, GPIO, processor ball or
             supply bank. Try J3.3 or UART4_TXD on SK-AM62B.
           </p>
+          <h3>Find a debug connector</h3>
+          <p>
+            Search for JTAG or open the header menu. Match the key or alignment holes to the diagram. Check
+            the target and its reference voltage. Some boards have separate debug ports for the processor, a
+            wireless controller or a CPLD.
+          </p>
           <h3>Check the wiring</h3>
           <p>
             Check pin 1 and your board revision. Header voltage is the nominal level at the connector. SoC

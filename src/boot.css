@@ -435,3 +435,57 @@ dialog:has(.boot-config) {
     margin: 0 4px -3px 0;
   }
 }
+
+/* TMDS64EVM has two adjacent banks in the landscape board view. */
+.paired-banks {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+}
+.paired-banks .switch-panel {
+  flex-direction: row;
+  justify-content: space-evenly;
+  overflow: auto;
+  gap: 10px;
+  container-type: inline-size;
+}
+.paired-banks .dip {
+  --pitch: min(5.24cqw, 31px);
+}
+.paired-banks .boot-readout {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+}
+.paired-banks .boot-photo {
+  grid-column: 2/-1;
+  height: 120px;
+}
+.paired-banks .boot-warning {
+  grid-column: 1/-1;
+}
+.paired-banks .bank-strings {
+  border: 0;
+}
+@media (max-width: 570px) {
+  .paired-banks .switch-panel {
+    justify-content: safe center;
+    padding-inline: 8px;
+  }
+  .paired-banks .dip {
+    --pitch: 5.35cqw;
+    --length: calc(var(--pitch) * 3.25);
+    --margin: 18px;
+  }
+  .paired-banks .dip .switch-index,
+  .paired-banks .dip .legend-on {
+    font-size: clamp(11px, 3cqw, 14px);
+  }
+  .paired-banks .boot-readout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .paired-banks .boot-field:first-child {
+    grid-column: 1/-1;
+  }
+}

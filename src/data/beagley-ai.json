@@ -24,6 +24,10 @@
     {
       "title": "PCB layout · connector positions and pin numbers",
       "url": "https://github.com/beagleboard/BeagleY-AI/blob/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/design/BeagleY-AI_PCB_Rev%20A_240426.brd"
+    },
+    {
+      "title": "J3 JTAG schematic · sheet 12",
+      "url": "https://github.com/beagleboard/BeagleY-AI/blob/d1c9f8b76c17c0b629341b79bd4286dbeebb1e3e/BeagleY-AI_SCH.pdf#page=12"
     }
   ],
   "headers": [
@@ -948,6 +952,140 @@
             "MCASP2_AFSX",
             "MMC2_SDCD"
           ]
+        }
+      ]
+    },
+    {
+      "id": "J3",
+      "name": "JTAG",
+      "layout": "sequential",
+      "note": "Pin 1 is at the upper left. Use the JTAG Tag-Connect between the two USB ports. Keep the probe away from the nearby J4 footprint marked PMIC DEBUG.",
+      "view": {
+        "style": "tagconnect"
+      },
+      "pins": [
+        {
+          "n": 1,
+          "label": "VTref",
+          "type": "Power",
+          "signal": "VDD_IO_3V3",
+          "voltage": "3.3 V",
+          "supply": "VDD_IO_3V3",
+          "note": "Target voltage reference for the debug probe."
+        },
+        {
+          "n": 2,
+          "label": "TMS",
+          "type": "JTAG",
+          "signal": "JTAG_TMS",
+          "ball": "F11",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TMS": 0
+          },
+          "note": "Test mode select."
+        },
+        {
+          "n": 3,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 4,
+          "label": "TCK",
+          "type": "JTAG",
+          "signal": "JTAG_TCK",
+          "ball": "A11",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TCK": 0
+          },
+          "note": "Test clock input."
+        },
+        {
+          "n": 5,
+          "label": "GND",
+          "type": "Ground",
+          "signal": "GND",
+          "voltage": "0 V",
+          "supply": "GND"
+        },
+        {
+          "n": 6,
+          "label": "TDO",
+          "type": "JTAG",
+          "signal": "JTAG_TDO",
+          "ball": "F10",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TDO": 0
+          },
+          "note": "Test data output from the target."
+        },
+        {
+          "n": 7,
+          "label": "EMU0",
+          "type": "JTAG",
+          "signal": "JTAG_EMU0",
+          "ball": "C9",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "EMU0": 0
+          },
+          "note": "Emulation signal 0."
+        },
+        {
+          "n": 8,
+          "label": "TDI",
+          "type": "JTAG",
+          "signal": "JTAG_TDI",
+          "ball": "E12",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TDI": 0
+          },
+          "note": "Test data input to the target."
+        },
+        {
+          "n": 9,
+          "label": "TRSTn",
+          "type": "JTAG",
+          "signal": "JTAG_TRSTn",
+          "ball": "B10",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "TRSTn": 0
+          },
+          "note": "Active-low JTAG test reset."
+        },
+        {
+          "n": 10,
+          "label": "EMU1",
+          "type": "JTAG",
+          "signal": "JTAG_EMU1",
+          "ball": "F9",
+          "voltage": "3.3 V",
+          "supply": "VDDSHV_MCU",
+          "padVoltage": "3.3 V",
+          "mux": {
+            "EMU1": 0
+          },
+          "note": "Emulation signal 1."
         }
       ]
     }

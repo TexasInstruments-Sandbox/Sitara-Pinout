@@ -1,0 +1,222 @@
+[data-type='JTAG'] {
+  --tone: #006c91;
+  --tint: #c9eafa;
+  --label: #034260;
+}
+/* Keep dense horizontal headers on the axis of the board photograph. */
+.diagram.across {
+  --pitch: min(9cqw, calc(94cqw / var(--columns)), 8cqh, 48px);
+}
+.diagram.across:not(.matrix) .terminal {
+  font-size: min(0.96em, calc(var(--pitch) * 0.51));
+}
+.lock .diagram.across:has(.connector) {
+  --housing: 5.24;
+  --depth: 1.9;
+  padding-bottom: calc(var(--pitch) * var(--depth));
+}
+.cti .diagram .contact .terminal {
+  border-radius: 14%;
+  border: 2px solid #d8af60;
+  box-shadow:
+    0 0 0 1px #120e07,
+    inset 0 1px 2px #140b0244;
+}
+.cti .diagram .contact[data-n='6'] .terminal {
+  background: #29292c;
+  border: 1.5px dashed #b7bbc0;
+  box-shadow: none;
+  color: #c9cdd5;
+}
+.cti .diagram .contact[data-n='6'] .net {
+  font-style: italic;
+}
+.cti .diagram.odd-even {
+  margin-top: max(0px, calc(47cqh - var(--pitch) * 5 - 25px));
+}
+.tagconnect .diagram .terminal {
+  border: 2px solid #e6be6d;
+  box-shadow:
+    0 0 0 1px #5b461f,
+    inset 0 1px 2px #140b0244;
+}
+.tagconnect .diagram:not(.matrix):before {
+  background: #303c44;
+  border: 1px solid #1a2025;
+  box-shadow:
+    0 2px 7px #0003,
+    inset 0 0 0 2px #ffffff23;
+  border-radius: 14px;
+}
+.tagconnect .diagram.odd-even {
+  --rail: calc(2.9 * var(--pitch));
+  margin-top: max(0px, calc(47cqh - var(--pitch) * 3.55));
+  padding-block: var(--pitch);
+}
+.tagconnect .diagram.odd-even:not(.matrix):before {
+  inset-block: 1px;
+}
+.tagconnect .debug-housing {
+  --hole: calc(0.38 * var(--pitch));
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  bottom: 0;
+  width: var(--rail);
+  transform: translateX(-50%);
+}
+.tagconnect .debug-housing:before,
+.tagconnect .debug-housing:after {
+  content: '';
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: var(--hole);
+  height: var(--hole);
+  border-radius: 50%;
+  background: #0a1116;
+  border: 1px solid #b6bfc2;
+  top: calc(0.49 * var(--pitch));
+  left: 50%;
+}
+.tagconnect .debug-housing:after {
+  top: calc(100% - 0.49 * var(--pitch));
+  left: 25%;
+  box-shadow:
+    calc(0.5 * var(--rail)) 0 0 -1px #0a1116,
+    calc(0.5 * var(--rail)) 0 #b6bfc2;
+}
+.tagconnect .debug-housing.reversed {
+  transform: translateX(-50%) rotate(180deg);
+}
+.tagconnect .diagram.across:not(.matrix):before {
+  width: calc(7 * var(--pitch));
+}
+.tagconnect .across .debug-housing {
+  --rail: calc(var(--pitch) * 2.6);
+  height: calc(7 * var(--pitch));
+  top: 50%;
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+.tagconnect .across .debug-housing.reversed {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+.soicbite .diagram.across {
+  --separation: calc(var(--pitch) * 1.7);
+}
+.soicbite .diagram.across:not(.matrix):before {
+  background: linear-gradient(#273c47 0 48%, white 48% 52%, #273c47 52% 100%);
+  height: calc(4.3 * var(--pitch));
+}
+.soicbite .contact .terminal {
+  border-radius: 3px;
+  border: 2px solid #e1b95f;
+}
+.soicbite .pin-row:before {
+  position: absolute;
+  content: 'Back · JTAG';
+  top: 100%;
+  color: #fff;
+  font-size: min(0.85em, calc(var(--pitch) * 0.52));
+  font-weight: 580;
+}
+.soicbite .pin-row + .pin-row:before {
+  content: 'Front · Buttons';
+  top: auto;
+  bottom: 100%;
+}
+
+/* J2 uses 30 columns by 5 rows with the Ethernet ports on the left.
+   Each column follows one physical position across rows A through E. */
+.samtec .diagram.matrix {
+  width: 100%;
+  min-width: 636px;
+  padding: 8px 0;
+  --pitch: clamp(122px, 18cqh, 162px);
+}
+.samtec .matrix .connector {
+  display: block;
+  position: relative;
+  float: none;
+  margin: 0 auto 12px;
+  width: min(72cqw, 490px);
+  top: 0;
+}
+.samtec .matrix .pin-row {
+  gap: 2px;
+}
+.samtec .matrix .contact {
+  width: 0;
+  flex: 1;
+  height: calc(100% - 3px);
+  justify-content: space-between;
+  padding-block: 4px;
+  gap: 1px;
+}
+.samtec .matrix .terminal {
+  font-size: 10px;
+  min-width: 0;
+  width: 95%;
+  height: 16px;
+  border-radius: 4px;
+}
+.samtec .matrix .net {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: min(13px, calc((var(--pitch) - 46px) * 1.6 / var(--length)));
+  height: calc(100% - 32px);
+  white-space: nowrap;
+  padding: 0;
+  width: 100%;
+}
+.samtec .matrix .level:not(:empty) {
+  display: block;
+  font-size: 10px;
+  letter-spacing: -0.055em;
+  word-spacing: -1px;
+}
+.samtec .matrix .level:empty {
+  display: block;
+  height: 11px;
+}
+@container (max-width:780px) {
+  .samtec .matrix .terminal {
+    font-size: 9px;
+    letter-spacing: -0.06em;
+  }
+  .samtec .matrix .level:not(:empty) {
+    font-size: 9px;
+    word-spacing: -2px;
+  }
+}
+@media print {
+  .samtec .diagram.matrix {
+    --pitch: 30mm;
+    min-width: 0;
+  }
+  .samtec .matrix .contact {
+    flex-direction: column;
+  }
+  .samtec .matrix .contact .terminal {
+    height: 3mm;
+    font-size: 5pt;
+    min-width: 0;
+  }
+  .samtec .matrix .contact .net {
+    height: 24mm;
+    font-size: 6pt;
+  }
+  .samtec .matrix .pin-row {
+    gap: 0.3mm;
+  }
+  .diagram.across:not(.matrix) {
+    --pitch: min(9mm, calc(122mm / var(--columns)));
+    --bar: 38mm;
+    --lead-length: 7mm;
+    margin-top: 5mm;
+  }
+  .diagram.across .contact .net {
+    padding-inline: 1mm;
+    font-size: 8pt;
+  }
+}
