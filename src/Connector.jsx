@@ -1,4 +1,4 @@
-import { assetFor } from './BoardView'
+import { assetFor, assetURL } from './BoardView'
 import { photoStyle } from './layout'
 import photos from './photos.json'
 
@@ -28,7 +28,7 @@ export function Connector({ board, header }) {
               ? header.name + ' · matching BeaglePlay connector'
               : board.name + ' · ' + header.id + ' close-up'
           }
-          src={'./boards/' + asset + '.webp'}
+          src={assetURL(asset)}
           draggable={false}
           style={{
             width: 100 / (r - l) + '%',

@@ -1,17 +1,17 @@
 import { useState } from 'react'
 import { BookOpen, ArrowUpRight, ChevronDown, ChevronLeft, ChevronRight, Check, ListTree } from 'lucide-react'
 import { boards, boardLink } from './model'
-import { BoardView, assetFor } from './BoardView'
+import { BoardView, assetFor, assetURL } from './BoardView'
 import { Diagram } from './Diagram'
 import { Modal, CopyButton } from './ui'
-import { supports, modesFor } from './pins'
+import { supports, modesFor, pinTypes } from './pins'
 import { Mux } from './Mux'
 import photos from './photos.json'
 
 function Sources({ board, header }) {
   const asset = assetFor(board, header)
   const links = [
-    { title: 'Printable header map (SVG)', url: './guides/' + asset + '.svg' },
+    { title: 'Printable header map (SVG)', url: assetURL(asset, true) },
     ...board.sources,
     { title: board.name + ' on Armbian', url: 'https://armbian.com/boards/' + board.id },
     { title: asset.endsWith('-rear') ? 'PCB artwork source' : 'Board photograph', url: photos[asset].url },
@@ -36,7 +36,7 @@ function Sources({ board, header }) {
   )
 }
 
-function Inspector({ board, header, pin, step, open, filter }) {
+function Inspector({ board, header, pin, step, open, filter, highlight }) {
   const aliases = pin.alt?.filter((value) => !(value in (pin.mux || {})))
   const matches = modesFor(pin, filter)
   const count = Object.keys(pin.mux || {}).length + Object.keys(pin.additionalModes || {}).length
@@ -69,10 +69,6 @@ function Inspector({ board, header, pin, step, open, filter }) {
     <section className="inspector" aria-label="Pin details">
       <div className="detail-head">
         <h2 aria-live="polite">Pin {pin.n}</h2>
-        <span className="badge" data-type={pin.type}>
-          <i className="dot" />
-          {pin.type}
-        </span>
         {pin.mux && (
           <button className="text-link mux-button" onClick={() => open('mux')}>
             <ListTree />
@@ -87,6 +83,25 @@ function Inspector({ board, header, pin, step, open, filter }) {
             <ChevronRight />
           </button>
         </div>
+      </div>
+      <div className="pin-types" role="group" aria-label="Pin capabilities">
+        {pinTypes(pin).map((type) => (
+          <button
+            key={type}
+            className="badge"
+            data-type={type}
+            aria-label={'Highlight ' + type + ' pins'}
+            aria-pressed={filter === type}
+            title={modesFor(pin, type).join(' · ') || pin.label}
+            onClick={() => {
+              highlight(filter === type ? 'All' : type)
+              open('')
+            }}
+          >
+            <i className="dot" />
+            {type}
+          </button>
+        ))}
       </div>
       {matches.length > 0 && (
         <div className="mode-matches" data-type={filter}>
@@ -169,7 +184,7 @@ export function Explorer({ board, header, pin, select }) {
         header.pins.find((p) => supports(p, type)),
       )
   }
-  const inspector = <Inspector {...{ board, header, pin, step, open, filter }} />
+  const inspector = <Inspector {...{ board, header, pin, step, open, filter, highlight }} />
   return (
     <main className="workspace">
       <section className="board-side" aria-label="Board and pin information">

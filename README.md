@@ -4,10 +4,10 @@
 
 ## Using the explorer
 
-* Filter the catalog by vendor or search by board name or SoC. Armbian calls the SK-AM62P-LP the SK-AM62P.
+* All boards groups the catalog by vendor, with Texas Instruments first and BeagleBoard second. Filter by vendor or search by board name or SoC. Armbian calls the SK-AM62P-LP the SK-AM62P.
 * Use the header menu to switch connectors. The red outline locates the connector on the board. Zoom for a closer look and drag to pan. Some headers on the SK-AM68 are hidden by the fan, so the photograph marks the CAN group.
 * Top-down views turn to match the diagram. The angled SK-AM68 and SK-AM69 views retain their original orientation. Read the pin 1 note for these two boards. The BeagleBadge GPIO bank runs left to right across the top edge, with J28 occupying positions 1–15 and J27 occupying 16–30. On smaller screens scroll horizontally to follow the row. Earlier J27 and J28 links still resolve to the corresponding contact.
-* Select a signal family to show matching functions on the header, including alternate modes on either processor ball. The header menu shows how many contacts match on each header. A plus sign on a signal label counts the other matches on that pin. Selecting UART on SK-AM62B J3 highlights 16 candidate contacts, including UART4_TXD on pin 3. A switch can prevent this function from reaching the connector.
+* Select a signal family to show matching functions on the header, including alternate modes on either processor ball. The badges below the selected pin list its primary family first, followed by its alternate families. Selecting a badge applies the same filter to the diagram. The header menu shows how many contacts match on each header. A plus sign on a signal label counts the other matches on that pin. Selecting UART on SK-AM62B J3 highlights 16 candidate contacts, including UART4_TXD on pin 3. A switch can prevent this function from reaching the connector.
 * Search checks every header on the board. Try `J3.3`, `GPIO0_44`, `K24`, `VDDSHV1` or `UART4_TXD` on SK-AM62B. For the BeagleBadge GPIO bank use a position number or schematic contact such as `J27.1`.
 * Compare header voltage with the SoC supply bank and nominal pad voltage. For example, [SK-AM62B J3.22](https://texasinstruments-sandbox.github.io/Sitara-Pinout/#sk-am62b/J3/22) has a 3.3 V connector and a 1.8 V VDDSHV1 pad. These values describe the documented assembly. Voltage ranges describe analog inputs. Check the device specifications for limits.
 * Open **Mux modes** to compare functions by mode number. Each ball on a shared contact gets a separate column, as on [PocketBeagle 2 P2.1](https://texasinstruments-sandbox.github.io/Sitara-Pinout/#pocketbeagle2/P2/1). Only drive one output on a shared contact. Dedicated ADC inputs and input-only GPIOs selected outside MUXMODE have their own rows.
@@ -41,6 +41,16 @@ The source of truth for each board is one JSON file named with its Armbian slug.
 ## Graphics and credits
 
 Catalog thumbnails are local WebP versions of [Armbian board images](https://github.com/armbian/armbian.github.io/tree/851a055501e8c82b694e725ae2a9620ec50bf5da/board-images) served by Armbian at `/api/v1/images/boards/480/<slug>.png`. The board view uses TI and BeagleBoard product photography and Armbian photos of SK-AM68 and SK-AM69. The BeagleBadge rear view is a rendering of the v1.0 PCB silkscreen and mask from [BeagleBoard’s Gerber files](https://github.com/beagleboard/BeagleBadge/tree/913d7402e97a5b6f7b6fb2332bcc9b7b52c6a5e1/design/gerber). Connector close-ups use the same calibrated photos. BeagleBadge uses the matching BeaglePlay PHS-4A Grove and WY-4539 Qwiic housings over the corresponding contact order. Image credits, source sizes, SHA-256 hashes and normalized connector rectangles are in [src/photos.json](src/photos.json). Source images and trademarks remain the property of their respective owners.
+
+The catalog links to the manufacturers using the [Texas Instruments header artwork](https://www.ti.com/assets/js/@ticom/header-content/1.latest/en/js/header-responsive.js) and [BeagleBoard.org logo](https://www.beagleboard.org/app/themes/beagleboard-theme/resources/images/beagleboard-logo.svg). The section rules use the red and orange from the respective logos.
+
+The original [PocketBeagle 2 back photo](https://raw.githubusercontent.com/beagleboard/pocketbeagle-2/be5f0a4a84b8279968722a813887cf7cae3e22ff/images/pocketbeagle2-back.jpg) has an opaque studio backdrop. Its [full-resolution outline](scripts/pocketbeagle2.path) is registered to the source SHA-256 in `src/photos.json`. To reproduce the transparent cutout, use the [Sitara product photography skill](https://github.com/TexasInstruments-Sandbox/Sitara-Graphics-Skill/tree/dfe7347568ab868f2486ed2b38b88b0e846c5c35/skills/sitara-product-photography) with its dependencies installed and a fresh output directory.
+
+```sh
+node ../Sitara-Graphics-Skill/skills/sitara-product-photography/scripts/render_product.mjs pocketbeagle2-back.jpg --outline scripts/pocketbeagle2.path --detail 875,755,1762,1114 --look natural --output cutout
+```
+
+The site uses that PNG resized proportionally to 1,600 pixels wide with Sharp and encoded as WebP at quality 91. When replacing a photo, verify the marker positions, update its hash in `src/photos.json` and regenerate the guides.
 
 Board maps and the chip mark use [Sitara Graphics Skill](https://github.com/TexasInstruments-Sandbox/Sitara-Graphics-Skill/tree/dfe7347568ab868f2486ed2b38b88b0e846c5c35/skills/sitara-board-explorer). To regenerate the standalone SVGs, install Python 3.11+ and libwebp's `dwebp`, then run the following with the skill repository checkout.
 

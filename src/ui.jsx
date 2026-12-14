@@ -148,9 +148,10 @@ export function Masthead({ shareURL }) {
           </p>
           <h3>Find a pin</h3>
           <p>
-            Choose a function like UART to highlight all matching contacts on this header. A plus sign shows
-            how many other matches the pin has. Select a pin to see its modes. Search across the board by pin
-            number, signal, GPIO, processor ball or supply bank. Try J3.3 or UART4_TXD on SK-AM62B.
+            Select a colored badge under the pin number or choose a function like UART to highlight all
+            matching contacts on this header. A plus sign shows how many other matches the pin has. Select a
+            pin to see its modes. Search across the board by pin number, signal, GPIO, processor ball or
+            supply bank. Try J3.3 or UART4_TXD on SK-AM62B.
           </p>
           <h3>Check the wiring</h3>
           <p>

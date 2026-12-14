@@ -95,7 +95,7 @@
   border-left: 1px solid #9fa5ac;
   margin-left: 0.34em;
   padding-left: 0.8em;
-  font-size: clamp(17px, 1.7vw, 30px);
+  font-size: clamp(16px, 1.42vw, 24px);
   color: #40464e;
   line-height: 1.26;
   letter-spacing: -0.026em;
@@ -320,7 +320,7 @@
   border-top: 1px solid var(--line);
   padding-top: 10px;
   color: var(--gray);
-  font-size: clamp(13px, 0.95vw, 17px);
+  font-size: clamp(13px, 0.9vw, 15px);
   line-height: 1.45;
 }
 .diagram.single {
@@ -488,7 +488,7 @@
 @media (min-width: 821px) {
   .diagram:not(.matrix) {
     --pitch: clamp(22px, calc((100cqh - 48px) / var(--rows)), 47px);
-    font-size: clamp(14px, min(2.75cqw, calc(var(--pitch) * 0.61)), 23px);
+    font-size: clamp(13px, min(2.3cqw, calc(var(--pitch) * 0.58)), 19px);
     padding-block: 23px;
   }
   .diagram:not(.matrix):before {
@@ -527,7 +527,7 @@
   }
 }
 .match-summary {
-  font-size: clamp(13px, 1vw, 17px);
+  font-size: clamp(13px, 0.9vw, 15px);
   padding-top: 0.7em;
   color: var(--gray);
 }
@@ -554,7 +554,7 @@
   .diagram.odd-even .level {
     display: block;
     white-space: nowrap;
-    font-size: clamp(11px, 1.8cqw, 15px);
+    font-size: clamp(11px, 1.7cqw, 14px);
     margin-inline: 1.05cqw 0;
     color: #525964;
     letter-spacing: -0.03em;
@@ -570,7 +570,7 @@
 }
 @media screen and (min-width: 1101px) {
   .filters:not(.few) {
-    font-size: clamp(13px, 0.99vw, 18px);
+    font-size: clamp(13px, 0.91vw, 15px);
     gap: 2px 0.22vw;
   }
   .filters:not(.few) button {

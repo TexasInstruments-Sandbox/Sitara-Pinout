@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync } from 'node:fs'
 import test from 'node:test'
 import { screenRows, rotateRect } from '../src/layout.js'
-import { filterBoards, matchedField, rows, supports, modesFor } from '../src/pins.js'
+import { filterBoards, matchedField, rows, supports, modesFor, pinTypes } from '../src/pins.js'
 
 const read = (name) => readFileSync(new URL('../' + name, import.meta.url))
 const boards = readdirSync(new URL('../src/data/', import.meta.url)).map((f) =>
@@ -152,4 +152,22 @@ test('BeagleBadge GPIO positions run continuously from J28 to J27', () => {
   assert.equal(matchedField(h.pins[15], h, 'J27.1'), 'J27.1')
   assert.equal(h.pins[15].voltage, '3.3 V')
   assert.equal(h.pins[16].voltage, '1.8 V')
+})
+
+test('Pin badges include the primary family and every alternate family exactly once', () => {
+  assert.deepEqual(pinTypes(header('sk-am62b', 'J3').pins[2]), ['I2C', 'GPIO', 'UART', 'Audio'])
+  assert.deepEqual(pinTypes(header('pocketbeagle2', 'P2').pins[0]), ['PWM', 'GPIO', 'SPI', 'Audio'])
+  assert.deepEqual(pinTypes(header('sk-am62b', 'J3').pins[0]), ['Power'])
+})
+
+test('All board and catalog images are WebP cutouts with an alpha channel', () => {
+  for (const name of [
+    ...Object.keys(photos).map((id) => 'boards/' + id),
+    ...boards.map((b) => 'catalog/' + b.id),
+  ]) {
+    const webp = read('public/' + name + '.webp')
+    // Extended WebP stores the alpha feature in bit 4 of its VP8X flags.
+    assert.equal(webp.toString('ascii', 12, 16), 'VP8X', name)
+    assert.ok(webp[20] & 0x10, name)
+  }
 })

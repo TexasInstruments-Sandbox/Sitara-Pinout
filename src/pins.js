@@ -59,8 +59,8 @@ export function filterBoards(boards, vendor, query) {
   return boards.filter(
     (b) =>
       (!vendor || b.vendor === vendor) &&
-      [b.name, b.id, b.vendor, b.soc, b.vendor === 'Texas Instruments' ? 'TI Sitara' : 'BeagleBoard'].some(
-        (field) => normalize(field).includes(search),
+      [b.name, b.id, b.vendor, b.soc, b.vendor === 'Texas Instruments' ? 'TI Sitara' : ''].some((field) =>
+        normalize(field).includes(search),
       ),
   )
 }
@@ -93,3 +93,9 @@ export function modesFor(pin, type) {
 }
 
 export const supports = (pin, type) => type === 'All' || pin.type === type || modesFor(pin, type).length > 0
+
+// The primary signal appears first, followed by the other available families
+// in the same order as the diagram controls. Each family appears only once.
+export function pinTypes(pin) {
+  return [pin.type, ...types.filter((type) => type !== pin.type && supports(pin, type))]
+}
